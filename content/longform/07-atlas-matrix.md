@@ -1,0 +1,17 @@
+---
+id: atlas-matrix
+title: Global innovation summary matrix
+group: atlas
+order: 7
+---
+
+| Region | Flagship Clinical Exports | Core Mechanism / Lever | Biggest Reality Check |
+|---|---|---|---|
+| **Scandinavia** | B4DT, Blue-Blocking Mania RCT, EASE, BET, Copenhagen Mood Clinic, OPUS, Swedish ECT/ICBT Registers | High-fidelity concentrated therapy, circadian optics, basic-self phenomenology, register-audited specialty hubs | Medication-free psychosis units still lack comparative outcome proof; M-ECT stops protecting once halted. |
+| **Iceland & Scotland** | *Planet Youth* (IPM), *Distress Brief Intervention* (DBI) | Structural youth environment engineering; guaranteed 24-hour compassionate ED/police distress follow-up | Exporting *Planet Youth* as classroom lectures fails; DBI requires well-resourced Level 2 community workers. |
+| **Japan & East Asia** | *Lonasen Tape*, SCAP, EGUIDE + Fee Penalties, *Rework*, *Tojisha-Kenkyu*, *Naikan*, *Hikikomori* metabolomics, Singapore EPIP, *Hwabyung*, Taiwan NHIRD | Transdermal delivery, capped deprescribing, workplace simulation, peer self-research, university/GP early detection | Polypharmacy inertia; suvorexant delirium RCT missed significance (p = 0.13); frictionless clinics risk benzo drift. |
+| **Continental & Central Europe** | Barcelona Bipolar Psychoeducation & Functional Remediation, Dutch HIC & FACT, Huber Basic Symptoms, Triple Chronotherapy, Geel Foster Care, Portugal CDTs, Poland CZP / Czechia CDZ | Prodrome-radar education, 1:1 crisis continuity, single-team care elasticity, health-led drug diversion, capitated community hubs | Portugal saw 29.4× cannabis-psychosis admissions; Geel is shrinking financially; EU-grant reforms stall on political turnover. |
+| **Canada & North America** | *At Home / Chez Soi* Housing First, McGill CCS, *LEAP* Method, Stepped Care 2.0 | Unconditional housing + ACT, cultural brokers, anosognosia alliance engineering | Waitlist-obsessed Stepped Care 2.0 without upper-tier staffing drives clinician attrition; psychiatric MAiD lacks irremediability biomarkers. |
+| **MENA & Israel** | Israel HMO *Soteria Houses*, *SIX Cs* Cognitive PFA, Iran *Behvarz* PHC integration, Ramadan chronopharmacology, *Tawakkul* framing | Non-coercive acute homes, prefrontal-first crisis speech, village health workers, nocturnal lithium consolidation | Soteria requires strict mania/suicidality screening; PHC-only models over-medicate somatic distress; Ramadan smoking shifts move clozapine levels. |
+| **Latin America** | Brazil *CAPS III* & Ayahuasca RCT, Chile *AUGE/GES* Stepped Care, Argentina *Acompañante Terapéutico* | 24/7 neighborhood crisis beds, legally guaranteed primary-care depression pathways, in-vivo daily-living companions | High psychoanalytic density can delay lithium/ECT/organic workups; psychedelic access remains investigational. |
+| **Sub-Saharan Africa, Southeast Asia & Oceania** | Zimbabwe *Friendship Bench*, Nigeria *Aro Village*, Rwanda *Mvura Nkuvure*, South Africa EFV vigilance, Indonesia *Bebas Pasung*, *Te Whare Tapa Whā*, *Ngangkari*, *Clinical Yarning*, *Fonofale / Talanoa* | Lay grandmothers, village host care, collective sociotherapy, community shackle-release + home visits, relational/spiritual co-design | Street ARV cocktails (*nyaope*) & TB–ART toxicity mimic psychosis; un-followed *pasung* releases relapse; idioms can't be copy-pasted across borders. |
