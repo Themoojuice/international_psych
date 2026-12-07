@@ -1,0 +1,49 @@
+name: Deploy site
+
+# Publishes main, plus the overnight review data from the pipeline-data branch at /review/.
+# Requires Settings > Pages > Source: GitHub Actions.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Nightly harvest"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build site data and pull in review data
+        run: |
+          python3 scripts/build.py
+          if git ls-remote --exit-code --heads origin pipeline-data >/dev/null; then
+            git fetch --depth 1 origin pipeline-data
+            git show FETCH_HEAD:review/data.json > review/data.json 2>/dev/null || echo "no review data yet"
+          fi
+          rm -rf .git .github
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

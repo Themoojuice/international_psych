@@ -1,0 +1,58 @@
+name: Nightly harvest
+
+# Free, no LLM. Pulls new UK coroner PFD reports and Europe PMC QI/service-evaluation
+# papers into the queue on the pipeline-data branch, then the Pages workflow redeploys
+# the review page. A scheduled Claude session curates the queue afterwards
+# (scripts/pipeline/NIGHTLY_TASK.md). Never writes to main.
+
+on:
+  schedule:
+    - cron: "17 14 * * *"   # 00:17 Brisbane
+  workflow_dispatch:
+    inputs:
+      pfd:
+        description: "Coroner reports to queue"
+        default: "40"
+      lit:
+        description: "Papers to queue"
+        default: "80"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline-data
+  cancel-in-progress: false
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check out the data branch
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin pipeline-data >/dev/null; then
+            git fetch origin pipeline-data
+            git worktree add pipe origin/pipeline-data
+            git -C pipe checkout -B pipeline-data origin/pipeline-data
+          else
+            git worktree add --orphan -b pipeline-data pipe
+          fi
+      - name: Harvest
+        run: |
+          cd scripts/pipeline
+          python3 harvest.py --pipe ../../pipe --pfd "${{ inputs.pfd || '40' }}" --lit "${{ inputs.lit || '80' }}"
+          python3 stage.py --pipe ../../pipe
+      - name: Push
+        run: |
+          cd pipe
+          git add -A
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "Harvest $(date -u +%F)"
+          git push origin pipeline-data

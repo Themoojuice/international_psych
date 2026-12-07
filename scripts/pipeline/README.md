@@ -1,18 +1,21 @@
-# Acquisition pipeline
+# Acquisition pipeline (free tier)
 
-Workstream W1/W3 pilot from the acquisition plan. One adaptor so far:
+No paid API. Two halves:
 
-- `run_pfd.py` — UK coroners' Prevention of Future Deaths reports (via the PFD Toolkit
-  dataset), mental-health themed, newest first. Run by `.github/workflows/pfd-pitfalls.yml`.
+1. **Harvest** (`.github/workflows/nightly-harvest.yml`, 00:17 Brisbane, GitHub Actions, free):
+   `harvest.py` queues new UK coroner Prevention of Future Deaths reports (PFD Toolkit dataset,
+   mental-health themed) and Europe PMC quality-improvement / service-evaluation papers in mental
+   health, newest first, on the `pipeline-data` branch.
+2. **Curate** (scheduled Claude session, ~02:30 Brisbane, covered by the Claude subscription):
+   follows `NIGHTLY_TASK.md`, reads the queue with `show.py`, writes keep/drop decisions and
+   extractions with verbatim quotes, runs `stage.py`, pushes `pipeline-data`, redeploys Pages.
 
-Every run: harvest → `data/raw/pfd/` → screen (Haiku 5.5) → extract with verbatim quotes
-(Opus 5.5) → span check (quotes must appear in the source; failures dropped) → de-identify →
-`content/candidates/PFD-*.md` with `verification: candidate` → PR. `data/pipeline/runs/<run>/`
-holds the full decision log and a summary with token counts and estimated cost.
-`data/pipeline/seen/` records processed report IDs so runs don't repeat.
+`stage.py` is the gate: quotes must appear verbatim in the source or the point is dropped; items
+with no verified quote are dropped; PFD text is de-identified; vocab is enforced. It writes
+`review/data.json` (shown at `/review/` on the Pages site) and `candidates/*.md` in the
+content/items format with `verification: candidate`. Promotion to `content/items/` stays manual.
 
-Candidates are not read by `build.py` and never appear on the site. To promote one, move it to
-`content/items/` with a new ID (and drop the `candidate` status) after review.
+`pipeline-data` layout: `queue/<src>/` pending, `done/<src>/` decided, `state/` harvested ids,
+`extractions/` decisions per session, `review/data.json`, `candidates/`.
 
-Caps: `--max-screen`, `--max-extract`, `--max-usd` (estimated from list prices in the script).
-Local checks without an API key: `--dry-run` (selection only) and `--mock-llm` (fake model).
+Local test without network: `harvest.py --pipe /tmp/pipe --pfd-csv all_reports.csv --lit 0`.
