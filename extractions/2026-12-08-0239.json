@@ -677,5 +677,633 @@
    "surprising": 3,
    "transferable": 5
   }
+ },
+ {
+  "id": "lit-43128933",
+  "keep": false,
+  "reason": "COPD self-management audit; not mental health."
+ },
+ {
+  "id": "lit-43121053",
+  "keep": true,
+  "reason": "Large service evaluation (430 sessions) of team formulation linked to lower restrictive practice and self-harm on acute wards.",
+  "type": "practice-point",
+  "title": "Use structured team formulation sessions to reduce restrictive practice on acute wards",
+  "lesson": "An English acute adult inpatient service ran Power Threat Meaning Framework team formulation sessions and compared incidents in the 4 weeks before and after each of 430 sessions. Restrictive practice and self-harm incidents fell significantly after formulation; assaults did not change. Staff described better understanding, consistency and team cohesion, with workload and ward culture as the main barriers. Caveat: formulations are likely requested after incident clusters, so regression to the mean will inflate a 4-week before/after comparison.",
+  "setting": "Acute adult inpatient units, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "coercion",
+   "psychotherapy"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Restrictive practice and self-harm fell after team formulation; assaults did not.",
+    "quote": "Restrictive practice and self-harm incidents were significantly lower following team formulation, whereas no significant change was observed in assault incidents."
+   },
+   {
+    "point": "Implementation was limited by workload and ward culture.",
+    "quote": "However, implementation was affected by workload pressures, communication challenges and wider cultural factors within acute in-patient services."
+   }
+  ],
+  "qld_transferability": "Transferable: QLD acute units already run psychology-led formulation in places, and reducing seclusion and restraint is a statewide target. The PTMF framing is optional; the active ingredient is likely the protected MDT time on the hardest patients. Judgement: worth piloting with a proper comparison period.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43121050",
+  "keep": false,
+  "reason": "Describes under-representation and suggests partnership, but no change implemented or evaluated."
+ },
+ {
+  "id": "lit-43117913",
+  "keep": false,
+  "reason": "Satisfaction survey of videoconferencing; no actionable service change."
+ },
+ {
+  "id": "lit-43107248",
+  "keep": false,
+  "reason": "Quality-of-life screening in a paediatric epilepsy unit; tiny sample, no change evaluated."
+ },
+ {
+  "id": "lit-43099798",
+  "keep": true,
+  "reason": "Two-cycle audit: named ownership plus shared tracking quadrupled forensic discharge document completion, but timeliness worsened.",
+  "type": "practice-point",
+  "title": "Name an owner and track discharge documents visibly, then watch timeliness",
+  "lesson": "A Scottish forensic inpatient unit found its extended discharge document was completed in 19.5% of discharges. Assigning named ownership and a shared visible tracker raised completion to 81.5% with no new resources, but the share sent later than 14 days rose from 12.5% to 72.7%. Completion and timeliness are separate targets: fixing one can mask the other, and drafting needs to start before discharge.",
+  "setting": "Forensic inpatient service, Scotland",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Scotland",
+  "themes": [
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Completion rose fourfold.",
+    "quote": "EDD completion rose from 19.5 to 81.5%, with CDD completion remaining a 100% throughout."
+   },
+   {
+    "point": "Timeliness got worse at the same time.",
+    "quote": "Completed EDDs dispatched beyond 14 days increased from 12.5 to 72.7%, indicating deterioration in timeliness alongside improved completion."
+   }
+  ],
+  "qld_transferability": "Transferable to any QLD unit's discharge summary KPI. Small sample (41 and 27 discharges); the useful signal is the balancing measure, not the headline gain.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43098605",
+  "keep": false,
+  "reason": "Staff wellbeing pre-post with 17 nurses; no patient-facing service change."
+ },
+ {
+  "id": "lit-43096111",
+  "keep": false,
+  "reason": "Exploratory biomarker sub-analysis of a light therapy trial; not a service change."
+ },
+ {
+  "id": "lit-43089203",
+  "keep": false,
+  "reason": "Adolescent primary care access in Brazil; qualitative, MH tangential."
+ },
+ {
+  "id": "lit-43079920",
+  "keep": false,
+  "reason": "US paediatric firearm injury epidemiology."
+ },
+ {
+  "id": "lit-43070064",
+  "keep": false,
+  "reason": "QLD survey of cognitive remediation delivery in CCUs; describes activity and barriers but no outcome."
+ },
+ {
+  "id": "lit-43069528",
+  "keep": true,
+  "reason": "Nurse-led redesign of police-to-ED handover under the MHA halved median transfer time.",
+  "type": "practice-point",
+  "title": "Let ED mental health nurses accept police handovers to cut police waiting time",
+  "lesson": "At an inner-city Toronto hospital, unclear rules about who could accept care delayed police handover of people brought in under Ontario's Mental Health Act. A nurse-led redesign combined process mapping, a legislative review, a new protocol, mentoring and decision-support tools. Median transfer-of-care time fell from 92 to 44 minutes, and the share of transfers done by nurses rose from 29% to 75%.",
+  "setting": "Emergency department, inner-city hospital, Canada",
+  "countries": [
+   "CA"
+  ],
+  "country_text": "Ontario, Canada",
+  "themes": [
+   "coercion",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Unclear authority to accept care was the root problem.",
+    "quote": "The police frequently bring individuals in mental health crisis to emergency departments under Ontario's Mental Health Act , yet ambiguity regarding who can assume care may delay transfer of care (ToC)."
+   },
+   {
+    "point": "Median handover time halved and nurse-led transfers rose.",
+    "quote": "Following implementation, median ToC time decreased from 92 to 44 minutes, while nurse-led transfers increased from 29% to 75%."
+   }
+  ],
+  "qld_transferability": "Highly relevant: QPS and QAS ramping in QLD EDs with people on emergency examination authorities is a persistent problem. A legislative review of who can accept transfer of an EEA patient, and a nurse-led protocol, is a copyable step. The Ontario legal framework differs.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43069256",
+  "keep": false,
+  "reason": "Autoethnographic framework proposal; no implementation."
+ },
+ {
+  "id": "lit-43059002",
+  "keep": false,
+  "reason": "Design of a US learning health network; no specific copyable change."
+ },
+ {
+  "id": "lit-43053670",
+  "keep": true,
+  "reason": "Three English trusts dropped suicide risk stratification for personalised safety-focused assessment; implementation lessons and audit outcomes.",
+  "type": "practice-point",
+  "title": "Replace low/medium/high suicide risk ratings with personalised safety formulation",
+  "lesson": "Three English mental health organisations (combined catchment over 4 million) replaced categorical suicide risk ratings and scales with personalised risk formulation and safety planning, following guidance that stratification does not predict suicide. Audits reported better assessment completion, documentation, recorded patient and carer involvement, and staff satisfaction. Lived-experience and clinician involvement throughout was essential. The authors are explicit that this was not a formal evaluation and clinical outcomes are unknown.",
+  "setting": "Three mental health trusts, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Services moved off traditional stratification and audit measures improved.",
+    "quote": "There were reported improvements in assessment completion, documentation, recorded patient and carer involvement, and staff satisfaction after implementing new approaches to risk."
+   },
+   {
+    "point": "Evidence base is limited to audit and feedback.",
+    "quote": "Outcome data were limited to audit information and feedback from clinicians and patients."
+   }
+  ],
+  "qld_transferability": "Directly relevant: RANZCP and NICE (UK) both advise against risk categories, yet low/medium/high ratings persist in many QLD risk forms. This paper is a practical how-to for making the switch.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-43046869",
+  "keep": true,
+  "reason": "Australian lived-experience initiative: 200 packs, zero responses to a QR survey; a cheap lesson in evaluation design.",
+  "type": "pitfall",
+  "title": "Do not rely on QR-code surveys to evaluate consumer initiatives",
+  "lesson": "A Victorian public mental health service distributed about 200 consumer-designed dental care packs and invited feedback by an anonymous QR-code survey. It received no responses at all, so the initiative could not be evaluated. Low-burden passive feedback still fails in this population; build relational, staff-supported feedback collection into the plan from the start.",
+  "setting": "Metropolitan public mental health service, Victoria, Australia",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Victoria, Australia",
+  "themes": [
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Zero responses from roughly 200 recipients.",
+    "quote": "Despite distribution of approximately 200 care packs, no survey responses were received."
+   },
+   {
+    "point": "Authors recommend active, relational feedback approaches.",
+    "quote": "More active, relational, and implementation-supported approaches to feedback collection may be required."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD services evaluating consumer or peer-led initiatives. Low actionability on care itself, but it saves a wasted evaluation cycle.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-43045171",
+  "keep": false,
+  "reason": "PHQ-9 prevalence in an endocrinology clinic; no change evaluated."
+ },
+ {
+  "id": "lit-43044115",
+  "keep": false,
+  "reason": "Protocol without results."
+ },
+ {
+  "id": "lit-43042491",
+  "keep": false,
+  "reason": "Palliative referral protocol in geriatric psychiatry with no baseline comparison; small numbers."
+ },
+ {
+  "id": "lit-43037034",
+  "keep": false,
+  "reason": "Review of psychiatry education assessment."
+ },
+ {
+  "id": "lit-43033947",
+  "keep": false,
+  "reason": "Neuroimaging biomarker study, not a service change."
+ },
+ {
+  "id": "lit-43028695",
+  "keep": false,
+  "reason": "Qualitative student interviews in Kazakhstan; no change evaluated."
+ },
+ {
+  "id": "lit-43028587",
+  "keep": false,
+  "reason": "Pilot youth group visits with n=6 outcomes."
+ },
+ {
+  "id": "lit-43017926",
+  "keep": false,
+  "reason": "Poison centre epidemiology in Nepal."
+ },
+ {
+  "id": "lit-43016329",
+  "keep": false,
+  "reason": "Long COVID guideline summary for GPs."
+ },
+ {
+  "id": "lit-43012373",
+  "keep": true,
+  "reason": "Psychiatrist phone outreach with ad hoc remote appointment for patients who miss their first post-discharge appointment; feasibility with comparison group.",
+  "type": "practice-point",
+  "title": "Call no-shows after acute discharge and do the appointment on the spot",
+  "lesson": "A US hospital pilot targeted 50 adults who missed their first clinic appointment after psychiatric ED or inpatient discharge: a psychiatrist phoned repeatedly and did the review remotely there and then. Half completed an appointment, mostly in the first week of calls, and 90-day acute re-presentation was 26% versus 42% in a historical control (not significant). Extended call attempts beyond the first week added little.",
+  "setting": "Psychiatric emergency and inpatient services, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Half of no-shows were reached and seen, mostly in week one.",
+    "quote": "Of those called, 50% completed follow-up appointments and 72% of these were completed upon the first week of call attempts."
+   },
+   {
+    "point": "Lower re-presentation, but not statistically significant.",
+    "quote": "Fewer in the intervention group had an acute mental healthcare utilization within 90 days from discharge (26% vs 42%), although this was not statistically significant."
+   }
+  ],
+  "qld_transferability": "Transferable: QLD's 7-day post-discharge follow-up KPI misses the patients who do not pick up. Converting the follow-up call into an actual clinical review (rather than rebooking) is cheap. US payer context differs.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43009956",
+  "keep": false,
+  "reason": "Descriptive program-development paper without outcome data."
+ },
+ {
+  "id": "lit-43008253",
+  "keep": false,
+  "reason": "NICU maternal screening rates; process measure only."
+ },
+ {
+  "id": "lit-43006661",
+  "keep": false,
+  "reason": "Qualitative case study of agency partnership; no outcomes."
+ },
+ {
+  "id": "lit-43004535",
+  "keep": false,
+  "reason": "Social-risk screening in a geriatric medicine clinic; not MH service."
+ },
+ {
+  "id": "lit-43001819",
+  "keep": false,
+  "reason": "Surgical outcomes cohort."
+ },
+ {
+  "id": "lit-42998961",
+  "keep": true,
+  "reason": "Ambulatory paediatric crisis clinic between routine outpatient care and ED; 461 youth, access, symptom and transition outcomes.",
+  "type": "practice-point",
+  "title": "Offer an ambulatory crisis clinic as a third pathway for youth between outpatients and ED",
+  "lesson": "A US children's health system ran a short-term ambulatory crisis-stabilisation clinic for 6 to 18 year olds with acute deterioration: psychiatric assessment, medication, crisis-focused therapy, suicide-risk monitoring and family support. Of 461 youth, median referral-to-intake was 14 days, moderate-to-high suicide risk ratings fell from 37% to 11%, 13% needed a higher level of care, and 95% of completers were connected to ongoing treatment, with 35% returned to primary care prescribing. Uncontrolled before/after data.",
+  "setting": "Paediatric health system outpatient crisis clinic, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Suicide-risk severity fell during treatment.",
+    "quote": "Suicide-risk severity decreased substantially during treatment, with moderate-to-high risk classifications declining from 37% to 11% and no-risk classifications increasing from 22% to 46%."
+   },
+   {
+    "point": "Most completers were transitioned onward, many back to primary care.",
+    "quote": "Among youth who completed the program, 95% were successfully connected to ongoing treatment, and 35% ultimately returned to primary-care-based medication management."
+   }
+  ],
+  "qld_transferability": "Fits QLD CYMHS, where the gap between community CYMHS waitlists and ED is wide. A 14-day intake is not 'crisis' by QLD acute response standards, so this is closer to an intensive short-term step-up clinic. Judgement: a worthwhile model for regional HHSs.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42987446",
+  "keep": false,
+  "reason": "Screening-adherence QI for acute stress in paediatric trauma; process only."
+ },
+ {
+  "id": "lit-42986320",
+  "keep": false,
+  "reason": "HEADSS documentation rates in paediatric primary care; process only."
+ },
+ {
+  "id": "lit-42973394",
+  "keep": false,
+  "reason": "Autism screening prevalence in crisis services; no change evaluated."
+ },
+ {
+  "id": "lit-42970299",
+  "keep": false,
+  "reason": "Nursing student awareness seminar; education-only."
+ },
+ {
+  "id": "lit-42956250",
+  "keep": false,
+  "reason": "Descriptive post-evaluation follow-up service; no outcome."
+ },
+ {
+  "id": "lit-42955815",
+  "keep": false,
+  "reason": "Protocol without results."
+ },
+ {
+  "id": "lit-42953896",
+  "keep": true,
+  "reason": "QI raised 7-day follow-up after youth ED mental health discharge using outreach calls and primary care access, narrowing an equity gap.",
+  "type": "practice-point",
+  "title": "Raise 7-day follow-up after youth ED mental health visits with calls and primary care slots",
+  "lesson": "Cincinnati Children's ran a 12-month QI project across two EDs and three paediatric primary care sites. Direct phone outreach after discharge plus protected primary care follow-up access raised completed 7-day follow-up from 28.7% to 40.3%, with the largest gain in Medicaid-insured families (24% to 35%). Outreach calls reached only about half of discharges, and 30-day ED returns did not change.",
+  "setting": "Paediatric EDs and primary care, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Seven-day follow-up rose by about 12 points.",
+    "quote": "The mean follow-up percentage increased from 28.7% (n = 258) to 40.3% (n = 334)."
+   },
+   {
+    "point": "The gain was concentrated in publicly insured families.",
+    "quote": "Follow-up for Medicaid-insured patients increased from 24% to 35% and remained stable for commercially insured patients (42%), decreasing our equity gap by 11%."
+   }
+  ],
+  "qld_transferability": "Transferable in principle to QLD youth ED discharges; the primary care lever maps to GP follow-up, which in QLD is constrained by bulk-billing availability. No effect on re-presentation, so treat it as a process gain.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42953595",
+  "keep": false,
+  "reason": "PHQ-4 screening in paediatric rheumatology; process measure, outside MH services."
+ },
+ {
+  "id": "lit-42952358",
+  "keep": false,
+  "reason": "Proposed BPD model of care without results."
+ },
+ {
+  "id": "lit-42949444",
+  "keep": false,
+  "reason": "Referral process QI for obesity and depression; provider behaviour only."
+ },
+ {
+  "id": "lit-42938669",
+  "keep": false,
+  "reason": "Feasibility of a perinatal group; no clinical outcomes."
+ },
+ {
+  "id": "lit-42938658",
+  "keep": false,
+  "reason": "Preliminary NICU infant MH programme uptake; no outcomes yet."
+ },
+ {
+  "id": "lit-42932786",
+  "keep": true,
+  "reason": "Daily group rehabilitation embedded in an acute unit with 80% reach and no adverse events; outcome associations hypothesis-generating.",
+  "type": "practice-point",
+  "title": "Run daily low-threshold groups from day one on acute wards",
+  "lesson": "An Italian acute inpatient unit embedded daily newspaper and fairy-tale groups and weekly music and cinema groups into routine care. Across 480 admissions, 85% attended at least one activity and 80% the newspaper group, with no group-related adverse events found. Higher attendance was associated with better HoNOS and CGI-I change, but the authors stress this is not causal since well patients attend more.",
+  "setting": "Acute inpatient mental health unit, Italy",
+  "countries": [
+   "IT"
+  ],
+  "country_text": "Italy",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "High reach for a simple daily group.",
+    "quote": "At least one activity was attended during 406 admissions (84.6%); newspaper-group attendance occurred during 384 (80.0%)."
+   },
+   {
+    "point": "Associations are hypothesis-generating only.",
+    "quote": "The outcome associations are hypothesis generating, not causal, because attendance accrued during admission, ratings were unblinded, and participation may reflect stability or engagement."
+   }
+  ],
+  "qld_transferability": "Transferable and cheap. QLD acute units often run sparse structured activity; a daily newspaper group is a no-cost OT or nursing activity. Evidence for benefit is weak; the evidence for safety and feasibility is the useful part.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42934388",
+  "keep": false,
+  "reason": "Balint groups for caseworker burnout; staff wellbeing, burnout unchanged."
+ },
+ {
+  "id": "lit-42926316",
+  "keep": false,
+  "reason": "Humanitarian programme description without outcomes."
+ },
+ {
+  "id": "lit-42921719",
+  "keep": false,
+  "reason": "ENT perioperative communication study."
+ },
+ {
+  "id": "lit-42920306",
+  "keep": false,
+  "reason": "Descriptive comparison of two youth forensic units; no change evaluated."
+ },
+ {
+  "id": "lit-42911880",
+  "keep": false,
+  "reason": "Scoping review of addiction systems for Iran."
+ },
+ {
+  "id": "lit-42903627",
+  "keep": false,
+  "reason": "Fertility psychoeducation class format; satisfaction only."
+ },
+ {
+  "id": "lit-42897947",
+  "keep": false,
+  "reason": "Australian commentary on single-disorder ADHD clinics; relevant but no evaluated change."
+ },
+ {
+  "id": "lit-42885576",
+  "keep": false,
+  "reason": "Psychometrics of a medical discharge checklist."
+ },
+ {
+  "id": "lit-42880875",
+  "keep": false,
+  "reason": "Depression screening rates in an addiction clinic; process measures only."
+ },
+ {
+  "id": "lit-42879691",
+  "keep": true,
+  "reason": "Adolescent unit avoiding physical restraint for self-harm: 1,638 incidents, restraint in 1.2%, medical treatment needed in 0.9%.",
+  "type": "pearl",
+  "title": "Most inpatient adolescent self-harm can be managed without physical restraint",
+  "lesson": "A general adolescent unit in England proactively avoids physical restraint in response to self-harm unless it is immediately life-threatening. Over 1,638 self-harm incidents, restraint was used 20 times (1.2%); 35 incidents led to ED transfer and 15 (0.9%) needed treatment. These data give a concrete threshold argument against reflexive restraint for self-harm on adolescent units.",
+  "setting": "General adolescent inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "coercion",
+   "suicide"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Restraint was rare across a large number of incidents.",
+    "quote": "There were 1,638 incidents of self-harm. PR was used in 20 (1.2%) cases."
+   },
+   {
+    "point": "Medically significant harm was uncommon.",
+    "quote": "There were 35 transfers to the emergency department, 15 of which required treatment (0.9% of all self-harm incidents)."
+   }
+  ],
+  "qld_transferability": "Highly relevant to QLD adolescent units and the Chief Psychiatrist's restrictive practice reduction policy. Caveat: incident-report data from a single unit, with no comparison of the harm severity profile in restraint-using units. Judgement: strong enough to challenge local practice.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42879688",
+  "keep": false,
+  "reason": "Meta-analysis of a correlation; no service change."
+ },
+ {
+  "id": "lit-42877991",
+  "keep": false,
+  "reason": "Survey of screening practices; prevalence only."
+ },
+ {
+  "id": "lit-42875391",
+  "keep": false,
+  "reason": "Digital health literacy review."
+ },
+ {
+  "id": "lit-42867750",
+  "keep": false,
+  "reason": "Qualitative barriers to graduation from intensive community programmes; no change evaluated."
+ },
+ {
+  "id": "lit-42864763",
+  "keep": true,
+  "reason": "Audit of rejected referrals to a young-onset dementia service: only 6% later diagnosed with dementia, a model for checking triage safety.",
+  "type": "practice-point",
+  "title": "Audit rejected referrals' later diagnoses to check triage is safe",
+  "lesson": "A young-onset dementia service in England saw referrals nearly double from 2020 to 2024 and declined over half at triage, mainly for no neurodegenerative features or symptoms better explained by mental illness. Of 760 declined patients, a quarter were re-referred, and only 6% later received a dementia diagnosis. Following up declined referrals is a cheap way to test whether triage thresholds are safe as demand rises.",
+  "setting": "Young-onset dementia assessment service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "organic",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Few declined referrals turned out to be dementia.",
+    "quote": "Only 6% of individuals whose referrals were initially not accepted later received a dementia diagnosis, indicating effective triage."
+   },
+   {
+    "point": "Main reasons for declining were absence of neurodegenerative features and psychiatric explanation.",
+    "quote": "Among 760 patients whose referrals were not accepted, the most common reasons for non-acceptance were: absence of features suggestive of neurodegeneration, cognitive symptoms better explained by mental health conditions, and insufficient referral information."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD memory and neuropsychiatry clinics. The 6% is not a miss rate (not all declined patients were followed to diagnosis), so the audit design matters more than the figure.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
  }
 ]
