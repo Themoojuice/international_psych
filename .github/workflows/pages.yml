@@ -7,6 +7,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "13 20 * * *"   # 06:13 Brisbane, after the nightly curation session
   workflow_run:
     workflows: ["Nightly harvest"]
     types: [completed]
