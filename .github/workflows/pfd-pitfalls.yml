@@ -1,0 +1,91 @@
+name: Pitfalls miner (UK PFD reports)
+
+# Harvests UK coroners' Prevention of Future Deaths reports, screens and extracts
+# them with Claude, span-checks every quote, and opens a PR of candidates.
+# Never writes to main. Needs:
+#   - repo secret ANTHROPIC_API_KEY
+#   - Settings > Actions > General > Workflow permissions: "Read and write" and
+#     "Allow GitHub Actions to create and approve pull requests"
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_screen:
+        description: "Max reports to screen (cheap model)"
+        default: "150"
+      max_extract:
+        description: "Max reports to extract (stronger model)"
+        default: "40"
+      max_usd:
+        description: "Stop when estimated spend reaches this (USD)"
+        default: "5"
+  schedule:
+    - cron: "0 15 * * *"   # 01:00 Brisbane. Scheduled runs only fire from the default branch.
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: pfd-pitfalls
+  cancel-in-progress: false
+
+jobs:
+  mine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch earlier pipeline branches (so unmerged runs are not repeated)
+        run: git fetch origin '+refs/heads/pipeline/*:refs/remotes/origin/pipeline/*' || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install SDK
+        run: pip install --quiet "anthropic>=2.17,<3"
+
+      - name: Run pipeline
+        id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::ANTHROPIC_API_KEY secret is not set"; exit 1; fi
+          python3 scripts/pipeline/run_pfd.py \
+            --max-screen "${{ inputs.max_screen || '150' }}" \
+            --max-extract "${{ inputs.max_extract || '40' }}" \
+            --max-usd "${{ inputs.max_usd || '5' }}" \
+            --run-id "${{ github.run_id }}"
+
+      - name: Check site still builds
+        run: |
+          python3 scripts/build.py
+          git checkout -- data/compendium.json 2>/dev/null || true
+
+      - name: Open PR
+        if: steps.run.outputs.screened != '' && steps.run.outputs.screened != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="pipeline/pfd-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add content/candidates data/raw data/pipeline 2>/dev/null || true
+          git commit -m "PFD pitfalls run ${{ github.run_id }}: ${{ steps.run.outputs.staged }} candidates"
+          git push -u origin "$branch"
+          gh pr create \
+            --base "${{ github.ref_name }}" \
+            --head "$branch" \
+            --title "PFD pitfalls: ${{ steps.run.outputs.staged }} candidates (run ${{ github.run_id }})" \
+            --body-file "${{ steps.run.outputs.summary }}"
+
+      - name: Job summary
+        if: always()
+        run: |
+          f="${{ steps.run.outputs.summary }}"
+          [ -n "$f" ] && [ -f "$f" ] && cat "$f" >> "$GITHUB_STEP_SUMMARY" || echo "No summary produced" >> "$GITHUB_STEP_SUMMARY"
