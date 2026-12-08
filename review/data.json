@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:41+00:00",
+ "generated": "2026-12-08T16:42+00:00",
  "harvested": {
   "pfd": 80,
   "lit": 160
@@ -19,12 +19,12 @@
   {
    "file": "2026-12-09-0237.json",
    "date": "2026-12-09",
-   "decided": 39,
-   "kept": 18,
-   "accepted": 18,
+   "decided": 79,
+   "kept": 22,
+   "accepted": 22,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 46,
+   "quotes": 54,
    "quotes_failed": 0
   }
  ],
@@ -308,6 +308,48 @@
    "doi": null,
    "source_title": null,
    "journal": null,
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 16
+  },
+  {
+   "cid": "LIT-42725545",
+   "id": "lit-42725545",
+   "source": "lit",
+   "type": "pitfall",
+   "title": "Audit the content of discharge safety plans, not just whether one exists",
+   "lesson": "A Brisbane metropolitan inpatient service rolled out structured safety planning training and made safety plans part of discharge. The number of plans rose, but audit against six essential components (warning signs, internal coping, external supports, professional services, means restriction, reasons for living) scored an average of 7.67 out of 22. Staff and consumers cited time pressure, training gaps and procedural drift.",
+   "setting": "Adult acute inpatient units, Brisbane metropolitan HHS, Queensland",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "suicide",
+    "clinical-skills"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "More plans, low quality",
+     "quote": "While there was an increase in the number of safety plans completed on the ward, the overall quality of these was low (average score of 7.67 out of 22)."
+    },
+    {
+     "point": "Barriers to meaningful implementation",
+     "quote": "Themes from the qualitative data identified barriers to the introduction, which included time pressures, training gaps, and procedural drift."
+    }
+   ],
+   "qld": "Local QLD evidence. Any service counting safety plan completion as a KPI should add a quality audit against the essential components, especially means restriction.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42725545/",
+   "doi": "10.1111/inm.70345",
+   "source_title": "From Plan to Practice: Embedding Safety Planning in Inpatient Mental Health Care.",
+   "journal": "International journal of mental health nursing",
    "year": "2026",
    "date": "2026-12-09",
    "score": 16
@@ -745,6 +787,132 @@
    "doi": null,
    "source_title": null,
    "journal": null,
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 13
+  },
+  {
+   "cid": "LIT-42857582",
+   "id": "lit-42857582",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Build frailty scoring and resuscitation discussions into older adult admission routine",
+   "lesson": "On a 20-bed older adult psychiatric ward, a pathway of routine Clinical Frailty Scale on admission, MDT safety huddle discussion, a family CPR information leaflet and resuscitation forms at care planning meetings raised documented resuscitation discussions from 15% to 90%. Completed DNACPR forms rose from 5% to 30%, not statistically significant. Frailty documentation was not re-measured. Low cost, and adopted as standard practice.",
+   "setting": "Acute older adult psychiatric inpatient ward, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "organic"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Pathway components",
+     "quote": "Following multidisciplinary team (MDT) discussion (Phase 2), a standardised pathway was implemented which included routine frailty assessment on admission, MDT safety huddle discussion, patient and family information provision (Phase 3, including a bespoke CPR/DNAR information leaflet), and completion of DNACPR forms at care planning meetings."
+    },
+    {
+     "point": "Discussion documentation rose sharply",
+     "quote": "Documentation of DNACPR discussions increased from 15% to 90% (absolute increase: 75 percentage points; Fisher's exact test: p < 0.001), representing a sixfold relative increase."
+    }
+   ],
+   "qld": "Maps onto the QLD Acute Resuscitation Plan (ARP) and Advance Care Planning in older persons' mental health units. Small single-ward before/after with a one-month re-audit, so treat as feasibility only.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42857582/",
+   "doi": "10.7759/cureus.115979",
+   "source_title": "Improving the Documentation of Clinical Frailty and Resuscitation Status on a Psychiatric Older Adult Ward: A Quality Improvement Project.",
+   "journal": "Cureus",
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 13
+  },
+  {
+   "cid": "LIT-42714355",
+   "id": "lit-42714355",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Standardise ED medical clearance for psychiatric presentations to cut length of stay",
+   "lesson": "An ED attached to a psychiatric emergency program introduced a standard nurse-led medical clearance form through PDSA cycles. Arrival-to-disposition time fell from 694 to 495 minutes and diagnostic testing use dropped, without compromising clearance quality, though repeat psychiatric evaluations did not fall. Medical clearance work-ups rarely change disposition, so protocolising them is a reasonable lever on ED flow.",
+   "setting": "Emergency department with comprehensive psychiatric emergency program, United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "organic"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Length of stay reduction",
+     "quote": "Arrival-to-disposition time decreased from 694 minutes to 495 minutes"
+    },
+    {
+     "point": "Fewer tests without loss of quality",
+     "quote": "A standardized, nurse-led process change focusing on medical clearance efficiency produced clinically meaningful reductions in emergency department length of stay and diagnostic testing use without compromising clearance quality."
+    }
+   ],
+   "qld": "Transferable to QLD EDs and PECCs; aligns with Choosing Wisely advice against routine admission bloods. The US form itself is not available here, so a local agreement between ED and mental health on minimum clearance criteria is the step.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42714355/",
+   "doi": "10.1016/j.jen.2026.08.001",
+   "source_title": "Streamlining Medical Clearance for Psychiatric Patients in the Emergency Department: A Quality Improvement Initiative.",
+   "journal": "Journal of emergency nursing",
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 13
+  },
+  {
+   "cid": "LIT-42707947",
+   "id": "lit-42707947",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Email relatives a structured summary after each ward review",
+   "lesson": "An older adult psychiatric ward developed, over four PDSA cycles, a standard written feedback template emailed to relatives after each MDT ward review. Relatives' mean satisfaction rose from 4.25 to 4.94 out of 5 and staff reported fewer phone calls asking for updates. It cost little and became routine.",
+   "setting": "Older adult psychiatric inpatient ward, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "family",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "The intervention",
+     "quote": "Four iterative Plan-Do-Study-Act (PDSA) cycles were undertaken to develop and refine a standardised written feedback template that was emailed to relatives following multidisciplinary ward reviews."
+    },
+    {
+     "point": "Outcomes",
+     "quote": "Satisfaction amongst relatives improved throughout the project, with mean feedback scores increasing from 4.25/5 during the first cycle to 4.94/5 by the fourth and final cycle."
+    }
+   ],
+   "qld": "Easy to copy in QLD units, subject to consent and the confidentiality provisions of the MHA 2016 and nominated support person arrangements. Evidence is satisfaction-level only.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42707947/",
+   "doi": "10.7759/cureus.114159",
+   "source_title": "Improving Communication With Relatives on an Older Adult Mental Health Inpatient Ward: A Quality Improvement Project.",
+   "journal": "Cureus",
    "year": "2026",
    "date": "2026-12-09",
    "score": 13
@@ -3109,6 +3277,330 @@
    "date": "2026-12-09",
    "reason": "Employer supervision record retention; not a clinical lesson.",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-43053062",
+   "title": "Comparing multi-level and system-level strategies for the sustainability-implementation phase of collaborative care models: the Transform DepCare randomized clinical trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43053062/",
+   "date": "2026-12-09",
+   "reason": "US collaborative care sustainment RCT; null between-arm result and CoCM model not used in QLD; no actionable change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42989258",
+   "title": "The change process and implementation of the First-line Therapies model as experienced by nurses - a qualitative interview study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42989258/",
+   "date": "2026-12-09",
+   "reason": "Qualitative nurse experiences only; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42894770",
+   "title": "Bridging the Gap: A Quality Improvement Project Improving Communication Between Community-Based Inpatient and Outpatient Psychiatric Providers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42894770/",
+   "date": "2026-12-09",
+   "reason": "Discharge summary faxing QI with only provider satisfaction outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42863923",
+   "title": "Universal suicide risk assessment for veterans and soldiers in all healthcare settings: A nursing imperative.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42863923/",
+   "date": "2026-12-09",
+   "reason": "Narrative review on veteran suicide screening; no service outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42862524",
+   "title": "Agile Co-design in Public Mental Health: An Integrated Model for Continuous Service Improvement.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42862524/",
+   "date": "2026-12-09",
+   "reason": "Reflective co-design model paper; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42861827",
+   "title": "Development of Custodial Staff Modifiers for Safewards Secure-Custodial Mental Health.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42861827/",
+   "date": "2026-12-09",
+   "reason": "Consensus development of custodial Safewards modifiers; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42850956",
+   "title": "Implementation Outcomes and Lessons From a Health-Department-Driven Quality-Based Financing Approach to HIV Prevention Programmes in New York City, United States: A Mixed Methods Analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42850956/",
+   "date": "2026-12-09",
+   "reason": "HIV prevention financing; not mental health service.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42844204",
+   "title": "Historical development of psycho-oncology in Japan: From clinical observation to national cancer policy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42844204/",
+   "date": "2026-12-09",
+   "reason": "Historical review of psycho-oncology.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42835542",
+   "title": "Financial and clinical impact of clinical pharmacist practitioner-led follow-up in a VA epilepsy clinic.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42835542/",
+   "date": "2026-12-09",
+   "reason": "Epilepsy clinic pharmacist model; not mental health.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42831210",
+   "title": "The Psychological Impact of Hospital Admission on the Elderly: A Prospective Comparative Clinical Audit and Service Evaluation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42831210/",
+   "date": "2026-12-09",
+   "reason": "Geriatric virtual ward mood association; non-randomised, no mental health service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42821826",
+   "title": "Supporting Mental Health in EMS Clinicians: A NAEMSP Position Statement and Resource Document.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42821826/",
+   "date": "2026-12-09",
+   "reason": "Position statement on EMS staff wellbeing.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42820671",
+   "title": "A New Approach to Identifying Avoidable Emergency Department Visits Among High-Need High-Cost Medicaid Patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42820671/",
+   "date": "2026-12-09",
+   "reason": "Medicaid ED use classification; no service change tested.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42810805",
+   "title": "Effect of strengths-based, tiered, accessible resources and supports (STARS) for Kids project, a codesigned hybrid service delivery framework to identify and support child development, parent mental health and psychosocial needs among parents and carers of children aged 6 months to 3 years: a randomised controlled trial protocol.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42810805/",
+   "date": "2026-12-09",
+   "reason": "Trial protocol without results.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42810546",
+   "title": "Editorial: Aligning Evidence With Practice: A Quality Improvement Approach to Reduce Unnecessary Medical Testing in Psychiatric Admissions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42810546/",
+   "date": "2026-12-09",
+   "reason": "Editorial; underlying QI report not in this record.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42808755",
+   "title": "Models of Care for Mental Health Nurse Practitioners in Emergency Department Settings: A Scoping Review Across High-Income Countries.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42808755/",
+   "date": "2026-12-09",
+   "reason": "Scoping review with no specific outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42806857",
+   "title": "Use of patient reported outcomes in multiple sclerosis clinical management: Scoping literature review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42806857/",
+   "date": "2026-12-09",
+   "reason": "MS patient-reported outcomes scoping review; not mental health service.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42802823",
+   "title": "A core outcome set for the wellbeing of healthcare professionals: an international Delphi consensus study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42802823/",
+   "date": "2026-12-09",
+   "reason": "Delphi core outcome set for staff wellbeing.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42802707",
+   "title": "Designing Youth Early Intervention in Psychosis Services: A Secondary Framework Synthesis of Organisational Recommendations.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42802707/",
+   "date": "2026-12-09",
+   "reason": "Guideline synthesis on EIP architecture; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42802415",
+   "title": "Case-mix adjustment of HCAHPS scores based on national benchmarks in Japan: a multicenter cross-sectional study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42802415/",
+   "date": "2026-12-09",
+   "reason": "Patient experience case-mix adjustment, Japan; not actionable.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42791585",
+   "title": "Virtual patients and learning communication skills at \"double speed\": a qualitative study using the TPACK framework.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42791585/",
+   "date": "2026-12-09",
+   "reason": "Medical student education qualitative study.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42790881",
+   "title": "Routine Online Psychological Therapy in an Insurance-Based Care Setting: Retrospective Service Evaluation of Real-World Outcomes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42790881/",
+   "date": "2026-12-09",
+   "reason": "Uncontrolled insurer online therapy pre-post; no transferable service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42784054",
+   "title": "Role of the Psychiatric-Mental Health Advanced Practice Nurse in the Behavioral Intervention Team Model of Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42784054/",
+   "date": "2026-12-09",
+   "reason": "Descriptive role paper without outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42783503",
+   "title": "Clinical Factors Associated with Anxiety Disorders in Adults with Childhood Hypospadias Repair: Results from the F.R.E.S.H. Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42783503/",
+   "date": "2026-12-09",
+   "reason": "Prevalence of anxiety after hypospadias repair.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42775838",
+   "title": "Improving Early Intervention to Children and Young People Services: Outcomes From a Service Evaluation Audit of an Online Single-Session Psychoeducation Workshop.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42775838/",
+   "date": "2026-12-09",
+   "reason": "Carer psychoeducation workshop measuring knowledge and confidence only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42775399",
+   "title": "De-Escalation in United Kingdom Inpatient Mental Health Care: A Structured Critical Narrative Synthesis of People, Capability and Context.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42775399/",
+   "date": "2026-12-09",
+   "reason": "Narrative synthesis/framework; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42770544",
+   "title": "Supporting GBV Survivors with Complex Harm Reduction and Mental Health Needs: The Community Crisis/Outreach Response (CCOR) Model's Viability.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42770544/",
+   "date": "2026-12-09",
+   "reason": "GBV shelter outreach evaluation with satisfaction outcomes; outside mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42759197",
+   "title": "Closing the Gaps: Behavioral Health Screening Intervention and Follow-Up in a Level I Trauma Center.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42759197/",
+   "date": "2026-12-09",
+   "reason": "Trauma centre screening QI under a US mandate; outcome incomplete in record and weak fit for QLD MH services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42746181",
+   "title": "Subconscious Restructuring Protocol in a Mental Health Quality Improvement Study: Reduced Treatment Duration and Improvement Across 17 Psychometric Outcomes in Adult Civilians, Veterans, and Adolescents.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42746181/",
+   "date": "2026-12-09",
+   "reason": "Unvalidated proprietary protocol with implausible mechanism; not credible.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42745266",
+   "title": "Characteristics of youth reporting suicidal ideation in an integrated youth services initiative in British Columbia, Canada (2018-2023): a retrospective cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42745266/",
+   "date": "2026-12-09",
+   "reason": "Descriptive cohort of youth with suicidal ideation; no service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42745224",
+   "title": "Hapū māmā experiences of the Whanganui Best Start Model of Care in primary care: a qualitative study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42745224/",
+   "date": "2026-12-09",
+   "reason": "Qualitative maternity care study.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42743442",
+   "title": "AI Therapy Chatbots in Youth With Attention-Deficit/Hyperactivity Disorder: A Nurse-Led, Risk-Tiered Policy Framework.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42743442/",
+   "date": "2026-12-09",
+   "reason": "Viewpoint/policy framework on chatbots.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42736413",
+   "title": "Delivering prehabilitation in cancer surgery: a service evaluation at Nottingham University Hospitals.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42736413/",
+   "date": "2026-12-09",
+   "reason": "Cancer prehabilitation; not mental health service.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42727933",
+   "title": "Improving Digital Measurement-Based Care Within Emerging Adult Mental Health Care Pathways: Protocol for a Co-Design Phase Embedded in a Multimethod Rapid Learning Health System Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42727933/",
+   "date": "2026-12-09",
+   "reason": "Protocol without results.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42726366",
+   "title": "Implementation Determinants for AI-Enabled Digital Mental Health Interventions Across Asian Mental Health Systems: A Scoping Review Using the Donabedian Model.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42726366/",
+   "date": "2026-12-09",
+   "reason": "Scoping review of AI implementation barriers.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42714935",
+   "title": "Virtual Care Expansion and Physician Follow-Up Among Youth With First Mental Health Contact Through a Hospital: Population-Based Repeated Cross-Sectional Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42714935/",
+   "date": "2026-12-09",
+   "reason": "Population study of virtual care with no service change to copy.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42713631",
+   "title": "Clinicians' Perspectives and Experiences of Barriers, Enablers and Implementation of a Child and Adolescent Mental Health Crisis Service: A Qualitative Evaluation of the Safeguards Team Program.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42713631/",
+   "date": "2026-12-09",
+   "reason": "Qualitative clinician perspectives; no outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42857582",
+   "title": "Improving the Documentation of Clinical Frailty and Resuscitation Status on a Psychiatric Older Adult Ward: A Quality Improvement Project.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42857582/",
+   "date": "2026-12-09",
+   "reason": "Older adult ward QI with before/after outcome and a copyable pathway.",
+   "outcome": "accepted",
+   "cid": "LIT-42857582"
+  },
+  {
+   "id": "lit-42725545",
+   "title": "From Plan to Practice: Embedding Safety Planning in Inpatient Mental Health Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42725545/",
+   "date": "2026-12-09",
+   "reason": "QLD inpatient safety planning QI: plan counts rose but quality was poor; directly relevant.",
+   "outcome": "accepted",
+   "cid": "LIT-42725545"
+  },
+  {
+   "id": "lit-42714355",
+   "title": "Streamlining Medical Clearance for Psychiatric Patients in the Emergency Department: A Quality Improvement Initiative.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42714355/",
+   "date": "2026-12-09",
+   "reason": "ED medical clearance standardisation with LOS outcome.",
+   "outcome": "accepted",
+   "cid": "LIT-42714355"
+  },
+  {
+   "id": "lit-42707947",
+   "title": "Improving Communication With Relatives on an Older Adult Mental Health Inpatient Ward: A Quality Improvement Project.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42707947/",
+   "date": "2026-12-09",
+   "reason": "Simple structured written update to relatives after ward review, with satisfaction and workload outcomes.",
+   "outcome": "accepted",
+   "cid": "LIT-42707947"
   }
  ],
  "queue": [
@@ -3710,406 +4202,6 @@
    "year": "2026",
    "journal": "BMJ open quality",
    "preview": "Reliable management of waiting lists is a key component of governance in child and adolescent mental health services (CAMHS). Within neurodevelopmental services, fragmented systems for referral and waiting list management may introduce risks to data reliability, service oversight and timely access to care.In the City & Hackney Specialist CAMHS Neurodevelopmental Team, referral and waiting list processes relied on multiple spreadsheets and manual data entry across screening, waiting list allocation and assessment tracking stages. This created duplication, risk of data loss and limited visibility of patient progression.A quality improvement project was undertaken to implement a digital workflo",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42707947",
-   "source": "lit",
-   "title": "Improving Communication With Relatives on an Older Adult Mental Health Inpatient Ward: A Quality Improvement Project.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42707947/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Introduction Communication with relatives is a vital part of delivering high-quality healthcare, particularly within older adult mental health inpatient services where many patients have cognitive impairment or severe mental illness. The involvement of family members is especially crucial given that patients often rely upon family members to support decision-making and discharge planning. During the COVID-19 pandemic, visiting restrictions drastically reduced opportunities for face-to-face communication, resulting in increased anxiety amongst relatives and increased telephone enquiries to ward staff. This quality improvement project (QIP) aimed to improve the quality, consistency and frequen",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42713631",
-   "source": "lit",
-   "title": "Clinicians' Perspectives and Experiences of Barriers, Enablers and Implementation of a Child and Adolescent Mental Health Crisis Service: A Qualitative Evaluation of the Safeguards Team Program.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42713631/",
-   "year": "2026",
-   "journal": "Journal of child and adolescent psychiatric nursing : official publication of the Association of Child and Adolescent Psychiatric Nurses, Inc",
-   "preview": "Background Presentations of children and young people (CYP) to Emergency Departments (ED) for acute mental health (MH) issues have increased globally and in Australia. The Safeguards Teams Program (STP) was implemented to provide acute, rapid response, recovery-focused, trauma-informed brief intervention. This study aims to explore clinicians' perspectives and experiences implementing the STP, including barriers, facilitators and suggestions for programme improvement. Methods and materials This study used a qualitative approach by employing in-depth interviews. Participants were recruited using purposive sampling. The interview transcripts were coded and analysed thematically. Results Key th",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42714355",
-   "source": "lit",
-   "title": "Streamlining Medical Clearance for Psychiatric Patients in the Emergency Department: A Quality Improvement Initiative.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42714355/",
-   "year": "2026",
-   "journal": "Journal of emergency nursing",
-   "preview": "Introduction Patients visiting emergency departments with behavioral health complaints have longer wait times compared with patients with medical complaints, in part because of medical clearance workups that rarely change dispositions. Emergency nurse leaders at an emergency department with an attached Comprehensive Psychiatric Emergency Program led a quality improvement project to standardize the medical clearance process. Methods A multidisciplinary team used a plan-do-study-act model to implement the SMART Medical Clearance Form into the clinical process. Baseline data were collected from January to September 2024, and intervention data were collected through March 2026. Measures included",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42714935",
-   "source": "lit",
-   "title": "Virtual Care Expansion and Physician Follow-Up Among Youth With First Mental Health Contact Through a Hospital: Population-Based Repeated Cross-Sectional Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42714935/",
-   "year": "2026",
-   "journal": "JMIR mental health",
-   "preview": "Background Timely follow-up is crucial for youth whose first mental health contact is through a hospital; virtual care could facilitate this. Objective This study aimed to examine the association between the significant expansion of virtual care in Ontario, Canada, and follow-up mental health care rates for these youths. Methods We conducted a population-based repeated cross-sectional study using linked health administrative databases. We identified first-contact emergency department (ED) visits or hospital admissions for self-harm, mood disorders, or psychosis from March 1, 2009, to February 29, 2024, among Ontario youth (aged 10-24 years). Virtual care was expanded in March 2020; we examin",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42725545",
-   "source": "lit",
-   "title": "From Plan to Practice: Embedding Safety Planning in Inpatient Mental Health Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42725545/",
-   "year": "2026",
-   "journal": "International journal of mental health nursing",
-   "preview": "Post-discharge suicide risk remains highest among psychiatric inpatients, yet structured safety planning is rarely embedded into inpatient care. As part of a quality improvement project, in 2022, a major metropolitan hospital in Australia rolled out the 7 SAFE STEPS Programs to address this gap. The training included safety conversations and safety plans, which were introduced to become part of the discharge process. This mixed-methods study evaluated whether the structured safety planning was embedded into inpatient routine practice and explored staff and consumer experiences to identify barriers and enablers to meaningful implementation. A numerical count of the safety plans was undertaken",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42726366",
-   "source": "lit",
-   "title": "Implementation Determinants for AI-Enabled Digital Mental Health Interventions Across Asian Mental Health Systems: A Scoping Review Using the Donabedian Model.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42726366/",
-   "year": "2026",
-   "journal": "Administration and policy in mental health",
-   "preview": "Mental health disorders impose a rapidly growing burden across Asia, where treatment gaps routinely exceed 70% due to fragmented services, workforce shortages, and underinvestment in mental health infrastructure. AI-enabled digital interventions are widely promoted as scalable solutions, yet implementation frequently falters at the interface between technology design and local health-system, sociocultural, and infrastructural realities. No synthesis has systematically mapped implementation determinants for these tools across Asian mental health ecosystems using a service-quality framework. This scoping review addresses that gap. Following the Preferred Reporting Items for Systematic Reviews ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42727933",
-   "source": "lit",
-   "title": "Improving Digital Measurement-Based Care Within Emerging Adult Mental Health Care Pathways: Protocol for a Co-Design Phase Embedded in a Multimethod Rapid Learning Health System Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42727933/",
-   "year": "2026",
-   "journal": "JMIR research protocols",
-   "preview": "Background Emerging adults (EAs), typically ranging from 18 to 29 years, navigate a transitional period marked by rapid developmental, social, and psychological change. Despite heightened vulnerability to mental health (MH) concerns during this stage, service systems are often fragmented, with gaps between adolescent and adult care streams that leave many EAs without developmentally appropriate support. In response, developing approaches such as transdiagnostic stratification, which structures care around shared symptom processes and informs treatment intensity, and digital measurement-based care (dMBC), based on routine patient-reported outcome measures (PROMs), have gained traction but rem",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42736413",
-   "source": "lit",
-   "title": "Delivering prehabilitation in cancer surgery: a service evaluation at Nottingham University Hospitals.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42736413/",
-   "year": "2026",
-   "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
-   "preview": "Purpose To evaluate outcomes of a multimodal prehabilitation service for cancer surgery patients delivered through three pathways (Specialised, Targeted, Universal) within routine NHS care at Nottingham University Hospitals NHS Trust. Methods This was a retrospective observational service evaluation of routine care data collected between 2022 and 2025. Of 1961 referred patients, 1720 were analysed: Specialised (n = 329), Targeted (n = 943), and Universal (n = 448). Multimodal prehabilitation included exercise, nutrition, and psychological support, stratified by risk. Functional capacity was assessed using the Incremental Shuttle Walk Test (ISWT), 60-s Sit-to-Stand (STS), and grip strength. P",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42743442",
-   "source": "lit",
-   "title": "AI Therapy Chatbots in Youth With Attention-Deficit/Hyperactivity Disorder: A Nurse-Led, Risk-Tiered Policy Framework.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42743442/",
-   "year": "2026",
-   "journal": "Asian/Pacific Island nursing journal",
-   "preview": "Unlabelled AI-powered therapy chatbots and virtual companions are beginning to enter routine mental health care, yet safeguards for children and adolescents remain underdeveloped. For youth with attention-deficit/hyperactivity disorder (ADHD), these tools may offer brief coaching, psychoeducation, and structured between-visit check-ins across clinic, school, and home settings, but they also raise concerns about inappropriate content, overreliance, quiet model drift, privacy across health and education systems, and missed crisis escalation. In this Viewpoint, we propose a nurse-led, risk-tiered policy and implementation framework for integrating AI therapy chatbots into youth ADHD care safely",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42745224",
-   "source": "lit",
-   "title": "Hapū māmā experiences of the Whanganui Best Start Model of Care in primary care: a qualitative study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42745224/",
-   "year": "2026",
-   "journal": "Journal of primary health care",
-   "preview": "Introduction Early pregnancy engagement is important for maternal and infant wellbeing, yet Māori continue to experience inequities in access to timely and culturally responsive care. The Whanganui Best Start Model of Care was developed to strengthen equitable, culturally grounded, early pregnancy support within primary care. Aim This study aimed to explore hapū māmā (pregnant women) experiences of early pregnancy care delivered through the Whanganui Best Start Model of Care, with a focus on equity, cultural acceptability, relational safety, and systems implications for primary care. Method A qualitative study guided by Kaupapa Māori research (KMR) principles was conducted with nine hapū mām",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42745266",
-   "source": "lit",
-   "title": "Characteristics of youth reporting suicidal ideation in an integrated youth services initiative in British Columbia, Canada (2018-2023): a retrospective cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42745266/",
-   "year": "2026",
-   "journal": "BMC pediatrics",
-   "preview": "Background Integrated youth services (IYS) are a growing model of care where youth can access a range of youth-friendly health and social services within a single location. Located in British Columbia (B.C.), Foundry was the first IYS initiative established in Canada. In this study, we examine service utilization patterns and characteristics of youth reporting suicidal ideation (SI) to better understand and address their care needs. Methods We conducted a retrospective analysis of linked health survey and service data collected at Foundry from 2018 to 2023. Descriptive statistics and bivariate analyses compared groups of youth who reported having SI within the past month vs. youth who report",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42746181",
-   "source": "lit",
-   "title": "Subconscious Restructuring Protocol in a Mental Health Quality Improvement Study: Reduced Treatment Duration and Improvement Across 17 Psychometric Outcomes in Adult Civilians, Veterans, and Adolescents.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42746181/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Background Conventional psychiatric and psychotherapeutic services typically require extended treatment durations while collecting limited outcome data, producing inconsistent care. Subconscious Restructuring (SR) uses a behavioral microbiome model treating psychological symptoms and gut barrier integrity as a single clinical target, on the premise that a compromised gut barrier permits translocation of lipopolysaccharide and Candida , activating microglia and the neuroinflammation implicated in depression, anxiety, and post-traumatic stress disorder (PTSD). The model is the rationale for the protocol's dual target, not a hypothesis tested here. SR is cloud-based, scripted, and auditable, ca",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42759197",
-   "source": "lit",
-   "title": "Closing the Gaps: Behavioral Health Screening Intervention and Follow-Up in a Level I Trauma Center.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42759197/",
-   "year": "2026",
-   "journal": "The Journal of surgical research",
-   "preview": "Introduction Substance misuse (SM) and mental health (MH) disorders are highly prevalent among trauma patients and are associated with increased mortality and recurrent injury. Despite national guidelines mandating behavioral health screening of at least 80% of admitted patients at Level I trauma centers, implementation remains challenging at urban safety net centers, which often lack dedicated behavioral health specialists and standardized referral pathways. Methods We conducted a single-center, pre-post quality improvement study evaluating an expanded behavioral health screening and intervention guideline at a Level I urban safety net trauma center. Adult trauma patients (aged ≥17 y) admit",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42770544",
-   "source": "lit",
-   "title": "Supporting GBV Survivors with Complex Harm Reduction and Mental Health Needs: The Community Crisis/Outreach Response (CCOR) Model's Viability.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42770544/",
-   "year": "2026",
-   "journal": "Journal of evidence-based social work (2019)",
-   "preview": "Purpose Toronto's gender-based violence (GBV) shelters have seen a sharp increase in clients with complex needs related to mental health and/or substance use, despite often being ill‑prepared to serve them. Ernestine's pilot-tested a new theory-informed Community-Crisis/Outreach Response Model of nonresidential GBV service, which critically features a specialized and intensive stream of service. Materials and methods We conducted an evaluation, analyzing demographic information, service-use patterns and a client survey ( N = 60) soliciting additional information about experiences accessing the program, and self-reported changes/benefits. Comparisons were also made exploring the impact of sys",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42775399",
-   "source": "lit",
-   "title": "De-Escalation in United Kingdom Inpatient Mental Health Care: A Structured Critical Narrative Synthesis of People, Capability and Context.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42775399/",
-   "year": "2026",
-   "journal": "International journal of mental health nursing",
-   "preview": "Aggression and violence remain persistent challenges in inpatient mental health services, with significant implications for patient safety, staff wellbeing, therapeutic relationships and the continued use of restrictive practices. Although de-escalation is widely promoted as a first-line, non-coercive response to distress and behavioural escalation, its implementation remains inconsistent and the evidence base is fragmented across relational, educational, organisational and policy literatures. This paper reports a structured critical narrative synthesis of United Kingdom-relevant empirical, theoretical, policy and practice literature examining de-escalation, staff training, restrictive-pract",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42775838",
-   "source": "lit",
-   "title": "Improving Early Intervention to Children and Young People Services: Outcomes From a Service Evaluation Audit of an Online Single-Session Psychoeducation Workshop.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42775838/",
-   "year": "2026",
-   "journal": "Clinical child psychology and psychiatry",
-   "preview": "Children and young people's services in the National Health Service (NHS) are currently undergoing transformation in line with the NHS Long Term Plan and 10 Year Health Plan. These plans highlight the importance of improving access to services, focusing on early intervention and prevention as well as improving quality of care. The aim of this project was to design, deliver and evaluate an online single-session psychoeducational workshop for carers of children without an open referral to local children and young people services. Specifically, the aims of the project were to improve access to services and improve carer knowledge and confidence in supporting their child's emotional wellbeing. I",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42783503",
-   "source": "lit",
-   "title": "Clinical Factors Associated with Anxiety Disorders in Adults with Childhood Hypospadias Repair: Results from the F.R.E.S.H. Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42783503/",
-   "year": "2026",
-   "journal": "Journal of personalized medicine",
-   "preview": "Objectives: This study aimed to evaluate the prevalence of pathological anxiety and to identify clinical, functional, and surgical factors associated with anxiety disorders in adults who underwent hypospadias repair during childhood. Patients and Methods: This cross-sectional analysis included adult males (≥18 years) previously treated surgically for hypospadias in childhood who underwent clinical evaluation and completed validated questionnaires assessing anxiety (State-Trait Anxiety Inventory, STAI-Y1/Y2), depression (Beck Depression Inventory-II), urological function (uroflowmetry and International Prostate Symptom Score), sexual function, and genital perception. Pathological anxiety was ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42784054",
-   "source": "lit",
-   "title": "Role of the Psychiatric-Mental Health Advanced Practice Nurse in the Behavioral Intervention Team Model of Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42784054/",
-   "year": "2026",
-   "journal": "Journal of psychosocial nursing and mental health services",
-   "preview": "Purpose The current article describes the structure and operational context of the Behavioral Intervention Team (BIT) model, delineates the clinical and systems-level roles of the psychiatric-mental health advanced practice nurse (PMHAPN), and examines interprofessional collaboration within this integrated care approach. Method A descriptive, practice-focused approach was used to character ize the BIT model of care as implement ed in a tertiary academic health center. Results PMHAPNs make unique, multifocal contributions as clinician, educator, coordinator, and researcher, and contribute to reported and observed outcomes associated with the BIT model. Conclusion The BIT model demonstrates ho",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42790881",
-   "source": "lit",
-   "title": "Routine Online Psychological Therapy in an Insurance-Based Care Setting: Retrospective Service Evaluation of Real-World Outcomes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42790881/",
-   "year": "2026",
-   "journal": "JMIR formative research",
-   "preview": "Background Depression, anxiety, and stress-related difficulties represent a major global health burden. Online psychological therapy has emerged as a promising approach to increasing access to care, yet evidence from routine, real-world clinical settings, particularly for services delivered without standardized treatment protocols, remains limited. Objective This study aimed to describe symptom change and patient-reported satisfaction associated with routine online psychological therapy delivered within an insurance-based care setting. Methods A retrospective observational service evaluation was conducted using deidentified routine care data. Clients aged 15 years and older who initiated onl",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42791585",
-   "source": "lit",
-   "title": "Virtual patients and learning communication skills at \"double speed\": a qualitative study using the TPACK framework.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42791585/",
-   "year": "2026",
-   "journal": "Advances in simulation (London, England)",
-   "preview": "Background Effective communication is central to patient-centred care, but achieving sufficient practice opportunities with access to expert feedback during busy clinical placements can be challenging. Virtual Patients (VPs) simulate doctor-patient consultations and have been used successfully in medical education to teach communication skills. Four VPs were created with filmed patient encounters, using a branching decision format and scripted expert clinician feedback, to provide students with opportunities to practise challenging, infrequently seen, communication encounters. Methods One focus group and six individual interviews were conducted with medical students as a quality improvement ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42802415",
-   "source": "lit",
-   "title": "Case-mix adjustment of HCAHPS scores based on national benchmarks in Japan: a multicenter cross-sectional study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42802415/",
-   "year": "2026",
-   "journal": "International journal for quality in health care : journal of the International Society for Quality in Health Care",
-   "preview": "Background Despite the increasing adoption of patient experience measurement in Asia, including Japan, limited progress has been made in identifying suitable patient-level adjusters and developing statistical methods for case-mix adjustment. This study aimed to develop and evaluate a case-mix adjustment model for the Japanese version of the Hospital Consumer Assessment of Healthcare Providers and Systems (HCAHPS) using nationwide benchmark survey data. Methods We conducted a multicenter cross-sectional study using data from 83 hospitals across Japan that participated in the 2023 national patient experience survey. Self-administered questionnaires were distributed to adult inpatients (aged ≥2",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42802707",
-   "source": "lit",
-   "title": "Designing Youth Early Intervention in Psychosis Services: A Secondary Framework Synthesis of Organisational Recommendations.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42802707/",
-   "year": "2026",
-   "journal": "Early intervention in psychiatry",
-   "preview": "Aim Early intervention in psychosis (EIP) is increasingly framed as a youth-oriented model of care, but its translation into reproducible service structures remains uneven across healthcare systems. Although clinical practice guidelines and quality standards address clinical high risk for psychosis (CHR-P) and first-episode psychosis (FEP), their organisational recommendations have received limited focused synthesis. This study examined the service-architecture recommendations embedded in international early psychosis guidance. Methods We conducted a secondary framework synthesis of a completed systematic review of 26 international guidance documents, comprising 24 clinical practice guidelin",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42802823",
-   "source": "lit",
-   "title": "A core outcome set for the wellbeing of healthcare professionals: an international Delphi consensus study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42802823/",
-   "year": "2026",
-   "journal": "EClinicalMedicine",
-   "preview": "Background Healthcare professionals' (HCPs) wellbeing is under sustained pressure globally, with rising sickness absence, burnout, and attrition undermining patient safety, care quality, and system resilience. Outcome measurement is heterogeneous across studies, limiting comparability and synthesis. We aimed to develop an internationally applicable core outcome set (COS) for HCP wellbeing. Methods We conducted an international, electronic, modified RAND/UCLA Delphi study. Panel members were recruited internationally between May 7, 2025, and July 26, 2025 through personal invitations, snowball sampling, and professional networks. Candidate constructs were collated from a published scoping rev",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42806857",
-   "source": "lit",
-   "title": "Use of patient reported outcomes in multiple sclerosis clinical management: Scoping literature review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42806857/",
-   "year": "2026",
-   "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
-   "preview": "Background Patient-reported outcomes (PROs) are collected in some multiple sclerosis (MS) care settings, yet their uses in MS clinical care are unclear. Objectives To determine how PROs are used in MS clinical care and gain insights into instruments, purposes, facilitators/barriers, and impact. Methods Scoping review of studies reporting PRO use in MS clinical practice (January 2012-June 2025) across seven electronic databases. Results Of 6797 records screened, 21 articles (10 countries; 43 instruments) met review criteria. Frequently assessed domains were health-related quality of life (48%), depression (43%), and fatigue (29%). Electronic collection predominated (57%), yet only 38% integra",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42808755",
-   "source": "lit",
-   "title": "Models of Care for Mental Health Nurse Practitioners in Emergency Department Settings: A Scoping Review Across High-Income Countries.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42808755/",
-   "year": "2026",
-   "journal": "International journal of mental health nursing",
-   "preview": "This scoping review examined and synthesised existing literature on models of care involving Mental Health Nurse Practitioners (MHNPs) practising or consulting within Emergency Department (ED)-based Emergency Mental Health (EMH) services. EDs are a key access point for mental health care and often provide first contact or after-hours support for people experiencing crisis, reinforcing their central role within the mental health system. The review highlights the need for timely, safe and specialised mental health care within EDs to strengthen the quality, safety and responsiveness of EMH services. Given the limited ED-specific MHNP literature, studies involving related advanced mental health ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42810546",
-   "source": "lit",
-   "title": "Editorial: Aligning Evidence With Practice: A Quality Improvement Approach to Reduce Unnecessary Medical Testing in Psychiatric Admissions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42810546/",
-   "year": "2026",
-   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-   "preview": "High-quality psychiatric care requires not only thoughtful assessment of psychiatric symptoms, but also careful consideration of medical comorbidities. Too often, however, this responsibility has been reduced to the routine collection of \"standard admission labs\" before referral for psychiatric hospitalization. In children and adolescents, substantial evidence demonstrates that blanket laboratory testing in the absence of clinical indications has very low utility. The Choosing Wisely recommendations specifically identify routine screening laboratory testing before pediatric psychiatric admission, unless clinically indicated, as a low-value practice in pediatric emergency care. 1 Yet, in many",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42810805",
-   "source": "lit",
-   "title": "Effect of strengths-based, tiered, accessible resources and supports (STARS) for Kids project, a codesigned hybrid service delivery framework to identify and support child development, parent mental health and psychosocial needs among parents and carers of children aged 6 months to 3 years: a randomised controlled trial protocol.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42810805/",
-   "year": "2026",
-   "journal": "BMJ open",
-   "preview": "Introduction Inequitable access to early developmental support persists across both universal and specialised services for priority populations. However, real-world evidence on the impact of implementing proportionate universalism framework (universal plus targeted supports commensurate with needs) within service systems is limited. To address this gap, we aim to implement and evaluate a codesigned model of care called the Strengths-based, Tiered, Accessible Resources and Supports for Kids (hereafter, STARS for Kids) model to improve early identification and delivery of appropriate support for child developmental vulnerabilities, parental mental health and family psychosocial needs across th",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42820671",
-   "source": "lit",
-   "title": "A New Approach to Identifying Avoidable Emergency Department Visits Among High-Need High-Cost Medicaid Patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42820671/",
-   "year": "2026",
-   "journal": "Population health management",
-   "preview": "Patients with high need and high costs (HNHCs) are frequent users of emergency departments (EDs), and some of their visits may be avoidable with better access to primary care. A better understanding of the reasons for ED use of HNHC patients can inform cost containment and quality improvement efforts. Our goal was to identify reasons for ED visits based on categories of services received by HNHC patients during the visit and to examine the likely role of different categories of primary care providers (PCPs) in reducing potentially preventable visits. We used the 2018 California Medicaid enrollment and claims data for HNHC patients with at least 1 PCP visit and 1 ED visit followed by discharg",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42821826",
-   "source": "lit",
-   "title": "Supporting Mental Health in EMS Clinicians: A NAEMSP Position Statement and Resource Document.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42821826/",
-   "year": "2026",
-   "journal": "Prehospital emergency care",
-   "preview": "Emergency medical services (EMS) clinicians operate in environments characterized by repeated trauma exposure, operational unpredictability, shift work, moral distress, and cumulative occupational stress. A substantial body of evidence demonstrates elevated rates of post-traumatic stress symptoms, depression, anxiety, substance use, sleep disturbance, burnout, and suicide among EMS clinicians and other public safety professionals compared to the general public. The implications extend beyond individual well-being, affecting workforce sustainability, clinical performance, and high quality patient care. Mental health in EMS is therefore not solely an individual concern, but a systems issue. Th",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42831210",
-   "source": "lit",
-   "title": "The Psychological Impact of Hospital Admission on the Elderly: A Prospective Comparative Clinical Audit and Service Evaluation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42831210/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Introduction Hospital admission in older adults can be associated with functional decline, loss of independence, delirium, disruption of routine, and psychological deterioration. Virtual Wards, also described as Hospital-at-Home models, provide acute clinical care in a patient's usual place of residence and may reduce some harms associated with inpatient admission. Although Virtual Wards are commonly evaluated in terms of bed capacity, admission avoidance, and clinical safety, their psychological impact remains less well explored. This audit compared depressive symptoms and self-rated mood in older adults managed in hospital with those treated through a Virtual Ward service. Methods A prospe",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42835542",
-   "source": "lit",
-   "title": "Financial and clinical impact of clinical pharmacist practitioner-led follow-up in a VA epilepsy clinic.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42835542/",
-   "year": "2026",
-   "journal": "Epilepsy & behavior reports",
-   "preview": "Background Epilepsy is a chronic neurologic condition that requires specialist follow-up and frequent medication adjustments. A multidisciplinary Veterans Affairs (VA) clinic model was implemented in which clinical pharmacist practitioners (CPPs) provide follow-up care under epileptologist oversight. This quality improvement study evaluated the economic and clinical impact of CPP-led follow-up visits in a VA epilepsy clinic, focusing on visit-level cost avoidance compared with neurologist-provided care. Methods This single-center, retrospective quality improvement project at a VA epilepsy clinic evaluated pharmacist-led follow-up epilepsy care between October 2021 and April 2025. The primary",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42844204",
-   "source": "lit",
-   "title": "Historical development of psycho-oncology in Japan: From clinical observation to national cancer policy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42844204/",
-   "year": "2026",
-   "journal": "Proceedings of the Japan Academy. Series B, Physical and biological sciences",
-   "preview": "Psycho-oncology has emerged as a multidisciplinary field addressing the psychological, social, and behavioral dimensions of cancer. Although its development has been well documented in Western countries, Japan has followed a distinct trajectory shaped by its cultural context, healthcare system, and national cancer policy. Building on early clinical observations, epidemiological studies clarified the prevalence, determinants, and longitudinal course of psychological distress across the cancer trajectory. Communication-preference research subsequently informed the development of the SHARE communication framework, while patient-directed communication support using Question Prompt Lists promoted",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42850956",
-   "source": "lit",
-   "title": "Implementation Outcomes and Lessons From a Health-Department-Driven Quality-Based Financing Approach to HIV Prevention Programmes in New York City, United States: A Mixed Methods Analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42850956/",
-   "year": "2026",
-   "journal": "Journal of the International AIDS Society",
-   "preview": "Introduction In 2021, the New York City Health Department (NYCHD) became one of the first jurisdictions in the United States to adopt a quality-based financing (QBF) approach to HIV prevention programming, shifting away from the traditional fee-for-service model. NYCHD used a multi-level approach that defined quality through three programme-level implementation strategies (PLS): universal screening; holistic care provision; and sex-positive, \"risk-free\" HIV prevention conversations. By focusing their QBF programme on implementation strategies in addition to service delivery outcomes, NYCHD held agencies accountable for both what was provided and how services were delivered. Methods Project P",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42857582",
-   "source": "lit",
-   "title": "Improving the Documentation of Clinical Frailty and Resuscitation Status on a Psychiatric Older Adult Ward: A Quality Improvement Project.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42857582/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Background Older adults admitted to psychiatric inpatient wards frequently have significant physical health comorbidities, placing them at elevated risk of deterioration and death. Despite national guidance, documentation of clinical frailty assessments and do not attempt cardiopulmonary resuscitation (DNACPR) decisions in this setting remains inconsistent. This project was therefore implemented to improve the documentation of resuscitation decisions and frailty assessments on The Oaks, which is a 20-bedded acute psychiatric admissions ward for adults over 65 years at Chase Farm Hospital, North London NHS Foundation Trust. Method A quality improvement project (QIP) was conducted across four ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42861827",
-   "source": "lit",
-   "title": "Development of Custodial Staff Modifiers for Safewards Secure-Custodial Mental Health.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42861827/",
-   "year": "2026",
-   "journal": "International journal of mental health nursing",
-   "preview": "Safewards is a nursing model of care designed for acute mental health inpatient units. Since inception, the model has gained popularity in many countries and has been implemented in settings other than mental health. A version for bed-based mental health units within prisons has also been developed to assist nurses working in this complex setting called Safewards Secure-Custodial Mental Health. A previous study identified that modifiers (things staff can do to prevent conflict and containment) were needed for custodial staff to finalise the prison model. The aim of this study was to develop custodial staff modifiers for the adapted model known as Safewards Secure-Custodial Mental Health. To ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42862524",
-   "source": "lit",
-   "title": "Agile Co-design in Public Mental Health: An Integrated Model for Continuous Service Improvement.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42862524/",
-   "year": "2026",
-   "journal": "Community mental health journal",
-   "preview": "Co-design has become central to mental health reform in Australia, yet it is often applied episodically rather than as a continuous practice. In public mental health, service change must occur alongside ongoing service delivery, creating challenges for leaders seeking to apply co-design principles. Agile project management provides a structured approach for iterative, reflective, and adaptive collaboration. This paper proposes an Agile co-design model and illustrates its application through reflective analysis of implementation within a public mental health service in Victoria, Australia. This approach responds directly to the Royal Commission into Victoria's Mental Health System mandate for",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42863923",
-   "source": "lit",
-   "title": "Universal suicide risk assessment for veterans and soldiers in all healthcare settings: A nursing imperative.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42863923/",
-   "year": "2026",
-   "journal": "Archives of psychiatric nursing",
-   "preview": "Purpose Suicide remains a major public health concern among U.S. veterans and active-duty military personnel. This narrative review examines evidence supporting routine suicide risk screening and considers its implementation as a clinically appropriate, trauma-informed process rather than an inflexible requirement at every encounter. Methods A structured narrative review used targeted searches of PubMed, CINAHL, PsycINFO, and Scopus, supplemented by federal surveillance reports, clinical guidance, and policy documents. Evidence was synthesized across five domains: suicide prevalence and trends; clinical, cultural, and system-level risk factors; recognition gaps in general healthcare; routine",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42894770",
-   "source": "lit",
-   "title": "Bridging the Gap: A Quality Improvement Project Improving Communication Between Community-Based Inpatient and Outpatient Psychiatric Providers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42894770/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Gaps in communication between inpatient and outpatient psychiatric providers can lead to poor care continuity, negatively impacting patient outcomes such as increased readmission rates and worsened mental health symptoms. This quality improvement project aimed to address these communication gaps by implementing a structured discharge summary communication process between inpatient psychiatric services at a large community-based academic medical center and outpatient psychiatric providers at a local clinic. A pre- and post-intervention survey design was used to assess provider perceptions regarding the timeliness, completeness, and usefulness of discharge summaries. Between January and March ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42989258",
-   "source": "lit",
-   "title": "The change process and implementation of the First-line Therapies model as experienced by nurses - a qualitative interview study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42989258/",
-   "year": "2026",
-   "journal": "BMC nursing",
-   "preview": "Background The First-line Therapies model is a national Finnish initiative designed to improve access to mental health services. It comprises a regionally adapted stepped approach to psychosocial treatment, digital tools to support treatment matching and needs assessment, and training for frontline professionals, in brief evidence-based psychological interventions. In this study, our aim was to examine nurses' experiences of the change process and their perceptions of implementing this new model of care in the City of Helsinki's primary mental health services. The research questions were: (1) How did nurses experience the change process related to the First-line Therapies model? and (2) How ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-43053062",
-   "source": "lit",
-   "title": "Comparing multi-level and system-level strategies for the sustainability-implementation phase of collaborative care models: the Transform DepCare randomized clinical trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43053062/",
-   "year": "2026",
-   "journal": "Implementation science : IS",
-   "preview": "Background Few studies test strategies for the sustainability-implementation phase of evidence-based practices like collaborative care models (CoCMs). Methods We conducted a randomized control hybrid 3 effectiveness-implementation trial of two theory-informed strategies at 5 primary care settings with mature CoCMs (i.e. already had programs in place): (1) system-level strategy: local technical assistance/learning collaborative meetings for Behavioral Health Providers (BHPs); (2) multi-level strategy: the system-level strategy, primary care provider (PCP) training/reminders/audit-feedback and in small subset of patients an activation/psychoeducation tool (DepCare educational material). We ran",
    "harvested": "2026-12-08"
   }
  ]

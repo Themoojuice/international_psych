@@ -763,5 +763,321 @@
   "id": "pfd-2026-0150",
   "keep": false,
   "reason": "Employer supervision record retention; not a clinical lesson."
+ },
+ {
+  "id": "lit-43053062",
+  "keep": false,
+  "reason": "US collaborative care sustainment RCT; null between-arm result and CoCM model not used in QLD; no actionable change."
+ },
+ {
+  "id": "lit-42989258",
+  "keep": false,
+  "reason": "Qualitative nurse experiences only; no outcome."
+ },
+ {
+  "id": "lit-42894770",
+  "keep": false,
+  "reason": "Discharge summary faxing QI with only provider satisfaction outcomes."
+ },
+ {
+  "id": "lit-42863923",
+  "keep": false,
+  "reason": "Narrative review on veteran suicide screening; no service outcome."
+ },
+ {
+  "id": "lit-42862524",
+  "keep": false,
+  "reason": "Reflective co-design model paper; no outcome."
+ },
+ {
+  "id": "lit-42861827",
+  "keep": false,
+  "reason": "Consensus development of custodial Safewards modifiers; no outcome."
+ },
+ {
+  "id": "lit-42850956",
+  "keep": false,
+  "reason": "HIV prevention financing; not mental health service."
+ },
+ {
+  "id": "lit-42844204",
+  "keep": false,
+  "reason": "Historical review of psycho-oncology."
+ },
+ {
+  "id": "lit-42835542",
+  "keep": false,
+  "reason": "Epilepsy clinic pharmacist model; not mental health."
+ },
+ {
+  "id": "lit-42831210",
+  "keep": false,
+  "reason": "Geriatric virtual ward mood association; non-randomised, no mental health service change."
+ },
+ {
+  "id": "lit-42821826",
+  "keep": false,
+  "reason": "Position statement on EMS staff wellbeing."
+ },
+ {
+  "id": "lit-42820671",
+  "keep": false,
+  "reason": "Medicaid ED use classification; no service change tested."
+ },
+ {
+  "id": "lit-42810805",
+  "keep": false,
+  "reason": "Trial protocol without results."
+ },
+ {
+  "id": "lit-42810546",
+  "keep": false,
+  "reason": "Editorial; underlying QI report not in this record."
+ },
+ {
+  "id": "lit-42808755",
+  "keep": false,
+  "reason": "Scoping review with no specific outcome."
+ },
+ {
+  "id": "lit-42806857",
+  "keep": false,
+  "reason": "MS patient-reported outcomes scoping review; not mental health service."
+ },
+ {
+  "id": "lit-42802823",
+  "keep": false,
+  "reason": "Delphi core outcome set for staff wellbeing."
+ },
+ {
+  "id": "lit-42802707",
+  "keep": false,
+  "reason": "Guideline synthesis on EIP architecture; no outcome."
+ },
+ {
+  "id": "lit-42802415",
+  "keep": false,
+  "reason": "Patient experience case-mix adjustment, Japan; not actionable."
+ },
+ {
+  "id": "lit-42791585",
+  "keep": false,
+  "reason": "Medical student education qualitative study."
+ },
+ {
+  "id": "lit-42790881",
+  "keep": false,
+  "reason": "Uncontrolled insurer online therapy pre-post; no transferable service change."
+ },
+ {
+  "id": "lit-42784054",
+  "keep": false,
+  "reason": "Descriptive role paper without outcomes."
+ },
+ {
+  "id": "lit-42783503",
+  "keep": false,
+  "reason": "Prevalence of anxiety after hypospadias repair."
+ },
+ {
+  "id": "lit-42775838",
+  "keep": false,
+  "reason": "Carer psychoeducation workshop measuring knowledge and confidence only."
+ },
+ {
+  "id": "lit-42775399",
+  "keep": false,
+  "reason": "Narrative synthesis/framework; no outcome."
+ },
+ {
+  "id": "lit-42770544",
+  "keep": false,
+  "reason": "GBV shelter outreach evaluation with satisfaction outcomes; outside mental health services."
+ },
+ {
+  "id": "lit-42759197",
+  "keep": false,
+  "reason": "Trauma centre screening QI under a US mandate; outcome incomplete in record and weak fit for QLD MH services."
+ },
+ {
+  "id": "lit-42746181",
+  "keep": false,
+  "reason": "Unvalidated proprietary protocol with implausible mechanism; not credible."
+ },
+ {
+  "id": "lit-42745266",
+  "keep": false,
+  "reason": "Descriptive cohort of youth with suicidal ideation; no service change."
+ },
+ {
+  "id": "lit-42745224",
+  "keep": false,
+  "reason": "Qualitative maternity care study."
+ },
+ {
+  "id": "lit-42743442",
+  "keep": false,
+  "reason": "Viewpoint/policy framework on chatbots."
+ },
+ {
+  "id": "lit-42736413",
+  "keep": false,
+  "reason": "Cancer prehabilitation; not mental health service."
+ },
+ {
+  "id": "lit-42727933",
+  "keep": false,
+  "reason": "Protocol without results."
+ },
+ {
+  "id": "lit-42726366",
+  "keep": false,
+  "reason": "Scoping review of AI implementation barriers."
+ },
+ {
+  "id": "lit-42714935",
+  "keep": false,
+  "reason": "Population study of virtual care with no service change to copy."
+ },
+ {
+  "id": "lit-42713631",
+  "keep": false,
+  "reason": "Qualitative clinician perspectives; no outcomes."
+ },
+ {
+  "id": "lit-42857582",
+  "keep": true,
+  "reason": "Older adult ward QI with before/after outcome and a copyable pathway.",
+  "type": "practice-point",
+  "title": "Build frailty scoring and resuscitation discussions into older adult admission routine",
+  "lesson": "On a 20-bed older adult psychiatric ward, a pathway of routine Clinical Frailty Scale on admission, MDT safety huddle discussion, a family CPR information leaflet and resuscitation forms at care planning meetings raised documented resuscitation discussions from 15% to 90%. Completed DNACPR forms rose from 5% to 30%, not statistically significant. Frailty documentation was not re-measured. Low cost, and adopted as standard practice.",
+  "setting": "Acute older adult psychiatric inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "organic"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Pathway components",
+    "quote": "Following multidisciplinary team (MDT) discussion (Phase 2), a standardised pathway was implemented which included routine frailty assessment on admission, MDT safety huddle discussion, patient and family information provision (Phase 3, including a bespoke CPR/DNAR information leaflet), and completion of DNACPR forms at care planning meetings."
+   },
+   {
+    "point": "Discussion documentation rose sharply",
+    "quote": "Documentation of DNACPR discussions increased from 15% to 90% (absolute increase: 75 percentage points; Fisher's exact test: p < 0.001), representing a sixfold relative increase."
+   }
+  ],
+  "qld_transferability": "Maps onto the QLD Acute Resuscitation Plan (ARP) and Advance Care Planning in older persons' mental health units. Small single-ward before/after with a one-month re-audit, so treat as feasibility only.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42725545",
+  "keep": true,
+  "reason": "QLD inpatient safety planning QI: plan counts rose but quality was poor; directly relevant.",
+  "type": "pitfall",
+  "title": "Audit the content of discharge safety plans, not just whether one exists",
+  "lesson": "A Brisbane metropolitan inpatient service rolled out structured safety planning training and made safety plans part of discharge. The number of plans rose, but audit against six essential components (warning signs, internal coping, external supports, professional services, means restriction, reasons for living) scored an average of 7.67 out of 22. Staff and consumers cited time pressure, training gaps and procedural drift.",
+  "setting": "Adult acute inpatient units, Brisbane metropolitan HHS, Queensland",
+  "countries": [
+   "AU"
+  ],
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "More plans, low quality",
+    "quote": "While there was an increase in the number of safety plans completed on the ward, the overall quality of these was low (average score of 7.67 out of 22)."
+   },
+   {
+    "point": "Barriers to meaningful implementation",
+    "quote": "Themes from the qualitative data identified barriers to the introduction, which included time pressures, training gaps, and procedural drift."
+   }
+  ],
+  "qld_transferability": "Local QLD evidence. Any service counting safety plan completion as a KPI should add a quality audit against the essential components, especially means restriction.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42714355",
+  "keep": true,
+  "reason": "ED medical clearance standardisation with LOS outcome.",
+  "type": "practice-point",
+  "title": "Standardise ED medical clearance for psychiatric presentations to cut length of stay",
+  "lesson": "An ED attached to a psychiatric emergency program introduced a standard nurse-led medical clearance form through PDSA cycles. Arrival-to-disposition time fell from 694 to 495 minutes and diagnostic testing use dropped, without compromising clearance quality, though repeat psychiatric evaluations did not fall. Medical clearance work-ups rarely change disposition, so protocolising them is a reasonable lever on ED flow.",
+  "setting": "Emergency department with comprehensive psychiatric emergency program, United States",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "service",
+   "organic"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Length of stay reduction",
+    "quote": "Arrival-to-disposition time decreased from 694 minutes to 495 minutes"
+   },
+   {
+    "point": "Fewer tests without loss of quality",
+    "quote": "A standardized, nurse-led process change focusing on medical clearance efficiency produced clinically meaningful reductions in emergency department length of stay and diagnostic testing use without compromising clearance quality."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD EDs and PECCs; aligns with Choosing Wisely advice against routine admission bloods. The US form itself is not available here, so a local agreement between ED and mental health on minimum clearance criteria is the step.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42707947",
+  "keep": true,
+  "reason": "Simple structured written update to relatives after ward review, with satisfaction and workload outcomes.",
+  "type": "practice-point",
+  "title": "Email relatives a structured summary after each ward review",
+  "lesson": "An older adult psychiatric ward developed, over four PDSA cycles, a standard written feedback template emailed to relatives after each MDT ward review. Relatives' mean satisfaction rose from 4.25 to 4.94 out of 5 and staff reported fewer phone calls asking for updates. It cost little and became routine.",
+  "setting": "Older adult psychiatric inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "family",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "The intervention",
+    "quote": "Four iterative Plan-Do-Study-Act (PDSA) cycles were undertaken to develop and refine a standardised written feedback template that was emailed to relatives following multidisciplinary ward reviews."
+   },
+   {
+    "point": "Outcomes",
+    "quote": "Satisfaction amongst relatives improved throughout the project, with mean feedback scores increasing from 4.25/5 during the first cycle to 4.94/5 by the fourth and final cycle."
+   }
+  ],
+  "qld_transferability": "Easy to copy in QLD units, subject to consent and the confidentiality provisions of the MHA 2016 and nominated support person arrangements. Evidence is satisfaction-level only.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
  }
 ]
