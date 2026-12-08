@@ -1,0 +1,767 @@
+[
+ {
+  "id": "pfd-2026-0246",
+  "keep": true,
+  "reason": "Transfer of a complex AN + personality disorder patient between services; transferable transitions lesson.",
+  "type": "pitfall",
+  "title": "Plan cross-service transfers of comorbid anorexia and personality disorder with senior oversight",
+  "lesson": "A young woman with severe anorexia nervosa and complex emotional needs moved between two mental health services to attend university. The receiving service had no pathway that matched her combined needs, and an earlier rediagnosis from anorexia to personality disorder narrowed the treatment pathways open to her. The coroner called for senior management oversight, a risk assessment at transfer and clear escalation routes when concerns arise mid-transfer.",
+  "setting": "Community and inpatient eating disorder care across two NHS trusts, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "diagnosis"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No matching pathway at the receiving service for combined eating disorder and complex emotional needs",
+    "quote": "This lack of a pathway created difficulties when Sunny was transferred from SH (Hampshire) to AWP (Bristol) in order to attend university."
+   },
+   {
+    "point": "Changing the formal diagnosis altered which treatment pathways were available later",
+    "quote": "We find that whilst this may have been helpful for Sunny and her family for her treatment and care, we recognise that this had an impact on further treatment pathways when being discharged (and in future interventions)."
+   }
+  ],
+  "qld_transferability": "Directly relevant to transfers between HHSs, for example students moving to Brisbane or Townsville. Commissioning detail is NHS-specific, but a senior-led handover with a joint risk formulation is doable under existing QLD transfer-of-care policy.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2026-0241",
+  "keep": true,
+  "reason": "Section 17 leave granted against conditions, post-ingestion observations, chaotic arrest response; highly transferable.",
+  "type": "pitfall",
+  "title": "Make leave conditions visible to whoever grants leave, and drill ward resuscitation",
+  "lesson": "A detained patient with known substance use was given escorted leave by a nurse in charge who did not know the consultant's conditions (negative urine drug screen, settled mental state, adherence); he absconded and used heroin, cocaine and alcohol. After return he stayed on intermittent observations, and the response to his arrest was disorganised: no one led, CPR was substandard, calls to 999 and the on-call doctor were delayed and staff had no naloxone training. The same coroner had seen the same failures on the same ward nine months earlier.",
+  "setting": "Acute adult inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "substance",
+   "coercion",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Leave authorised by staff unaware of the RC's conditions, described as a frequent problem",
+    "quote": "I am concerned that s17 leave is being authorised by staff in ignorance of the leave conditions."
+   },
+   {
+    "point": "Observation level not raised after admitted substance intake",
+    "quote": "Intake of heroin, alcohol and cocaine warranted an increased level of observations from intermittent to eyesight, but only intermittent observations were carried out as part of the care plan determined by the on call doctor and consultant which was then conveyed to ward staff."
+   },
+   {
+    "point": "Arrest response failures, including no naloxone training",
+    "quote": "Nobody appeared to be in charge, staff were unable to do CPR properly, the 999 call was of a poor standard, there were considerable delays in contacting 999 and the on call doctor and the staff did not have Naloxone training."
+   }
+  ],
+  "qld_transferability": "Maps directly to limited community treatment authorised under a QLD treatment authority: conditions set by the psychiatrist must be visible on the shift handover sheet, not only in the progress notes. Naloxone on every ward with a mock code drill is cheap and checkable.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0239",
+  "keep": false,
+  "reason": "Employer occupational health referral; not a mental health service lesson."
+ },
+ {
+  "id": "pfd-2026-0237",
+  "keep": false,
+  "reason": "Dual diagnosis commissioning gap and online alcohol sales; national-level, little a QLD service can act on beyond known record-access issues."
+ },
+ {
+  "id": "pfd-2026-0235",
+  "keep": true,
+  "reason": "Granted warrant not communicated to accommodation, ambulance or remote doctor; information-flow lesson for involuntary assessment.",
+  "type": "pitfall",
+  "title": "Tell every responder when an authority to detain for assessment exists",
+  "lesson": "A man with schizophrenia, relapsing off medication, was the subject of a granted but unexecuted warrant to remove him for assessment. His supported accommodation did not know it had been granted, attending police did not ask about it and believed they had no power in a shared lounge, and a remote doctor agreed to leave him on site without seeing all his notes. He left overnight and was killed on a railway line.",
+  "setting": "Community mental health team, supported accommodation and emergency services, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "coercion",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Accommodation staff unaware the warrant had been granted",
+    "quote": "Eddie’s accommodation at 2 Verdant Lane were aware of the application to obtain the warrant but on 6 August were not aware it had been granted."
+   },
+   {
+    "point": "Remote clinician approved leaving him on site without the full record",
+    "quote": "The NHS 111 doctor agreed he could remain on site, but had not accessed all of his available medical notes."
+   }
+  ],
+  "qld_transferability": "QLD equivalent is an examination authority or emergency examination authority; the lesson is to notify QAS, QPS and the accommodation provider when one is issued and flag it in CIMHA. Police power details are UK-specific.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2026-0233",
+  "keep": false,
+  "reason": "CAMHS age-18 cut-off as commissioning concern; well known, no specific change described."
+ },
+ {
+  "id": "pfd-2026-0232",
+  "keep": false,
+  "reason": "Concerns a seller's website; not a mental health service lesson."
+ },
+ {
+  "id": "pfd-2026-0231",
+  "keep": false,
+  "reason": "Online marketplace poison sales; not a mental health service lesson."
+ },
+ {
+  "id": "pfd-2026-0226",
+  "keep": false,
+  "reason": "Public park policing; police-only."
+ },
+ {
+  "id": "pfd-2026-0222",
+  "keep": true,
+  "reason": "Delayed and poor triage; risk assessment by non-clinical staff without escalation; family concerns.",
+  "type": "pitfall",
+  "title": "Do not let unqualified staff close a risk assessment on a complex relapse",
+  "lesson": "A man with bipolar disorder relapsing into depression waited for triage, which was then done poorly, and his structured risk assessment was completed by a non-registered support worker who did not refer him on to a clinician. The family raised repeated concerns, and there were several missed chances for a qualified clinician to see him before he died by suicide. The coroner flagged over-confidence among non-clinical decision makers as a training risk, and noted a prior report on triage at the same service.",
+  "setting": "Community mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Triage was delayed and poorly done",
+    "quote": "There was a significant delay in David's referral to the Trust being triaged."
+   },
+   {
+    "point": "Non-clinical staff made decisions beyond their competence",
+    "quote": "However, the concern remains that there is potentially a wider training issue that could lead to continued 'missed opportunity' exposing future patients to continued risks."
+   }
+  ],
+  "qld_transferability": "Relevant as QLD services expand peer and support-worker roles in intake and acute care teams. Practical guardrail: any relapse of a known serious mental illness, or family concern, triggers review by a registered clinician before the plan is finalised.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2026-0221",
+  "keep": true,
+  "reason": "Premature general hospital discharge during withdrawal, liaison not re-consulted, HCA concern ignored, flow staff unbriefed on risk.",
+  "type": "pitfall",
+  "title": "Brief discharge logistics staff on suicide risk and re-consult liaison first",
+  "lesson": "A man admitted to a general hospital in alcohol withdrawal after threatening self-harm stayed as a voluntary patient once detention lapsed. He was discharged while still withdrawing and without psychiatric liaison review; a healthcare assistant raised concern when he gestured hanging on the way out, but the discharge went ahead and he hanged himself nearby. The flow coordinator arranging his travel did not know of his repeated threats, including on the railway, and considered sending him home by train.",
+  "setting": "General hospital medical ward with psychiatric liaison, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "substance",
+   "organic"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Discharge was premature and skipped liaison reassessment",
+    "quote": "This was premature: Mr Stewart was still suffering from the symptoms of alcohol withdrawal, had not been reassessed by the Psychiatric Liaison Team, and required ongoing treatment."
+   },
+   {
+    "point": "A frontline concern did not halt the discharge",
+    "quote": "Despite a Health Care Assistant raising concerns, the discharge continued."
+   },
+   {
+    "point": "Logistics staff not told of vulnerability",
+    "quote": "I consider that not giving Flow Coordinators information about patient vulnerability risks them making unsuitable arrangements."
+   }
+  ],
+  "qld_transferability": "Fully transferable to CL psychiatry in QLD hospitals: patients seen by CL with recent suicidality should have a 'CL review before discharge' flag, and any staff concern at the door should stop the discharge pending review.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0220",
+  "keep": false,
+  "reason": "Police Right Care Right Person call handling; UK police-only."
+ },
+ {
+  "id": "pfd-2026-0219",
+  "keep": true,
+  "reason": "Observations recorded without engagement; allocation gap; transferable observation practice lesson.",
+  "type": "pitfall",
+  "title": "Audit whether intermittent observations include engagement, not just sighting",
+  "lesson": "On an acute ward, an allocation error left no one doing intermittent or general observations for over three hours, during which a patient hanged himself. Beyond that, observation logs and staff evidence showed that observations routinely involved no attempt at engagement, and hourly general observations amounted to a headcount, contrary to policy. Auditing the content of observation entries, not just completion, would expose this.",
+  "setting": "Acute adult inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "One staff member covering both intermittent and general observations created a total gap",
+    "quote": "Because the member of staff allocated to intermittent observations was also expected to carry out general observations, it follows that there were no observations (save for the four patients on 1:1 observations) during that time."
+   },
+   {
+    "point": "Logs showed sighting without engagement",
+    "quote": "The written logs of observations suggest that, most of the time, no attempt is made at engagement during observations, in September 2023 or now."
+   },
+   {
+    "point": "General observations reduced to a headcount",
+    "quote": "General observations, once per hour, appear to be no more than a headcount to make sure all patients are present on the ward (then and now)."
+   }
+  ],
+  "qld_transferability": "QLD observation policies also expect engagement. A quick audit of entries ('corridor, pacing') against that expectation is a feasible ward QI project.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0216",
+  "keep": true,
+  "reason": "Clozapine-related obesity and sleep apnoea without physical care plan; night observations unreliable.",
+  "type": "pitfall",
+  "title": "Care-plan sleep apnoea and positional risk in obese clozapine inpatients",
+  "lesson": "A long-stay detained patient on clozapine, with marked weight gain and sleep apnoea, was found dead in bed; staff on hourly night observations believed they had seen him breathing at the last two checks. There was no care plan addressing his apnoea or positional risk, and observation comments went unrecorded because handheld devices lost wi-fi. Cause of death was recorded as sudden unexplained death in schizophrenia.",
+  "setting": "Long-stay inpatient rehabilitation unit, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "clozapine",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Known metabolic and apnoea risk had no care plan",
+    "quote": "These often include considerable weight gain, and in Mr Fraser-Phillips’ case sleep apnoea and the associated risk of position asphyxia."
+   },
+   {
+    "point": "Night checks did not reliably confirm breathing",
+    "quote": "Staff carried out hourly observations throughout the night and staff thought they had seen him breathing in bed when the observations were taken at 07:00 and 08:00."
+   },
+   {
+    "point": "Device connectivity prevented real-time observation recording",
+    "quote": "Staff had not been completing the comments section during therapeutic observations as the electronic device they used would drop Wi-Fi signal making it impossible to record the observations until they were back in the ward office."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD extended inpatient and CCU settings. Practical steps: screen clozapine patients with high BMI for OSA (STOP-BANG, sleep study), write a physical health care plan including CPAP adherence and sleeping position, and define what a night check must confirm.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0210",
+  "keep": true,
+  "reason": "Discharge to homelessness, care coordinator training, disengagement not escalated; recurring theme across inquests.",
+  "type": "pitfall",
+  "title": "Treat disengagement as a clinical signal and train care coordinators formally",
+  "lesson": "A homeless man with bipolar disorder, ADHD and substance use was discharged from an inpatient unit back to the street after a suicide attempt, had only two phone contacts with his care coordinator in three months, and was then discharged to a GP he was not seeing. The coroner identified recurring care coordinator failures across inquests (poor recording of failed contacts, stale risk assessments, weak communication, ignoring disengagement, not raising concerns at MDT) and linked them to the lack of formal training beyond shadowing.",
+  "setting": "Community mental health team, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "community",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Discharged from hospital directly to street homelessness",
+    "quote": "At the time of his admission, he was street homeless; at the time of his discharge, he remained homeless and was discharged back to the streets."
+   },
+   {
+    "point": "Disengagement not treated as clinically significant",
+    "quote": "consistently, insufficient attention to the potential clinical significance of 'disengagement' with services by patients"
+   },
+   {
+    "point": "No formal training for the care coordinator role",
+    "quote": "Care Coordinators receive no formal training for the role and, at best, are introduced to it via the 'shadowing' of colleagues 'on the job'."
+   }
+  ],
+  "qld_transferability": "QLD case managers in CCUs and continuing care teams face the same issue. A disengagement protocol (failed contact triggers MDT discussion) and structured case manager induction are local actions.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0209",
+  "keep": false,
+  "reason": "ED monitor alarm latching; physical-health equipment issue."
+ },
+ {
+  "id": "pfd-2026-0208",
+  "keep": true,
+  "reason": "Third-party referral after disclosed overdose sat in a 14-day triage queue.",
+  "type": "pitfall",
+  "title": "Screen third-party referrals for recent self-harm before routine queueing",
+  "lesson": "A man disclosed an overdose taken with intent to die, and a housing officer referred him, with consent, to the mental health single point of access. The referral was classed non-urgent under a procedure that allows up to 14 days for triage, and no action had been taken when he died by suicide days later. Referrals can come from anyone without mental health expertise, so the referrer's urgency rating should not set the triage clock.",
+  "setting": "Mental health single point of access, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Non-urgent triage standard of up to two weeks",
+    "quote": "Evidence at the inquest indicated that any referral to SPA classed as non-urgent may take up to 14 days to triage reflecting the SPA Standard Operating Procedure."
+   },
+   {
+    "point": "Referrers may lack mental health experience",
+    "quote": "The referrals to SPA could come from anyone, not necessarily someone with experience of mental health conditions."
+   }
+  ],
+  "qld_transferability": "Applies to 1300 MH CALL and HHS intake. A keyword screen for recent self-harm or overdose on any third-party referral, triggering same-day clinician review, is a simple QI change.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0205",
+  "keep": false,
+  "reason": "Prison healthcare and custody processes; prison-only (though mg/ml liquid pregabalin error noted)."
+ },
+ {
+  "id": "pfd-2026-0203",
+  "keep": true,
+  "reason": "Patient waiting at home for an agreed voluntary bed; family not told of burden or bed status; no face-to-face psychiatric review.",
+  "type": "pitfall",
+  "title": "While a patient waits at home for a bed, keep the family informed and see them",
+  "lesson": "An older man with depression and stated suicide plans agreed to voluntary admission, but no bed was available, so the plan relied on his family keeping him safe at home on sertraline and lorazepam. The bed request was not chased the next day, the family were not told how unlikely a bed was or that an apparent improvement did not reduce their burden, and he had never had a face-to-face psychiatric review despite deterioration and an ED visit. He died by suicide using the method he had disclosed. The coroner wanted bed-flow meetings to include family communication and safety-plan reinforcement for anyone waiting.",
+  "setting": "Community mental health team and inpatient bed management, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "family",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The plan depended on home containment with medication until a bed came",
+    "quote": "It was an essential part of that plan, until Barry could be offered a bed, that Barry remained at home under the community team, on Sertraline medication and subsequently with the assistance of Lorazepam."
+   },
+   {
+    "point": "Family were not told how medication could mask his true state",
+    "quote": "The family were not made sufficiently aware of the effects of this medication in understanding the reality of Barry's presentation."
+   },
+   {
+    "point": "Family not told of the ongoing burden despite apparent improvement",
+    "quote": "Further, and as a consequence, the family were not made aware of the continuing significant burden in the plan to keep Barry safe at home that they needed to carry, irrespective of how he might have appeared to have improved on 10 April 2024."
+   },
+   {
+    "point": "Bed-flow meetings should drive family updates and safety-plan reinforcement",
+    "quote": "Communication to families of issues or obstructions to bed availability and reinforcement of safety plans during any period of wait for a bed should be a central feature of these daily meetings."
+   }
+  ],
+  "qld_transferability": "Highly relevant given QLD bed pressure. Simple standard: anyone accepted for admission but waiting gets a daily named-clinician call to patient and family, a written interim safety plan, and a medical review if waiting beyond 24 hours. Benzodiazepine 'improvement' should be named as unreliable to families.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0200",
+  "keep": true,
+  "reason": "No formal handover from community forensic team to prison mental health on remand of a known restricted patient.",
+  "type": "pitfall",
+  "title": "Formally hand over forensic patients' risk history when they are remanded",
+  "lesson": "A conditionally discharged restricted patient with a history of assaulting fellow prisoners was remanded after a serious offence, and his community forensic team had no formal route to hand over to prison healthcare. Prison healthcare set a 'watch and wait' plan that relied on officers reporting deterioration, but officers did not know they had that role or what to look for. He then fatally assaulted another prisoner.",
+  "setting": "Community forensic mental health team and prison healthcare, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No formal handover between the community forensic team and prison healthcare",
+    "quote": "There was no formal system in place for the handover of information between these teams at the time of Jonathan’s death or at the conclusion of the inquest."
+   },
+   {
+    "point": "Monitoring plan relied on officers who were never told",
+    "quote": "Not only was this plan not communicated to all of the healthcare team, but it relied upon reporting of deterioration in behaviours from operational prison staff who were completely unaware that (i) they were being tasked with this role; and (ii) what to look for."
+   }
+  ],
+  "qld_transferability": "Relevant to forensic orders and CFMHS patients remanded to QLD correctional centres served by Prison Mental Health Services. A same-day CFMHS-to-PMHS handover with a risk summary is a local fix; prison officer information systems are not.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "pfd-2026-0198",
+  "keep": false,
+  "reason": "Children's social care staff training; not a mental health service lesson."
+ },
+ {
+  "id": "pfd-2026-0194",
+  "keep": false,
+  "reason": "Prison ACCT process and resuscitation; prison-only."
+ },
+ {
+  "id": "pfd-2026-0193",
+  "keep": true,
+  "reason": "Telephone triage ended the call with a caller in a noose; no guidance on maintaining contact.",
+  "type": "pitfall",
+  "title": "Stay on the line with a caller who is actively attempting suicide",
+  "lesson": "A woman with recurrent suicide attempts called a health telephone line saying she had a noose around her neck and was about to jump. The call handler arranged an ambulance and then ended the call; clinician callbacks minutes later went unanswered, and she was dead when the crew arrived about 45 minutes after the call. The national triage system gave no guidance on maintaining contact with a caller expressing active suicidal intent.",
+  "setting": "National health telephone triage and ambulance service, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Call ended once help was arranged",
+    "quote": "The call handler then said, “I can let you go now that I’ve got that help in place, is that alright?”"
+   },
+   {
+    "point": "No guidance on keeping contact with an actively suicidal caller",
+    "quote": "I am concerned that the evidence revealed that the national NHS pathways telephone triage system provides no guidance to health advisers dealing with such calls about whether to maintain telephone contact with a patient who is clearly expressing suicidal intent and, if maintaining contact, how to do so to ameliorate a risk of that patient ending their own life."
+   }
+  ],
+  "qld_transferability": "Check that 1300 MH CALL and acute care team phone scripts say explicitly to keep the caller on the line during an attempt in progress, with a second staff member arranging QAS or QPS. NHS Pathways itself is UK-specific.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2026-0185",
+  "keep": true,
+  "reason": "Psychiatrist's indirect advice relayed by task to GP never actioned; no follow-up after suicidal disclosure.",
+  "type": "pitfall",
+  "title": "Close the loop on secondary consultation advice relayed to GPs",
+  "lesson": "A woman with depression told her GP and then a primary care mental health worker about suicidal thoughts. The worker obtained consultant psychiatrist advice to start sertraline and tasked the GP to tell her, but this was never done and no follow-up was booked; she died by suicide about ten weeks later. Advice that passes through an intermediary needs a named owner and a check that it reached the patient.",
+  "setting": "General practice with embedded primary care mental health worker, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "task-shifting",
+   "suicide",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Psychiatric advice was routed through a task to the GP",
+    "quote": "The PCN worker spoke to a Consultant Psychiatrist on 26/2/25 who recommended starting Sertraline 50mg once a day."
+   },
+   {
+    "point": "No follow-up despite disclosed suicidal ideation",
+    "quote": "No follow-up was offered to Melanie by the GP practice after February 2025 despite Melanie describing suicidal ideation and suicidal thoughts"
+   }
+  ],
+  "qld_transferability": "Applies to QLD GP liaison, Head to Health and secondary consultation lines. When advice is given about a patient with suicidal ideation, the service should either contact the patient directly or confirm with the GP that the plan was enacted.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0180",
+  "keep": false,
+  "reason": "National-level call for a single lead and shared records across agencies; no specific service change described."
+ },
+ {
+  "id": "pfd-2026-0175",
+  "keep": false,
+  "reason": "Police mental health training; police-only."
+ },
+ {
+  "id": "pfd-2026-0173",
+  "keep": true,
+  "reason": "Suicidal 999 caller with plan given a 2-hour category; failed callback escalation not followed.",
+  "type": "pitfall",
+  "title": "Escalate failed callbacks to suicidal callers to physical attendance promptly",
+  "lesson": "A woman called the ambulance service reporting suicidal thoughts with a plan and intent; the call was given a 120-minute category and passed to a separate clinical hub with limited information. The hub made four unsuccessful callback attempts within 40 minutes, but under the agreed procedure the case should have gone back to the ambulance service after the third failure and did not until more than two hours later. An ambulance arrived nearly four hours after the call.",
+  "setting": "Ambulance service and remote clinical assessment hub, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Plan and intent still triaged to a two-hour response",
+    "quote": "The 999 call was categorised as a category 3 call, with a planned response time of 120 minutes."
+   },
+   {
+    "point": "Failed-contact escalation rule not followed",
+    "quote": "I was concerned that, in terms of the procedure, the call should have been returned by CHOC to NWAS after the third failed attempt to contact Miss Williams at 18.25 hours, but that the call was not returned to NWAS by CHOC until 20.43 hours."
+   }
+  ],
+  "qld_transferability": "Relevant to QAS mental health clinicians in operations centres and to acute care team phone triage: an uncontactable caller who reported plan and intent should trigger welfare attendance, not more callbacks.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2026-0172",
+  "keep": false,
+  "reason": "Prison cell bells, ACCT, staffing; prison-only."
+ },
+ {
+  "id": "pfd-2026-0171",
+  "keep": false,
+  "reason": "Mental health attendance at prison ACCT reviews; prison-only."
+ },
+ {
+  "id": "pfd-2026-0170",
+  "keep": false,
+  "reason": "Prison officer staffing; prison-only."
+ },
+ {
+  "id": "pfd-2026-0169",
+  "keep": true,
+  "reason": "Capacity finding allowed a depressed patient to refuse treatment after a likely fatal overdose; transferable lesson on capacity in suicidal states.",
+  "type": "pitfall",
+  "title": "Do not let a quick capacity finding settle refusal after a deliberate overdose",
+  "lesson": "A man with severe depression under a community team told his nurse by phone that he had taken a significant overdose. Ambulance and police attended, he refused hospital, and a paramedic judged that he had capacity to refuse even though death within hours was likely; he died overnight. The coroner noted that frontline crews lack guidance and mental health law expertise for these time-critical cases.",
+  "setting": "Community mental health team and joint police-ambulance response, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "policy",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The overdose was disclosed directly to the treating mental health nurse",
+    "quote": "On the afternoon of 14 January 2025, Robert Day disclosed to his mental health nurse during a telephone conversation that he had taken a significant overdose of his prescription medication."
+   },
+   {
+    "point": "Capacity to refuse life-saving treatment was accepted at the scene",
+    "quote": "A capacity assessment was undertaken and the responders reasonably believed that Robert did have capacity to make the decision to refuse treatment even in the knowledge that, without it, his death within the coming hours was highly likely."
+   }
+  ],
+  "qld_transferability": "QLD has clearer tools: QAS and QPS can use an emergency examination authority under the Public Health Act 1995 (Ch 4A) without needing a capacity finding, and the treating team can issue a recommendation for assessment under the MHA 2016. The local lesson is for the treating clinician who receives the disclosure to speak directly to the crew and advise on that pathway rather than leave a lone capacity call to the paramedic.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "pfd-2026-0168",
+  "keep": false,
+  "reason": "Prison drug availability, cell observation and ACCT; prison-only."
+ },
+ {
+  "id": "pfd-2026-0165",
+  "keep": true,
+  "reason": "Repeated unescorted leave without MSE or risk assessment in a patient with prior ligature incidents.",
+  "type": "pitfall",
+  "title": "Require a documented mental state check before each episode of unescorted leave",
+  "lesson": "A voluntary inpatient with depression and suicidal ideation, who had made three ligatures from clothing during admission, improved and was given unescorted leave. Leave was granted 13 times in 6 days with no documented mental state examination or risk assessment beforehand, and on one leave he hanged himself in the hospital grounds. Notes were also entered up to two days late without being marked as retrospective, which the incident review failed to detect.",
+  "setting": "Acute adult inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Prior ligature attempts during the admission",
+    "quote": "During his admission, there were three recorded incidents where items of clothing were used to fashion ligatures."
+   },
+   {
+    "point": "Leave granted repeatedly without a pre-leave assessment",
+    "quote": "There were consistent and repeated incidents (13 incidents in 6 days) where leave from the ward was granted without any documented mental state examination or risk assessment being undertaken prior to the patient being permitted to leave the ward."
+   },
+   {
+    "point": "Unmarked retrospective entries undermined the record and the investigation",
+    "quote": "There was poor documentation throughout the medical records with entries lacking detail, being added retrospectively (up to two days later) without any explanation or referencing the retrospective nature of the entry."
+   }
+  ],
+  "qld_transferability": "Applies equally to voluntary and involuntary patients in QLD units. A brief pre-leave check (mental state, intent, plan for leave, return time) documented each time is standard policy in most HHSs; this is an audit target.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0162",
+  "keep": false,
+  "reason": "Police missing-person risk assessment; police-only."
+ },
+ {
+  "id": "pfd-2026-0159",
+  "keep": false,
+  "reason": "Prison segregation unit telephony and observation falsification; prison-only."
+ },
+ {
+  "id": "pfd-2026-0157",
+  "keep": false,
+  "reason": "Duplicate of the propranolol report kept under pfd-2026-0156."
+ },
+ {
+  "id": "pfd-2026-0156",
+  "keep": true,
+  "reason": "Propranolol overdose lethality with no antidote; prescribing and gambling screening lesson.",
+  "type": "pitfall",
+  "title": "Treat propranolol as a high-lethality drug in patients at risk of overdose",
+  "lesson": "A man gambling heavily overnight took propranolol of unclear origin, called for help, and died despite ambulance attendance within about half an hour. Propranolol is absorbed within 30-60 minutes, is toxic at relatively small doses and has no specific antidote, so once a large amount is taken the outcome may be fixed. The coroner also urged GPs to ask about gambling as routinely as smoking and alcohol.",
+  "setting": "Community, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "suicide",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Rapid absorption",
+    "quote": "Propranolol is absorbed quickly (the court heard within 30-60 minutes of ingestion) and dose related."
+   },
+   {
+    "point": "No antidote, only supportive hospital care",
+    "quote": "There is no specific antidote to a propranolol overdose, the only form of treatment is supportive and therefore hospital based."
+   },
+   {
+    "point": "Screen for gambling routinely",
+    "quote": "GPs should be reminded to ask individuals about their gambling habits in the same way that they ask about smoking and alcohol."
+   }
+  ],
+  "qld_transferability": "Directly relevant: propranolol is widely prescribed for anxiety in QLD. In patients with suicidal ideation, prefer alternatives or limit supply, and ask about gambling as a suicide risk factor.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0153",
+  "keep": true,
+  "reason": "Patient under both private and public psychiatrists without protocol or notification.",
+  "type": "pitfall",
+  "title": "Ask every public patient whether a private psychiatrist is also prescribing",
+  "lesson": "A woman under both an NHS community team and a private psychiatrist died by suicide. The incident investigation found no protocol for patients open to both, confusion when medication changes were not communicated between consultants, and disagreement among managers on whether dual care was acceptable. The NHS consultant may not know about the private care, and GP awareness does not trigger notification to the public service.",
+  "setting": "Community mental health team alongside private psychiatry, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Uncommunicated medication changes between two consultants",
+    "quote": "It can cause confusion and detriment to the patient if medication changes are not communicated between parties and represents a risk to patient safety."
+   },
+   {
+    "point": "Public consultant may be unaware of private care",
+    "quote": "It also emerged at inquest that a NHS consultant may not be aware that the patient is also receiving private psychiatry."
+   },
+   {
+    "point": "No automatic notification route",
+    "quote": "Where the GP is notified of private psychiatry, it does not trigger a notification to NHS mental health services."
+   }
+  ],
+  "qld_transferability": "Highly relevant given QLD's large private psychiatry sector. Add a 'private psychiatrist or other prescriber' field to intake and review templates, check the Real Time Prescription Monitoring (QScript) where relevant, and agree one lead prescriber in writing.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0150",
+  "keep": false,
+  "reason": "Employer supervision record retention; not a clinical lesson."
+ }
+]
