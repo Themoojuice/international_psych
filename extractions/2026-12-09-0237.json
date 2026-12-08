@@ -1079,5 +1079,318 @@
    "surprising": 2,
    "transferable": 4
   }
+ },
+ {
+  "id": "lit-42705838",
+  "keep": false,
+  "reason": "CAMHS waiting list admin workflow; administrative outcome only."
+ },
+ {
+  "id": "lit-42703949",
+  "keep": false,
+  "reason": "Scoping review of outcome measures."
+ },
+ {
+  "id": "lit-42687093",
+  "keep": false,
+  "reason": "Survey of residency QI curricula."
+ },
+ {
+  "id": "lit-42684388",
+  "keep": false,
+  "reason": "Qualitative interviews on crisis text services; no service change."
+ },
+ {
+  "id": "lit-42671809",
+  "keep": false,
+  "reason": "Uncontrolled veteran moral injury group; niche and weak evidence."
+ },
+ {
+  "id": "lit-42654075",
+  "keep": false,
+  "reason": "Descriptive PGx/TDM pilot without clinical outcomes."
+ },
+ {
+  "id": "lit-42633498",
+  "keep": false,
+  "reason": "Descriptive restraint prevalence without comparator."
+ },
+ {
+  "id": "lit-42632904",
+  "keep": false,
+  "reason": "PPIE co-design process paper; no outcome."
+ },
+ {
+  "id": "lit-42622929",
+  "keep": false,
+  "reason": "Screening tool reliability in fetal care clinic; minor."
+ },
+ {
+  "id": "lit-42613973",
+  "keep": false,
+  "reason": "Lethal means decision aid with 19% survey response and intention-only outcomes; firearm focus US-specific."
+ },
+ {
+  "id": "lit-42609085",
+  "keep": false,
+  "reason": "Descriptive commentary on Iceland rollout without outcomes."
+ },
+ {
+  "id": "lit-42608694",
+  "keep": false,
+  "reason": "PROMIS GH-10 in rehabilitation; not mental health service."
+ },
+ {
+  "id": "lit-42604749",
+  "keep": false,
+  "reason": "School nurse policy statement."
+ },
+ {
+  "id": "lit-42598842",
+  "keep": false,
+  "reason": "Paediatric Aboriginal clinic file review; not a mental health service change with outcome."
+ },
+ {
+  "id": "lit-42702915",
+  "keep": true,
+  "reason": "Pharmacist-led psychotropic stewardship on general medical wards with high acceptance.",
+  "type": "practice-point",
+  "title": "Run pharmacist-led psychotropic stewardship rounds on general medical wards",
+  "lesson": "A one-month pilot at a US academic hospital flagged medical inpatients on high-risk psychotropics (lithium, clozapine, valproate, carbamazepine, lamotrigine), scheduled benzodiazepines aged 65 and over, or psychotropic polypharmacy. A pharmacist reviewed charts with a psychiatrist and advised primary teams: 176 recommendations, 92% accepted, mostly medication reconciliation, dose optimisation and discontinuation. Clinical outcomes were not measured.",
+  "setting": "General medical inpatient wards, academic medical centre, United States",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "psychopharm",
+   "clozapine",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Targeting criteria",
+    "quote": "Adult inpatients were identified using predefined criteria including use of high-risk psychotropic agents (carbamazepine, clozapine, lithium, lamotrigine, valproic acid [VPA]), scheduled benzodiazepines in patients 65 years and older, and psychotropic polypharmacy (≥ 3 antidepressants or ≥ 2 antipsychotics)."
+   },
+   {
+    "point": "Acceptance rate",
+    "quote": "A total of 176 psychotropic stewardship interventions were recommended, of which 162 were accepted (92%)."
+   }
+  ],
+  "qld_transferability": "QLD hospitals have strong clinical pharmacy; a CL psychiatry plus pharmacist stewardship list for medical wards is feasible without new legislation. Acceptance rate is a process measure only.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42686379",
+  "keep": true,
+  "reason": "Standardised 1:1 observation decision tools with cost and falls outcomes.",
+  "type": "practice-point",
+  "title": "Use standard decision tools before booking 1:1 specialling",
+  "lesson": "A merged acute, community and mental health trust spending £2.7 million a year on temporary staff for 1:1 observation introduced two standard decision tools and staff training across nine pilot areas. Temporary staffing costs fell by £600,000 in year one and a further £1.2 million in year two, and falls with harm fell by 8%. Barriers were communication and culture change.",
+  "setting": "Acute physical and mental health wards in a merged NHS trust, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "coercion"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Approach",
+    "quote": "A multidisciplinary team, guided by the 7 Steps to QI methodology, developed and tested two key tools to standardise decision-making and reduce the need for temporary staff."
+   },
+   {
+    "point": "Outcomes",
+    "quote": "The project was implemented in nine pilot areas across the Trust, leading to a reduction in staffing costs by £600,000 in the first year, with a further £1.2 million in the second year."
+   }
+  ],
+  "qld_transferability": "QLD hospitals face the same 'special' cost pressure, especially for delirium and behavioural disturbance referred to CL psychiatry. The tools themselves are not described in the abstract, so contact the authors before copying.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42671533",
+  "keep": true,
+  "reason": "Low-cost post-discharge caregiver phone outreach after paediatric MH emergencies; feasibility outcomes.",
+  "type": "practice-point",
+  "title": "Phone caregivers after a child's mental health emergency to link follow-up",
+  "lesson": "A children's hospital assigned a social worker 10 hours a week to phone caregivers after paediatric mental health emergencies across ED, inpatient and ambulatory settings. Nearly 1,000 caregivers were contacted in a year; 55% were reached with only one follow-up attempt and 21% of those reached needed extra help. The program ran on existing infrastructure; follow-up attendance was not clearly reported.",
+  "setting": "Children's hospital ED, inpatient and outpatient services, United States",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "family",
+   "suicide",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Resource required",
+    "quote": "Over the course of one year, a dedicated social worker, contributing 10 h per week, contacted nearly 1,000 caregivers."
+   },
+   {
+    "point": "Reach",
+    "quote": "The program successfully reached 55% of caregivers with only one follow-up attempt and provided additional assistance to 21% of those engaged."
+   }
+  ],
+  "qld_transferability": "Fits QLD CYMHS acute response and the Queensland Children's Hospital ED. The Way Back-type aftercare already exists for adults; this is a cheap caregiver-focused equivalent. Feasibility data only.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42663080",
+  "keep": true,
+  "reason": "Enhanced therapeutic observation model in acute hospital reduced 1:1 shifts and security use.",
+  "type": "practice-point",
+  "title": "Replace passive specialling with a trained therapeutic observation team",
+  "lesson": "An English acute trust created a dedicated nursing-led Enhanced Therapeutic Observation and Care team, with support workers trained in dementia care, mental health, therapeutic activity and de-escalation, for agitated or delirious patients on medical wards. One-to-one shifts, bank and agency spend and security call-outs fell, with no rise in falls, injuries or safeguarding concerns. Quantified results are not given in the abstract.",
+  "setting": "Acute general hospital wards, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "organic",
+   "coercion",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Model",
+    "quote": "The initiative was led by a dedicated nursing team and involved utilisation of healthcare support workers - trained in person-centred dementia care, mental health care, therapeutic interventions and de-escalation - to deliver the intervention on acute wards in the trust."
+   },
+   {
+    "point": "Outcomes",
+    "quote": "Since implementation of the ETOC model, trust data has shown a reduction in one-to-one observation shifts, associated bank or agency staff expenditure and use of security personnel, as well as no increase in patient falls, injuries or safeguarding concerns."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD hospitals reducing security-led restraint of delirious older patients; pairs naturally with CL psychiatry and older persons' teams. Evidence is descriptive.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42662472",
+  "keep": true,
+  "reason": "Heat risk in people with SMI on antipsychotics; brief team education with practical resources; very relevant to QLD climate.",
+  "type": "practice-point",
+  "title": "Prepare community teams for heatwaves in clients on antipsychotics",
+  "lesson": "People with schizophrenia had three-fold higher mortality in the 2021 British Columbia heat dome, driven by impaired thermoregulation from antipsychotics, cognitive symptoms, isolation and poor access to cooling. An Ontario QI project gave 20-minute talks to 26 ACT and case management teams plus practical tools (air conditioner funding templates, resource lists, client reminder stickers) and improved staff knowledge and confidence in recognising heat illness. Outcomes are staff-reported only.",
+  "setting": "Assertive community treatment and intensive case management teams, Canada",
+  "countries": [
+   "CA"
+  ],
+  "themes": [
+   "community",
+   "psychopharm",
+   "policy"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Mortality signal",
+    "quote": "People living with schizophrenia had three-fold higher mortality during the 2021 heat dome event in British Columbia."
+   },
+   {
+    "point": "Practical resources provided",
+    "quote": "We provided practical resources including air conditioner funding application templates, resource lists, and visual reminder stickers for clients."
+   }
+  ],
+  "qld_transferability": "Highly relevant to QLD summers, especially in the north and west. A pre-summer heat check for clients on clozapine or anticholinergic load, with a heatwave contact list, is easy to add to CCU and continuing care workflows.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42649540",
+  "keep": true,
+  "reason": "Education with behavioural outcome: peer support referrals tripled after peer-co-led teaching.",
+  "type": "practice-point",
+  "title": "Have peer workers co-teach registrars to lift peer support referrals",
+  "lesson": "A US psychiatry residency ran five sessions on psychosocial rehabilitation and peer support across one year, two co-led by certified peer specialists. Peer support referrals rose from 6% to 19% over equivalent two-month periods (n=484), alongside better knowledge and attitudes. Single-site before/after.",
+  "setting": "Psychiatry residency program, academic medical centre, United States",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Intervention",
+    "quote": "This quality improvement project used the plan-do-study-act framework to deliver five didactic sessions on PSR and peer support over 1 academic year, including two sessions co-led by certified peer specialists."
+   },
+   {
+    "point": "Referral change",
+    "quote": "Peer support referrals increased from 6% to 19%"
+   }
+  ],
+  "qld_transferability": "QLD services employ many peer workers whom registrars underuse. Peer co-teaching in RANZCP formal education or local registrar teaching is a cheap change; US certification structures differ.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42648300",
+  "keep": true,
+  "reason": "ODDESSI multisite cluster RCT of Open Dialogue for crisis care; major trial.",
+  "type": "pearl",
+  "title": "Open Dialogue did not delay relapse but cut admissions in a cluster RCT",
+  "lesson": "In ODDESSI, 494 adults presenting in crisis across five NHS trusts were cluster-randomised to Open Dialogue (network meetings with family and two continuous practitioners) or usual functional team care. Time to relapse did not differ (HR 0.95, 95% CI 0.67-1.32), but Open Dialogue was associated with lower probability of inpatient admission and re-referral, better self-rated recovery, quality of life and satisfaction, and no safety concerns. Positive findings are secondary outcomes.",
+  "setting": "Community crisis and continuing care, five NHS trusts, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "family",
+   "community"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Primary outcome null",
+    "quote": "Of these, 174 (78%) in the treatment as usual group and 225 (83%) in the Open Dialogue group recovered and had data enabling relapse determination; there was no significant difference between groups on the primary outcome of time to relapse following initial recovery (marginal hazard ratio 0·95 [95% CI 0·67-1·32])."
+   },
+   {
+    "point": "Secondary benefits",
+    "quote": "For secondary outcomes, Open Dialogue was associated with significantly lower probabilities of psychiatric inpatient admission and re-referral to crisis care or secondary mental health services, and with improvements in self-rated recovery, health-related quality of life, and satisfaction with services."
+   }
+  ],
+  "qld_transferability": "The first large trial of Open Dialogue; relevant to QLD acute care team and family-inclusive practice. Bed-use reduction is worth piloting, but the primary null and whole-service retraining cost mean a staged pilot rather than system adoption.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 4
+  }
  }
 ]

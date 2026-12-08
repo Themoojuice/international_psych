@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:42+00:00",
+ "generated": "2026-12-08T16:43+00:00",
  "harvested": {
   "pfd": 80,
   "lit": 160
@@ -19,12 +19,12 @@
   {
    "file": "2026-12-09-0237.json",
    "date": "2026-12-09",
-   "decided": 79,
-   "kept": 22,
-   "accepted": 22,
+   "decided": 100,
+   "kept": 29,
+   "accepted": 29,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 54,
+   "quotes": 68,
    "quotes_failed": 0
   }
  ],
@@ -355,6 +355,49 @@
    "score": 16
   },
   {
+   "cid": "LIT-42662472",
+   "id": "lit-42662472",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Prepare community teams for heatwaves in clients on antipsychotics",
+   "lesson": "People with schizophrenia had three-fold higher mortality in the 2021 British Columbia heat dome, driven by impaired thermoregulation from antipsychotics, cognitive symptoms, isolation and poor access to cooling. An Ontario QI project gave 20-minute talks to 26 ACT and case management teams plus practical tools (air conditioner funding templates, resource lists, client reminder stickers) and improved staff knowledge and confidence in recognising heat illness. Outcomes are staff-reported only.",
+   "setting": "Assertive community treatment and intensive case management teams, Canada",
+   "countries": [
+    "CA"
+   ],
+   "country_text": "",
+   "themes": [
+    "community",
+    "psychopharm",
+    "policy"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Mortality signal",
+     "quote": "People living with schizophrenia had three-fold higher mortality during the 2021 heat dome event in British Columbia."
+    },
+    {
+     "point": "Practical resources provided",
+     "quote": "We provided practical resources including air conditioner funding application templates, resource lists, and visual reminder stickers for clients."
+    }
+   ],
+   "qld": "Highly relevant to QLD summers, especially in the north and west. A pre-summer heat check for clients on clozapine or anticholinergic load, with a heatwave contact list, is easy to add to CCU and continuing care workflows.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42662472/",
+   "doi": "10.1016/j.joclim.2026.100726",
+   "source_title": "Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention.",
+   "journal": "The journal of climate change and health",
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 16
+  },
+  {
    "cid": "PFD-2026-0241",
    "id": "pfd-2026-0241",
    "source": "pfd",
@@ -570,6 +613,49 @@
    "doi": null,
    "source_title": null,
    "journal": null,
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 15
+  },
+  {
+   "cid": "LIT-42648300",
+   "id": "lit-42648300",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Open Dialogue did not delay relapse but cut admissions in a cluster RCT",
+   "lesson": "In ODDESSI, 494 adults presenting in crisis across five NHS trusts were cluster-randomised to Open Dialogue (network meetings with family and two continuous practitioners) or usual functional team care. Time to relapse did not differ (HR 0.95, 95% CI 0.67-1.32), but Open Dialogue was associated with lower probability of inpatient admission and re-referral, better self-rated recovery, quality of life and satisfaction, and no safety concerns. Positive findings are secondary outcomes.",
+   "setting": "Community crisis and continuing care, five NHS trusts, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "family",
+    "community"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Primary outcome null",
+     "quote": "Of these, 174 (78%) in the treatment as usual group and 225 (83%) in the Open Dialogue group recovered and had data enabling relapse determination; there was no significant difference between groups on the primary outcome of time to relapse following initial recovery (marginal hazard ratio 0·95 [95% CI 0·67-1·32])."
+    },
+    {
+     "point": "Secondary benefits",
+     "quote": "For secondary outcomes, Open Dialogue was associated with significantly lower probabilities of psychiatric inpatient admission and re-referral to crisis care or secondary mental health services, and with improvements in self-rated recovery, health-related quality of life, and satisfaction with services."
+    }
+   ],
+   "qld": "The first large trial of Open Dialogue; relevant to QLD acute care team and family-inclusive practice. Bed-use reduction is worth piloting, but the primary null and whole-service retraining cost mean a staged pilot rather than system adoption.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42648300/",
+   "doi": "10.1016/s2215-0366(26)00229-4",
+   "source_title": "Open Dialogue versus treatment as usual for adults presenting in crisis to mental health services in England (the ODDESSI Trial): a multisite cluster-randomised trial.",
+   "journal": "The lancet. Psychiatry",
    "year": "2026",
    "date": "2026-12-09",
    "score": 15
@@ -918,6 +1004,49 @@
    "score": 13
   },
   {
+   "cid": "LIT-42702915",
+   "id": "lit-42702915",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Run pharmacist-led psychotropic stewardship rounds on general medical wards",
+   "lesson": "A one-month pilot at a US academic hospital flagged medical inpatients on high-risk psychotropics (lithium, clozapine, valproate, carbamazepine, lamotrigine), scheduled benzodiazepines aged 65 and over, or psychotropic polypharmacy. A pharmacist reviewed charts with a psychiatrist and advised primary teams: 176 recommendations, 92% accepted, mostly medication reconciliation, dose optimisation and discontinuation. Clinical outcomes were not measured.",
+   "setting": "General medical inpatient wards, academic medical centre, United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "psychopharm",
+    "clozapine",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Targeting criteria",
+     "quote": "Adult inpatients were identified using predefined criteria including use of high-risk psychotropic agents (carbamazepine, clozapine, lithium, lamotrigine, valproic acid [VPA]), scheduled benzodiazepines in patients 65 years and older, and psychotropic polypharmacy (≥ 3 antidepressants or ≥ 2 antipsychotics)."
+    },
+    {
+     "point": "Acceptance rate",
+     "quote": "A total of 176 psychotropic stewardship interventions were recommended, of which 162 were accepted (92%)."
+    }
+   ],
+   "qld": "QLD hospitals have strong clinical pharmacy; a CL psychiatry plus pharmacist stewardship list for medical wards is feasible without new legislation. Acceptance rate is a process measure only.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42702915/",
+   "doi": "10.1002/jac5.70290",
+   "source_title": "Implementation of a Pharmacy-Led Psychotropic Stewardship Pilot Program at an Academic Medical Center.",
+   "journal": "Journal of the American College of Clinical Pharmacy : JACCP",
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 13
+  },
+  {
    "cid": "PFD-2026-0246",
    "id": "pfd-2026-0246",
    "source": "pfd",
@@ -960,6 +1089,134 @@
    "score": 12
   },
   {
+   "cid": "LIT-42671533",
+   "id": "lit-42671533",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Phone caregivers after a child's mental health emergency to link follow-up",
+   "lesson": "A children's hospital assigned a social worker 10 hours a week to phone caregivers after paediatric mental health emergencies across ED, inpatient and ambulatory settings. Nearly 1,000 caregivers were contacted in a year; 55% were reached with only one follow-up attempt and 21% of those reached needed extra help. The program ran on existing infrastructure; follow-up attendance was not clearly reported.",
+   "setting": "Children's hospital ED, inpatient and outpatient services, United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "family",
+    "suicide",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Resource required",
+     "quote": "Over the course of one year, a dedicated social worker, contributing 10 h per week, contacted nearly 1,000 caregivers."
+    },
+    {
+     "point": "Reach",
+     "quote": "The program successfully reached 55% of caregivers with only one follow-up attempt and provided additional assistance to 21% of those engaged."
+    }
+   ],
+   "qld": "Fits QLD CYMHS acute response and the Queensland Children's Hospital ED. The Way Back-type aftercare already exists for adults; this is a cheap caregiver-focused equivalent. Feasibility data only.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42671533/",
+   "doi": "10.1007/s10597-026-01712-8",
+   "source_title": "Feasibility of Supportive Telephone Outreach for Caregivers after Pediatric Mental Health Emergencies.",
+   "journal": "Community mental health journal",
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 12
+  },
+  {
+   "cid": "LIT-42663080",
+   "id": "lit-42663080",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Replace passive specialling with a trained therapeutic observation team",
+   "lesson": "An English acute trust created a dedicated nursing-led Enhanced Therapeutic Observation and Care team, with support workers trained in dementia care, mental health, therapeutic activity and de-escalation, for agitated or delirious patients on medical wards. One-to-one shifts, bank and agency spend and security call-outs fell, with no rise in falls, injuries or safeguarding concerns. Quantified results are not given in the abstract.",
+   "setting": "Acute general hospital wards, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "organic",
+    "coercion",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Model",
+     "quote": "The initiative was led by a dedicated nursing team and involved utilisation of healthcare support workers - trained in person-centred dementia care, mental health care, therapeutic interventions and de-escalation - to deliver the intervention on acute wards in the trust."
+    },
+    {
+     "point": "Outcomes",
+     "quote": "Since implementation of the ETOC model, trust data has shown a reduction in one-to-one observation shifts, associated bank or agency staff expenditure and use of security personnel, as well as no increase in patient falls, injuries or safeguarding concerns."
+    }
+   ],
+   "qld": "Relevant to QLD hospitals reducing security-led restraint of delirious older patients; pairs naturally with CL psychiatry and older persons' teams. Evidence is descriptive.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42663080/",
+   "doi": "10.7748/nm.2026.e2211",
+   "source_title": "Enhanced observation in acute hospital settings: transforming care from reactive supervision to therapeutic engagement.",
+   "journal": "Nursing management (Harrow, London, England : 1994)",
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 12
+  },
+  {
+   "cid": "LIT-42649540",
+   "id": "lit-42649540",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Have peer workers co-teach registrars to lift peer support referrals",
+   "lesson": "A US psychiatry residency ran five sessions on psychosocial rehabilitation and peer support across one year, two co-led by certified peer specialists. Peer support referrals rose from 6% to 19% over equivalent two-month periods (n=484), alongside better knowledge and attitudes. Single-site before/after.",
+   "setting": "Psychiatry residency program, academic medical centre, United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "community"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Intervention",
+     "quote": "This quality improvement project used the plan-do-study-act framework to deliver five didactic sessions on PSR and peer support over 1 academic year, including two sessions co-led by certified peer specialists."
+    },
+    {
+     "point": "Referral change",
+     "quote": "Peer support referrals increased from 6% to 19%"
+    }
+   ],
+   "qld": "QLD services employ many peer workers whom registrars underuse. Peer co-teaching in RANZCP formal education or local registrar teaching is a cheap change; US certification structures differ.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42649540/",
+   "doi": "10.1176/appi.ps.20250691",
+   "source_title": "The Recovery Mindset: Psychosocial Rehabilitation Education for Psychiatric Residents With Peer Specialists as Coeducators.",
+   "journal": "Psychiatric services (Washington, D.C.)",
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 12
+  },
+  {
    "cid": "PFD-2026-0200",
    "id": "pfd-2026-0200",
    "source": "pfd",
@@ -997,6 +1254,48 @@
    "doi": null,
    "source_title": null,
    "journal": null,
+   "year": "2026",
+   "date": "2026-12-09",
+   "score": 11
+  },
+  {
+   "cid": "LIT-42686379",
+   "id": "lit-42686379",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Use standard decision tools before booking 1:1 specialling",
+   "lesson": "A merged acute, community and mental health trust spending £2.7 million a year on temporary staff for 1:1 observation introduced two standard decision tools and staff training across nine pilot areas. Temporary staffing costs fell by £600,000 in year one and a further £1.2 million in year two, and falls with harm fell by 8%. Barriers were communication and culture change.",
+   "setting": "Acute physical and mental health wards in a merged NHS trust, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "coercion"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Approach",
+     "quote": "A multidisciplinary team, guided by the 7 Steps to QI methodology, developed and tested two key tools to standardise decision-making and reduce the need for temporary staff."
+    },
+    {
+     "point": "Outcomes",
+     "quote": "The project was implemented in nine pilot areas across the Trust, leading to a reduction in staffing costs by £600,000 in the first year, with a further £1.2 million in the second year."
+    }
+   ],
+   "qld": "QLD hospitals face the same 'special' cost pressure, especially for delirium and behavioural disturbance referred to CL psychiatry. The tools themselves are not described in the abstract, so contact the authors before copying.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42686379/",
+   "doi": "10.1136/bmjoq-2025-003439",
+   "source_title": "1:1 observation and support: a quality improvement approach to reducing cost and improving therapeutic input.",
+   "journal": "BMJ open quality",
    "year": "2026",
    "date": "2026-12-09",
    "score": 11
@@ -3601,6 +3900,181 @@
    "reason": "Simple structured written update to relatives after ward review, with satisfaction and workload outcomes.",
    "outcome": "accepted",
    "cid": "LIT-42707947"
+  },
+  {
+   "id": "lit-42705838",
+   "title": "Improving governance of waiting list management in a CAMHS neurodevelopmental service using a digital workflow: a quality improvement project.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42705838/",
+   "date": "2026-12-09",
+   "reason": "CAMHS waiting list admin workflow; administrative outcome only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42703949",
+   "title": "Scoping Review of Outcome Measures Used in Lived Experience-Led Mental Health Services.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42703949/",
+   "date": "2026-12-09",
+   "reason": "Scoping review of outcome measures.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42687093",
+   "title": "Status of Quality Improvement Curricula in Psychiatry Residency Programs Across Canada.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42687093/",
+   "date": "2026-12-09",
+   "reason": "Survey of residency QI curricula.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42684388",
+   "title": "Experiences and Perceptions of Crisis Text Services: Interview Study Among Young Adults With Suicidal Ideation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42684388/",
+   "date": "2026-12-09",
+   "reason": "Qualitative interviews on crisis text services; no service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42671809",
+   "title": "Utilizing acceptance and commitment therapy to address moral injury: Development and preliminary outcomes of an interdisciplinary group therapy for veterans.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42671809/",
+   "date": "2026-12-09",
+   "reason": "Uncontrolled veteran moral injury group; niche and weak evidence.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42654075",
+   "title": "Advancing Personalized Medicine in Psychiatry: A Descriptive Pilot Study Integrating Pharmacogenetics and Pharmacokinetics in Long-Acting Antipsychotic Treatment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42654075/",
+   "date": "2026-12-09",
+   "reason": "Descriptive PGx/TDM pilot without clinical outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42633498",
+   "title": "Prevalence and Predictors of Mechanical Restraint in Involuntary Patients in an Open-Door Inpatient Psychiatric Unit.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42633498/",
+   "date": "2026-12-09",
+   "reason": "Descriptive restraint prevalence without comparator.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42632904",
+   "title": "Patient and public involvement and engagement in co-designing guidance for mental health professionals supporting neurodivergent children and young people in child and adolescent mental health services.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42632904/",
+   "date": "2026-12-09",
+   "reason": "PPIE co-design process paper; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42622929",
+   "title": "Detection of Perinatal Mood and Anxiety Symptoms in Patients Presenting in a Specialty Fetal Care Center During Pregnancy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42622929/",
+   "date": "2026-12-09",
+   "reason": "Screening tool reliability in fetal care clinic; minor.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42613973",
+   "title": "\"Lock and Protect\" as a Risk Reduction Quality Improvement Project in Adolescent Outpatient Mental Health.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42613973/",
+   "date": "2026-12-09",
+   "reason": "Lethal means decision aid with 19% survey response and intention-only outcomes; firearm focus US-specific.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42609085",
+   "title": "Technology Matters: From innovation to implementation - Nationwide self-referral for digital mental healthcare is possible.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42609085/",
+   "date": "2026-12-09",
+   "reason": "Descriptive commentary on Iceland rollout without outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42608694",
+   "title": "Strengthening the patient perspective in quality development: a mixed-methods observational study on suitability of the PROMIS GH-10 in Swiss inpatient rehabilitation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42608694/",
+   "date": "2026-12-09",
+   "reason": "PROMIS GH-10 in rehabilitation; not mental health service.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42604749",
+   "title": "Role of the School Nurse in Providing School Health Services: Policy Statement.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42604749/",
+   "date": "2026-12-09",
+   "reason": "School nurse policy statement.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42598842",
+   "title": "Complexity and Culturally Competent Care for Aboriginal Children Seen in a Hospital Paediatric Outpatient Clinic-A Retrospective File Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42598842/",
+   "date": "2026-12-09",
+   "reason": "Paediatric Aboriginal clinic file review; not a mental health service change with outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42702915",
+   "title": "Implementation of a Pharmacy-Led Psychotropic Stewardship Pilot Program at an Academic Medical Center.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42702915/",
+   "date": "2026-12-09",
+   "reason": "Pharmacist-led psychotropic stewardship on general medical wards with high acceptance.",
+   "outcome": "accepted",
+   "cid": "LIT-42702915"
+  },
+  {
+   "id": "lit-42686379",
+   "title": "1:1 observation and support: a quality improvement approach to reducing cost and improving therapeutic input.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42686379/",
+   "date": "2026-12-09",
+   "reason": "Standardised 1:1 observation decision tools with cost and falls outcomes.",
+   "outcome": "accepted",
+   "cid": "LIT-42686379"
+  },
+  {
+   "id": "lit-42671533",
+   "title": "Feasibility of Supportive Telephone Outreach for Caregivers after Pediatric Mental Health Emergencies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42671533/",
+   "date": "2026-12-09",
+   "reason": "Low-cost post-discharge caregiver phone outreach after paediatric MH emergencies; feasibility outcomes.",
+   "outcome": "accepted",
+   "cid": "LIT-42671533"
+  },
+  {
+   "id": "lit-42663080",
+   "title": "Enhanced observation in acute hospital settings: transforming care from reactive supervision to therapeutic engagement.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42663080/",
+   "date": "2026-12-09",
+   "reason": "Enhanced therapeutic observation model in acute hospital reduced 1:1 shifts and security use.",
+   "outcome": "accepted",
+   "cid": "LIT-42663080"
+  },
+  {
+   "id": "lit-42662472",
+   "title": "Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42662472/",
+   "date": "2026-12-09",
+   "reason": "Heat risk in people with SMI on antipsychotics; brief team education with practical resources; very relevant to QLD climate.",
+   "outcome": "accepted",
+   "cid": "LIT-42662472"
+  },
+  {
+   "id": "lit-42649540",
+   "title": "The Recovery Mindset: Psychosocial Rehabilitation Education for Psychiatric Residents With Peer Specialists as Coeducators.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42649540/",
+   "date": "2026-12-09",
+   "reason": "Education with behavioural outcome: peer support referrals tripled after peer-co-led teaching.",
+   "outcome": "accepted",
+   "cid": "LIT-42649540"
+  },
+  {
+   "id": "lit-42648300",
+   "title": "Open Dialogue versus treatment as usual for adults presenting in crisis to mental health services in England (the ODDESSI Trial): a multisite cluster-randomised trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42648300/",
+   "date": "2026-12-09",
+   "reason": "ODDESSI multisite cluster RCT of Open Dialogue for crisis care; major trial.",
+   "outcome": "accepted",
+   "cid": "LIT-42648300"
   }
  ],
  "queue": [
@@ -3992,216 +4466,6 @@
    "year": "2026",
    "journal": "Transcultural psychiatry",
    "preview": "Indigenous youth's strength and resilience play a vital role in their well-being and mental health. Protective factors, closely linked to resilience, spanning individual, family, and community levels reinforce positive mental health outcomes. The purpose of the current scoping review was to summarize the available literature that describes resilience and/or protective factors promoting mental health and well-being among Indigenous youth in Canada. As a secondary objective, this review investigated community involvement reported in the identified sources. JBI scoping review methodology was followed, and the search of PubMed, EMBASE, CINHAL, PsycINFO, ERIC, and Scopus commenced in August 2021,",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42598842",
-   "source": "lit",
-   "title": "Complexity and Culturally Competent Care for Aboriginal Children Seen in a Hospital Paediatric Outpatient Clinic-A Retrospective File Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42598842/",
-   "year": "2026",
-   "journal": "Journal of paediatrics and child health",
-   "preview": "Aims To document the health status and clinical complexity of Aboriginal children attending the Wadja Health Clinic at The Royal Children's Hospital (RCH), Melbourne and to assess the delivery of culturally competent care. To use the findings to inform service delivery. Methods A retrospective review of 208 patient records (March 2018-March 2020) was conducted. Diagnoses and social-emotional difficulties were categorised into four domains: medical, developmental/behavioural, mental health and adverse childhood experiences (ACEs). Children with issues in ≥ 3 domains were classified as having complexity. Culturally competent care was assessed based on documentation or inference of cultural saf",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42604749",
-   "source": "lit",
-   "title": "Role of the School Nurse in Providing School Health Services: Policy Statement.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42604749/",
-   "year": "2026",
-   "journal": "Pediatrics",
-   "preview": "School nursing has evolved into an essential field bridging health care and education. School nurses play multifaceted roles, addressing direct care, care coordination, public health, leadership, and quality improvement. They manage communicable diseases, chronic conditions, mental health, and emergencies while promoting safe, equitable learning environments. Collaboration with pediatricians enhances outcomes for students, families, and communities by addressing shared challenges like the rising prevalence of children and youth with special health care needs (CYSHCN), mental health concerns, and health inequities. Despite these contributions, disparities in school nurse access persist. The 2",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42608694",
-   "source": "lit",
-   "title": "Strengthening the patient perspective in quality development: a mixed-methods observational study on suitability of the PROMIS GH-10 in Swiss inpatient rehabilitation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42608694/",
-   "year": "2026",
-   "journal": "BMC health services research",
-   "preview": "Objective Healthcare systems increasingly use patient-reported outcome measures (PROMs) to complement traditional clinical and performance-based outcomes by capturing health outcomes from the patient perspective and supporting quality improvement and patient-centred care. In Switzerland, the National competence centre for quality measurements in hospitals and clinics ANQ performs the external quality development program. We conducted a nationwide pilot study in inpatient rehabilitation using the generic PROMIS GH-10 to assess its suitability as an outcome for quality development by evaluating its responsiveness and feasibility of implementation in everyday clinical practice. Methods Our stud",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42609085",
-   "source": "lit",
-   "title": "Technology Matters: From innovation to implementation - Nationwide self-referral for digital mental healthcare is possible.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42609085/",
-   "year": "2026",
-   "journal": "Child and adolescent mental health",
-   "preview": "Digital mental health interventions for children are developing rapidly, yet a persistent gap remains between demonstrating that they work and making them available to families in routine care. This article describes Iceland's national rollout of the Online Support and Intervention for Child Anxiety (OSI) programme, a government-funded digital mental health intervention for parents of children aged 5-12 with common anxiety difficulties, adapted for Icelandic primary care. Its broader importance, we argue, rests not only on the intervention content but also on the service model through which it was delivered. We describe three features: a deliberately simple self-referral pathway that retains",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42613973",
-   "source": "lit",
-   "title": "\"Lock and Protect\" as a Risk Reduction Quality Improvement Project in Adolescent Outpatient Mental Health.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42613973/",
-   "year": "2026",
-   "journal": "Journal of the American Psychiatric Nurses Association",
-   "preview": "Background Suicide is a leading cause of adolescent death in the United States (US), with access to lethal means significantly increasing mortality risk. Parents are crucial to prevention but often lack knowledge and confidence in lethal means restriction (LMR). Despite evidence-based support and national guidelines, LMR counseling remains inconsistently implemented in outpatient settings. Purpose This project evaluated the feasibility, acceptability, and impact of the Lock and Protect (L&P) online decision aid in an outpatient mental health clinic, examining parent-reported changes in lethal means storage practices. Methods A 12-week quality improvement project was conducted in a suburban s",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42622929",
-   "source": "lit",
-   "title": "Detection of Perinatal Mood and Anxiety Symptoms in Patients Presenting in a Specialty Fetal Care Center During Pregnancy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42622929/",
-   "year": "2026",
-   "journal": "Journal of clinical psychology in medical settings",
-   "preview": "The Edinburgh Postnatal Depression Scale (EPDS) and its three-item subsection (EPDS-3A) are screening tools for perinatal depression and anxiety, respectively. There is limited research on their use in fetal care centers despite high rates of perinatal mood and anxiety disorders. This study aims to evaluate the short-term test-retest reliability of the EPDS and assess the utility of the EPDS-3A. Screening data collected during a clinical quality improvement initiative at a fetal care clinic was evaluated, including EPDS, EPDS-3A, and Generalized Anxiety Disorder-7 (GAD-7) scores. Rates of positive screens and sensitivity/specificity analyses were calculated to compare anxiety screeners. Init",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42632904",
-   "source": "lit",
-   "title": "Patient and public involvement and engagement in co-designing guidance for mental health professionals supporting neurodivergent children and young people in child and adolescent mental health services.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42632904/",
-   "year": "2026",
-   "journal": "Research involvement and engagement",
-   "preview": "Background Neurodivergent children and young people, including those with autism, attention-deficit/hyperactivity disorder and intellectual disability, experience higher rates of mental health difficulties than their neurotypical peers. Despite this increased need, many families encounter barriers when accessing child and adolescent mental health services (CAMHS). These barriers may occur across the service pathway, including referral, triage, assessment, treatment, and discharge. Patient and Public Involvement and Engagement, and professional contributions are essential to ensuring that CAMHS and research reflect the needs and priorities of those who use them. This paper describes a program",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42633498",
-   "source": "lit",
-   "title": "Prevalence and Predictors of Mechanical Restraint in Involuntary Patients in an Open-Door Inpatient Psychiatric Unit.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42633498/",
-   "year": "2026",
-   "journal": "Actas espanolas de psiquiatria",
-   "preview": "Background Mechanical restraint (MR) remains one of the most controversial interventions in psychiatry, particularly in involuntarily admitted patients. This study examined the prevalence and clinical predictors of MR in an open-door psychiatric unit in Spain, a context where national MR rates remain among the highest in Europe. Methods A retrospective descriptive study of all involuntarily admitted patients (n = 81) was conducted in a 20-bed open-door acute psychiatric unit between June and December 2024. Sociodemographic, diagnostic, and treatment variables were extracted from electronic health records. Bivariate analyses based on exact tests and Firth penalized-likelihood logistic regress",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42648300",
-   "source": "lit",
-   "title": "Open Dialogue versus treatment as usual for adults presenting in crisis to mental health services in England (the ODDESSI Trial): a multisite cluster-randomised trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42648300/",
-   "year": "2026",
-   "journal": "The lancet. Psychiatry",
-   "preview": "Background Open Dialogue is a person-centred, transdiagnostic model of mental health care that emphasises continuity, therapeutic relationships, and collaboration with the service user's social network. Open Dialogue is a service-wide approach to care involving network meetings with the service user, members of their social network, and usually two practitioners who support the network throughout the duration of care. In this cluster-randomised trial, we aimed to evaluate the clinical effectiveness of Open Dialogue versus treatment as usual for adults presenting in crisis to community mental health services in England. Methods This multicentre, parallel two-arm, cluster-randomised, controlle",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42649540",
-   "source": "lit",
-   "title": "The Recovery Mindset: Psychosocial Rehabilitation Education for Psychiatric Residents With Peer Specialists as Coeducators.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42649540/",
-   "year": "2026",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective This study evaluated the impact of a targeted educational intervention on psychiatric residents' knowledge, attitudes, and behaviors related to psychosocial rehabilitation (PSR), as well as peer support referral rates. Methods This quality improvement project used the plan-do-study-act framework to deliver five didactic sessions on PSR and peer support over 1 academic year, including two sessions co-led by certified peer specialists. Pre- and postintervention surveys captured changes in residents' knowledge, attitudes, and behaviors. Referral data were obtained from administrative records for equivalent 2-month periods before and after the intervention. Chi-square tests were used t",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42654075",
-   "source": "lit",
-   "title": "Advancing Personalized Medicine in Psychiatry: A Descriptive Pilot Study Integrating Pharmacogenetics and Pharmacokinetics in Long-Acting Antipsychotic Treatment.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42654075/",
-   "year": "2026",
-   "journal": "Pharmaceutics",
-   "preview": "Background: Personalized precision medicine adapts therapeutic strategies to individual characteristics. In psychiatry, suboptimal outcomes with antipsychotics are often related to adverse drug reactions, poor adherence and therapeutic failure. Pharmacogenetics, particularly CYP2D6 genotyping, can improve clinical outcomes through genotype-guided therapy. This study aimed to design and implement a pharmacogenomic and pharmacokinetic testing program for long-acting injectable (LAI) antipsychotics within the Galician Health Service to enhance personalized psychiatric care. Methods: The pilot program encompasses pharmacogenetic and pharmacokinetic testing. Inclusion criteria were broad, coverin",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42662472",
-   "source": "lit",
-   "title": "Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42662472/",
-   "year": "2026",
-   "journal": "The journal of climate change and health",
-   "preview": "Background Climate change poses severe health risks to people with severe and persistent mental illness (SPMI), particularly from extreme heat events. People living with schizophrenia had three-fold higher mortality during the 2021 heat dome event in British Columbia. Multiple factors increase vulnerability, including thermoregulation impairment from neuroleptic medications and neurobiological changes, cognitive symptoms affecting risk comprehension, social isolation, comorbid physical conditions, housing instability, and barriers to accessing cooling resources due to stigma and poverty. Methods This pilot quality improvement study addressed knowledge gaps among frontline mental health provi",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42663080",
-   "source": "lit",
-   "title": "Enhanced observation in acute hospital settings: transforming care from reactive supervision to therapeutic engagement.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42663080/",
-   "year": "2026",
-   "journal": "Nursing management (Harrow, London, England : 1994)",
-   "preview": "Management of patients who experience agitation or confusion in acute hospital settings, particularly those with dementia or delirium, can involve one-to-one supervision, often undertaken by a bank or agency healthcare support worker, and sometimes supported by security personnel. In England, national guidance advocates a move away from passive supervision towards active therapeutic engagement centred on an Enhanced Therapeutic Observation and Care (ETOC) model. This article details a service improvement initiative that implemented an ETOC model in one trust in England. The initiative was led by a dedicated nursing team and involved utilisation of healthcare support workers - trained in pers",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42671533",
-   "source": "lit",
-   "title": "Feasibility of Supportive Telephone Outreach for Caregivers after Pediatric Mental Health Emergencies.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42671533/",
-   "year": "2026",
-   "journal": "Community mental health journal",
-   "preview": "Youth mental health emergencies are an increasingly prevalent problem, with many families experiencing barriers to accessing mental health resources after a hospital visit for a mental health emergency. This study aims to evaluate the feasibility of a post-discharge telephone contact pilot program designed to assist caregivers of youths experiencing mental health emergencies in navigating these resources. The pilot initiative was retrospectively evaluated after being integrated into routine clinical care across inpatient, ambulatory, and emergency settings within a children's hospital in Baltimore, Maryland, from August 2022 to August 2023. The primary outcomes evaluated included: (1) the su",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42671809",
-   "source": "lit",
-   "title": "Utilizing acceptance and commitment therapy to address moral injury: Development and preliminary outcomes of an interdisciplinary group therapy for veterans.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42671809/",
-   "year": "2026",
-   "journal": "Psychological services",
-   "preview": "Moral injury is a topic of rapidly increasing scholarly interest, and it presents unique challenges and opportunities for clinical intervention because of its overlapping psychological, spiritual, and relational dimensions. This article (a) describes the development, implementation, and iterative refinement of a collaborative acceptance and commitment therapy group intervention for moral injury that is cofacilitated by a mental health professional and a chaplain and (b) presents preliminary outcomes derived from a retrospective, uncontrolled pre-post analysis of clinical data collected over several years of implementation in a Veterans Health Administration setting. Preliminary pre-post data",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42684388",
-   "source": "lit",
-   "title": "Experiences and Perceptions of Crisis Text Services: Interview Study Among Young Adults With Suicidal Ideation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42684388/",
-   "year": "2026",
-   "journal": "JMIR mental health",
-   "preview": "Background Suicide remains a leading cause of death among young adults aged 18 to 25 years. Young adults experiencing suicidal ideation (SI) are increasingly using crisis text services (CTSs), a free and accessible option for crisis intervention. Little is known about CTSs from the young adult perspective. Objective This study aimed to characterize young adults' experiences with and perceptions of CTSs for SI. Methods We conducted in-depth interviews, by phone, Zoom, or text, with young adults (n=39) in the United States who had a lifetime history of SI. Participants included those who had or had not engaged with CTSs for SI. Semistructured interviews were conducted from January to July 2024",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42686379",
-   "source": "lit",
-   "title": "1:1 observation and support: a quality improvement approach to reducing cost and improving therapeutic input.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42686379/",
-   "year": "2026",
-   "journal": "BMJ open quality",
-   "preview": "Our quality improvement (QI) project aimed to reduce reliance on external temporary staff used for 1:1 observation and support within a recently merged acute, community and mental health National Health Service (NHS) Trust. Temporary staffing costs reached £2.7 million in the previous financial year. Between February 2022 and June 2024, we aimed to establish a more efficient and consistent approach, particularly within acute physical healthcare settings. The project focused on four main patient cohorts and the goal was to reduce temporary staffing costs by 25%. A multidisciplinary team, guided by the 7 Steps to QI methodology, developed and tested two key tools to standardise decision-making",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42687093",
-   "source": "lit",
-   "title": "Status of Quality Improvement Curricula in Psychiatry Residency Programs Across Canada.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42687093/",
-   "year": "2026",
-   "journal": "Academic psychiatry : the journal of the American Association of Directors of Psychiatric Residency Training and the Association for Academic Psychiatry",
-   "preview": "Objective Quality improvement (QI) training has become essential for residency training programs across the world. This study evaluates the current state of QI education in Canadian general psychiatry residency programs. Methods In 2024, a Qualtrics survey was distributed to the 17 Canadian psychiatry residency programs requesting that Program Directors confirm if they had a QI curriculum, and if so, to share the content of the curriculum, along with their experiences delivering it. In addition, the websites of all programs were reviewed to gather information on QI education. Results Twelve out of 17 (70.6%) Canadian programs responded. Eight of 12 (66.7%) respondents indicated they deliver ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42702915",
-   "source": "lit",
-   "title": "Implementation of a Pharmacy-Led Psychotropic Stewardship Pilot Program at an Academic Medical Center.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42702915/",
-   "year": "2026",
-   "journal": "Journal of the American College of Clinical Pharmacy : JACCP",
-   "preview": "Background Psychotropic stewardship programs (PSPs) have been proposed to optimize psychiatric medication use and improve medication safety; however, data describing their implementation and impact in general medical inpatient settings remain limited. This quality improvement project evaluated a pharmacist-led PSP pilot at an academic medical center. Methods Adult inpatients were identified using predefined criteria including use of high-risk psychotropic agents (carbamazepine, clozapine, lithium, lamotrigine, valproic acid [VPA]), scheduled benzodiazepines in patients 65 years and older, and psychotropic polypharmacy (≥ 3 antidepressants or ≥ 2 antipsychotics). Pharmacists and prescribers c",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42703949",
-   "source": "lit",
-   "title": "Scoping Review of Outcome Measures Used in Lived Experience-Led Mental Health Services.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42703949/",
-   "year": "2026",
-   "journal": "Health expectations : an international journal of public participation in health care and health policy",
-   "preview": "Introduction Service users have long advocated for alternative services led by people with firsthand or lived experience of mental health challenges. While several lived experience-led services, such as peer respites, are available, their evaluations rarely incorporate outcome measures to assess impact, thereby limiting evidence of their validity as alternatives to clinical services. The aim of this review was to identify and describe the outcome and experience measures used in lived experience-led services to better understand how evidence of their viability and acceptability is captured, and how this evidence supports these services as alternatives to traditional services. Methods A scopin",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42705838",
-   "source": "lit",
-   "title": "Improving governance of waiting list management in a CAMHS neurodevelopmental service using a digital workflow: a quality improvement project.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42705838/",
-   "year": "2026",
-   "journal": "BMJ open quality",
-   "preview": "Reliable management of waiting lists is a key component of governance in child and adolescent mental health services (CAMHS). Within neurodevelopmental services, fragmented systems for referral and waiting list management may introduce risks to data reliability, service oversight and timely access to care.In the City & Hackney Specialist CAMHS Neurodevelopmental Team, referral and waiting list processes relied on multiple spreadsheets and manual data entry across screening, waiting list allocation and assessment tracking stages. This created duplication, risk of data loss and limited visibility of patient progression.A quality improvement project was undertaken to implement a digital workflo",
    "harvested": "2026-12-08"
   }
  ]
