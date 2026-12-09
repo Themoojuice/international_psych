@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:41+00:00",
+ "generated": "2026-12-09T16:43+00:00",
  "harvested": {
   "pfd": 120,
   "lit": 240
@@ -30,12 +30,12 @@
   {
    "file": "2026-12-10-0238.json",
    "date": "2026-12-10",
-   "decided": 44,
-   "kept": 18,
-   "accepted": 18,
+   "decided": 100,
+   "kept": 25,
+   "accepted": 25,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 46,
+   "quotes": 62,
    "quotes_failed": 0
   }
  ],
@@ -278,6 +278,48 @@
    "score": 15
   },
   {
+   "cid": "LIT-42373068",
+   "id": "lit-42373068",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Order medical clearance bloods only when clinically indicated",
+   "lesson": "A US paediatric ED implemented Choosing Wisely indication-based testing for patients awaiting psychiatric evaluation, using operational changes, staff education and monthly feedback. Before the change every admitted patient got screening labs; afterwards half of admitted patients had none, compliance with indication-based testing rose from 71% to 96%, and no patient needed transfer back to medical services for a missed diagnosis or complication across 756 encounters.",
+   "setting": "Urban tertiary paediatric emergency department, New York, USA",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "organic",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Half of admitted patients no longer had screening labs",
+     "quote": "Before implementation, all admitted patients received screening laboratory tests. After implementation, 50 of 101 admitted patients (50%) had no laboratory testing."
+    },
+    {
+     "point": "Balancing measure showed no missed medical problems",
+     "quote": "No patients required transfer back to medical services for missed diagnoses or complications."
+    }
+   ],
+   "qld": "Transferable to QLD paediatric and adult EDs, where routine 'medical clearance' bloods delay transfer to AMHUs and CYMHS units. Pairs with Australian data showing about 11% of adult admissions develop medical concerns in week one, so the trade is fewer reflexive bloods plus a proper physical examination, not less physical care. Paediatric sample with low medical comorbidity; be more cautious in older adults and eating disorders.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42373068/",
+   "doi": "10.1016/j.jaac.2026.06.015",
+   "source_title": "Reducing Unnecessary Medical Screening for Pediatric Psychiatric Admissions in the Emergency Department: A Quality Improvement Approach to Implementing Choosing Wisely Recommendations.",
+   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+   "year": "2026",
+   "date": "2026-12-10",
+   "score": 15
+  },
+  {
    "cid": "PFD-2026-0130",
    "id": "pfd-2026-0130",
    "source": "pfd",
@@ -455,6 +497,136 @@
    "doi": null,
    "source_title": null,
    "journal": null,
+   "year": "2026",
+   "date": "2026-12-10",
+   "score": 14
+  },
+  {
+   "cid": "LIT-42536132",
+   "id": "lit-42536132",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Triage outpatient referrals and answer simpler ones by phone with the GP",
+   "lesson": "A Canadian community hospital applied structured psychiatrist triage to every outpatient referral, redirecting lower-complexity referrals to other pathways or to a psychiatrist-to-GP telephone consultation. Over seven months, 28% of 687 referrals were redirected, phone consults rose from about one to 12-15 a month and took about 10 minutes versus 90 for a full assessment, and average waits fell from roughly 10 months to roughly 6 weeks. The evaluation is descriptive, without outcomes for redirected patients.",
+   "setting": "Community hospital outpatient psychiatry, Ontario, Canada",
+   "countries": [
+    "CA"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "task-shifting"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Over a quarter of referrals were redirected after structured triage",
+     "quote": "Between [date] and [date], 687 outpatient psychiatry referrals were reviewed. Of these, 495 (72%) were accepted for psychiatric assessment and 192 (28%) were redirected."
+    },
+    {
+     "point": "Phone consults took a fraction of the time of a full assessment",
+     "quote": "Compared with standard 90-minute psychiatric assessments, telephone consultations averaged approximately 10 min."
+    },
+    {
+     "point": "Wait times fell sharply",
+     "quote": "Average outpatient wait times decreased from approximately 10 months prior to implementation to approximately 6 weeks during the post-implementation period."
+    }
+   ],
+   "qld": "Transferable to QLD public CMHT intake and private practice. MBS item 291-style GP advice and the newer psychiatrist-to-GP case conference items, plus HHS GP liaison lines, already support this; the gap is usually a psychiatrist reading referrals rather than an intake clinician. No data on harm to redirected patients, so audit re-referrals.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42536132/",
+   "doi": "10.1007/s10597-026-01702-w",
+   "source_title": "Reducing Outpatient Psychiatry Wait Times Through Structured Triage and Telephone Consultation: A Quality Improvement Initiative.",
+   "journal": "Community mental health journal",
+   "year": "2026",
+   "date": "2026-12-10",
+   "score": 14
+  },
+  {
+   "cid": "LIT-42473051",
+   "id": "lit-42473051",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Halve youth admissions with a whole-system CYMHS response to ED demand",
+   "lesson": "Mackay CYMHS faced a 56% rise in ED referrals between 2017 and 2021 and responded with a multifactor model addressing patient needs, family work, mental health service capacity and relationships with the wider hospital. In matched three-month periods, admissions fell from 40 in 2021 to 20 in 2024, and from 12.5 to 6.0 per 1000 ED presentations, an estimated 176 bed-days and about AUD 449,000 saved over the period. The abstract does not itemise the interventions, so the paper itself is needed to copy the model.",
+   "setting": "Child and Youth Mental Health Service, regional hospital and health service, Queensland, Australia",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "family"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "ED referral pressure grew sharply before the change",
+     "quote": "Emergency Department (ED) referrals to CYMHS increased disproportionately over time, rising by 56.4% between 2017 and 2021."
+    },
+    {
+     "point": "Admissions halved in absolute and relative terms",
+     "quote": "Following implementation of the model, admissions in matched 3-month comparison periods fell from 40 in 2021 to 20 in 2024, a 50.0% reduction. Relative to ED activity, admission rates declined from 12.52 to 5.98 per 1000 ED presentations, representing a 52.2% relative reduction."
+    }
+   ],
+   "qld": "Already a QLD HHS model, so the structures transfer directly to other regional CYMHS. Weak design (two matched three-month windows, no control), and admission reduction is not the same as better outcomes; worth checking re-presentation and self-harm data before copying.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42473051/",
+   "doi": "10.1177/10398562261462855",
+   "source_title": "Systemic interventions to reduce child and youth mental health admissions and emergency department crisis presentations in a regional setting.",
+   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
+   "year": "2026",
+   "date": "2026-12-10",
+   "score": 14
+  },
+  {
+   "cid": "LIT-42332413",
+   "id": "lit-42332413",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Tighten zuclopenthixol acetate monitoring with a revised PICU guideline",
+   "lesson": "A regional Queensland PICU audited zuclopenthixol acetate use for acute behavioural disturbance against a proposed revision of the state guideline synthesised from other key guidelines, then introduced the revision with staff education. Across 88 patients, completion of pre-dose blood tests rose from 49% to 84%, with improvements in other monitoring and documentation measures. The authors argue for state-wide adoption given oversedation and cardiac risk.",
+   "setting": "Psychiatric intensive care unit, regional hospital, Queensland, Australia",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "psychopharm",
+    "coercion"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "The safety problem: inconsistent monitoring",
+     "quote": "Despite its clinical utility, monitoring practices remain inconsistent, creating issues such as oversedation and cardiac risk."
+    },
+    {
+     "point": "Pre-dose bloods compliance roughly doubled",
+     "quote": "Following ABD guideline implementation, compliance improved significantly for pre-ZA blood tests (49.3% to 84.2%, p p p p p = .04)."
+    }
+   ],
+   "qld": "Directly applicable: it is a proposed revision to the QLD acute behavioural disturbance guideline, piloted in a QLD PICU. Other HHSs could audit their zuclopenthixol acetate monitoring against it now. Pre/post single site; outcomes are process measures, not adverse events.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42332413/",
+   "doi": "10.1177/10398562261455834",
+   "source_title": "Enhancing safety and compliance in acute behavioural disturbance management: Pilot of proposed update to zuclopenthixol acetate guidelines in a regional PICU.",
+   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
    "year": "2026",
    "date": "2026-12-10",
    "score": 14
@@ -718,6 +890,90 @@
    "score": 13
   },
   {
+   "cid": "LIT-42535177",
+   "id": "lit-42535177",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Put lethal means questions into the ED mental health assessment template",
+   "lesson": "A US paediatric ED found that only 3% of mental health evaluations documented any lethal means counselling. Adding open-ended screening questions about access to firearms, sharps and medication to the social worker note template raised any documentation to 81% and complete documentation to 68%; a later structured EHR form pushed any documentation to 90% but did not improve completeness. Firearm access was documented more often than access to medications or sharps.",
+   "setting": "Paediatric emergency department, tertiary children's hospital, USA",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "suicide",
+    "clinical-skills"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "The template change produced most of the gain",
+     "quote": "Baseline ALD and CLD rates were 3% and 1%, respectively. During intervention 1, the ALD and CLD rates increased to 81% and 68%, respectively, with special-cause variation noted for both rates."
+    },
+    {
+     "point": "Medications and sharps lagged behind firearms",
+     "quote": "For intervention 2, the documentation of firearm/gun access (90%) was higher than documentation of access to sharps (68%) or medication (69%)."
+    }
+   ],
+   "qld": "Transferable to QLD ED and CYMHS assessments, with emphasis shifted from firearms to medications (paracetamol, family members' psychotropics) and ligature points. A free-text prompt in the ieMR mental health assessment form is a low-cost change; the outcome measured is documentation, not counselling quality or suicide.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42535177/",
+   "doi": "10.1097/pq9.0000000000000903",
+   "source_title": "Improving Pediatric Emergency Department Lethal Means Safety Documentation Rates for Adolescents with Mental Health Concerns.",
+   "journal": "Pediatric quality & safety",
+   "year": "2026",
+   "date": "2026-12-10",
+   "score": 13
+  },
+  {
+   "cid": "LIT-42528278",
+   "id": "lit-42528278",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Expect about one in ten admissions to develop acute medical issues in week one",
+   "lesson": "A regional Victorian service reviewed 141 admissions to its psychiatric unit via ED over three months. Only 62% had a documented physical health assessment, 34% a physical examination and 35% blood tests, yet 11% developed acute medical concerns within the first week and 2% needed transfer out for medical treatment. The authors conclude serious early deterioration was uncommon despite variable ED workup, which argues for targeted rather than blanket pre-admission testing, alongside early physical review on the ward.",
+   "setting": "Regional emergency department and acute inpatient psychiatric unit, Victoria, Australia",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "organic",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "ED physical workup before admission was patchy",
+     "quote": "Prior to admission, 88 (62%) had a documented physical health assessment, 124 (88%) had a complete set of vital signs, 48 (34%) received physical examination of at least one system, 49 (35%) underwent blood testing, 12 (9%) underwent imaging and 13 (9%) had urine dipstick testing."
+    },
+    {
+     "point": "Acute medical problems in the first week were common, transfers rare",
+     "quote": "A total of 16 patients (11%) developed acute medical concerns within the first 7 days of admission with 3 patients (2%) requiring transfer out of the psychiatric unit for acute medical treatment."
+    }
+   ],
+   "qld": "Directly comparable to QLD regional EDs and AMHUs. Useful in negotiating medical clearance expectations with ED: blanket bloods may add little, but the 11% figure supports a mandatory full physical examination by the admitting team within 24 hours. Single site, three months, no comparison group.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42528278/",
+   "doi": "10.1177/10398562261474432",
+   "source_title": "Emergency department physical health assessment prior to acute inpatient psychiatric admission: A service evaluation.",
+   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
+   "year": "2026",
+   "date": "2026-12-10",
+   "score": 13
+  },
+  {
    "cid": "PFD-2026-0123",
    "id": "pfd-2026-0123",
    "source": "pfd",
@@ -843,6 +1099,53 @@
    "year": "2026",
    "date": "2026-12-10",
    "score": 12
+  },
+  {
+   "cid": "LIT-42421276",
+   "id": "lit-42421276",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Embed psychiatric nurse practitioners in ED around the clock to cut involuntary waits",
+   "lesson": "A US tertiary ED embedded psychiatry-specialised nurse practitioners and support staff 24/7 for assessment, crisis stabilisation and disposition planning. Across 5,222 encounters, median ED length of stay fell from 8.4 to 5.6 hours (adjusted difference -1.6 hours), with the largest falls for patients on 72-hour holds (-9.7 hours), 14-day holds (-18.8 hours) and those transferred to psychiatric facilities (-4.8 hours). There was no significant change for voluntary patients who were discharged or admitted.",
+   "setting": "Tertiary urban academic emergency department, California, USA",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "task-shifting",
+    "coercion"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Model design: specialist NPs and support staff in ED 24/7",
+     "quote": "The model embedded psychiatry-specialized nurse practitioners and support staff in the ED 24/7 for assessment, crisis stabilization, and disposition planning."
+    },
+    {
+     "point": "Overall length of stay fell",
+     "quote": "Among 5,222 encounters, median ED length of stay decreased from 8.35 hours (IQR 3.76-18.35 hours) to 5.61 hours (IQR 3.00-10.24 hours), with an adjusted median difference of -1.64 hours (95% confidence interval [CI] -3.15 to -0.13)."
+    },
+    {
+     "point": "Gains concentrated in involuntary patients",
+     "quote": "The largest reductions occurred for patients on 72-hour (-9.66 hours; 95% CI -12.92 to -6.40) and 14-day (-18.80 hours; 95% CI -52.76 to -10.67) involuntary holds, and those transferred to psychiatric facilities (-4.80 hours; 95% CI -10.46 to -1.88)."
+    }
+   ],
+   "qld": "Relevant to QLD EDs where patients on emergency examination authorities and recommendations for assessment wait longest. Mental health nurse practitioners exist in QLD but are rarely rostered 24/7 in ED; the gain likely comes from overnight disposition decisions, which in QLD still need an authorised doctor for assessment documents. US hold timeframes and transfer systems differ.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 3,
+    "surprising": 2,
+    "transferable": 3
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42421276/",
+   "doi": "10.1016/j.annemergmed.2026.06.008",
+   "source_title": "Effectiveness of a Novel Emergency Department Psychiatric Care Model in Reducing Length of Stay.",
+   "journal": "Annals of emergency medicine",
+   "year": "2026",
+   "date": "2026-12-10",
+   "score": 11
   },
   {
    "cid": "PFD-2026-0221",
@@ -5260,6 +5563,461 @@
    "date": "2026-12-10",
    "reason": "Scoping review of protective factors; no actionable service change.",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-42593009",
+   "title": "An Embedded Model of Care to Address Depression in the In-Home Aged Care Setting.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42593009/",
+   "date": "2026-12-10",
+   "reason": "Model-of-care description without outcome data.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42583842",
+   "title": "Psychotropic medication prescribing to children and young people mental health inpatient services: An English national study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42583842/",
+   "date": "2026-12-10",
+   "reason": "Descriptive prescribing census; no change evaluated.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42578723",
+   "title": "Improving Screening for Adolescent Substance Use and Mental Health in Primary Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42578723/",
+   "date": "2026-12-10",
+   "reason": "US paediatric primary care screening collaborative; process metrics only, little for a QLD mental health service to act on.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42569272",
+   "title": "Implementation and Validation of an Emergency Department Consult Tracking Tool for Monitoring Consultant Turnaround Times.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42569272/",
+   "date": "2026-12-10",
+   "reason": "ED consult tracking tool; general ED operations, psychiatry only incidental.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42556179",
+   "title": "Maternal health innovations in the United States: A scoping review of implementation approaches, equity integration, and scaling factors.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42556179/",
+   "date": "2026-12-10",
+   "reason": "US maternal health scoping review; not mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42553901",
+   "title": "Early Post-discharge Telephone Follow-Up in a Psychiatric ED: A Quality Improvement Initiative to Strengthen Care Transitions and Patient Engagement.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42553901/",
+   "date": "2026-12-10",
+   "reason": "Small post-ED phone follow-up with 38% reach and satisfaction outcomes only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42551254",
+   "title": "What works and what needs to change: Women's perspectives on pregnancy-related epilepsy care and service improvements in the United Kingdom.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42551254/",
+   "date": "2026-12-10",
+   "reason": "Qualitative study of epilepsy pregnancy care; not mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42550052",
+   "title": "\"There Was a Light Bulb Moment\": Using Persona Dyads to Empathise, Explore and Develop Person-Centred Solutions in Mental Health Service Co-Design.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42550052/",
+   "date": "2026-12-10",
+   "reason": "Co-design method paper; no service outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42549845",
+   "title": "Back Pain in Adolescents and Young Adults: A Retrospective Review of Psychosocial Factors and Treatment Strategies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42549845/",
+   "date": "2026-12-10",
+   "reason": "Orthopaedic retrospective review; no mental health service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42547244",
+   "title": "Evidence on the links between patient experience and safety: a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42547244/",
+   "date": "2026-12-10",
+   "reason": "Systematic review of patient experience and safety; not actionable for mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42543896",
+   "title": "Utilization of Postpartum Depression Screening in the Pediatric Emergency Department.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42543896/",
+   "date": "2026-12-10",
+   "reason": "Feasibility of postnatal depression screening in a US paediatric ED; descriptive, outside mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42541814",
+   "title": "The physical and emotional impact of serious adverse patient events on neurosurgeons.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42541814/",
+   "date": "2026-12-10",
+   "reason": "Survey of neurosurgeon secondary traumatic stress; not a mental health service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42537246",
+   "title": "Routine follow-up care patterns after psychiatric hospital discharge and associations with rehospitalization and mortality: a longitudinal cohort study using latent class analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42537246/",
+   "date": "2026-12-10",
+   "reason": "Latent class cohort of post-discharge care; descriptive, no change evaluated.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42536132",
+   "title": "Reducing Outpatient Psychiatry Wait Times Through Structured Triage and Telephone Consultation: A Quality Improvement Initiative.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42536132/",
+   "date": "2026-12-10",
+   "reason": "Psychiatrist-led triage plus phone consultation with GPs cut outpatient waits from about 10 months to 6 weeks; cheap and copyable.",
+   "outcome": "accepted",
+   "cid": "LIT-42536132"
+  },
+  {
+   "id": "lit-42535177",
+   "title": "Improving Pediatric Emergency Department Lethal Means Safety Documentation Rates for Adolescents with Mental Health Concerns.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42535177/",
+   "date": "2026-12-10",
+   "reason": "Adding lethal means questions to the ED social work note template lifted documentation from 3% to over 80%; simple template change.",
+   "outcome": "accepted",
+   "cid": "LIT-42535177"
+  },
+  {
+   "id": "lit-42533266",
+   "title": "Primary Care Implementation of an Evidence-Based Protocol Addressing Women's Behavioral Health: An Interrupted Time Series Analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42533266/",
+   "date": "2026-12-10",
+   "reason": "US primary care screening collaborative for women; outside mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42528278",
+   "title": "Emergency department physical health assessment prior to acute inpatient psychiatric admission: A service evaluation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42528278/",
+   "date": "2026-12-10",
+   "reason": "Australian evaluation of ED physical assessment before psychiatric admission; informs the medical clearance debate in a comparable regional service.",
+   "outcome": "accepted",
+   "cid": "LIT-42528278"
+  },
+  {
+   "id": "lit-42525691",
+   "title": "AI-Related Stress and Suicidal Tendencies in a Primary Care Cohort: Clinical Audit.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42525691/",
+   "date": "2026-12-10",
+   "reason": "Audit of 28 patients on AI-related stress; prevalence only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42523017",
+   "title": "Nurse-led Interpersonal Psychotherapy (IPT) for Perinatal Women With Depression and Anxiety.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42523017/",
+   "date": "2026-12-10",
+   "reason": "Nurse-led perinatal IPT with 18 participants, uncontrolled pre-post; too small to act on.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42520031",
+   "title": "Piloting a Clinical Decision Support System for Unintended Weight Loss in Primary Care: Mixed Methods Study on Early Cancer Detection.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42520031/",
+   "date": "2026-12-10",
+   "reason": "Cancer weight-loss decision support in primary care; not mental health.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42504636",
+   "title": "Quality Indicators to Evaluate Discharge Planning Processes in Mental Healthcare Settings: A Modified Delphi Survey of a Multidisciplinary Expert Panel.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42504636/",
+   "date": "2026-12-10",
+   "reason": "Delphi on discharge planning indicators; no evaluated change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42504330",
+   "title": "Evaluation of Baseline Investigations for First-Contact Patients Receiving Psychotropic Treatment at a Tertiary Facility in South-West Nigeria: A Two-Year Clinical Audit.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42504330/",
+   "date": "2026-12-10",
+   "reason": "Baseline investigation compliance audit without a tested change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42503470",
+   "title": "Partnering with partners: a quality improvement project in perinatal intensive outpatient programming.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42503470/",
+   "date": "2026-12-10",
+   "reason": "Small perinatal partner programme, satisfaction and uncontrolled symptom change only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42496481",
+   "title": "A Mixed Methods Service Evaluation of a Peer-Supported Breakfast Group in Adult Inpatient Burn Rehabilitation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42496481/",
+   "date": "2026-12-10",
+   "reason": "Burns rehabilitation breakfast group; not mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42494114",
+   "title": "Predictors of Nursing Care Rationing in Polish Healthcare Settings: A Cross-Sectional Study Using BERNCA-R.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42494114/",
+   "date": "2026-12-10",
+   "reason": "Cross-sectional survey of nursing care rationing.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42484362",
+   "title": "Menopausal transition and early psychosis: need for individualised care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42484362/",
+   "date": "2026-12-10",
+   "reason": "Short commentary on menopause and early psychosis with no reported outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42474995",
+   "title": "Quality improvement in a regional learning network: A case study on optimizing mental health services.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42474995/",
+   "date": "2026-12-10",
+   "reason": "Narrative case study of measurement-based care rollout; outcomes not quantified.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42473051",
+   "title": "Systemic interventions to reduce child and youth mental health admissions and emergency department crisis presentations in a regional setting.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42473051/",
+   "date": "2026-12-10",
+   "reason": "Queensland CYMHS multifactor response halved youth admissions relative to ED activity; local and directly relevant.",
+   "outcome": "accepted",
+   "cid": "LIT-42473051"
+  },
+  {
+   "id": "lit-42472661",
+   "title": "Patient and caregiver priorities for quality improvement on general medical wards: a multicentre group concept mapping study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42472661/",
+   "date": "2026-12-10",
+   "reason": "General medical ward patient priorities; not mental health.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42472313",
+   "title": "Health service utilization by people with psychosis during Peru's mental health reform and the COVID-19 pandemic: a population-based study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42472313/",
+   "date": "2026-12-10",
+   "reason": "Population service-use study in Peru; no service change to copy.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42466610",
+   "title": "Key Strategies for Improving Psychiatric Home-Based Care in Spain: A Modified Delphi Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42466610/",
+   "date": "2026-12-10",
+   "reason": "Delphi prioritisation of home treatment improvements; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42464487",
+   "title": "Insights From Developmental and Formative Evaluations: Developing and Implementing a Limited-Term Housing Mobility Program.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42464487/",
+   "date": "2026-12-10",
+   "reason": "US housing mobility programme evaluation methods; not a mental health service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42463197",
+   "title": "Who complains? A nationwide register-based cross-sectional study of socioeconomic differences in patient complaints and complaint case outcomes in Denmark.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42463197/",
+   "date": "2026-12-10",
+   "reason": "Register study of complaints by socioeconomic position; descriptive.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42444189",
+   "title": "'She's so knowledgeable about autism': autistic women and birthing people's experiences of specialist perinatal mental health teams.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42444189/",
+   "date": "2026-12-10",
+   "reason": "Qualitative experiences of autistic perinatal patients; no evaluated change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42435275",
+   "title": "Provision of timely follow-up and understanding service demand for pediatric emergency department patients with a mental health concern: a quality improvement initiative.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42435275/",
+   "date": "2026-12-10",
+   "reason": "Paediatric ED follow-up QI that missed its aim; modest day-of-week finding only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42432339",
+   "title": "A Quality Improvement Initiative to Improve Psychiatry Trainees' Knowledge and Confidence in Levels of Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42432339/",
+   "date": "2026-12-10",
+   "reason": "Trainee education with confidence and knowledge outcomes only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42426355",
+   "title": "Veterans' views on alcohol use and experience of alcohol withdrawal syndrome treatment and subsequent alcohol use disorder care at two highly rural-serving VA hospitals: a qualitative study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42426355/",
+   "date": "2026-12-10",
+   "reason": "Qualitative veteran views on alcohol withdrawal care.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42423668",
+   "title": "A quality improvement project assessing veteran outpatient and provider attitudes about telemental health two years into the pandemic.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42423668/",
+   "date": "2026-12-10",
+   "reason": "Telehealth satisfaction survey.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42421276",
+   "title": "Effectiveness of a Novel Emergency Department Psychiatric Care Model in Reducing Length of Stay.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42421276/",
+   "date": "2026-12-10",
+   "reason": "24/7 embedded psychiatric nurse practitioners in ED cut length of stay, most for involuntary patients; interrupted time series.",
+   "outcome": "accepted",
+   "cid": "LIT-42421276"
+  },
+  {
+   "id": "lit-42416027",
+   "title": "Outcomes of Depression and Anxiety in a Virtual Collaborative Care Program: A Quality Improvement Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42416027/",
+   "date": "2026-12-10",
+   "reason": "Uncontrolled virtual collaborative care outcomes in US primary care; well-established model, no new lesson.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42415134",
+   "title": "Integrating a model of care within a community-based managed alcohol program with indigenous men experiencing homelessness and alcohol use: a retrospective chart review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42415134/",
+   "date": "2026-12-10",
+   "reason": "Managed alcohol programme chart review of 12 residents; too small and descriptive.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42401909",
+   "title": "Implementation of the PARTNERS model of care within two UK community mental health transformation systems: a qualitative realist evaluation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42401909/",
+   "date": "2026-12-10",
+   "reason": "Qualitative realist evaluation of implementation; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42394030",
+   "title": "Development of a Community-Based Long-Term Care Model for Preventing Depression Among the Elderly in the Northeast of Thailand.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42394030/",
+   "date": "2026-12-10",
+   "reason": "Thai community depression-prevention model for older adults; limited transfer to QLD public mental health services.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42381060",
+   "title": "Impact of a secondary prevention program on compassion fatigue among healthcare professionals working in COVID-19 units: a quasi-experimental study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42381060/",
+   "date": "2026-12-10",
+   "reason": "Staff compassion fatigue programme, single group of 30.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42374794",
+   "title": "The Hope Institute: Outcome Data for a New Suicide Treatment Model.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42374794/",
+   "date": "2026-12-10",
+   "reason": "Uncontrolled pre-post of 58 participants in a proprietary suicide programme.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42373068",
+   "title": "Reducing Unnecessary Medical Screening for Pediatric Psychiatric Admissions in the Emergency Department: A Quality Improvement Approach to Implementing Choosing Wisely Recommendations.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42373068/",
+   "date": "2026-12-10",
+   "reason": "Indication-based labs for paediatric psychiatric ED patients halved testing in admitted patients with no missed diagnoses.",
+   "outcome": "accepted",
+   "cid": "LIT-42373068"
+  },
+  {
+   "id": "lit-42365428",
+   "title": "From theory to practice: Piloting a measure of fidelity for Infant and Early Childhood Mental Health Consultation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42365428/",
+   "date": "2026-12-10",
+   "reason": "Fidelity metrics for early childhood consultation; no clinical outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42360741",
+   "title": "Long-Acting Antiretroviral Therapy for HIV via Drop-in Community-Based Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42360741/",
+   "date": "2026-12-10",
+   "reason": "Long-acting HIV therapy for homeless people; not a mental health service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42349994",
+   "title": "'The evidence is out there…': perspectives of healthcare providers on improving asthma and COPD prevention and care within a major health authority region of British Columbia, Canada.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42349994/",
+   "date": "2026-12-10",
+   "reason": "Asthma and COPD qualitative QI; not mental health.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42340879",
+   "title": "Introducing John's Campaign as a form of co-producing care at an inpatient mental health hospital.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42340879/",
+   "date": "2026-12-10",
+   "reason": "Family partners-in-care initiative with survey feedback only, outcomes planned.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42337345",
+   "title": "Prediction of college student psychological state based on deep learning framework combining the improved Whale Optimization Algorithm and LSTM.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42337345/",
+   "date": "2026-12-10",
+   "reason": "Machine learning prediction of student psychological state; no service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42335521",
+   "title": "Clinical forensic medical assessment insights from fitness for police interview consultations.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42335521/",
+   "date": "2026-12-10",
+   "reason": "Descriptive audit of police fitness-for-interview assessments.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42332985",
+   "title": "Developing Strategies to Improve Patient Engagement Among Young People Accessing Mental Health Services at SCARF, Chennai: An Experience-Based Co-Design Approach.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42332985/",
+   "date": "2026-12-10",
+   "reason": "Experience-based co-design process without engagement outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42332779",
+   "title": "Implementing the collaborative chronic care model for mental health: a nonrandomized clinical trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42332779/",
+   "date": "2026-12-10",
+   "reason": "VA implementation facilitation trial with null results; no change to copy.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42332413",
+   "title": "Enhancing safety and compliance in acute behavioural disturbance management: Pilot of proposed update to zuclopenthixol acetate guidelines in a regional PICU.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42332413/",
+   "date": "2026-12-10",
+   "reason": "Queensland regional PICU pilot of a revised zuclopenthixol acetate monitoring guideline; improved pre-dose bloods and monitoring compliance.",
+   "outcome": "accepted",
+   "cid": "LIT-42332413"
+  },
+  {
+   "id": "lit-42316038",
+   "title": "Development and implementation of a new electroconvulsive therapy service line at a major medical center.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42316038/",
+   "date": "2026-12-10",
+   "reason": "Descriptive account of setting up an ECT service; no outcomes.",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -5852,566 +6610,6 @@
    "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
    "preview": "BackgroundWith rising youth mental health needs, there is an urgent call for new service models that are cost-effective, accessible, and non-duplicative. The Youth Engagement & Treatment Team Initiative (YETTI) was implemented in the federal Eastern metropolitan health region of Victoria, Australia, to deliver tertiary-level mental health interventions within trusted headspace sites, and to provide specialist consultation to their staff.MethodOver six years, YETTI supported 981 young people aged 12-25 years (and families/carers) whose severe and complex mental ill-health was beyond the remit of enhanced primary care but did not meet eligibility for public mental health services.ResultsPre-po",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42316038",
-   "source": "lit",
-   "title": "Development and implementation of a new electroconvulsive therapy service line at a major medical center.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42316038/",
-   "year": "2026",
-   "journal": "BMC anesthesiology",
-   "preview": "Background Electroconvulsive therapy (ECT) is a highly effective and standardized psychiatric treatment, yet the operational development of a new ECT service line within large academic medical centers remains complex and underrepresented in the literature. The expansion of inpatient psychiatric services at the University of Colorado Anschutz Medical Campus in 2023 created an opportunity to develop a new ECT service line. This article describes the multidisciplinary planning, implementation, early challenges, and optimization of this service, with the goal of providing a practical framework for other institutions. Methods A multidisciplinary team of psychiatrists, anesthesiologists, nurses, p",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42332413",
-   "source": "lit",
-   "title": "Enhancing safety and compliance in acute behavioural disturbance management: Pilot of proposed update to zuclopenthixol acetate guidelines in a regional PICU.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42332413/",
-   "year": "2026",
-   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-   "preview": "ObjectivesZuclopenthixol acetate (ZA) is commonly used in psychiatric intensive care units (PICUs) to manage acute behavioural disturbance (ABD). Despite its clinical utility, monitoring practices remain inconsistent, creating issues such as oversedation and cardiac risk. This study aimed to evaluate compliance with existing Queensland ABD guidelines, benchmark standards, and develop and pilot a proposed revision to the Queensland state guideline to strengthen monitoring and improve patient safety.MethodsIn this quality improvement project, a proposed ABD management guideline was synthesised from key guidelines identified by literature review. Baseline ZA practice was assessed in a regional ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42332779",
-   "source": "lit",
-   "title": "Implementing the collaborative chronic care model for mental health: a nonrandomized clinical trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42332779/",
-   "year": "2026",
-   "journal": "Implementation science communications",
-   "preview": "Background Collaborative chronic care models (CCMs) are an evidence-based way to structure care in outpatient mental health settings. This project investigated whether implementation facilitation (IF) can enhance CCM-consistent outpatient mental health care and reduce mental health hospitalizations compared with centralized technical assistance (CTA). Methods This was a stepped wedge hybrid 2 implementation-effectiveness trial in outpatient mental health clinics at eight US Department of Veterans Affairs (VA) medical centers (four waves, two sites each) conducted from 2022 to 2024. Staff participants included clinicians involved in delivering team-based outpatient mental health care. The pat",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42332985",
-   "source": "lit",
-   "title": "Developing Strategies to Improve Patient Engagement Among Young People Accessing Mental Health Services at SCARF, Chennai: An Experience-Based Co-Design Approach.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42332985/",
-   "year": "2026",
-   "journal": "Early intervention in psychiatry",
-   "preview": "Background Experience-Based Co-design (EBCD) is a participatory action research technique aimed at enhancing the experiences of both service users and service providers within healthcare services. Hence, the aim was to develop strategies to improve the engagement of youth with mental health services being delivered in Chennai, India. Method We adopted a modified EBCD method involving three phases (data collection, designing strategies and implementation) spread across six stages. Starting from stage-1 interviews with service users and providers to identify factors that may lead young service users to disengage from treatment, followed by group interactions undertaken separately with service ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42335521",
-   "source": "lit",
-   "title": "Clinical forensic medical assessment insights from fitness for police interview consultations.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42335521/",
-   "year": "2026",
-   "journal": "Journal of forensic and legal medicine",
-   "preview": "Background A medical assessment to determine fitness for interview (FFI) is undertaken prior to police interview to guide officers on a suspect's interview readiness. Being fit for police interview strengthens the admissibility of evidence, supports legal compliance and integrity, and ensures that a suspect can self-advocate in a fair and honest interview process. This retrospective clinical audit describes and evaluates the biopsychosocial factors involved in FFI assessments. Method This is a retrospective clinical audit of all 215 cases who underwent fitness for interview assessments over a 10 year period. Results ACT Police referred 215 suspects for fitness for interview assessments (FFI)",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42337345",
-   "source": "lit",
-   "title": "Prediction of college student psychological state based on deep learning framework combining the improved Whale Optimization Algorithm and LSTM.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42337345/",
-   "year": "2026",
-   "journal": "Scientific reports",
-   "preview": "In intelligent education, accurate prediction of college students' psychological states is crucial for teaching quality improvement and mental health interventions. Psychological state data with temporal dependency and nonlinearity limits traditional machine learning, while Long Short-Term Memory (LSTM) is sensitive to hyperparameters and prone to premature convergence. To solve these problems, this paper proposes a CNWOA-LSTM framework combining an improved Whale Optimization Algorithm (WOA) with LSTM: chaotic initialization is introduced to enhance population diversity and global search ability, and a niche operator is added to alleviate premature convergence; the improved WOA optimizes ke",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42340879",
-   "source": "lit",
-   "title": "Introducing John's Campaign as a form of co-producing care at an inpatient mental health hospital.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42340879/",
-   "year": "2026",
-   "journal": "British journal of nursing (Mark Allen Publishing)",
-   "preview": "Background John's Campaign seeks to welcome families and friends to participate in the planning, delivery and support of the care of their relative or friend in care homes and hospitals. At St Andrew's Healthcare, we welcome them to work with us as equal partners-in-care, according to their wants and needs. By doing so, we can support truly person-centred care, and improved experiences and outcomes for all. Methods Continuous quality improvement (CQI) is a quality development approach that has been adopted at St Andrew's. CQI is an incremental method of change that supports improvement in care by introducing new initiatives and refining them to support ongoing development. The authors identi",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42349994",
-   "source": "lit",
-   "title": "'The evidence is out there…': perspectives of healthcare providers on improving asthma and COPD prevention and care within a major health authority region of British Columbia, Canada.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42349994/",
-   "year": "2026",
-   "journal": "BMJ open quality",
-   "preview": "Introduction Asthma and chronic obstructive pulmonary disease (COPD) impose substantial morbidity and health system burden in Canada. Within Vancouver Coastal Health (VCH), a large and geographically diverse health authority in British Columbia, variation in service availability, access and care coordination creates barriers to prevention and high-quality chronic respiratory disease management. This project sought to document healthcare professionals' (HCPs') experiences and recommendations to inform a regional strategy to improve asthma and COPD care. Methods We conducted a qualitative quality improvement project using occupation-specific virtual focus groups (March to September 2021) with ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42360741",
-   "source": "lit",
-   "title": "Long-Acting Antiretroviral Therapy for HIV via Drop-in Community-Based Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42360741/",
-   "year": "2026",
-   "journal": "JAMA network open",
-   "preview": "Importance People with HIV (PWH) experiencing homelessness face barriers to daily oral antiretroviral therapy (ART) adherence and often lack access to HIV specialty care. Data are needed on the feasibility and outcomes of long-acting ART (LA-ART) delivery within low-barrier, community-based settings. Objective To evaluate the implementation and effectiveness of LA-ART delivery at a community-based drop-in clinic for people experiencing homelessness (PEH). Design, setting, and participants This quality improvement study included PWH experiencing homelessness or housing instability, among whom substance use and psychiatric disorders were prevalent, receiving care at the Maria X. Martinez Healt",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42365428",
-   "source": "lit",
-   "title": "From theory to practice: Piloting a measure of fidelity for Infant and Early Childhood Mental Health Consultation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42365428/",
-   "year": "2026",
-   "journal": "Infant mental health journal",
-   "preview": "Infant and Early Childhood Mental Health Consultation (IECMHC) is a capacity-building, prevention-focused service that supports early childhood professionals and families in promoting young children's social-emotional development. This conceptual analysis addressed the research question: How can IECMHC programs systematically and efficiently measure fidelity using existing documentation systems? The study examined data from a large, government-sponsored IECMHC program in a mid-Atlantic U.S. metropolitan region, involving 17 consultants (50% Black or African American, 36% other racial minority) serving 102 early childhood education centers with mostly racial minority staff and families. Throu",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42373068",
-   "source": "lit",
-   "title": "Reducing Unnecessary Medical Screening for Pediatric Psychiatric Admissions in the Emergency Department: A Quality Improvement Approach to Implementing Choosing Wisely Recommendations.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42373068/",
-   "year": "2026",
-   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-   "preview": "Objective This quality improvement initiative aimed to increase adherence to the Choosing Wisely recommendation by increasing compliance with medical screening recommendations for pediatric patients undergoing psychiatric evaluation in the emergency department (ED) from 70% to 95% between October 2024 and August 2025, thereby reducing unnecessary screening. Method We conducted an observational study with sequential interventions in an urban tertiary care pediatric ED. Eligible patients were those with a psychiatry consult order. Laboratory testing was considered clinically indicated if documented by the physician. Interventions included operational changes, staff education, and monthly feedb",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42374794",
-   "source": "lit",
-   "title": "The Hope Institute: Outcome Data for a New Suicide Treatment Model.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42374794/",
-   "year": "2026",
-   "journal": "Archives of suicide research : official journal of the International Academy for Suicide Research",
-   "preview": "Objective Suicide remains a growing concern in the United States, with a 35% increase since 2000. Leading experts emphasize the urgent need for effective, suicide-specific treatments. This retrospective study followed a quality improvement design, using a convenience sample and providing transparency of the treatment being provided. Pre- and post- test scores on the Suicide Status Form (SSF-4) were utilized to evaluate suicidal resolution outcomes of The Hope Institute (THI), a novel approach to outpatient treatment for suicidal ideation. THI was built upon evidence-based models, developing a structured approach to suicide treatment that can be implemented and replicated in an outpatient set",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42381060",
-   "source": "lit",
-   "title": "Impact of a secondary prevention program on compassion fatigue among healthcare professionals working in COVID-19 units: a quasi-experimental study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42381060/",
-   "year": "2026",
-   "journal": "BMC nursing",
-   "preview": "Background Compassion fatigue is a common condition among healthcare professionals continuously exposed to patient suffering, especially in high-pressure care settings such as those experienced during the COVID-19 pandemic. Evidence highlights its negative impact on mental health of staff and quality of care, as well as the need to implement effective preventive programs. Therefore, the aim of this study was to evaluate the impact of a pilot program of secondary prevention of compassion fatigue in healthcare professionals working in COVID-19 units at the Nuestra Señora de Candelaria University Hospital Complex (CHUNSC). Methods A quasi-experimental, longitudinal and prospective study was car",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42394030",
-   "source": "lit",
-   "title": "Development of a Community-Based Long-Term Care Model for Preventing Depression Among the Elderly in the Northeast of Thailand.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42394030/",
-   "year": "2026",
-   "journal": "Studies in health technology and informatics",
-   "preview": "This study aimed to develop and evaluate a culturally grounded community-based long-term care model for preventing depression among older adults in Northeastern Thailand. A sequential mixed-methods design was conducted between January 2023 and December 2025 in three phases: (1) a cross-sectional survey (n=1,522) to identify determinants of depression; (2) participatory action research to develop the intervention; and (3) a quasi-experimental evaluation (intervention n=120; control n=120) over 12 months. Depression was assessed using the Thai Geriatric Depression Scale. Logistic regression, repeated-measures ANOVA, and structural equation modeling (SEM) were applied. Depression prevalence was",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42401909",
-   "source": "lit",
-   "title": "Implementation of the PARTNERS model of care within two UK community mental health transformation systems: a qualitative realist evaluation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42401909/",
-   "year": "2026",
-   "journal": "BMC health services research",
-   "preview": "Introduction PARTNERS is a model of care that was co-designed with service users and carers to address the needs of people with severe mental illness to receive better support in primary care. Taking learning from a randomised controlled trial and process evaluation of this complex person-centred goal and coaching-based approach to care, our aim was to understand better the challenges of implementing PARTNERS in complex dynamic service delivery systems. Methods We identified two Integrated Care Systems that were interested in adopting the PARTNERS model of care. We trained practitioners to adopt PARTNERS to their local settings and provided meta-supervision (supervision of supervisors). We e",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42415134",
-   "source": "lit",
-   "title": "Integrating a model of care within a community-based managed alcohol program with indigenous men experiencing homelessness and alcohol use: a retrospective chart review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42415134/",
-   "year": "2026",
-   "journal": "Harm reduction journal",
-   "preview": "Background In Montréal, many members of the Indigenous community are affected by homelessness and substance use, explained in part by the loss of cultural identity. These challenges are compounded by barriers to health and social services, and reduced shelter capacity during the pandemic. In response, an urban Indigenous-led community organization developed a managed alcohol program (MAP) in partnership with a university hospital (UH) addiction medicine team in Montréal, Canada. We describe health outcomes, service access, and substance use among Indigenous men experiencing homelessness and severe alcohol use enrolled in the MAP. Methods A retrospective medical chart review of residents admi",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42416027",
-   "source": "lit",
-   "title": "Outcomes of Depression and Anxiety in a Virtual Collaborative Care Program: A Quality Improvement Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42416027/",
-   "year": "2026",
-   "journal": "Global journal on quality and safety in healthcare",
-   "preview": "Introduction Behavioral health conditions affect a substantial proportion of the United States population each year, yet many individuals do not receive treatment due to multiple barriers. The Clinically Optimal Access to Collaborative Healthcare (COACH) program is a virtual implementation of the Collaborative Care Model (CCM) that addresses these barriers. Methods This was a retrospective study evaluating the outcomes of a QI project aimed at improving the care of patients with major depressive disorder (MDD) and/or generalized anxiety disorder (GAD) through enrollment into the COACH Program from Nov 1, 2021, to Oct 31, 2024. Patient Health Questionnaire-9 (PHQ-9), GAD-7 scores, and demogra",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42421276",
-   "source": "lit",
-   "title": "Effectiveness of a Novel Emergency Department Psychiatric Care Model in Reducing Length of Stay.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42421276/",
-   "year": "2026",
-   "journal": "Annals of emergency medicine",
-   "preview": "Study objective Patients with psychiatric emergencies experience emergency department (ED) lengths of stay 3 times longer than those with nonpsychiatric complaints, contributing to crowding and inefficiency. We evaluated whether a novel staffing model, the Psychiatric Model of Care, reduced length of stay for these patients. Methods This quality improvement study used an interrupted time series design at a tertiary, urban academic medical center to analyze deidentified ED encounters from January 1, 2023, to December 31, 2024, spanning preimplementation, roll-out, and postimplementation periods. The model embedded psychiatry-specialized nurse practitioners and support staff in the ED 24/7 for",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42423668",
-   "source": "lit",
-   "title": "A quality improvement project assessing veteran outpatient and provider attitudes about telemental health two years into the pandemic.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42423668/",
-   "year": "2026",
-   "journal": "Psychological services",
-   "preview": "This project was an evaluation of visit data and patient and provider attitudes about telemental health in an outpatient mental health clinic for military veterans 2 years into the COVID-19 pandemic. As part of a quality improvement initiative over a 2-week period that occurred 2 years after the clinic converted all operations to virtual format, 168 unique individuals (across 149 eligible telehealth appointments) and 23 mental health treatment providers who were part of a multidisciplinary team were eligible to complete an anonymous self-report satisfaction survey immediately after a telehealth session. Compared with the 8-week period pre-COVID-19 closure, during the current 2-week quality i",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42426355",
-   "source": "lit",
-   "title": "Veterans' views on alcohol use and experience of alcohol withdrawal syndrome treatment and subsequent alcohol use disorder care at two highly rural-serving VA hospitals: a qualitative study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42426355/",
-   "year": "2026",
-   "journal": "Journal of behavioral medicine",
-   "preview": "Alcohol use disorder (AUD) is a significant cause of morbidity that disproportionately affects veterans and rural-serving hospitals. As part of a larger quality improvement project to improve care for veterans with AUD admitted to rural-serving Veterans Affairs (VA) hospitals, we conducted a qualitative study using a phenomenological research approach to incorporate the veteran perspective. Participants were n = 16 veterans with AUD and recent admissions to two highly rural-serving hospitals. Veteran views and experience were elicited by conducting 30-60 min sessions of semi-structured interviews and assessed using thematic content analysis. Two themes relating to participants' views on alco",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42432339",
-   "source": "lit",
-   "title": "A Quality Improvement Initiative to Improve Psychiatry Trainees' Knowledge and Confidence in Levels of Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42432339/",
-   "year": "2026",
-   "journal": "Academic psychiatry : the journal of the American Association of Directors of Psychiatric Residency Training and the Association for Academic Psychiatry",
-   "preview": "Objective To evaluate a brief educational intervention designed to improve psychiatry residents' confidence and knowledge in making level-of-care (LOC) decisions for patients in crisis. Methods Psychiatry residents at Tufts Medical Center participated in a quality improvement initiative consisting of a self-guided didactic session and a structured decision-making tool outlining inpatient, intermediate, and community-based LOC options. Residents completed pre- and post-intervention surveys assessing self-reported confidence and objective knowledge. Data were analyzed using paired Wilcoxon signed-rank tests. Results The intervention was associated with increased residents' overall confidence i",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42435275",
-   "source": "lit",
-   "title": "Provision of timely follow-up and understanding service demand for pediatric emergency department patients with a mental health concern: a quality improvement initiative.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42435275/",
-   "year": "2026",
-   "journal": "CJEM",
-   "preview": "Objectives To provide mental health follow-up appointments within 96 h of emergency department (ED) discharge to 100% of eligible pediatric patients within one year of implementation and describe demand patterns for ED mental health presentations. Methods Two Canadian pediatric EDs implemented an urgent mental health follow-up appointment process for discharged children who lacked existing access to a mental health provider. Six additional sites contributed data to evaluate visit volume patterns. The arrival date for mental health presentations at all 8 sites was collected, as were date and time of discharge and follow-up appointment for sites A and B. The primary outcome, proportion of appo",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42444189",
-   "source": "lit",
-   "title": "'She's so knowledgeable about autism': autistic women and birthing people's experiences of specialist perinatal mental health teams.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42444189/",
-   "year": "2026",
-   "journal": "BJPsych open",
-   "preview": "Background Autistic women and birthing people (AWBP) are at heightened risk of perinatal mental health difficulties such as perinatal anxiety and depression, yet little is known about their experiences of support from specialist perinatal mental health teams (SPMHTs). Aims We aimed to understand the experiences of AWBP engaging with support from SPMHTs. Methods We conducted semi-structured interviews with 18 participants from 4 SPMHTs in England to explore their experiences and perceptions of care. We used codebook thematic analysis to identify and develop themes that captured and explained patterns within the data. Results We identified three themes: (a) seeing the whole person: for many, S",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42463197",
-   "source": "lit",
-   "title": "Who complains? A nationwide register-based cross-sectional study of socioeconomic differences in patient complaints and complaint case outcomes in Denmark.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42463197/",
-   "year": "2026",
-   "journal": "BMJ open",
-   "preview": "Objective To examine socioeconomic and demographic differences in who complains about healthcare and whether these factors are associated with the outcomes of complaint cases. Design Nationwide cross-sectional study in Denmark using linked national health, complaint and administrative registers. Setting The Danish healthcare system provides universal coverage and has a centralised system for handling complaints with linked patient-level data to sociodemographic variables. Participants All healthcare contacts in 2022 in general practice (GP), non-psychiatric hospitals and psychiatric hospitals were included. Primary and secondary outcome measures We examined two outcomes: (1) submission of a ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42464487",
-   "source": "lit",
-   "title": "Insights From Developmental and Formative Evaluations: Developing and Implementing a Limited-Term Housing Mobility Program.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42464487/",
-   "year": "2026",
-   "journal": "Evaluation review",
-   "preview": "This paper aims to demonstrate how evaluation methods can inform the development of a program, using the example of a novel housing mobility program. The limited availability of Housing Choice Vouchers (HCVs) and other affordable housing assistance restricts the ability to address US national housing needs; millions more households qualify for HCVs than receive them. Those with HCVs encounter challenges in using vouchers in so-called high-opportunity areas. To address the dearth of HCVs and difficulty using them, a collaboration between faculty at Ohio State University and the community developed a new housing mobility program to increase the affordable housing supply, engaging stakeholders ",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42466610",
-   "source": "lit",
-   "title": "Key Strategies for Improving Psychiatric Home-Based Care in Spain: A Modified Delphi Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42466610/",
-   "year": "2026",
-   "journal": "Scandinavian journal of caring sciences",
-   "preview": "Aims This study aimed to identify and prioritize key strategies for improving a psychiatric home-based care programme, the Crisis Resolution and Home Treatment (CRHT) intervention in Catalonia, Spain. The objective was to incorporate the perspectives of service users, family caregivers and healthcare professionals to guide quality improvement efforts. Methods A modified Delphi method was used to reach consensus among stakeholders previously involved in a qualitative evaluation of the CRHT programme. The expert panel included 130 participants: 31 CRHT service users/caregivers and 99 healthcare professionals. Over three rounds of online surveys, participants rated 18 pre-identified improvement",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42472313",
-   "source": "lit",
-   "title": "Health service utilization by people with psychosis during Peru's mental health reform and the COVID-19 pandemic: a population-based study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42472313/",
-   "year": "2026",
-   "journal": "Lancet regional health. Americas",
-   "preview": "Background Individuals with psychosis face persistent barriers to care. Peru's recent mental health reform expanded services nationwide but coincided with the COVID-19 pandemic. We hypothesized that service utilization among individuals with psychosis would increase between 2018 and 2024, particularly in underserved regions. Methods We analyzed outpatient morbidity data from the Peruvian National Superintendence of Health (2018-2024). Sex was available as binary male/female coding; gender identity and race/ethnicity data were not available. Service utilization was compared across three groups: psychosis, non-psychotic mental disorders, and general medical conditions. We examined changes in a",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42472661",
-   "source": "lit",
-   "title": "Patient and caregiver priorities for quality improvement on general medical wards: a multicentre group concept mapping study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42472661/",
-   "year": "2026",
-   "journal": "BMJ quality & safety",
-   "preview": "Importance Quality improvement efforts on general medical wards are often driven by organisational or clinician priorities, and little is known about patient or caregiver priorities. Objective To understand contributors to patients' in-hospital experience and how patients and caregivers prioritise these for improvement. Methods We recruited inpatients or their caregivers from the general medical wards of 10 hospitals across Canada from November 2023 to February 2025 to participate in a group concept mapping study. Group concept mapping is a participatory multistep mixed method used to understand how a group views a particular topic. We used a targeted recruitment strategy to ensure inclusion",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42473051",
-   "source": "lit",
-   "title": "Systemic interventions to reduce child and youth mental health admissions and emergency department crisis presentations in a regional setting.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42473051/",
-   "year": "2026",
-   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-   "preview": "ObjectiveThis paper reports on the response of the Child and Youth Mental Health Service (CYMHS) in Mackay, Queensland, to significant increases in emergency presentations and hospital admissions with young people in psychological distress.MethodWe implemented a multifactor response to meet community need and reduce reactive admissions. Specifically, by addressing patient needs, working with their families, responding to greater mental health services needs and the wider hospital system.ResultsEmergency Department (ED) referrals to CYMHS increased disproportionately over time, rising by 56.4% between 2017 and 2021. Following implementation of the model, admissions in matched 3-month comparis",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42474995",
-   "source": "lit",
-   "title": "Quality improvement in a regional learning network: A case study on optimizing mental health services.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42474995/",
-   "year": "2026",
-   "journal": "Psychological services",
-   "preview": "Demand for pediatric mental and behavioral health (MBH) services continues to rise, yet access to clinicians delivering evidence-based practices remains limited. Less effective treatment prolongs care episodes, restricts access, and contributes to provider burnout and turnover. This article describes a case example of collaboration between an academic medical center and a community MBH organization within the Pediatric Improvement Network for Quality. Using improvement science and implementation practice strategies (training, consultation, and quality improvement), the partnership executed a system-wide rollout of measurement-based care training. We outline quality improvement processes for ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42484362",
-   "source": "lit",
-   "title": "Menopausal transition and early psychosis: need for individualised care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42484362/",
-   "year": "2026",
-   "journal": "Post reproductive health",
-   "preview": "Menopausal transition represents a vulnerable period for both first and repeated episode psychosis, with important implications for treatment and outcomes. From a retrospective case note service evaluation of patients within a UK NHS Early Intervention for Psychosis (EIP) service, this patient group represents a notable cohort. There is a need for individualised care that include clinician awareness of pharmacokinetic and pharmacodynamic factors when prescribing antipsychotic medication, risk benefit analysis when considering the use of HRT within this group, improved education and good communication and integrated care between GPs and early intervention for psychosis services to improve ove",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42494114",
-   "source": "lit",
-   "title": "Predictors of Nursing Care Rationing in Polish Healthcare Settings: A Cross-Sectional Study Using BERNCA-R.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42494114/",
-   "year": "2026",
-   "journal": "Journal of clinical nursing",
-   "preview": "Aims To identify demographic, organisational and psychological predictors of nursing care rationing among nurses working in Polish healthcare settings and to examine its associations with burnout, coping strategies and depressive symptoms. Design A cross-sectional study. Methods The study was conducted between February and September 2025 among 434 nurses employed in various healthcare settings in Poland. Data were collected using the Basel Extent of Rationing of Nursing Care-Revised (BERNCA-R), the Maslach Burnout Inventory (MBI), the Mini-COPE and the Beck Depression Inventory (BDI). Descriptive statistics and univariate and multivariable linear regression analyses were performed. Reporting",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42496481",
-   "source": "lit",
-   "title": "A Mixed Methods Service Evaluation of a Peer-Supported Breakfast Group in Adult Inpatient Burn Rehabilitation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42496481/",
-   "year": "2026",
-   "journal": "European burn journal",
-   "preview": "Background : Burn injuries have complex physical and psychological consequences, making holistic rehabilitation essential. This mixed methods service evaluation explored the acceptability and perceived benefits of a peer-supported breakfast group delivered as part of routine occupational therapy practice for adult inpatient burn survivors. Methods : A tailored survey integrating PROMIS items with open-ended questions was completed by nine participants. All English-speaking inpatients aged >18 years who attended were invited to participate. In total 36 patients attended and 9 completed the survey ( n = 36; n = 9). A convergent design integrated open-ended survey responses with PROMIS patient-",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42503470",
-   "source": "lit",
-   "title": "Partnering with partners: a quality improvement project in perinatal intensive outpatient programming.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42503470/",
-   "year": "2026",
-   "journal": "Journal of reproductive and infant psychology",
-   "preview": "Aims/background Perinatal Mood and Anxiety Disorders (PMADs) are among the most common complications of childbirth. Intensive Outpatient Programming (IOP) treats the most acute/severe PMADs while fostering birthing patient-infant relationships. As perinatal psychiatric treatments expand, non-birthing partners are critical to include and serve, both for their own PMADs risk and to support birthing patients. Design/methods This quality improvement study describes the development and early implementation of a 1-3 session program, termed Partner Project, serving patients in a perinatal IOP and their partners. Treatment goals were to: improve partner understanding of PMADs/treatment, promote part",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42504330",
-   "source": "lit",
-   "title": "Evaluation of Baseline Investigations for First-Contact Patients Receiving Psychotropic Treatment at a Tertiary Facility in South-West Nigeria: A Two-Year Clinical Audit.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42504330/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Introduction Baseline investigations are recommended before initiating psychotropic medications to identify pre-existing medical conditions and reduce treatment-related adverse effects. This audit assessed compliance with recommended baseline investigations among first-contact patients receiving psychotropic treatment at a tertiary hospital in South-West Nigeria. Materials and methods A retrospective clinical audit was conducted using electronic medical records (EMRs) of first-contact patients managed between January 2024 and December 2025. Audit standards were derived from the National Institute for Health and Care Excellence (NICE) and the Royal College of Psychiatrists (RCPsych) recommend",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42504636",
-   "source": "lit",
-   "title": "Quality Indicators to Evaluate Discharge Planning Processes in Mental Healthcare Settings: A Modified Delphi Survey of a Multidisciplinary Expert Panel.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42504636/",
-   "year": "2026",
-   "journal": "Journal of clinical nursing",
-   "preview": "Aim To achieve expert consensus on quality indicators for evaluating discharge planning processes in inpatient mental healthcare settings. This study is part of a larger multiphase project to develop an instrument to measure and evaluate the quality of discharge planning in mental healthcare. Design A modified two-round Delphi study. Methods A province-wide multidisciplinary expert panel comprising nurses, social workers, occupational therapists and psychiatrists across Ontario, Canada completed two online survey rounds. Panel members assessed 79 preliminary indicators identified from a prior concept analysis and focus groups, rated the importance of each indicator and provided narrative fee",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42520031",
-   "source": "lit",
-   "title": "Piloting a Clinical Decision Support System for Unintended Weight Loss in Primary Care: Mixed Methods Study on Early Cancer Detection.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42520031/",
-   "year": "2026",
-   "journal": "JMIR cancer",
-   "preview": "Background Delayed cancer diagnosis leads to poorer outcomes. Unintended weight loss (UWL) is a nonspecific symptom associated with cancer and other serious conditions, which can make it complex to identify the underlying cause. Clinical decision support systems (CDSSs) can provide evidence-based recommendations to facilitate timely investigation and diagnosis. Objective This study aimed to pilot the implementation of a CDSS for improving early cancer detection in primary care patients with UWL. Methods Five practices reviewed patients identified by the UWL CDSS. Staff were interviewed on the acceptability and feasibility of the CDSS. Interviews were analyzed thematically using 2 relevant fr",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42523017",
-   "source": "lit",
-   "title": "Nurse-led Interpersonal Psychotherapy (IPT) for Perinatal Women With Depression and Anxiety.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42523017/",
-   "year": "2026",
-   "journal": "Journal of the American Psychiatric Nurses Association",
-   "preview": "Background Depression is the leading cause of disability worldwide and disproportionately affects women during the perinatal period. Although Interpersonal Psychotherapy (IPT) is supported as an effective treatment, access to IPT in routine care remains limited. Aims This project implemented a nurse-led virtual IPT intervention and compared outcomes between group and individual formats to evaluate the feasibility of this intervention for improving care quality. Methods This quality improvement project was conducted at the Maternal Outpatient Mental Health Services (MOMS) Clinic in Los Angeles, California. Eighteen perinatal women experiencing depressive and/or anxiety symptoms elected to par",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42525691",
-   "source": "lit",
-   "title": "AI-Related Stress and Suicidal Tendencies in a Primary Care Cohort: Clinical Audit.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42525691/",
-   "year": "2026",
-   "journal": "Online journal of public health informatics",
-   "preview": "Unlabelled Rapid AI integration has introduced novel psychosocial stressors. Little is known about AI-specific clinical impacts in resource-limited settings. This study aimed to assess AI-associated distress prevalence and nature in a Nigerian primary care and psychiatry clinic. Retrospective audit of 28 consecutive patients with anxiety, depression, or stress (April-August 2025) at J-Shalom Hospital, a primary care and psychiatry clinic in Ibadan. Technology-related stressor questions adapted from the AIAS (Artificial Intelligence Anxiety Scale) were incorporated into routine clinical interviews; C-SSRS (Columbia-Suicide Severity Rating Scale) evaluated suicidality as part of standard clini",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42528278",
-   "source": "lit",
-   "title": "Emergency department physical health assessment prior to acute inpatient psychiatric admission: A service evaluation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42528278/",
-   "year": "2026",
-   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-   "preview": "ObjectivesTo describe the current patterns of physical health assessment for patients admitted to the inpatient psychiatric unit via the emergency department (ED) and identify rates of acute medical concerns arising within the first 7 days of admission.MethodsA retrospective service evaluation based on electronic medical records was conducted for patients admitted to the inpatient psychiatric unit between 1 March 2025 and 31 May 2025.ResultsThere were 141 patients admitted to the inpatient psychiatric unit via the ED during the study period. Prior to admission, 88 (62%) had a documented physical health assessment, 124 (88%) had a complete set of vital signs, 48 (34%) received physical examin",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42533266",
-   "source": "lit",
-   "title": "Primary Care Implementation of an Evidence-Based Protocol Addressing Women's Behavioral Health: An Interrupted Time Series Analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42533266/",
-   "year": "2026",
-   "journal": "Journal of general internal medicine",
-   "preview": "Background Compared to other adults, US women of reproductive age are more likely to experience anxiety and depression; primary care interventions are needed to address barriers to evidence-based screening and treatment. Objective To examine rates of evidence-based screening and management of anxiety and depression in primary care associated with implementation of a women's behavioral health quality improvement learning collaborative, Focus on ME (FOM). Design An interrupted time series analysis assessed changes from baseline and changes in trends related to anxiety and depression screening and treatment after a positive screen before (January 1, 2021-February 28, 2022) and during (March 1, ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42535177",
-   "source": "lit",
-   "title": "Improving Pediatric Emergency Department Lethal Means Safety Documentation Rates for Adolescents with Mental Health Concerns.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42535177/",
-   "year": "2026",
-   "journal": "Pediatric quality & safety",
-   "preview": "Introduction Lethal means safety counseling (LMSC) is recommended for children presenting to the emergency department (ED) for a mental health (MH) evaluation. Currently, no gold-standard guidelines exist for documenting LMSC in the ED. Methods This quality improvement project was conducted in the ED of a tertiary children's hospital. Baseline data were analyzed for access to any LMSC documentation (ALD) for \"firearms/guns,\" \"sharps,\" or \"medication,\" and for complete LMSC documentation (CLD) if access to all 3 types was documented. The first intervention period added open-ended screening questions about access to lethal means to the MH-licensed clinical social worker note template. Interven",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42536132",
-   "source": "lit",
-   "title": "Reducing Outpatient Psychiatry Wait Times Through Structured Triage and Telephone Consultation: A Quality Improvement Initiative.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42536132/",
-   "year": "2026",
-   "journal": "Community mental health journal",
-   "preview": "Prolonged wait times for outpatient psychiatric care are a persistent problem across health systems and have been exacerbated following the COVID-19 pandemic, particularly in community hospital settings with limited specialist capacity. Purpose. To describe and evaluate a psychiatrist-led telephone consultation triage pathway designed to optimize specialist time and reduce outpatient psychiatry wait times. A quality improvement initiative was implemented in November 2022 at a Canadian community hospital. A structured triage process was applied to all outpatient psychiatry referrals, with selected lower-complexity referrals redirected to alternative pathways or addressed through psychiatrist-",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42537246",
-   "source": "lit",
-   "title": "Routine follow-up care patterns after psychiatric hospital discharge and associations with rehospitalization and mortality: a longitudinal cohort study using latent class analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42537246/",
-   "year": "2026",
-   "journal": "General hospital psychiatry",
-   "preview": "Objective The risk of psychiatric readmission and death is high in the year after discharge. Existing posthospitalization interventions show modest and sometimes inconsistent average effects, suggesting that optimizing routine follow-up care may require identifying clinically meaningful heterogeneity in routine care practice. This study aims to identify latent subgroups of follow-up care patterns during the 12 months after psychiatric discharge and examine their associations with patient characteristics, rehospitalization, and all-cause mortality. Methods Using provincial linkable health administrative databases, we investigated a cohort of 3467 patients discharged after psychiatric hospital",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42541814",
-   "source": "lit",
-   "title": "The physical and emotional impact of serious adverse patient events on neurosurgeons.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42541814/",
-   "year": "2026",
-   "journal": "Neurosurgical focus",
-   "preview": "Objective Serious adverse patient events (SAPEs) can result in secondary traumatic stress (STS) among healthcare providers, leading to physical and emotional responses and maladaptive behaviors that can ultimately lead to increased healthcare costs and an increased risk for subsequent SAPEs. These responses have not been previously examined specifically among neurosurgeons; therefore, the authors herein undertook a survey of neurosurgeons to elucidate these responses. Methods Neurosurgeon members of the AANS were invited, via email, to complete an online mixed-methods survey that asked questions about the STS from their most significant SAPE and the trajectory of their STS over time. The sur",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42543896",
-   "source": "lit",
-   "title": "Utilization of Postpartum Depression Screening in the Pediatric Emergency Department.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42543896/",
-   "year": "2026",
-   "journal": "Pediatric emergency care",
-   "preview": "Background Postpartum depression (PPD) is a common complication of childbirth with significant implications for maternal and child health. Standard screening practices may miss mothers with later-onset symptoms. The pediatric emergency department (PED) may provide an opportunity to extend PPD screening beyond routine outpatient care. Objectives To evaluate the feasibility and utilization of Edinburgh Postnatal Depression Scale (EPDS) screening for PPD among mothers of children 12 months or younger presenting to a PED and to describe the demographics of screened patients. Methods We conducted a retrospective descriptive study of EPDS screening implemented as a quality improvement initiative i",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42547244",
-   "source": "lit",
-   "title": "Evidence on the links between patient experience and safety: a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42547244/",
-   "year": "2026",
-   "journal": "BMJ open quality",
-   "preview": "Background Patient experience and safety are central to healthcare quality, yet their relationship remains underexplored. While earlier evidence suggests a positive association, policy and practice are continually developing around the world. This review systematically examines the literature to better understand how patient experience and safety are linked. Methods Searches were conducted via PubMed (2000-2023) using predefined terms on patient experience and safety. Articles were uploaded to Rayyan, duplicates removed and titles and abstracts screened for relevance. Full articles were reviewed and 30 eligible studies were included. A narrative synthesis was performed, with quality and evid",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42549845",
-   "source": "lit",
-   "title": "Back Pain in Adolescents and Young Adults: A Retrospective Review of Psychosocial Factors and Treatment Strategies.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42549845/",
-   "year": "2026",
-   "journal": "Journal of pediatric orthopedics",
-   "preview": "Background Nonspecific back pain is increasingly encountered in pediatric orthopaedic clinics. These visits are often complex and time-intensive, yet surgical intervention is rarely indicated. This study describes the characteristics of patients presenting with back pain at a single pediatric institution and examines associated biopsychosocial factors. Methods An IRB-approved retrospective review was conducted of patients aged 7 to 22 years presenting with back pain to pediatric orthopaedic and sports medicine clinics in 2021. Demographic, clinical, imaging, and behavioral health data were extracted from the electronic medical record. Patients were categorized based on the presence or absenc",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42550052",
-   "source": "lit",
-   "title": "\"There Was a Light Bulb Moment\": Using Persona Dyads to Empathise, Explore and Develop Person-Centred Solutions in Mental Health Service Co-Design.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42550052/",
-   "year": "2026",
-   "journal": "Health expectations : an international journal of public participation in health care and health policy",
-   "preview": "Introduction Co-design of health services is an increasingly used method to meaningfully enable patient and public involvement, especially when working with priority populations whose perspectives are often overlooked in traditional top-down approaches. However, differences in power and influence among stakeholders can lead to asymmetry and the marginalisation of certain voices. We used persona dyads (patient and provider) to co-design improvements in Emergency Department care for people presenting with mental health concerns. Methods Persona dyads were used in two Experience-Based Co-Design workshops with patients and providers. Transcripts were analysed to understand how personas were used",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42551254",
-   "source": "lit",
-   "title": "What works and what needs to change: Women's perspectives on pregnancy-related epilepsy care and service improvements in the United Kingdom.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42551254/",
-   "year": "2026",
-   "journal": "Epilepsy & behavior : E&B",
-   "preview": "Background Despite clinical guidelines emphasising coordinated, person-centred care for pregnant women with epilepsy, preventable maternal deaths and suboptimal care continue. Purpose To explore the perspectives of women with epilepsy on pregnancy-related care and their views on how to improve it. Methods We conducted semi-structured interviews with eleven women aged 27-39 years who were currently pregnant or had given birth within the last two years. We recruited participants from across the UK. Data were analysed using reflexive thematic analysis. Results Three main themes were identified. Enabling and supportive care was characterised by supportive healthcare professionals as anchors, pro",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42553901",
-   "source": "lit",
-   "title": "Early Post-discharge Telephone Follow-Up in a Psychiatric ED: A Quality Improvement Initiative to Strengthen Care Transitions and Patient Engagement.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42553901/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Background Psychiatric EDs manage high volumes of patients who often face barriers to medication access, limited understanding of discharge instructions, and difficulty securing timely outpatient follow-up. Structured early outreach has shown promise in improving these transitions. This quality improvement initiative evaluated a 72-hour nurse-led telephone follow-up program for patients discharged from a psychiatric service within an ED. Methods All patients discharged over the study period were eligible for a structured telephone call within 72 hours. The call assessed medication pickup, medication adherence, follow-up appointment status, transportation needs, and satisfaction with both eme",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42556179",
-   "source": "lit",
-   "title": "Maternal health innovations in the United States: A scoping review of implementation approaches, equity integration, and scaling factors.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42556179/",
-   "year": "2026",
-   "journal": "Nursing outlook",
-   "preview": "Background The United States maternal health crisis persists as a public health emergency characterized by high mortality rates and stark racial disparities. These disparities reflect structural racism and intersecting social inequities operating simultaneously across multiple systems. Purpose This scoping review maps maternal health innovations implemented in the United States from 2017 to 2025, examining equity integration, implementation approaches, and scalability through structural racism, intersectionality, and RE-AIM frameworks. Methods A scoping review was conducted following PRISMA-ScR guidelines and JBI methodology. Systematic searches of PubMed/MEDLINE, CINAHL Plus, PsycINFO, and ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42569272",
-   "source": "lit",
-   "title": "Implementation and Validation of an Emergency Department Consult Tracking Tool for Monitoring Consultant Turnaround Times.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42569272/",
-   "year": "2026",
-   "journal": "Journal of the American College of Emergency Physicians open",
-   "preview": "Objectives To evaluate the implementation of an electronic health record (EHR)-integrated consult tracking tool and assess its utilization in capturing emergency department (ED) specialty consultant turnaround times at an academic, tertiary care medical center. Methods This quality improvement study was conducted at a tertiary academic medical center from December 2023 through February 2025. The Epic ASAP Consult Tracker was implemented to capture discrete timestamps for ED specialty consultations. A 3-month validation period (December 2023-February 2024) used manual scribe review of 5401 consultations to verify tool accuracy against surrogate documentation methods. From March 2024 onward, t",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42578723",
-   "source": "lit",
-   "title": "Improving Screening for Adolescent Substance Use and Mental Health in Primary Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42578723/",
-   "year": "2026",
-   "journal": "American journal of medical quality : the official journal of the American College of Medical Quality",
-   "preview": "Background Mental health and substance use can coexist and worsen outcomes for youth. The goals of the Transformative and Evidence-based Approaches to Mental Health and Substance Use Screening (TEAMSS) quality improvement virtual learning collaborative were to enhance the implementation of screening and follow-up practices for adolescent substance use and mental health issues in primary care. Methods TEAMSS engaged 160 clinicians at 27 pediatric primary care clinics in 18 states. Interventions focused on enhancing clinical processes related to screening, brief intervention, and follow-up for substance use, depression, anxiety, and suicide risk. The learning collaborative model was adapted fo",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42583842",
-   "source": "lit",
-   "title": "Psychotropic medication prescribing to children and young people mental health inpatient services: An English national study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42583842/",
-   "year": "2026",
-   "journal": "Journal of psychopharmacology (Oxford, England)",
-   "preview": "Background Mental disorders frequently begin in childhood or adolescence. Worldwide, psychotropics are commonly prescribed for under-18s to stabilise behaviour, mood or thoughts. Psychotropics could cause long-term effects on children and young people (CYP) health, growth and development. There is a knowledge gap about psychotropic prescribing in CYP mental health inpatient units. Aims To understand and compare psychotropic prescribing patterns in England mental health inpatient units for CYPs and to solicit CYP and their parents' and carers' views of it. Method A national Quality Improvement programme authorised by National Health Service (NHS) England invited all English CYP mental health ",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42593009",
-   "source": "lit",
-   "title": "An Embedded Model of Care to Address Depression in the In-Home Aged Care Setting.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42593009/",
-   "year": "2026",
-   "journal": "Australasian journal on ageing",
-   "preview": "Objective Depression is increasingly common among older Australians receiving home care, yet symptoms are often under-recognised and access to evidence-based psychological treatment remains limited. This paper introduces EMBED, a new model of care designed to improve detection, escalation and management of depression within routine home care service delivery. Methods We describe the development of an evidence-informed model of care for the Australian home care setting. The model draws on clinical guidelines, published evidence on late-life depression and psychological treatment, implementation evidence from aged care and consultation with frontline staff, managers, senior leaders and consume",
-   "harvested": "2026-12-08"
   }
  ]
 }

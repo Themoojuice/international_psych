@@ -788,5 +788,497 @@
   "id": "lit-42593262",
   "keep": false,
   "reason": "Scoping review of protective factors; no actionable service change."
+ },
+ {
+  "id": "lit-42593009",
+  "keep": false,
+  "reason": "Model-of-care description without outcome data."
+ },
+ {
+  "id": "lit-42583842",
+  "keep": false,
+  "reason": "Descriptive prescribing census; no change evaluated."
+ },
+ {
+  "id": "lit-42578723",
+  "keep": false,
+  "reason": "US paediatric primary care screening collaborative; process metrics only, little for a QLD mental health service to act on."
+ },
+ {
+  "id": "lit-42569272",
+  "keep": false,
+  "reason": "ED consult tracking tool; general ED operations, psychiatry only incidental."
+ },
+ {
+  "id": "lit-42556179",
+  "keep": false,
+  "reason": "US maternal health scoping review; not mental health services."
+ },
+ {
+  "id": "lit-42553901",
+  "keep": false,
+  "reason": "Small post-ED phone follow-up with 38% reach and satisfaction outcomes only."
+ },
+ {
+  "id": "lit-42551254",
+  "keep": false,
+  "reason": "Qualitative study of epilepsy pregnancy care; not mental health services."
+ },
+ {
+  "id": "lit-42550052",
+  "keep": false,
+  "reason": "Co-design method paper; no service outcome."
+ },
+ {
+  "id": "lit-42549845",
+  "keep": false,
+  "reason": "Orthopaedic retrospective review; no mental health service change."
+ },
+ {
+  "id": "lit-42547244",
+  "keep": false,
+  "reason": "Systematic review of patient experience and safety; not actionable for mental health services."
+ },
+ {
+  "id": "lit-42543896",
+  "keep": false,
+  "reason": "Feasibility of postnatal depression screening in a US paediatric ED; descriptive, outside mental health services."
+ },
+ {
+  "id": "lit-42541814",
+  "keep": false,
+  "reason": "Survey of neurosurgeon secondary traumatic stress; not a mental health service change."
+ },
+ {
+  "id": "lit-42537246",
+  "keep": false,
+  "reason": "Latent class cohort of post-discharge care; descriptive, no change evaluated."
+ },
+ {
+  "id": "lit-42536132",
+  "keep": true,
+  "reason": "Psychiatrist-led triage plus phone consultation with GPs cut outpatient waits from about 10 months to 6 weeks; cheap and copyable.",
+  "type": "practice-point",
+  "title": "Triage outpatient referrals and answer simpler ones by phone with the GP",
+  "lesson": "A Canadian community hospital applied structured psychiatrist triage to every outpatient referral, redirecting lower-complexity referrals to other pathways or to a psychiatrist-to-GP telephone consultation. Over seven months, 28% of 687 referrals were redirected, phone consults rose from about one to 12-15 a month and took about 10 minutes versus 90 for a full assessment, and average waits fell from roughly 10 months to roughly 6 weeks. The evaluation is descriptive, without outcomes for redirected patients.",
+  "setting": "Community hospital outpatient psychiatry, Ontario, Canada",
+  "countries": [
+   "CA"
+  ],
+  "themes": [
+   "service",
+   "task-shifting"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Over a quarter of referrals were redirected after structured triage",
+    "quote": "Between November 2022 and May 2023, 687 outpatient psychiatry referrals were reviewed. Of these, 495 (72%) were accepted for psychiatric assessment and 192 (28%) were redirected."
+   },
+   {
+    "point": "Phone consults took a fraction of the time of a full assessment",
+    "quote": "Compared with standard 90-minute psychiatric assessments, telephone consultations averaged approximately 10 min."
+   },
+   {
+    "point": "Wait times fell sharply",
+    "quote": "Average outpatient wait times decreased from approximately 10 months prior to implementation to approximately 6 weeks during the post-implementation period."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD public CMHT intake and private practice. MBS item 291-style GP advice and the newer psychiatrist-to-GP case conference items, plus HHS GP liaison lines, already support this; the gap is usually a psychiatrist reading referrals rather than an intake clinician. No data on harm to redirected patients, so audit re-referrals.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42535177",
+  "keep": true,
+  "reason": "Adding lethal means questions to the ED social work note template lifted documentation from 3% to over 80%; simple template change.",
+  "type": "practice-point",
+  "title": "Put lethal means questions into the ED mental health assessment template",
+  "lesson": "A US paediatric ED found that only 3% of mental health evaluations documented any lethal means counselling. Adding open-ended screening questions about access to firearms, sharps and medication to the social worker note template raised any documentation to 81% and complete documentation to 68%; a later structured EHR form pushed any documentation to 90% but did not improve completeness. Firearm access was documented more often than access to medications or sharps.",
+  "setting": "Paediatric emergency department, tertiary children's hospital, USA",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "The template change produced most of the gain",
+    "quote": "Baseline ALD and CLD rates were 3% and 1%, respectively. During intervention 1, the ALD and CLD rates increased to 81% and 68%, respectively, with special-cause variation noted for both rates."
+   },
+   {
+    "point": "Medications and sharps lagged behind firearms",
+    "quote": "For intervention 2, the documentation of firearm/gun access (90%) was higher than documentation of access to sharps (68%) or medication (69%)."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD ED and CYMHS assessments, with emphasis shifted from firearms to medications (paracetamol, family members' psychotropics) and ligature points. A free-text prompt in the ieMR mental health assessment form is a low-cost change; the outcome measured is documentation, not counselling quality or suicide.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42533266",
+  "keep": false,
+  "reason": "US primary care screening collaborative for women; outside mental health services."
+ },
+ {
+  "id": "lit-42528278",
+  "keep": true,
+  "reason": "Australian evaluation of ED physical assessment before psychiatric admission; informs the medical clearance debate in a comparable regional service.",
+  "type": "pearl",
+  "title": "Expect about one in ten admissions to develop acute medical issues in week one",
+  "lesson": "A regional Victorian service reviewed 141 admissions to its psychiatric unit via ED over three months. Only 62% had a documented physical health assessment, 34% a physical examination and 35% blood tests, yet 11% developed acute medical concerns within the first week and 2% needed transfer out for medical treatment. The authors conclude serious early deterioration was uncommon despite variable ED workup, which argues for targeted rather than blanket pre-admission testing, alongside early physical review on the ward.",
+  "setting": "Regional emergency department and acute inpatient psychiatric unit, Victoria, Australia",
+  "countries": [
+   "AU"
+  ],
+  "themes": [
+   "organic",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "ED physical workup before admission was patchy",
+    "quote": "Prior to admission, 88 (62%) had a documented physical health assessment, 124 (88%) had a complete set of vital signs, 48 (34%) received physical examination of at least one system, 49 (35%) underwent blood testing, 12 (9%) underwent imaging and 13 (9%) had urine dipstick testing."
+   },
+   {
+    "point": "Acute medical problems in the first week were common, transfers rare",
+    "quote": "A total of 16 patients (11%) developed acute medical concerns within the first 7 days of admission with 3 patients (2%) requiring transfer out of the psychiatric unit for acute medical treatment."
+   }
+  ],
+  "qld_transferability": "Directly comparable to QLD regional EDs and AMHUs. Useful in negotiating medical clearance expectations with ED: blanket bloods may add little, but the 11% figure supports a mandatory full physical examination by the admitting team within 24 hours. Single site, three months, no comparison group.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42525691",
+  "keep": false,
+  "reason": "Audit of 28 patients on AI-related stress; prevalence only."
+ },
+ {
+  "id": "lit-42523017",
+  "keep": false,
+  "reason": "Nurse-led perinatal IPT with 18 participants, uncontrolled pre-post; too small to act on."
+ },
+ {
+  "id": "lit-42520031",
+  "keep": false,
+  "reason": "Cancer weight-loss decision support in primary care; not mental health."
+ },
+ {
+  "id": "lit-42504636",
+  "keep": false,
+  "reason": "Delphi on discharge planning indicators; no evaluated change."
+ },
+ {
+  "id": "lit-42504330",
+  "keep": false,
+  "reason": "Baseline investigation compliance audit without a tested change."
+ },
+ {
+  "id": "lit-42503470",
+  "keep": false,
+  "reason": "Small perinatal partner programme, satisfaction and uncontrolled symptom change only."
+ },
+ {
+  "id": "lit-42496481",
+  "keep": false,
+  "reason": "Burns rehabilitation breakfast group; not mental health services."
+ },
+ {
+  "id": "lit-42494114",
+  "keep": false,
+  "reason": "Cross-sectional survey of nursing care rationing."
+ },
+ {
+  "id": "lit-42484362",
+  "keep": false,
+  "reason": "Short commentary on menopause and early psychosis with no reported outcomes."
+ },
+ {
+  "id": "lit-42474995",
+  "keep": false,
+  "reason": "Narrative case study of measurement-based care rollout; outcomes not quantified."
+ },
+ {
+  "id": "lit-42473051",
+  "keep": true,
+  "reason": "Queensland CYMHS multifactor response halved youth admissions relative to ED activity; local and directly relevant.",
+  "type": "practice-point",
+  "title": "Halve youth admissions with a whole-system CYMHS response to ED demand",
+  "lesson": "Mackay CYMHS faced a 56% rise in ED referrals between 2017 and 2021 and responded with a multifactor model addressing patient needs, family work, mental health service capacity and relationships with the wider hospital. In matched three-month periods, admissions fell from 40 in 2021 to 20 in 2024, and from 12.5 to 6.0 per 1000 ED presentations, an estimated 176 bed-days and about AUD 449,000 saved over the period. The abstract does not itemise the interventions, so the paper itself is needed to copy the model.",
+  "setting": "Child and Youth Mental Health Service, regional hospital and health service, Queensland, Australia",
+  "countries": [
+   "AU"
+  ],
+  "themes": [
+   "service",
+   "family"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "ED referral pressure grew sharply before the change",
+    "quote": "Emergency Department (ED) referrals to CYMHS increased disproportionately over time, rising by 56.4% between 2017 and 2021."
+   },
+   {
+    "point": "Admissions halved in absolute and relative terms",
+    "quote": "Following implementation of the model, admissions in matched 3-month comparison periods fell from 40 in 2021 to 20 in 2024, a 50.0% reduction. Relative to ED activity, admission rates declined from 12.52 to 5.98 per 1000 ED presentations, representing a 52.2% relative reduction."
+   }
+  ],
+  "qld_transferability": "Already a QLD HHS model, so the structures transfer directly to other regional CYMHS. Weak design (two matched three-month windows, no control), and admission reduction is not the same as better outcomes; worth checking re-presentation and self-harm data before copying.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42472661",
+  "keep": false,
+  "reason": "General medical ward patient priorities; not mental health."
+ },
+ {
+  "id": "lit-42472313",
+  "keep": false,
+  "reason": "Population service-use study in Peru; no service change to copy."
+ },
+ {
+  "id": "lit-42466610",
+  "keep": false,
+  "reason": "Delphi prioritisation of home treatment improvements; no outcome."
+ },
+ {
+  "id": "lit-42464487",
+  "keep": false,
+  "reason": "US housing mobility programme evaluation methods; not a mental health service change."
+ },
+ {
+  "id": "lit-42463197",
+  "keep": false,
+  "reason": "Register study of complaints by socioeconomic position; descriptive."
+ },
+ {
+  "id": "lit-42444189",
+  "keep": false,
+  "reason": "Qualitative experiences of autistic perinatal patients; no evaluated change."
+ },
+ {
+  "id": "lit-42435275",
+  "keep": false,
+  "reason": "Paediatric ED follow-up QI that missed its aim; modest day-of-week finding only."
+ },
+ {
+  "id": "lit-42432339",
+  "keep": false,
+  "reason": "Trainee education with confidence and knowledge outcomes only."
+ },
+ {
+  "id": "lit-42426355",
+  "keep": false,
+  "reason": "Qualitative veteran views on alcohol withdrawal care."
+ },
+ {
+  "id": "lit-42423668",
+  "keep": false,
+  "reason": "Telehealth satisfaction survey."
+ },
+ {
+  "id": "lit-42421276",
+  "keep": true,
+  "reason": "24/7 embedded psychiatric nurse practitioners in ED cut length of stay, most for involuntary patients; interrupted time series.",
+  "type": "practice-point",
+  "title": "Embed psychiatric nurse practitioners in ED around the clock to cut involuntary waits",
+  "lesson": "A US tertiary ED embedded psychiatry-specialised nurse practitioners and support staff 24/7 for assessment, crisis stabilisation and disposition planning. Across 5,222 encounters, median ED length of stay fell from 8.4 to 5.6 hours (adjusted difference -1.6 hours), with the largest falls for patients on 72-hour holds (-9.7 hours), 14-day holds (-18.8 hours) and those transferred to psychiatric facilities (-4.8 hours). There was no significant change for voluntary patients who were discharged or admitted.",
+  "setting": "Tertiary urban academic emergency department, California, USA",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "service",
+   "task-shifting",
+   "coercion"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Model design: specialist NPs and support staff in ED 24/7",
+    "quote": "The model embedded psychiatry-specialized nurse practitioners and support staff in the ED 24/7 for assessment, crisis stabilization, and disposition planning."
+   },
+   {
+    "point": "Overall length of stay fell",
+    "quote": "Among 5,222 encounters, median ED length of stay decreased from 8.35 hours (IQR 3.76-18.35 hours) to 5.61 hours (IQR 3.00-10.24 hours), with an adjusted median difference of -1.64 hours (95% confidence interval [CI] -3.15 to -0.13)."
+   },
+   {
+    "point": "Gains concentrated in involuntary patients",
+    "quote": "The largest reductions occurred for patients on 72-hour (-9.66 hours; 95% CI -12.92 to -6.40) and 14-day (-18.80 hours; 95% CI -52.76 to -10.67) involuntary holds, and those transferred to psychiatric facilities (-4.80 hours; 95% CI -10.46 to -1.88)."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD EDs where patients on emergency examination authorities and recommendations for assessment wait longest. Mental health nurse practitioners exist in QLD but are rarely rostered 24/7 in ED; the gain likely comes from overnight disposition decisions, which in QLD still need an authorised doctor for assessment documents. US hold timeframes and transfer systems differ.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-42416027",
+  "keep": false,
+  "reason": "Uncontrolled virtual collaborative care outcomes in US primary care; well-established model, no new lesson."
+ },
+ {
+  "id": "lit-42415134",
+  "keep": false,
+  "reason": "Managed alcohol programme chart review of 12 residents; too small and descriptive."
+ },
+ {
+  "id": "lit-42401909",
+  "keep": false,
+  "reason": "Qualitative realist evaluation of implementation; no outcome."
+ },
+ {
+  "id": "lit-42394030",
+  "keep": false,
+  "reason": "Thai community depression-prevention model for older adults; limited transfer to QLD public mental health services."
+ },
+ {
+  "id": "lit-42381060",
+  "keep": false,
+  "reason": "Staff compassion fatigue programme, single group of 30."
+ },
+ {
+  "id": "lit-42374794",
+  "keep": false,
+  "reason": "Uncontrolled pre-post of 58 participants in a proprietary suicide programme."
+ },
+ {
+  "id": "lit-42373068",
+  "keep": true,
+  "reason": "Indication-based labs for paediatric psychiatric ED patients halved testing in admitted patients with no missed diagnoses.",
+  "type": "practice-point",
+  "title": "Order medical clearance bloods only when clinically indicated",
+  "lesson": "A US paediatric ED implemented Choosing Wisely indication-based testing for patients awaiting psychiatric evaluation, using operational changes, staff education and monthly feedback. Before the change every admitted patient got screening labs; afterwards half of admitted patients had none, compliance with indication-based testing rose from 71% to 96%, and no patient needed transfer back to medical services for a missed diagnosis or complication across 756 encounters.",
+  "setting": "Urban tertiary paediatric emergency department, New York, USA",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "organic",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Half of admitted patients no longer had screening labs",
+    "quote": "Before implementation, all admitted patients received screening laboratory tests. After implementation, 50 of 101 admitted patients (50%) had no laboratory testing."
+   },
+   {
+    "point": "Balancing measure showed no missed medical problems",
+    "quote": "No patients required transfer back to medical services for missed diagnoses or complications."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD paediatric and adult EDs, where routine 'medical clearance' bloods delay transfer to AMHUs and CYMHS units. Pairs with Australian data showing about 11% of adult admissions develop medical concerns in week one, so the trade is fewer reflexive bloods plus a proper physical examination, not less physical care. Paediatric sample with low medical comorbidity; be more cautious in older adults and eating disorders.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42365428",
+  "keep": false,
+  "reason": "Fidelity metrics for early childhood consultation; no clinical outcome."
+ },
+ {
+  "id": "lit-42360741",
+  "keep": false,
+  "reason": "Long-acting HIV therapy for homeless people; not a mental health service change."
+ },
+ {
+  "id": "lit-42349994",
+  "keep": false,
+  "reason": "Asthma and COPD qualitative QI; not mental health."
+ },
+ {
+  "id": "lit-42340879",
+  "keep": false,
+  "reason": "Family partners-in-care initiative with survey feedback only, outcomes planned."
+ },
+ {
+  "id": "lit-42337345",
+  "keep": false,
+  "reason": "Machine learning prediction of student psychological state; no service change."
+ },
+ {
+  "id": "lit-42335521",
+  "keep": false,
+  "reason": "Descriptive audit of police fitness-for-interview assessments."
+ },
+ {
+  "id": "lit-42332985",
+  "keep": false,
+  "reason": "Experience-based co-design process without engagement outcomes."
+ },
+ {
+  "id": "lit-42332779",
+  "keep": false,
+  "reason": "VA implementation facilitation trial with null results; no change to copy."
+ },
+ {
+  "id": "lit-42332413",
+  "keep": true,
+  "reason": "Queensland regional PICU pilot of a revised zuclopenthixol acetate monitoring guideline; improved pre-dose bloods and monitoring compliance.",
+  "type": "practice-point",
+  "title": "Tighten zuclopenthixol acetate monitoring with a revised PICU guideline",
+  "lesson": "A regional Queensland PICU audited zuclopenthixol acetate use for acute behavioural disturbance against a proposed revision of the state guideline synthesised from other key guidelines, then introduced the revision with staff education. Across 88 patients, completion of pre-dose blood tests rose from 49% to 84%, with improvements in other monitoring and documentation measures. The authors argue for state-wide adoption given oversedation and cardiac risk.",
+  "setting": "Psychiatric intensive care unit, regional hospital, Queensland, Australia",
+  "countries": [
+   "AU"
+  ],
+  "themes": [
+   "psychopharm",
+   "coercion"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "The safety problem: inconsistent monitoring",
+    "quote": "Despite its clinical utility, monitoring practices remain inconsistent, creating issues such as oversedation and cardiac risk."
+   },
+   {
+    "point": "Pre-dose bloods compliance roughly doubled",
+    "quote": "Following ABD guideline implementation, compliance improved significantly for pre-ZA blood tests (49.3% to 84.2%, p p p p p = .04)."
+   }
+  ],
+  "qld_transferability": "Directly applicable: it is a proposed revision to the QLD acute behavioural disturbance guideline, piloted in a QLD PICU. Other HHSs could audit their zuclopenthixol acetate monitoring against it now. Pre/post single site; outcomes are process measures, not adverse events.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42316038",
+  "keep": false,
+  "reason": "Descriptive account of setting up an ECT service; no outcomes."
  }
 ]
