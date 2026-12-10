@@ -74,8 +74,8 @@ TOPICS = [
     ("community treatment orders and compulsion", '(TITLE_ABS:"community treatment order*" OR TITLE_ABS:"involuntary admission*" OR TITLE_ABS:"compulsory admission*") AND (TITLE_ABS:reduc* OR TITLE_ABS:trend* OR TITLE_ABS:variation OR TITLE_ABS:intervention)'),
     ("digital and telepsychiatry services", '(TITLE_ABS:telepsychiatry OR TITLE_ABS:"telehealth" OR TITLE_ABS:"video consultation*") AND ' + MH_TITLE + ' AND (TITLE_ABS:rural OR TITLE_ABS:remote OR TITLE_ABS:service)'),
     ("Indigenous and culturally adapted services", '(TITLE_ABS:Indigenous OR TITLE_ABS:Aboriginal OR TITLE_ABS:Maori OR TITLE_ABS:"First Nations" OR TITLE_ABS:"culturally adapted") AND ' + MH_TITLE + ' AND (TITLE_ABS:service OR TITLE_ABS:program* OR TITLE_ABS:model)'),
-    ("non-English: service evaluations", '(TITLE_ABS:psychiatr* OR TITLE_ABS:"mental health") AND (TITLE_ABS:service OR TITLE_ABS:evaluation OR TITLE_ABS:"quality improvement" OR TITLE_ABS:model) AND NOT LANG:"eng"'),
-    ("non-English: clinical practice", '(TITLE_ABS:schizophreni* OR TITLE_ABS:depress* OR TITLE_ABS:bipolar OR TITLE_ABS:clozapine OR TITLE_ABS:lithium) AND (TITLE_ABS:practice OR TITLE_ABS:treatment OR TITLE_ABS:management) AND NOT LANG:"eng"'),
+    ("non-English: service evaluations", '(TITLE_ABS:psychiatr* OR TITLE_ABS:"mental health") AND (TITLE_ABS:service OR TITLE_ABS:evaluation OR TITLE_ABS:"quality improvement" OR TITLE_ABS:model) AND NOT LANG:"eng"', "P_PDATE_D desc"),
+    ("non-English: clinical practice", '(TITLE_ABS:schizophreni* OR TITLE_ABS:depress* OR TITLE_ABS:bipolar OR TITLE_ABS:clozapine OR TITLE_ABS:lithium) AND (TITLE_ABS:practice OR TITLE_ABS:treatment OR TITLE_ABS:management) AND NOT LANG:"eng"', "P_PDATE_D desc"),
 ]
 
 
@@ -252,10 +252,11 @@ def harvest_topics(pipe: Path, n_topics: int, per_topic: int, dry: bool = False)
     seen = load_seen(pipe, "lit")
     out = []
     for k in range(n_topics):
-        name, q = TOPICS[(start + k) % len(TOPICS)]
+        name, q, *opt = TOPICS[(start + k) % len(TOPICS)]
+        order = opt[0] if opt else "CITED desc"  # non-English: newest first (most-cited there is psychometrics)
         query = f"({q}) AND {MH_ANY} AND {OUTCOME} {BASE} AND PUB_YEAR:[2005 TO 2026]"
         try:  # most-cited first: the seminal evaluations of each model, then down the list night by night
-            out += harvest_lit(pipe, per_topic, max_pages=5, query=query, sort="CITED desc", topic=name,
+            out += harvest_lit(pipe, per_topic, max_pages=5, query=query, sort=order, topic=name,
                                priority=2, seen=seen, dry=dry)
         except Exception as e:
             print(f"::warning::topic {name}: {type(e).__name__}: {e}")
