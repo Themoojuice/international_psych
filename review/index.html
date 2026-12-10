@@ -30,6 +30,7 @@
   .r-meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: .78rem; color: var(--muted); margin-bottom: 8px; align-items: center; }
   .r-chip { padding: 2px 8px; border-radius: 999px; background: var(--surface-2); }
   .r-chip.t-pitfall { background: var(--pf-soft); color: var(--pf); } .r-chip.t-pearl { background: var(--cp-soft); color: var(--cp); } .r-chip.t-practice-point { background: var(--pp-soft); color: var(--pp); }
+  .r-chip.seen { background: var(--pp-soft); color: var(--pp); font-weight: 600; }
   .r-chip.new { background: var(--mark); color: #3b2f00; font-weight: 600; }
   .r-card h2 { font-family: var(--display); font-weight: 600; font-size: 1.25rem; margin: 2px 0 8px; line-height: 1.3; }
   .r-lesson { font-family: var(--serif); font-size: 1.05rem; line-height: 1.55; margin: 0 0 10px; }
@@ -67,7 +68,8 @@
       <button data-t="practice-point">Practice</button>
     </div>
     <select id="when"><option value="last">Latest night</option><option value="all">All nights</option></select>
-    <select id="sort"><option value="score">Best first</option><option value="date">Newest first</option><option value="surprising">Most surprising</option></select>
+    <select id="cluster"><option value="">All clusters</option></select>
+    <select id="sort"><option value="score">Best first</option><option value="date">Newest first</option><option value="surprising">Most surprising</option><option value="seen">Most corroborated</option></select>
     <input type="search" id="q" placeholder="Search titles, lessons, quotes">
   </div>
   <div id="list"><p class="r-empty">Loading…</p></div>
@@ -75,7 +77,7 @@
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const st = { view: "curated", type: "", when: "last", sort: "score", q: "" };
+const st = { view: "curated", type: "", when: "last", sort: "score", q: "", cluster: "" };
 let D = null, lastDate = null;
 const TYPE = { pitfall: "Pitfall", pearl: "Pearl", "practice-point": "Practice point" };
 const dots = n => "●".repeat(n) + "○".repeat(5 - n);
@@ -89,6 +91,7 @@ function seg(id, key, attr) {
 }
 seg("#view", "view", "v"); seg("#type", "type", "t");
 $("#when").onchange = e => { st.when = e.target.value; render(); };
+$("#cluster").onchange = e => { st.cluster = e.target.value; render(); };
 $("#sort").onchange = e => { st.sort = e.target.value; render(); };
 $("#q").oninput = e => { st.q = e.target.value.toLowerCase(); render(); };
 
@@ -102,12 +105,15 @@ function card(it) {
   return `<article class="r-card ${esc(it.type)}">
     <div class="r-meta"><span class="r-chip t-${esc(it.type)}">${TYPE[it.type] || it.type}</span>
       ${it.date === lastDate ? '<span class="r-chip new">New tonight</span>' : ""}
+      ${(it.seen_in || 1) > 1 ? `<span class="r-chip seen">Seen in ${it.seen_in} sources</span>` : ""}
+      ${it.cluster ? `<span class="r-chip">${esc(it.cluster)}</span>` : ""}
       <span class="r-chip">${esc(it.cid)}</span>${it.themes.map(t => `<span class="r-chip">${esc(t)}</span>`).join("")}
       <span>${esc(where)}</span></div>
     <h2>${esc(it.title)}</h2>
     <p class="r-lesson">${esc(it.lesson)}</p>
     <details><summary>${it.points.length} supporting quote${it.points.length > 1 ? "s" : ""} and QLD note</summary>${pts}
-      <div class="r-qld"><b>QLD transferability (judgement):</b> ${esc(it.qld)}</div></details>
+      <div class="r-qld"><b>QLD transferability (judgement):</b> ${esc(it.qld)}</div>
+      ${(it.corroborating || []).length ? `<div class="r-pt"><b>Also seen in:</b>${it.corroborating.map(c => `<blockquote>${esc(c.quote)} <a href="${esc(c.url)}" target="_blank" rel="noopener">source</a></blockquote>`).join("")}</div>` : ""}</details>
     <div class="r-scores"><span>Actionable <span class="r-dots">${dots(s.actionable)}</span></span><span>Evidence <span class="r-dots">${dots(s.evidence)}</span></span>
       <span>Surprising <span class="r-dots">${dots(s.surprising)}</span></span><span>Transferable <span class="r-dots">${dots(s.transferable)}</span></span></div>
     <div class="r-src">${src}</div></article>`;
@@ -118,10 +124,10 @@ function render() {
   const L = $("#list"), q = st.q;
   $("#type").style.display = st.view === "curated" ? "" : "none";
   if (st.view === "curated") {
-    let xs = D.curated.filter(x => (!st.type || x.type === st.type) && (st.when === "all" || x.date === lastDate));
+    let xs = D.curated.filter(x => (!st.type || x.type === st.type) && (st.when === "all" || x.date === lastDate) && (!st.cluster || x.cluster === st.cluster));
     if (q) xs = xs.filter(x => JSON.stringify([x.title, x.lesson, x.points, x.setting, x.themes]).toLowerCase().includes(q));
     const k = st.sort;
-    xs.sort((a, b) => k === "date" ? b.date.localeCompare(a.date) || b.score - a.score : k === "surprising" ? b.scores.surprising - a.scores.surprising || b.score - a.score : b.score - a.score);
+    xs.sort((a, b) => k === "date" ? b.date.localeCompare(a.date) || b.score - a.score : k === "seen" ? (b.seen_in || 1) - (a.seen_in || 1) || b.score - a.score : k === "surprising" ? b.scores.surprising - a.scores.surprising || b.score - a.score : b.score - a.score);
     L.innerHTML = xs.length ? xs.map(card).join("") : `<p class="r-empty">Nothing curated ${st.when === "last" ? "for the latest night" : "yet"}${q ? " matching that search" : ""}.</p>`;
   } else if (st.view === "queue") {
     let xs = D.queue; if (q) xs = xs.filter(x => (x.title + x.preview).toLowerCase().includes(q));
@@ -134,6 +140,8 @@ function render() {
 
 fetch("data.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
   D = d;
+  const cl = {}; d.curated.forEach(x => { if (x.cluster) cl[x.cluster] = (cl[x.cluster] || 0) + 1; });
+  $("#cluster").insertAdjacentHTML("beforeend", Object.entries(cl).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<option value="${esc(k)}">${esc(k)} (${n})</option>`).join(""));
   lastDate = d.curated.map(x => x.date).sort().pop() || null;
   const last = d.runs[d.runs.length - 1] || {};
   const tonight = d.curated.filter(x => x.date === lastDate).length;

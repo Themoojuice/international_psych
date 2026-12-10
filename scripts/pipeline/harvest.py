@@ -77,6 +77,9 @@ TOPICS = [
 ]
 
 
+DRY_LINES: list[str] = []
+
+
 def get(url: str, timeout=120) -> bytes:
     req = urllib.request.Request(url, headers=UA)
     for attempt in range(4):
@@ -216,7 +219,9 @@ def harvest_lit(pipe: Path, cap: int, max_pages: int = 40, query: str | None = N
                 "language": w.get("language"),
             }
             if dry:
-                print(f"  [{topic or 'general'}] {rec['year']} {journal[:28]} | {title[:110]}")
+                line = f"  [{topic or 'general'}] {rec['year']} {(w.get('language') or '')} {journal[:28]} | {title[:110]}"
+                print(line)
+                DRY_LINES.append(line)
             else:
                 write_json(pipe / "queue" / "lit" / f"{pmid}.json", rec)
             new.append(pmid)
@@ -230,7 +235,9 @@ def harvest_lit(pipe: Path, cap: int, max_pages: int = 40, query: str | None = N
         time.sleep(0.5)
     if not dry:
         add_seen(pipe, "lit", new)
-    print(f"lit[{topic or 'general'}]: {total} hits, scanned {scanned}, queued {len(new)}")
+    msg = f"lit[{topic or 'general'}]: {total} hits, scanned {scanned}, queued {len(new)}"
+    print(msg)
+    DRY_LINES.append(msg)
     return [f"lit-{x}" for x in new]
 
 
@@ -278,6 +285,13 @@ def main() -> int:
         except Exception as e:  # one source failing shouldn't sink the other
             errors.append(f"{name}: {type(e).__name__}: {e}")
             print(f"::warning::{errors[-1]}")
+    if a.dry_run:  # surface results as annotations (readable via the checks API)
+        chunk = []
+        for i, line in enumerate(DRY_LINES):
+            chunk.append(line.replace("%", "%25"))
+            if len(chunk) == 14 or i == len(DRY_LINES) - 1:
+                print("::notice::" + "%0A".join(chunk))
+                chunk = []
     queued = sum(1 for _ in (pipe / "queue").rglob("*.json")) if (pipe / "queue").exists() else 0
     print(f"queue now holds {queued} records")
     return 1 if len(errors) == len(jobs) else 0
