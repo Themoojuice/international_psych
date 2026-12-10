@@ -1,0 +1,625 @@
+[
+ {
+  "id": "pfd-2026-0028",
+  "keep": true,
+  "reason": "Inpatient-to-HTT handover failed because ward staff did not know what the receiving team needed in the risk documents; plus an unaddressed staff-knows-patient conflict.",
+  "type": "pitfall",
+  "title": "Write the discharge risk formulation for the receiving crisis team, not for the ward",
+  "lesson": "A man discharged at his own request after a deliberate overdose went to a home treatment team, engaged sporadically and died by suicide within days. Ward staff did not know the home treatment team's policies or what that team relied on in risk assessments and safety plans, so the formulation handed over was incomplete. A separate gap: no guidance on what to do when a staff member or student recognises a patient they know socially.",
+  "setting": "Acute inpatient unit to home treatment team, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Ward staff did not know what the receiving team needed, so the risk formulation handed over was incomplete",
+    "quote": "As risk assessment and risk formulation documentation had not been adequately completed, the Home Treatment Team were not able to identify a full and up to date risk analysis."
+   },
+   {
+    "point": "No guidance existed for staff who recognise a patient they know outside a formal relationship",
+    "quote": "The absence of guidance on how to manage this situation, may place both the member of staff and the patient at risk of harm."
+   }
+  ],
+  "qld_transferability": "Maps directly onto QLD inpatient discharge to acute care teams and the 7-day follow-up. Practical fix: have the receiving team define the minimum handover content, and train ward staff on it. The staff-knows-patient gap is very real in regional QLD services.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2026-0027",
+  "keep": false,
+  "reason": "Concern is prison-to-community liaison at release stated in general terms; prison-only and vague."
+ },
+ {
+  "id": "pfd-2026-0023",
+  "keep": true,
+  "reason": "Several sharp lessons: patient's discharge request as a risk signal, discharge decided before the review visit, receiving team excluded, script-driven crisis triage without clinical ownership.",
+  "type": "pitfall",
+  "title": "Treat a high-risk patient's request for discharge from crisis care as a risk signal",
+  "lesson": "A man with atypical, masked depression made a near-lethal hanging attempt, was escalated to home treatment, and was discharged days later at his own request. The discharge had been agreed at an MDT before the nurse's visit, without the receiving community team. The next day, after another attempt, an urgent out-of-hours referral was declined by a script-based triage with no clear senior clinical decision-maker, and he died overnight.",
+  "setting": "Home treatment team, community team and crisis response triage, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The patient's request to leave crisis care was itself a risk factor and was not weighed",
+    "quote": "This request to be discharged was a significant risk factor that was not fully appreciated by clinicians in the HTT when they agreed to discharge Mark on 6 May 2025."
+   },
+   {
+    "point": "Discharge was decided at MDT before the clinical review visit took place",
+    "quote": "I heard evidence that the decision to discharge Mark from the HTT was made at a multi-disciplinary team (MDT) meeting prior to the HTT nurse visiting Mark on 6 May 2025. This raises the concern that the decision was pre-determined."
+   },
+   {
+    "point": "Crisis referral triage ran on call-handler scripts without clear senior clinical ownership",
+    "quote": "The process in place for triaging and considering referrals to the Rapid Response Team is reliant, for the most part, on call handlers working through a script and there is a total lack of clarity regarding clinical decision making in this regard."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD acute care teams and 1300 MH CALL triage. Worth checking locally: who owns the decision to decline an urgent referral, whether the receiving team attends discharge-from-ACT decisions, and whether a discharge decision can be made before the final review.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0021",
+  "keep": false,
+  "reason": "Gambling regulation and public health messaging about unlicensed offshore sites; not actionable by a mental health service."
+ },
+ {
+  "id": "pfd-2026-0020",
+  "keep": true,
+  "reason": "Classic and transferable: denial of intent outweighing risk indicators, family escalation ignored, risk ownership diffused across GP, IAPT and helpline.",
+  "type": "pitfall",
+  "title": "Escalate same day when family report rising risk, whatever the patient says",
+  "lesson": "An older man with a past serious impulsive attempt deteriorated over a week around job and housing fears. His GP, talking therapies, an urgent helpline and a telephone triage were all involved; his daughter repeatedly reported escalating distress, insomnia, self-neglect and behaviour resembling the earlier attempt. Each service relied on his denial of intent and made routine referrals, nobody owned the risk, and he died before any face-to-face assessment.",
+  "setting": "Primary care, talking therapies and urgent mental health telephone triage, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "family",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Decisions rested on the patient's denial despite multiple high-risk indicators",
+    "quote": "Clinical decision-making consistently relied on Mr Taylor’s denial of immediate intent and his stated ability to keep himself safe, despite significant indicators of elevated risk, including a previous serious suicide attempt, escalating distress, severe anxiety, sleep disturbance, reduced self-care, and repeated concerns raised by a close family member."
+   },
+   {
+    "point": "Family information did not trigger urgent in-person review",
+    "quote": "Family-provided information indicating heightened and escalating risk did not result in same-day escalation or urgent face-to-face clinical assessment."
+   },
+   {
+    "point": "With several services involved, nobody owned urgent risk",
+    "quote": "Responsibility for escalation became diffuse across multiple services, creating a foreseeable risk that no single service took ownership of urgent risk management."
+   }
+  ],
+  "qld_transferability": "Fully transferable to QLD intake via 1300 MH CALL, head to health and GP pathways. A useful local rule: repeated family calls about the same person within days should trigger a face-to-face assessment and a named owner, not another routine referral.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0015",
+  "keep": false,
+  "reason": "Mostly prison reception and ACCT failings plus generic CPA documentation themes; the community lessons are not specific enough to add value."
+ },
+ {
+  "id": "pfd-2026-0013",
+  "keep": true,
+  "reason": "Post-ingestion observation done visually through a door flap after refused transfer; plus inability to access other trusts' records on admission.",
+  "type": "pitfall",
+  "title": "Enter the room and examine after a suspected overdose on the ward",
+  "lesson": "An informal inpatient with emotionally unstable personality disorder returned from leave having taken a relative's pregabalin, gabapentin, diazepam, codeine and propranolol. She declined transfer to hospital, so the default became ward observation overnight, done visually through a door flap without entering or examining her; she was found dead at the third check. Admitting staff also could not access her records from partner mental health services.",
+  "setting": "Adult acute inpatient unit, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "physical",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Overnight post-ingestion checks were visual only, through the door",
+    "quote": "Observations were conducted at 01:00 and 02:00 hours visually through a flap in the door of Amy's bedroom with neither entry into the room or physical examination being carried out. In all the circumstances, this was an inadequate means of assessing Amy."
+   },
+   {
+    "point": "Refusal of hospital transfer defaulted to ward observation",
+    "quote": "Out of an abundance of caution, paramedics advised that she should go to hospital to be checked, but Amy refused and the default position was that staff of the Avondale Unit would observe her overnight."
+   },
+   {
+    "point": "Records from partner mental health services were not accessible on admission",
+    "quote": "Following Amy’s admission to Avondale Unit on 8 April 2024, clinical staff were unable to access important records pertaining to Amy’s mental health from partner NHS mental health institutions and this compromised her assessment and subsequent management."
+   }
+  ],
+  "qld_transferability": "Relevant to every QLD acute unit: a suspected polysubstance ingestion with delayed-onset CNS and respiratory depression (gabapentinoids plus opioid plus benzodiazepine) needs a medical plan with physical observations, not engagement observations. If the patient refuses ED transfer, capacity and a documented medical review are needed rather than a default to nursing checks.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0012",
+  "keep": true,
+  "reason": "Undiagnosed autism blocked ARFID-aware dietetic input; capillary refill gave false reassurance about dehydration. Relevant to CYMHS and paediatric liaison.",
+  "type": "pitfall",
+  "title": "Do not let a pending autism diagnosis block ARFID-aware feeding support",
+  "lesson": "A young child with suspected but undiagnosed autism and a milk-only diet was placed in foster care with inadequate information about his feeding, was encouraged onto other fluids, refused them and died of dehydration despite two medical contacts. Without a formal diagnosis there was no referral to autism-experienced dietetics, and capillary refill time gave false reassurance. Expert evidence described a second autistic child dying in similar circumstances.",
+  "setting": "Child protection placement, paediatrics and primary care, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "physical",
+   "diagnosis"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No formal diagnosis meant no specialist dietetic referral for probable ARFID",
+    "quote": "Regrettably, without a formal diagnosis of autism being made, there was no onward referral to dieticians with experience of autism and therefore an understanding of the link between autism and avoidant restrictive food intake disorder (ARFID)."
+   },
+   {
+    "point": "Capillary refill time is an insensitive dehydration test",
+    "quote": "The expert evidence also indicated that the capillary refill time (CRT) test used to assess dehydration by checking peripheral blood flow is a very insensitive test and can provide misleading reassurance."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD CYMHS, child safety placements and paediatric consultation-liaison: route on the feeding presentation, not the diagnostic label, and make sure a rigid feeding history travels with a child entering care. Mostly a paediatric and child safety lesson rather than adult psychiatry.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "pfd-2026-0011",
+  "keep": true,
+  "reason": "Medically cleared patient boarding on a general ward awaiting a psychiatric bed, detention not formalised, enhanced supervision unfunded, nurse-led liaison without clear consultant escalation.",
+  "type": "pitfall",
+  "title": "Keep enhanced supervision and legal status in place while a suicidal patient boards medically",
+  "lesson": "After a serious suicide attempt, a man became medically fit but stayed on an acute medical ward for ten days awaiting a psychiatric bed. He was assessed as detainable but the detention was never formalised because no bed was found, and on the day enhanced supervision was not funded he left unseen through an open fire stairwell at a quiet end of the ward and died. Liaison psychiatry was nurse-led with no clear criteria for consultant escalation.",
+  "setting": "General hospital medical ward and mental health liaison service, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "coercion",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Detention was never formalised because of the wait for a psychiatric bed",
+    "quote": "Although Mr Green was assessed as being liable for detention under section 2 of the Mental Health Act 1983, this detention was never formalised due to the delay in sourcing a psychiatric bed."
+   },
+   {
+    "point": "Arm's-length supervision lapsed because funding was not authorised",
+    "quote": "On 20 August 2024, the acute hospital failed to put in place the arm’s length supervision necessary to keep Mr Green safe and manage the high risk of self harm, due to funding authorisation not being provided."
+   },
+   {
+    "point": "Escalation from liaison nurses to a consultant psychiatrist had no clear criteria",
+    "quote": "The evidence showed that the Mental Health Liaison Service relies on nurses to conduct initial assessments and follow up reviews of patients suffering with mental health issues and the mechanism by which escalation to a Consultant Psychiatrist is decided and the factors to be taken into account for escalation are not at all clear."
+   }
+  ],
+  "qld_transferability": "Very relevant to QLD access block: under the MHA 2016 a recommendation for assessment and assessment documents can be completed on a medical ward rather than waiting for a mental health bed, and specialling should be a clinical decision, not a funding one. Also a prompt to write explicit consultant-review triggers into nurse-led CL models.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2026-0005",
+  "keep": true,
+  "reason": "Homicide in supported accommodation after medication support was withdrawn without checking adherence, and depot refusal produced no MDT plan.",
+  "type": "pitfall",
+  "title": "Check dispensing records before withdrawing medication support from a patient without insight",
+  "lesson": "A man with schizophrenia whose relapses were unusually associated with violence lived in low-support accommodation intended as temporary. The community team cancelled his medication support without checking whether he was still collecting prescriptions (he was not); a GP practice then wrongly told him he had been discharged, and he refused his depot. No MDT plan followed, and months later he killed a neighbouring resident he had repeatedly complained about.",
+  "setting": "Community mental health team and supported accommodation, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Oral medication support was withdrawn with no adherence check",
+    "quote": "Despite knowing that [REDACTED] lacked insight into his mental illness and of the need to ensure that he remained compliant with all medication, the support provided to him with medication administration, in addition to his depot, was withdrawn without there being any checks made with his GP as to whether he was remaining compliant with this medication (which he was not)."
+   },
+   {
+    "point": "Depot refusal in a patient with violence-linked relapse produced no MDT plan",
+    "quote": "There was no MDT plan to address the significant development of [REDACTED] non-concordance with his anti-psychotic depot medication from mid-September 2022."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD CMHTs and supported accommodation: treat depot refusal in someone with a relapse signature of violence as a trigger for an MDT plan within days (alternative regime, treatment authority review, increased contact). Before stepping down any adherence support, check pharmacy or PBS dispensing, not the patient's report.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2026-0004",
+  "keep": false,
+  "reason": "Police restraint and ambulance categorisation of acute behavioural disturbance; police and ambulance only."
+ },
+ {
+  "id": "pfd-2026-0003",
+  "keep": false,
+  "reason": "Weekend dietetics availability in a general hospital; purely physical health service gap."
+ },
+ {
+  "id": "pfd-2025-0641",
+  "keep": true,
+  "reason": "Concurrent private and public psychiatry with no protocol or notification route; common in QLD.",
+  "type": "pitfall",
+  "title": "Ask every community patient whether they also see a private psychiatrist",
+  "lesson": "A woman open to both an NHS community team and a private psychiatrist died by suicide. The trust had no protocol for concurrent public and private psychiatric care, managers disagreed on whether it should be allowed, and medication changes were not reliably communicated. The NHS consultant might not know about the private care at all, because a GP being told did not notify mental health services.",
+  "setting": "Community mental health team, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No protocol existed for patients under both private and NHS psychiatry",
+    "quote": "It can cause confusion and detriment to the patient if medication changes are not communicated between parties and represents a risk to patient safety."
+   },
+   {
+    "point": "Awareness of dual care depended on the patient telling the NHS team",
+    "quote": "Where the GP is notified of private psychiatry, it does not trigger a notification to NHS mental health services. Notification of the dual treatment may then be entirely dependent upon the information being shared by the patient."
+   }
+  ],
+  "qld_transferability": "Highly relevant in QLD, where many public CMHT patients also see private psychiatrists. A simple fix is a routine intake question, a documented lead prescriber, and correspondence agreed with both. The Viewer and My Health Record can show dispensing but not the private psychiatrist's plan.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0638",
+  "keep": true,
+  "reason": "Olanzapine stopped abruptly for deranged LFTs without the planned monitoring; transferable prescribing lesson.",
+  "type": "pitfall",
+  "title": "Pair any abrupt antipsychotic cessation with a written relapse-monitoring plan",
+  "lesson": "A man with depression and psychotic episodes and a fixed belief that his symptoms were physical had olanzapine stopped abruptly because of deranged liver function tests. The planned daily monitoring did not happen, and he died some weeks later. The coroner's point is generic but common: stopping an antipsychotic for a physical reason needs a relapse plan and a named owner of the follow-up.",
+  "setting": "Community mental health and acute hospital care, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Olanzapine was stopped and the daily monitoring plan was not followed",
+    "quote": "Antipsychotic medication (Olanzapine) abruptly ceased and the management plan of daily monitoring was not followed."
+   },
+   {
+    "point": "Cessation was driven by liver tests with inadequate follow-up",
+    "quote": "This was ceased abruptly due to a belief that this was responsible for deranged liver function tests but there was inadequate follow-up thereafter."
+   }
+  ],
+  "qld_transferability": "Transferable. Mild transaminase rises on olanzapine are common and often do not need abrupt cessation; when a medical team stops an antipsychotic, CL psychiatry should agree a switch or a monitoring plan and hand it to the community team.",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0630",
+  "keep": true,
+  "reason": "Possessions arriving after admission were not searched; dispensing cabinet and ePMA used inconsistently, with pre-charting of doses.",
+  "type": "pitfall",
+  "title": "Search every item that arrives after admission, not only on admission",
+  "lesson": "A woman detained with psychosis died in hospital a week after admission. A coat brought in the day after admission was handed over unchecked and contained her own tablets. Nurses used the automated dispensing cabinet and electronic medication chart inconsistently, sometimes charting doses before dispensing them, so nobody could say what she had received.",
+  "setting": "Adult acute inpatient unit, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Possessions brought in after admission were handed over unchecked and contained medication",
+    "quote": "Additional tablets were found in a coat pocket and that coat was one of the possessions that arrived the day after her admission and was given to her without being checked."
+   },
+   {
+    "point": "Doses were charted as given before they were dispensed",
+    "quote": "The evidence confirmed that on occasions the patient’s electronic medication record (ePMA) showed that medication had been administered to the patient before it had even been dispensed from the Omnicell cabinet with nurses admitting this was likely done to reduce workload during a busy medication round."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD units using ieMR and automated dispensing cabinets. Worth an audit of how visitor-delivered property is checked, and a spot check of ieMR administration times against cabinet dispensing logs.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0615",
+  "keep": true,
+  "reason": "Perinatal suicide: urgent GP referral downgraded without liaison, and repeated contacts about the baby recorded only in the baby's notes, so nobody saw the escalating pattern.",
+  "type": "pitfall",
+  "title": "Record a mother's mental-state contacts in her own notes, not just the baby's",
+  "lesson": "A woman with postnatal depression, past eating disorder and a mother who died by suicide was urgently referred by her GP; perinatal services triaged it routine without asking why. Over the following weeks she contacted health visitors and a GP repeatedly about her baby's development, and each concern was handled at face value and recorded in the baby's record. Nobody saw that the rising frequency of contact was the signal, and she died by suicide.",
+  "setting": "Primary care, health visiting and perinatal mental health services, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The urgent GP referral was downgraded to routine without liaison",
+    "quote": "The referral was triaged by the perinatal mental health services, and it was treated as routine. There had been no further liaison with the GP regarding her reasons to have considered the referral urgent."
+   },
+   {
+    "point": "The pattern of increasing contact, not the content, was the risk signal",
+    "quote": "The evidence revealed that it was not the individual concerns raised that were relevant to Hannah’s mental health but the fact that she was making more frequent contact which suggested she was struggling."
+   },
+   {
+    "point": "Information about the mother sat only in the baby's records",
+    "quote": "Within both Sett Valley and health visitor records there was potentially important information relevant to Hannah’s mental health recorded only within her baby’s records."
+   }
+  ],
+  "qld_transferability": "Fully transferable to QLD perinatal and infant mental health services, child health nurses and GPs. Two cheap fixes: call the referrer before downgrading an urgent perinatal referral, and cross-record maternal concerns raised at infant contacts in the mother's record.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0608",
+  "keep": false,
+  "reason": "Propofol infusion syndrome in paediatric intensive care; no mental health lesson."
+ },
+ {
+  "id": "pfd-2025-0596",
+  "keep": false,
+  "reason": "Police failure to record and share suicidal communications; police-only actions."
+ },
+ {
+  "id": "pfd-2025-0594",
+  "keep": true,
+  "reason": "Relapse signals missed across a weight-loss clinic, CMHT and liaison psychiatry; plus secure-bed shortage forcing prison remand of acutely psychotic people.",
+  "type": "pitfall",
+  "title": "Act on a family's relapse report the same day, not at the next MDT",
+  "lesson": "A woman with schizophrenia on depot, whose relapses carried risk, started a hospital weight-loss injection programme without the CMHT being told, and disclosed hearing voices to the clinic dietitian, who did not pass it on. When her mother reported relapse, the CMHT deferred to the weekly MDT. After she stabbed her mother, liaison psychiatry did not complete a Mental Health Act assessment in hospital, so she went via police custody and court to prison, where she died psychotic on her second night.",
+  "setting": "Community mental health team, hospital weight-loss clinic, liaison psychiatry and prison, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "early-psychosis",
+   "family",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "A specialist clinic heard the patient report voices and did not tell the mental health team",
+    "quote": "Diana informed the weight loss clinic dietitian on 1 November 2021 that she was hearing voices. The clinic did not relay this information to the CMHT, neither was this discussed with the treating consultant from the weight loss team."
+   },
+   {
+    "point": "The mother's relapse report was parked until the MDT",
+    "quote": "On 12 November 2021, Diana’s mother reported to the CMHT that she thought Diana was suffering a relapse. The CMHT responded by making a note to review her at the MDT meeting on 16 November 2021."
+   },
+   {
+    "point": "Liaison psychiatry missed the chance to assess under the Act before custody",
+    "quote": "There are several reasons why this did not happen: staff lack of clarity regarding protocols, and unclear responsibilities and poor decision making by the Psychiatric Liaison Team."
+   }
+  ],
+  "qld_transferability": "The family-report and cross-clinic lessons transfer fully; GLP-1 and obesity clinics in QLD increasingly see people on depots. The custody pathway is UK-specific, but the QLD equivalent is a liaison team assessing a patient under police guard in ED: assess and use the Act there rather than letting custody proceed by default.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0589",
+  "keep": false,
+  "reason": "Allocated but never seen for months; real, but the report gives too little detail to draw a specific lesson."
+ },
+ {
+  "id": "pfd-2025-0587",
+  "keep": true,
+  "reason": "Out-of-area place-of-safety assessment never communicated its outcome to the crisis team actively searching for the patient, nor to family.",
+  "type": "pitfall",
+  "title": "Close the loop with the referring crisis team after an out-of-area emergency assessment",
+  "lesson": "A man the crisis team rated high risk went missing and was detained by police after threatening self-harm. Because the local place of safety was full he was assessed in a neighbouring service, found not to need admission, and sent by taxi to a train station. His own crisis team kept trying to get the outcome and failed, his next of kin were never contacted, and he died by suicide on the train within hours.",
+  "setting": "Police place of safety and crisis home treatment team, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The assessment outcome never reached the referring team or police",
+    "quote": "No next of kin information was available to them and so no information or communication was made with them either during or following the assessment. The outcome of the assessment was not communicated to SHSC or SYP."
+   },
+   {
+    "point": "The referring service kept chasing the outcome without success",
+    "quote": "SHSC tried to contact Swallownest Court for any update on the assessment and outcome but did not receive any."
+   }
+  ],
+  "qld_transferability": "Relevant when patients brought under an emergency examination authority are assessed in an ED outside their catchment. A standing rule in QLD EDs: before discharge, check the CIMHA record for an open episode and call that team, and confirm next of kin directly with the patient.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0584",
+  "keep": true,
+  "reason": "Community older adult team not notified of non-mental-health ED presentations in a patient with eleven prior overdoses.",
+  "type": "pitfall",
+  "title": "Make every ED presentation by a community patient visible to their team",
+  "lesson": "An older woman with depression, alcohol use and eleven previous intentional overdoses presented to ED after an apparent accident and was found dead at home weeks later. Her older persons mental health team was only notified of ED attendances that went through liaison psychiatry. A presentation coded as physical, which may be self-harm or herald a decline, did not reach the team at all.",
+  "setting": "Older persons community mental health service and emergency department, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "physical",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Physical ED presentations were invisible to the community mental health team",
+    "quote": "However, if the presentation is for something not related to mental health, the OPMH will not be notified as clinicians within the ED do not have access to the computer systems operated by service providers in the community."
+   },
+   {
+    "point": "Unrecognised links between physical presentations and mental state go unflagged",
+    "quote": "I am concerned that OPMH will not know if one of their patients has had a physical health crisis which could precipitate a decline in their mental health or has presented with something that those not familiar with the patient might fail to appreciate is linked to their mental health."
+   }
+  ],
+  "qld_transferability": "QLD has a partial advantage: ieMR and CIMHA alerts can flag open mental health episodes in ED, but most services do not automatically notify the treating team of non-mental-health presentations. Worth checking whether your service gets an ED attendance feed for open patients, especially older adults with prior self-harm.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0582",
+  "keep": true,
+  "reason": "Discharge from home treatment to a GP the patient had never met, with no expectation or safety net for follow-up.",
+  "type": "pitfall",
+  "title": "Book the first GP appointment before discharging from crisis care",
+  "lesson": "A woman with a past psychiatric history relapsed after losing her home and job and relocating. After two weeks of home treatment she was discharged by letter to a GP she had never seen, was not seen by anyone in the following three weeks, stopped her antidepressant, and died by suicide. No guidance set expectations for primary care follow-up, so the burden of re-engaging fell on the patient.",
+  "setting": "Home treatment team to primary care, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "She was discharged to a new GP and seen by nobody before her death",
+    "quote": "She was discharged from the Home Treatment Team to the care of her new General Practitioner, who she had not previously seen, on 13 December 2024."
+   },
+   {
+    "point": "Follow-up depended entirely on the patient",
+    "quote": "In the absence of such guidance, the onus is on vulnerable patients to ensure they follow up their care with their GP, without any safety netting in place should they fail to do so."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD acute care team discharges to GPs, especially for people who have recently moved. Cheap fix: book and document a first GP appointment, and have the team check it was attended.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0574",
+  "keep": false,
+  "reason": "Prison drug-free wing response to a positive drug test; prison-only."
+ },
+ {
+  "id": "pfd-2025-0571",
+  "keep": true,
+  "reason": "Risk assessment without collateral, safety plan resting on a husband who was never consulted or told he could give information despite withdrawn consent.",
+  "type": "pitfall",
+  "title": "Tell family they can give information even when consent to share is withdrawn",
+  "lesson": "The day after an aborted cliff-top attempt, recent overdose and makeshift ligatures, a woman was rated moderate risk on her presentation alone and sent home with daily crisis team visits, the plan resting on her husband and son as protective factors. Her husband had never been consulted, and had never been told he could give information even after she withdrew consent. He left early for work the next morning, removing the key protective factor, and she died before the team arrived.",
+  "setting": "Mental health assessment unit and crisis home treatment team, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The risk rating relied on presentation alone, without GP or family input",
+    "quote": "The assessment was made largely on Joanna’s immediate presentation, with reference to care notes but no other 3rd party (e.g. GP) or family input."
+   },
+   {
+    "point": "The husband was never told he could give information regardless of confidentiality",
+    "quote": "Moreover, at no time had he been informed that, outside and separate to the confidentiality of Joanna’s care, he could have voluntarily provided information and input to the teams involved."
+   },
+   {
+    "point": "The safety plan depended on family who were never asked",
+    "quote": "There is a potential need for clearer national guidance on, direction to and protocols for clinicians to proactively seek and include the views and input of family members, or others (e.g. GP), reinforcing the triangle of care, and especially where the delivery or assurance of a care and safety plan depends on them."
+   }
+  ],
+  "qld_transferability": "Fully transferable. Under the QLD MHA 2016 and Hospital and Health Boards Act, receiving information from family never needs consent. If a safety plan depends on a family member being present, ask them directly whether they can be, and for what hours.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ }
+]
