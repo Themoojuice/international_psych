@@ -32,14 +32,49 @@ PFD_URL = "https://github.com/Sam-Osian/PFD-toolkit/releases/download/dataset-la
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 UA = {"User-Agent": "international-psych-compendium/0.1 (github.com/Themoojuice/international_psych)"}
 
+MH_TITLE = ('(TITLE:psychiatr* OR TITLE:"mental health" OR TITLE:"mental illness" OR TITLE:psychosis OR '
+            'TITLE:psychotic OR TITLE:schizophreni* OR TITLE:"self-harm" OR TITLE:suicid* OR TITLE:depress* OR '
+            'TITLE:bipolar OR TITLE:clozapine OR TITLE:"eating disorder" OR TITLE:anorexia OR TITLE:dementia OR '
+            'TITLE:delirium OR TITLE:"substance use" OR TITLE:"mental disorder*")')
+BASE = 'AND HAS_ABSTRACT:y AND SRC:MED'
+
+# General feed: QI and service evaluations with a mental health term in the TITLE (cuts the
+# gynae/ortho QI noise of the first nights), newest first.
 LIT_QUERY = (
-    '(TITLE_ABS:"quality improvement" OR TITLE_ABS:"service evaluation" OR '
-    'TITLE_ABS:"service improvement" OR TITLE_ABS:"clinical audit" OR TITLE_ABS:"model of care" OR '
-    'TITLE_ABS:"service model" OR TITLE_ABS:"pilot programme" OR TITLE_ABS:"pilot program") '
-    'AND (TITLE_ABS:"mental health" OR TITLE_ABS:psychiatr* OR TITLE_ABS:psychosis OR '
-    'TITLE_ABS:"self-harm" OR TITLE_ABS:schizophrenia OR TITLE_ABS:depression OR TITLE_ABS:clozapine) '
-    'AND HAS_ABSTRACT:y AND SRC:MED AND PUB_YEAR:[2015 TO 2026]'
+    '(TITLE_ABS:"quality improvement" OR TITLE_ABS:"service evaluation" OR TITLE_ABS:"service improvement" OR '
+    'TITLE_ABS:"clinical audit" OR TITLE_ABS:"model of care" OR TITLE_ABS:"service model" OR '
+    'TITLE_ABS:"pilot programme" OR TITLE_ABS:"pilot program" OR TITLE_ABS:"implementation") '
+    f'AND {MH_TITLE} {BASE} AND PUB_YEAR:[2015 TO 2026]'
 )
+
+OUTCOME = '(TITLE_ABS:evaluat* OR TITLE_ABS:outcome* OR TITLE_ABS:reduc* OR TITLE_ABS:improv* OR TITLE_ABS:effect*)'
+
+# Topic library (plan W2, theme x setting). Rotated nightly, relevance-ranked, any year from
+# 2005, so seminal international evaluations surface rather than only this month's papers.
+TOPICS = [
+    ("crisis alternatives", '(TITLE_ABS:"crisis house" OR TITLE_ABS:"crisis resolution" OR TITLE_ABS:"home treatment team" OR TITLE_ABS:"crisis caf*" OR TITLE_ABS:"safe haven")'),
+    ("open dialogue / need-adapted", '(TITLE_ABS:"open dialogue" OR TITLE_ABS:"need-adapted")'),
+    ("restrictive practice reduction", '(TITLE_ABS:safewards OR TITLE_ABS:"high and intensive care" OR TITLE_ABS:"seclusion reduction" OR TITLE_ABS:"restraint reduction" OR TITLE_ABS:"six core strategies" OR TITLE_ABS:"no force first")'),
+    ("peer workforce", '(TITLE_ABS:"peer support worker*" OR TITLE_ABS:"peer worker*" OR TITLE_ABS:"lived experience workforce") AND ' + MH_TITLE),
+    ("clozapine services", '(TITLE:clozapine) AND (TITLE_ABS:clinic OR TITLE_ABS:"point-of-care" OR TITLE_ABS:service OR TITLE_ABS:implementation OR TITLE_ABS:underuse OR TITLE_ABS:uptake)'),
+    ("assertive outreach / FACT", '(TITLE_ABS:"assertive community treatment" OR TITLE_ABS:"flexible assertive" OR TITLE_ABS:"FACT team*" OR TITLE_ABS:"intensive case management")'),
+    ("early intervention models", '(TITLE_ABS:"early intervention" OR TITLE_ABS:"first episode") AND TITLE:psychos* AND (TITLE_ABS:service OR TITLE_ABS:model OR TITLE_ABS:programme)'),
+    ("task sharing (LMIC)", '(TITLE_ABS:"task sharing" OR TITLE_ABS:"task-sharing" OR TITLE_ABS:"task shifting" OR TITLE_ABS:"lay health worker*" OR TITLE_ABS:"lay counsellor*" OR TITLE_ABS:"friendship bench")'),
+    ("collaborative / stepped care", '(TITLE_ABS:"collaborative care" OR TITLE_ABS:"stepped care") AND ' + MH_TITLE),
+    ("ECT services", '(TITLE:ECT OR TITLE:electroconvulsive) AND (TITLE_ABS:service OR TITLE_ABS:audit OR TITLE_ABS:access OR TITLE_ABS:registry OR TITLE_ABS:"quality register")'),
+    ("lithium practice", 'TITLE:lithium AND (TITLE_ABS:monitoring OR TITLE_ABS:audit OR TITLE_ABS:prescribing OR TITLE_ABS:registry)'),
+    ("physical health in SMI", '(TITLE_ABS:"physical health" OR TITLE_ABS:cardiometabolic OR TITLE_ABS:"metabolic monitoring") AND (TITLE:schizophreni* OR TITLE:"severe mental illness" OR TITLE:psychos* OR TITLE:antipsychotic*)'),
+    ("suicide prevention systems", '(TITLE_ABS:"zero suicide" OR TITLE_ABS:"brief contact intervention*" OR TITLE_ABS:"caring contacts" OR TITLE_ABS:"aftercare" OR TITLE_ABS:"safety planning intervention") AND TITLE:suicid*'),
+    ("police / ambulance co-response", '(TITLE_ABS:"co-response" OR TITLE_ABS:"street triage" OR TITLE_ABS:"crisis intervention team*" OR TITLE_ABS:"mental health triage") AND (TITLE_ABS:police OR TITLE_ABS:ambulance OR TITLE_ABS:paramedic*)'),
+    ("catatonia and NMS practice", '(TITLE:catatoni* OR TITLE:"neuroleptic malignant") AND (TITLE_ABS:management OR TITLE_ABS:lorazepam OR TITLE_ABS:ECT OR TITLE_ABS:outcome* OR TITLE_ABS:recognition)'),
+    ("perinatal services", '(TITLE_ABS:"mother and baby unit*" OR TITLE_ABS:perinatal) AND ' + MH_TITLE + ' AND (TITLE_ABS:service OR TITLE_ABS:model OR TITLE_ABS:outcome*)'),
+    ("ED and liaison models", '(TITLE_ABS:"emergency department" OR TITLE_ABS:liaison OR TITLE_ABS:"consultation-liaison") AND ' + MH_TITLE + ' AND (TITLE_ABS:model OR TITLE_ABS:pathway OR TITLE_ABS:"length of stay")'),
+    ("community treatment orders and compulsion", '(TITLE_ABS:"community treatment order*" OR TITLE_ABS:"involuntary admission*" OR TITLE_ABS:"compulsory admission*") AND (TITLE_ABS:reduc* OR TITLE_ABS:trend* OR TITLE_ABS:variation OR TITLE_ABS:intervention)'),
+    ("digital and telepsychiatry services", '(TITLE_ABS:telepsychiatry OR TITLE_ABS:"telehealth" OR TITLE_ABS:"video consultation*") AND ' + MH_TITLE + ' AND (TITLE_ABS:rural OR TITLE_ABS:remote OR TITLE_ABS:service)'),
+    ("Indigenous and culturally adapted services", '(TITLE_ABS:Indigenous OR TITLE_ABS:Aboriginal OR TITLE_ABS:Maori OR TITLE_ABS:"First Nations" OR TITLE_ABS:"culturally adapted") AND ' + MH_TITLE + ' AND (TITLE_ABS:service OR TITLE_ABS:program* OR TITLE_ABS:model)'),
+    ("non-English: service evaluations", '(TITLE_ABS:psychiatr* OR TITLE_ABS:"mental health") AND (TITLE_ABS:service OR TITLE_ABS:evaluation OR TITLE_ABS:"quality improvement" OR TITLE_ABS:model) AND NOT LANG:"eng"'),
+    ("non-English: clinical practice", '(TITLE_ABS:schizophreni* OR TITLE_ABS:depress* OR TITLE_ABS:bipolar OR TITLE_ABS:clozapine OR TITLE_ABS:lithium) AND (TITLE_ABS:practice OR TITLE_ABS:treatment OR TITLE_ABS:management) AND NOT LANG:"eng"'),
+]
 
 
 def get(url: str, timeout=120) -> bytes:
@@ -127,17 +162,18 @@ def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 
-def harvest_lit(pipe: Path, cap: int, max_pages: int = 40) -> list[str]:
+def harvest_lit(pipe: Path, cap: int, max_pages: int = 40, query: str | None = None, sort: str | None = "P_PDATE_D desc",
+                topic: str | None = None, priority: int = 1, seen: set | None = None, dry: bool = False) -> list[str]:
     if cap <= 0:
         return []
-    seen = load_seen(pipe, "lit")
+    seen = load_seen(pipe, "lit") if seen is None else seen
     cursor, new, scanned, total = "*", [], 0, None
-    use_sort = True
+    use_sort = bool(sort)
     for _ in range(max_pages):
-        params = {"query": LIT_QUERY, "format": "json", "resultType": "core",
+        params = {"query": query or LIT_QUERY, "format": "json", "resultType": "core",
                   "pageSize": "100", "cursorMark": cursor}
         if use_sort:
-            params["sort"] = "P_PDATE_D desc"
+            params["sort"] = sort
         try:
             data = json.loads(get(EPMC + "?" + urllib.parse.urlencode(params)))
         except Exception as e:
@@ -175,8 +211,14 @@ def harvest_lit(pipe: Path, cap: int, max_pages: int = 40) -> list[str]:
                 "text": f"TITLE: {title}\n\nABSTRACT: {abstract}",
                 "preview": abstract[:700],
                 "harvested": dt.date.today().isoformat(),
+                "priority": priority,
+                "topic": topic,
+                "language": w.get("language"),
             }
-            write_json(pipe / "queue" / "lit" / f"{pmid}.json", rec)
+            if dry:
+                print(f"  [{topic or 'general'}] {rec['year']} {journal[:28]} | {title[:110]}")
+            else:
+                write_json(pipe / "queue" / "lit" / f"{pmid}.json", rec)
             new.append(pmid)
             seen.add(pmid)
             if len(new) >= cap:
@@ -186,9 +228,32 @@ def harvest_lit(pipe: Path, cap: int, max_pages: int = 40) -> list[str]:
             break
         cursor = nxt
         time.sleep(0.5)
-    add_seen(pipe, "lit", new)
-    print(f"lit: {total} hits, scanned {scanned}, queued {len(new)}")
+    if not dry:
+        add_seen(pipe, "lit", new)
+    print(f"lit[{topic or 'general'}]: {total} hits, scanned {scanned}, queued {len(new)}")
     return [f"lit-{x}" for x in new]
+
+
+def harvest_topics(pipe: Path, n_topics: int, per_topic: int, dry: bool = False) -> list[str]:
+    """Rotate through TOPICS, a few per night, relevance-ranked, so the library is covered in ~a week."""
+    if n_topics <= 0 or per_topic <= 0:
+        return []
+    cur_p = pipe / "state" / "topic-cursor.txt"
+    start = int(cur_p.read_text().strip() or 0) if cur_p.exists() else 0
+    seen = load_seen(pipe, "lit")
+    out = []
+    for k in range(n_topics):
+        name, q = TOPICS[(start + k) % len(TOPICS)]
+        query = f"({q}) AND {OUTCOME} {BASE} AND PUB_YEAR:[2005 TO 2026]"
+        try:
+            out += harvest_lit(pipe, per_topic, max_pages=5, query=query, sort=None, topic=name,
+                               priority=2, seen=seen, dry=dry)
+        except Exception as e:
+            print(f"::warning::topic {name}: {type(e).__name__}: {e}")
+    if not dry:
+        cur_p.parent.mkdir(parents=True, exist_ok=True)
+        cur_p.write_text(str((start + n_topics) % len(TOPICS)))
+    return out
 
 
 def main() -> int:
@@ -196,11 +261,18 @@ def main() -> int:
     ap.add_argument("--pipe", required=True)
     ap.add_argument("--pfd", type=int, default=60)
     ap.add_argument("--lit", type=int, default=120)
+    ap.add_argument("--topics", type=int, default=6, help="topic queries per night")
+    ap.add_argument("--per-topic", type=int, default=8)
     ap.add_argument("--pfd-csv")
+    ap.add_argument("--dry-run", action="store_true", help="query and print, write nothing")
     a = ap.parse_args()
     pipe = Path(a.pipe)
     errors = []
-    for name, fn in (("pfd", lambda: harvest_pfd(pipe, a.pfd, a.pfd_csv)), ("lit", lambda: harvest_lit(pipe, a.lit))):
+    jobs = (("pfd", lambda: harvest_pfd(pipe, 0 if a.dry_run else a.pfd, a.pfd_csv)),
+            ("lit", lambda: harvest_lit(pipe, 15 if a.dry_run else a.lit, dry=a.dry_run)),
+            ("topics", lambda: harvest_topics(pipe, len(TOPICS) if a.dry_run else a.topics,
+                                              4 if a.dry_run else a.per_topic, dry=a.dry_run)))
+    for name, fn in jobs:
         try:
             fn()
         except Exception as e:  # one source failing shouldn't sink the other
@@ -208,7 +280,7 @@ def main() -> int:
             print(f"::warning::{errors[-1]}")
     queued = sum(1 for _ in (pipe / "queue").rglob("*.json")) if (pipe / "queue").exists() else 0
     print(f"queue now holds {queued} records")
-    return 1 if len(errors) == 2 else 0
+    return 1 if len(errors) == len(jobs) else 0
 
 
 if __name__ == "__main__":
