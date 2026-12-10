@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:47+00:00",
+ "generated": "2026-12-10T18:48+00:00",
  "harvested": {
   "pfd": 160,
   "lit": 320
@@ -41,12 +41,12 @@
   {
    "file": "2026-12-11-0442.json",
    "date": "2026-12-11",
-   "decided": 63,
-   "kept": 26,
-   "accepted": 26,
+   "decided": 87,
+   "kept": 30,
+   "accepted": 30,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 61,
+   "quotes": 68,
    "quotes_failed": 0
   }
  ],
@@ -504,6 +504,49 @@
    "score": 14
   },
   {
+   "cid": "LIT-42238971",
+   "id": "lit-42238971",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Do not screen for depression without a plan to act on the result",
+   "lesson": "In 1779 patients at an Australian persistent pain service, quasi-randomly allocated to complete the PHQ-9 or a pain-knowledge questionnaire, mood improved in both groups at six months but less in the PHQ-9 group (mean difference 0.7 on a 0-10 scale). The difference persisted after blocking the effects of referral to, or engagement with, psychological care. The effect is small and the outcome a single-item rating, but it argues against screening as a ritual detached from a clinical response.",
+   "setting": "Tertiary persistent pain service, South Australia",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "mood",
+    "physical",
+    "clinical-skills"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "The PHQ-9 group improved less at six months",
+     "quote": "At 6-month follow-up, mood numerical rating scale scores improved in both groups (PHQ-9 group [n = 886] = -1.3 points [SD = 1.3]; pain-knowledge questionnaire group [n = 893] = -2.0 points [SD = 1.8]); the PHQ-9 group reported less improvement (mean difference = 0.7/10 points, 95% CI = 0.5-0.8)."
+    },
+    {
+     "point": "The effect was not explained by referral or engagement with psychological care",
+     "quote": "Exposure to screening had smaller reduction in depressive symptoms 6 months later than those who completed a pain-knowledge questionnaire, regardless of referral for, or engagement with, psychological care."
+    }
+   ],
+   "qld": "Relevant to QLD persistent pain services and CL psychiatry advising on screening. Allocation was quasi-random and the effect small, so treat it as a caution rather than proof of harm; the practical point is to frame and discuss screening results rather than collect them.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42238971/",
+   "doi": "10.1097/pr9.0000000000001453",
+   "source_title": "Effect of depression screening on future depressive symptoms in a persistent pain population: mediation analysis.",
+   "journal": "Pain reports",
+   "year": "2026",
+   "date": "2026-12-11",
+   "score": 14
+  },
+  {
    "cid": "PFD-2026-0028",
    "id": "pfd-2026-0028",
    "source": "pfd",
@@ -894,6 +937,48 @@
    "score": 13
   },
   {
+   "cid": "LIT-42225373",
+   "id": "lit-42225373",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Cut falls on dementia wards by pairing engagement, observation and medication review",
+   "lesson": "An older adult mental health ward aimed to cut falls among people with dementia by 30%. A multidisciplinary team used PDSA cycles to test interventions in four areas: therapeutic engagement, supportive nursing observations, medication-related risk and the ward environment. Falls fell 74%, from 5.4 to 1.4 per 1000 occupied bed days.",
+   "setting": "Older adult inpatient mental health ward, London",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "organic",
+    "physical"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Interventions targeted engagement, observations, medication risk and environment",
+     "quote": "Using quality improvement methodology, a multidisciplinary team tested interventions to enhance therapeutic engagement, strengthen supportive nursing observations, mitigate medication-related risks and improve the ward environment."
+    },
+    {
+     "point": "Falls fell by 74%",
+     "quote": "The project surpassed its aim, reducing falls rate by 74% to 1.4 falls per 1000 occupied bed days."
+    }
+   ],
+   "qld": "Directly transferable to QLD older persons mental health units, which report falls through the same patient-safety systems. Single-ward before-after data with a small baseline count, so some of the fall reflects regression to the mean.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42225373/",
+   "doi": "10.1136/bmjoq-2025-003988",
+   "source_title": "Multidisciplinary approach to reducing falls for people with dementia on an older adult mental health ward.",
+   "journal": "BMJ open quality",
+   "year": "2026",
+   "date": "2026-12-11",
+   "score": 13
+  },
+  {
    "cid": "PFD-2026-0012",
    "id": "pfd-2026-0012",
    "source": "pfd",
@@ -1104,6 +1189,44 @@
    "score": 12
   },
   {
+   "cid": "LIT-42236996",
+   "id": "lit-42236996",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Have NICU staff screen parents with the PHQ-2 and refer positives on the unit",
+   "lesson": "A level-IV NICU used planned experimentation to test screening frameworks for birthing parents, with process standardisation, EHR support and run-chart feedback stratified by race and language. Provider-administered PHQ-2 proved the most reliable, raising screening from 0 to a mean of 75%, with 90% of positive screens referred to a unit psychologist and similar rates across groups. Outcomes are process measures, not maternal mental health.",
+   "setting": "Level-IV neonatal intensive care unit, Kentucky",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "mood",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Provider-administered PHQ-2 worked best and screening rose to 75%",
+     "quote": "Provider screening utilizing the PHQ-2 proved the most reliable screening framework in our context. Screening rates increased to a mean of 75%, with 90% of positive screens referred to a unit psychologist; rates were comparable across stratified groups."
+    }
+   ],
+   "qld": "Transferable to QLD NICUs and special care nurseries, where parents fall between perinatal mental health and paediatric services. The model depends on an embedded psychologist to receive referrals; without that, screening just creates a list.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42236996/",
+   "doi": "10.1038/s41372-026-02741-7",
+   "source_title": "Advancing equitable postpartum depression screening in a level-IV NICU: a quality improvement approach shaped by planned experimentation.",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "year": "2026",
+   "date": "2026-12-11",
+   "score": 12
+  },
+  {
    "cid": "PFD-2025-0638",
    "id": "pfd-2025-0638",
    "source": "pfd",
@@ -1185,6 +1308,48 @@
    "year": "2026",
    "date": "2026-12-11",
    "score": 11
+  },
+  {
+   "cid": "LIT-42150769",
+   "id": "lit-42150769",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Build triage, screening and follow-up into adolescent primary care to cut mental health admissions",
+   "lesson": "An urban adolescent primary care clinic ran a six-year QI programme on seven drivers: staffing and space, awareness of mental health resources, triage, standardised screening and assessment, care coordination, follow-up and community outreach. Mental health ED visits fell from 7.9 to 5.9 per 1000 patients per month (25%) and admissions from 4.5 to 1.9 (58%). Uncontrolled, and over a period when system-wide trends also shifted.",
+   "setting": "Hospital-affiliated adolescent primary care clinic, Cincinnati",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "community"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Interventions targeted seven drivers from triage to follow-up",
+     "quote": "Interventions addressing 7 key drivers (appropriate staff and space, knowledge and awareness of BMH resources, effective patient triage, reliable and standardized screening and assessment, optimal care coordination, optimal follow-up, and community outreach) were designed, tested, and implemented."
+    },
+    {
+     "point": "ED visits fell by a quarter and admissions by more than half",
+     "quote": "Over the improvement period, BMH ED visits decreased from 7.9 per 1000 per month to 5.9 (25% reduction). Admissions decreased from 4.5 per 1000 per month to 1.9 (58% reduction)."
+    }
+   ],
+   "qld": "The nearest QLD analogues are headspace, youth health services and GP practices with embedded mental health clinicians. Tracking ED presentations and admissions per registered young person, with run charts, is a copyable measurement approach even if the US funding model is not.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 3
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42150769/",
+   "doi": "10.1542/peds.2024-069267",
+   "source_title": "Reducing Behavioral and Mental Health Emergency Department Visits and Admissions.",
+   "journal": "Pediatrics",
+   "year": "2026",
+   "date": "2026-12-11",
+   "score": 10
   },
   {
    "cid": "PFD-2026-0052",
@@ -7694,6 +7859,202 @@
    "date": "2026-12-11",
    "reason": "US maternal health policy analysis.",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-42238971",
+   "title": "Effect of depression screening on future depressive symptoms in a persistent pain population: mediation analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42238971/",
+   "date": "2026-12-11",
+   "reason": "Quasi-randomised Australian audit: PHQ-9 screening in a pain clinic was followed by less mood improvement than a neutral questionnaire, independent of referral. Surprising and relevant to routine screening.",
+   "outcome": "accepted",
+   "cid": "LIT-42238971"
+  },
+  {
+   "id": "lit-42238175",
+   "title": "Bridging the Gap: A Cross-Sectional Study of Hemodialysis Services and Patient Psychosocial Burden in Semi-urban Punjab, Pakistan.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42238175/",
+   "date": "2026-12-11",
+   "reason": "Haemodialysis satisfaction audit in Pakistan; not mental health service practice.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42236996",
+   "title": "Advancing equitable postpartum depression screening in a level-IV NICU: a quality improvement approach shaped by planned experimentation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42236996/",
+   "date": "2026-12-11",
+   "reason": "NICU QI raised parental postpartum depression screening from 0 to 75% with 90% of positives referred, using provider-administered PHQ-2 and EHR prompts.",
+   "outcome": "accepted",
+   "cid": "LIT-42236996"
+  },
+  {
+   "id": "lit-42236027",
+   "title": "Workplace violence prevention training in psychiatric emergency services.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42236027/",
+   "date": "2026-12-11",
+   "reason": "Workplace violence training measuring staff confidence only; education-only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42226855",
+   "title": "Improving Psychiatric History-Taking Documentation: A Quality Improvement Audit and Re-Audit.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42226855/",
+   "date": "2026-12-11",
+   "reason": "Documentation audit of ten records per cycle; trivial sample and education-only change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42225373",
+   "title": "Multidisciplinary approach to reducing falls for people with dementia on an older adult mental health ward.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42225373/",
+   "date": "2026-12-11",
+   "reason": "Older adult mental health ward cut falls 74% with a multidisciplinary QI bundle; copyable.",
+   "outcome": "accepted",
+   "cid": "LIT-42225373"
+  },
+  {
+   "id": "lit-42223821",
+   "title": "A pilot study on implementing a pharmacist-led holistic smoking cessation clinic in a psychiatric hospital.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42223821/",
+   "date": "2026-12-11",
+   "reason": "Smoking cessation clinic pilot with 18 patients; feasibility only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42221367",
+   "title": "Trends in HIV Viral Suppression in the POP-UP Low-Barrier Care Program for People With HIV Experiencing Homelessness or Unstable Housing.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42221367/",
+   "date": "2026-12-11",
+   "reason": "HIV low-barrier care programme; not a mental health service model.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42220726",
+   "title": "Adherence to ECG Monitoring Before Initiating Antipsychotics in Psychiatric Inpatients at Sultan Qaboos University Hospital: A Clinical Audit.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42220726/",
+   "date": "2026-12-11",
+   "reason": "Baseline ECG compliance audit without any change tested.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42210359",
+   "title": "Language barriers, mobility, and health equity: clinical risks, economic burden, and policy options for universal language access.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42210359/",
+   "date": "2026-12-11",
+   "reason": "Narrative policy review of interpreter provision.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42194427",
+   "title": "The Development and Implementation of a Veteran Family Stress Screening Tool.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42194427/",
+   "date": "2026-12-11",
+   "reason": "Veteran family screening tool with descriptive results only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42189053",
+   "title": "Women's heart centres: a clinical consensus statement of the European Association of Cardiovascular Imaging (EACVI), the European Association of Percutaneous Cardiovascular Interventions (EAPCI), the Heart Failure Association (HFA), and the Association for Acute CardioVascular Care (ACVC) of the ESC.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42189053/",
+   "date": "2026-12-11",
+   "reason": "Cardiology consensus statement.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42187569",
+   "title": "The Implementation of a Caregiver Distress Screening Initiative in a Pediatric Oncology Healthcare Setting: A Quality Improvement Project.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42187569/",
+   "date": "2026-12-11",
+   "reason": "Caregiver distress screening feasibility in paediatric oncology; no clinical outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42179399",
+   "title": "Evaluation of an Adverse Childhood Experiences Screening Program for Pregnant Patients in Rural Missouri.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42179399/",
+   "date": "2026-12-11",
+   "reason": "ACE screening programme evaluation with no significant change and no clear actionable result.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42178694",
+   "title": "Impacting Well-Being and Resiliency of Pediatric Critical-Care Nurses Through Implementation of MINDBODYSTRONG.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42178694/",
+   "date": "2026-12-11",
+   "reason": "Staff wellbeing programme with 15 nurses.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42167354",
+   "title": "National Trends in Healthcare Quality in Korea: A Multidimensional Assessment Using OECD Health Care Quality Indicators (2008-2023).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42167354/",
+   "date": "2026-12-11",
+   "reason": "National health quality indicator trends; no service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42167344",
+   "title": "Implementing Effective Perinatal Depression Care for Midwifery Clients at a Metropolitan Private Practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42167344/",
+   "date": "2026-12-11",
+   "reason": "Eight-week midwifery screening QI with process scores only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42165611",
+   "title": "The holistic burden of Huntington's disease: A qualitative study of multigenerational impact on individuals and family caregivers across Europe.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42165611/",
+   "date": "2026-12-11",
+   "reason": "Qualitative burden study in Huntington's disease; no intervention.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42159592",
+   "title": "Research-Operational Partnerships in the Launch of a Hybrid Consumer-Operated Drop-In Center for Veterans.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42159592/",
+   "date": "2026-12-11",
+   "reason": "Description of programme launch governance; no outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42157655",
+   "title": "Perceptions and Service Outcomes of a Nurse Practitioner Led Inpatient Psychiatric Consultant-Liaison Service in a Private Health Care Setting: A Prospective Observational Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42157655/",
+   "date": "2026-12-11",
+   "reason": "Descriptive activity and staff perceptions of a nurse-led CL service; no patient outcome or copyable change beyond the existence of the role.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42150825",
+   "title": "Generating practice-based evidence for common mental health problems using routine outcome monitoring: a protocol for a longitudinal naturalistic study in Ecuadorian mental health services.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42150825/",
+   "date": "2026-12-11",
+   "reason": "Study protocol without results.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42150769",
+   "title": "Reducing Behavioral and Mental Health Emergency Department Visits and Admissions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42150769/",
+   "date": "2026-12-11",
+   "reason": "Adolescent primary care QI over six years cut mental health ED visits 25% and admissions 58% using integrated behavioural health, triage, screening and follow-up drivers.",
+   "outcome": "accepted",
+   "cid": "LIT-42150769"
+  },
+  {
+   "id": "lit-42145260",
+   "title": "Pharmacy professional's research readiness in practice: findings from four co-produced cross-sectional surveys within NHS health trusts in England.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42145260/",
+   "date": "2026-12-11",
+   "reason": "Pharmacy staff research readiness survey.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42139723",
+   "title": "A validation defense of the 10-item PROMIS Global Health scale in lumbar decompression surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42139723/",
+   "date": "2026-12-11",
+   "reason": "Spine surgery outcome scale validation.",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -8616,246 +8977,6 @@
    "journal": "Issues in mental health nursing",
    "preview": "People seeking health information online face barriers in evaluating that information, often relying on unvetted sources that may contribute to distress, misinformation, or mistrust of providers. In this project, we piloted a nurse-librarian-led quality improvement intervention: a weekly class teaching people hospitalized for acute psychiatric care how to assess the credibility of online health content. The class was designed to foster patient engagement, improve digital health literacy, and build therapeutic trust. Pre- and post-intervention survey data showed increases in patient satisfaction with involvement in care decisions. Patients reported the class was helpful, enjoyable, and confid",
    "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42139723",
-   "source": "lit",
-   "title": "A validation defense of the 10-item PROMIS Global Health scale in lumbar decompression surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42139723/",
-   "year": "2026",
-   "journal": "Journal of neurosurgery. Spine",
-   "preview": "Objective To date, the 10-item Patient-Reported Outcome Measurement Information System Global Health (PROMIS GH) scale has not been validated for use in lumbar decompression surgery. Therefore, this study was performed to validate the scale and identify minimum clinically important differences (MCIDs) in PROMIS GH global physical health (GPH) and global mental health (GMH) domain scores in this patient population. Methods A prospectively collected quality improvement registry was retrospectively reviewed. PROMIS GH scores were obtained at baseline and 12 months postoperatively from patients undergoing lumbar decompression surgery between 2016 and 2023. Other validated, spine-specific patient",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42145260",
-   "source": "lit",
-   "title": "Pharmacy professional's research readiness in practice: findings from four co-produced cross-sectional surveys within NHS health trusts in England.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42145260/",
-   "year": "2026",
-   "journal": "The International journal of pharmacy practice",
-   "preview": "Objectives Assess individual hospital-based pharmacy professionals' (PP) research readiness (experience, skills, knowledge, capacity, capability). Methods A cross-sectional service evaluation study was conducted with practicing PPs across four NHS mental health trusts within the West and East Midlands region of England between February and June 2024. Each participating trust administered an identical online survey (adapted from a previous published research readiness survey) to their pharmacy teams. The survey captured participant characteristics, included mixed open and closed questions, and data related to research skills/knowledge, experience, confidence, and barriers to research engageme",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42150769",
-   "source": "lit",
-   "title": "Reducing Behavioral and Mental Health Emergency Department Visits and Admissions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42150769/",
-   "year": "2026",
-   "journal": "Pediatrics",
-   "preview": "Background and objectives Pediatric emergency department (ED) visits and admissions for behavioral and mental health (BMH) concerns are rising nationally. Such encounters can be traumatic, with adverse clinical and financial consequences for patients and their families. We aimed to reduce excess ED visits and hospital admissions for patients at an urban primary care clinic exclusively serving adolescents. Specifically, we sought to decrease the BMH ED visit rate from 7.9 to 6.0 per 1000 patients per month and the BMH admission rate from 4.5 to 3.0 per 1000 per month. Methods We pursued this quality improvement (QI) initiative between 2019 and 2025. The population included patients aged 12 to",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42150825",
-   "source": "lit",
-   "title": "Generating practice-based evidence for common mental health problems using routine outcome monitoring: a protocol for a longitudinal naturalistic study in Ecuadorian mental health services.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42150825/",
-   "year": "2026",
-   "journal": "BMJ open",
-   "preview": "Introduction Practice-oriented research uses scientific methods to generate practice-based evidence on psychotherapy processes and outcomes. The Consorcio Latinoamericano de Investigación en Psicoterapia (CLIP) unifies data collection across multiple sites to enhance the value of routine outcome monitoring. This project aims to generate practice-based evidence on the implementation, progress and predictors of change in psychological interventions within Ecuador's routine mental health settings, using CLIP's unified data forms. Methods and analyses This is a protocol for an observational, naturalistic, longitudinal study. From February 2025 to February 2028, we will describe implementation pr",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42157655",
-   "source": "lit",
-   "title": "Perceptions and Service Outcomes of a Nurse Practitioner Led Inpatient Psychiatric Consultant-Liaison Service in a Private Health Care Setting: A Prospective Observational Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42157655/",
-   "year": "2026",
-   "journal": "International journal of mental health nursing",
-   "preview": "Psychiatric consultant-liaison nurses play a crucial role in ensuring prompt and effective mental health care, though the volume of empirical research on nurse-led consultant-liaison models in the private sector is limited. This study evaluated the service activity and immediate service-level outcomes of a nurse-led Psychiatric Consultant-Liaison service within an Australian metropolitan private hospital. The study aimed to explore: (1) consumer case-mix; (2) trends in consumer referrals and outcomes; and (3) the perceived usefulness and acceptability of the service among referring nurses. A prospective, observational descriptive approach was employed, comprising evaluations of service activ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42159592",
-   "source": "lit",
-   "title": "Research-Operational Partnerships in the Launch of a Hybrid Consumer-Operated Drop-In Center for Veterans.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42159592/",
-   "year": "2026",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "The West Los Angeles Department of Veterans Affairs (VA) peer center is a hybrid consumer-operated drop-in center developed to enhance community integration for veterans who have experienced considerable adversity, including homelessness, mental health challenges, and a history of traumatic life events. A steering committee stewarding the program's launch and implementation involved VA administrators, veteran leaders from community organizations, VA contractors, and subject matter experts, including embedded researchers. Guided by participatory implementation science principles, researchers drew from planning discussions among VA and community partners to codesign a program charter that laid",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42165611",
-   "source": "lit",
-   "title": "The holistic burden of Huntington's disease: A qualitative study of multigenerational impact on individuals and family caregivers across Europe.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42165611/",
-   "year": "2026",
-   "journal": "Journal of Huntington's disease",
-   "preview": "Huntington's disease (HD) is a progressive, inherited neurodegenerative condition that imposes a profound, multidimensional burden on individuals with HD and their families. This qualitative study explored the physical, emotional, socioeconomic, and intergenerational impact of HD across six European countries, drawing on interviews with individuals diagnosed with HD and family caregivers. Findings reveal that HD disrupts daily functioning, employment, relationships, and long-term planning. Cognitive and psychiatric symptoms were particularly burdensome, driving declines in quality of life (QoL) and emotional well-being. Caregivers reported extensive physical, financial, and psychological str",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42167344",
-   "source": "lit",
-   "title": "Implementing Effective Perinatal Depression Care for Midwifery Clients at a Metropolitan Private Practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42167344/",
-   "year": "2026",
-   "journal": "Nursing for women's health",
-   "preview": "Objective To implement effective perinatal depression care for midwifery patients in a metropolitan private practice through routine screening, enhanced client engagement with shared decision-making, and case management across 8 weeks. Design Project design used a rapid-cycle quality improvement method with a Screening, Brief Intervention, and Referral to Treatment design. Setting/local problem Despite the identification of poor perinatal mental health as the state's leading cause of maternal mortality, this midwifery practice did not routinely perform perinatal depression screening. The practice lacked evidence-based treatment algorithms for perinatal depression, and 70% of staff reported u",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42167354",
-   "source": "lit",
-   "title": "National Trends in Healthcare Quality in Korea: A Multidimensional Assessment Using OECD Health Care Quality Indicators (2008-2023).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42167354/",
-   "year": "2026",
-   "journal": "Journal of preventive medicine and public health = Yebang Uihakhoe chi",
-   "preview": "Objectives Assessing healthcare quality at the national level is essential for evaluating health system performance and identifying areas requiring improvement. This study examined long-term trends in healthcare quality in Korea from 2008 to 2023 using internationally comparable indicators. Methods We conducted a trend analysis of healthcare quality in Korea using the Organization for Economic Cooperation and Development (OECD) Health Care Quality and Outcomes framework and quality indicators. Indicators across multiple domains, including acute care, primary care, prescribing in primary care, mental healthcare, and patient experiences, were analyzed and compared with OECD averages. Results H",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42178694",
-   "source": "lit",
-   "title": "Impacting Well-Being and Resiliency of Pediatric Critical-Care Nurses Through Implementation of MINDBODYSTRONG.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42178694/",
-   "year": "2026",
-   "journal": "Worldviews on evidence-based nursing",
-   "preview": "Background Growing numbers of clinicians are dealing with mental and behavioral health issues, including burnout, depression, and suicidal ideation. Prevalence of these conditions in pediatric critical-care (PCC) nurses is reported to be as high as 42%-77%. Purpose The purpose of this evidence-based quality improvement project was to implement a cognitive behavioral skills-building (CBSB) program to improve well-being and resiliency in PCC nurses. Implementation plan The 7-week MINDBODYSTRONG (MBS) program was implemented with two cohorts of neonatal/PCC nurses in a 222-bed academic, tertiary care pediatric hospital, using a virtual platform and offering 1 sequential session per week. Each p",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42179399",
-   "source": "lit",
-   "title": "Evaluation of an Adverse Childhood Experiences Screening Program for Pregnant Patients in Rural Missouri.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42179399/",
-   "year": "2026",
-   "journal": "Journal of child & adolescent trauma",
-   "preview": "Adverse Childhood Experiences (ACEs) are defined as exposure to traumatic conditions from birth until age 18 years. Exposure to ACEs is associated with poor health outcomes and increased risks of chronic conditions such as obesity, heart disease, diabetes, stroke, and cancer. Pregnant women who have experienced ACEs have increased rates of depression, anxiety, post-traumatic stress symptoms, substance abuse and suicidality. The high prevalence of ACEs justifies screening, early support and interventions. This Quality Improvement Project was an evaluation of an existing ACEs screening program initiated in 2019 at an Obstetrics and Gynecology clinic in Northeast Missouri. It was aimed at scree",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42187569",
-   "source": "lit",
-   "title": "The Implementation of a Caregiver Distress Screening Initiative in a Pediatric Oncology Healthcare Setting: A Quality Improvement Project.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42187569/",
-   "year": "2026",
-   "journal": "Current oncology (Toronto, Ont.)",
-   "preview": "Background : Parents of children with cancer often experience significant stressors that can heighten distress and impact overall well-being. Despite recommendations supporting distress screening for adult and pediatric patients with cancer, systematic assessment of parent or caregiver distress in pediatric oncology settings remains limited. This Quality Improvement initiative aimed to implement routine distress screening for adult caregivers of pediatric patients with brain and solid tumors at our institution. Methods : Using the 18-item CancerSupportSource™-Caregiver (CSS-CG) instrument, our social work team invited eligible caregivers to complete monthly electronic distress screeners whil",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42189053",
-   "source": "lit",
-   "title": "Women's heart centres: a clinical consensus statement of the European Association of Cardiovascular Imaging (EACVI), the European Association of Percutaneous Cardiovascular Interventions (EAPCI), the Heart Failure Association (HFA), and the Association for Acute CardioVascular Care (ACVC) of the ESC.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42189053/",
-   "year": "2026",
-   "journal": "European heart journal",
-   "preview": "Cardiovascular disease is the leading cause of death in women, yet significant disparities persist in diagnosis, treatment, and research representation. This clinical consensus statement outlines the rationale and framework for establishing women's heart centres (WHCs) in Europe. Women's heart centres are proposed as hub-and-spoke reference networks embedded within existing cardiovascular systems, delivering multidisciplinary, sex-sensitive care across the life course. The document defines referral pathways, operational standards, and core and advanced training competencies in women's cardiovascular health. Key domains include ischaemia/myocardial infarction with non-obstructive coronary art",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42194427",
-   "source": "lit",
-   "title": "The Development and Implementation of a Veteran Family Stress Screening Tool.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42194427/",
-   "year": "2026",
-   "journal": "Healthcare (Basel, Switzerland)",
-   "preview": "Background/Objectives : Military and Veteran families face unique challenges, including deployment-related difficulties and transitions, mental health issues, educational setbacks, and more. The needs of Veteran families, specifically, are often overlooked and research among this population is insufficient. In an effort to promote the well-being of children of Veterans and their families, we developed a screening tool for identifying family needs and a workflow to implement the screening tool within the Veterans Health Administration. The objective of this quality improvement initiative was to then provide those in need with appropriate referrals and connect them to timely care. Methods : Th",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42210359",
-   "source": "lit",
-   "title": "Language barriers, mobility, and health equity: clinical risks, economic burden, and policy options for universal language access.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42210359/",
-   "year": "2026",
-   "journal": "International journal for equity in health",
-   "preview": "Background International mobility has intensified routine contact between health systems and patients who do not speak the dominant language of care. In these encounters, language discordance is not a minor inconvenience but a mechanism through which existing social inequalities may be translated into delayed access, unsafe care, weaker informed consent, lower trust, and inefficient use of resources. Despite a substantial literature showing that professional interpreters improve communication and patient experience, interpreter provision remains uneven, especially in urgent care, off-hours care, and encounters involving less common languages. Methods This article presents an expanded narrati",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42220726",
-   "source": "lit",
-   "title": "Adherence to ECG Monitoring Before Initiating Antipsychotics in Psychiatric Inpatients at Sultan Qaboos University Hospital: A Clinical Audit.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42220726/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Background Antipsychotic medications are associated with QT interval prolongation and an increased risk of serious arrhythmias. Clinical guidelines, therefore, recommend baseline electrocardiogram (ECG) monitoring prior to initiation. This audit evaluated the compliance of baseline ECG monitoring before the initiation of antipsychotic medications in psychiatric inpatients at Sultan Qaboos University Hospital (SQUH) and explored the association of demographic and clinical factors. Methods A retrospective review was conducted of all psychiatric inpatients who were started on antipsychotics from January to December 2023. The records were checked to see if the ECGs were documented before the tre",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42221367",
-   "source": "lit",
-   "title": "Trends in HIV Viral Suppression in the POP-UP Low-Barrier Care Program for People With HIV Experiencing Homelessness or Unstable Housing.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42221367/",
-   "year": "2026",
-   "journal": "Open forum infectious diseases",
-   "preview": "Background Human immunodeficiency virus (HIV) viral suppression remains suboptimal among people with HIV (PWH) facing barriers such as homelessness, substance use, and mental health disorders. In 2019, Ward 86 launched the POP-UP program, a low-barrier HIV care model serving PWH with unstable housing and difficulty engaging in care. In 2021, we introduced long-acting antiretroviral therapy (LA-ART), including for PWH unable to attain viral suppression on oral antiretroviral therapy. This study evaluates temporal trends in viral suppression and mortality rates within the POP-UP program. Methods We conducted a retrospective cohort study of PWH enrolled in the POP-UP program between August 2019",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42223821",
-   "source": "lit",
-   "title": "A pilot study on implementing a pharmacist-led holistic smoking cessation clinic in a psychiatric hospital.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42223821/",
-   "year": "2026",
-   "journal": "Discover mental health",
-   "preview": "Background Smoking prevalence remains disproportionately high among individuals with psychiatric disorders. In Thailand, structured smoking cessation services are rarely embedded within routine psychiatric care. This pilot study describes the development and early evaluation of a pharmacist-led holistic smoking cessation clinic integrated into a tertiary psychiatric hospital in Northeastern Thailand. Methods This hospital-based service development project employed a two-phase design. Phase 1 involved stakeholder-informed co-design of the service model. Phase 2 consisted of pilot implementation among psychiatric outpatients with stable mental health status. During the recruitment period, 22 p",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42225373",
-   "source": "lit",
-   "title": "Multidisciplinary approach to reducing falls for people with dementia on an older adult mental health ward.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42225373/",
-   "year": "2026",
-   "journal": "BMJ open quality",
-   "preview": "Background Falls can present a significant cost to individuals, their loved ones and the healthcare system. People with dementia on inpatient wards are at increased risk of falls, making this an important patient safety issue. Aim The aim of the project was to reduce falls rate on an older adult mental health ward by 30% (from an average of 5.4 to 3.7 per 1000 occupied bed days) by September 2024. Methods Using quality improvement methodology, a multidisciplinary team tested interventions to enhance therapeutic engagement, strengthen supportive nursing observations, mitigate medication-related risks and improve the ward environment. Results The project surpassed its aim, reducing falls rate ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42226855",
-   "source": "lit",
-   "title": "Improving Psychiatric History-Taking Documentation: A Quality Improvement Audit and Re-Audit.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42226855/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Purpose Accurate psychiatric history taking is fundamental to diagnosis, formulation, treatment planning, and patient safety. This comparative audit evaluated the impact of training interventions on the completeness of psychiatric history documentation, compared outcomes across two audit cycles, and identified ongoing documentation deficits. Patients and methods A clinical audit and re-audit were carried out in a community mental health service. The first audit cycle took place in July 2025 and the second in December 2025. In each cycle, 10 first-assessment psychiatric records of newly referred patients were reviewed. Each record was assessed according to the psychiatric history-taking domai",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42236027",
-   "source": "lit",
-   "title": "Workplace violence prevention training in psychiatric emergency services.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42236027/",
-   "year": "2026",
-   "journal": "Archives of psychiatric nursing",
-   "preview": "Intro Employees in healthcare experience the highest rates of workplace violence, and these violent events are increasing. The rate is elevated in the psychiatric emergency service (PES), and while training programs have been established and studied in other settings, such as general emergency departments, inpatient psychiatric units, training to specifically address this risk in PES is not well-established. Aims This quality improvement project designed a program specifically to address workplace violence in PES. The purpose of this QI project is to increase staff self-confidence in managing patients who present with aggressive behaviors. Methods A multidisciplinary training program, Situat",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42236996",
-   "source": "lit",
-   "title": "Advancing equitable postpartum depression screening in a level-IV NICU: a quality improvement approach shaped by planned experimentation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42236996/",
-   "year": "2026",
-   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
-   "preview": "Background Given the incidence and impact of postpartum depression (PPD) on families in the NICU, we aimed to increase the percentage of birthing parents screened for PPD from 0 to 90% over 18-months and provide psychosocial support. Methods Planned experimentation was used to design an effective screening framework in a level IV NICU. Interventions included process standardization, electronic health record (EHR) support, and data visualization for feedback. Data were displayed on a control chart and stratified for race and language to ensure equitable delivery. Results Provider screening utilizing the PHQ-2 proved the most reliable screening framework in our context. Screening rates increas",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42238175",
-   "source": "lit",
-   "title": "Bridging the Gap: A Cross-Sectional Study of Hemodialysis Services and Patient Psychosocial Burden in Semi-urban Punjab, Pakistan.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42238175/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Background Chronic kidney disease progressing to end-stage renal disease (ESRD) poses a significant public health challenge, particularly in resource-constrained settings. This clinical audit aimed to evaluate patient satisfaction, clinical practices, and the psychosocial burden among hemodialysis patients at secondary care facilities in Pakistan, benchmarking against Kidney Disease Outcomes Quality Initiative (KDOQI) and Kidney Disease: Improving Global Outcomes (KDIGO) standards. Methods A cross-sectional clinical audit was conducted among 100 ESRD patients receiving maintenance hemodialysis. Data regarding demographic profiles, clinical care standards, patient education, and psychosocial ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42238971",
-   "source": "lit",
-   "title": "Effect of depression screening on future depressive symptoms in a persistent pain population: mediation analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42238971/",
-   "year": "2026",
-   "journal": "Pain reports",
-   "preview": "Introduction Clinical guidelines for persistent pain recommend screening for psychosocial factors. However, little is known about whether completing a structured depression questionnaire within a clinical encounter is associated with subsequent depressive symptom trajectories. Objective To evaluate whether exposure to such a questionnaire is associated with depressive symptoms at 6-month follow-up, and, if so, whether the association remains after removing the effects of referral to, or engagement with, psychological care. Methods We analysed clinical audit data from patients with persistent pain who were quasi-randomly allocated to complete full depression screening using the Patient Health",
-   "harvested": "2026-12-09"
   }
  ]
 }
