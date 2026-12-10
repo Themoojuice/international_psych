@@ -621,5 +621,494 @@
    "surprising": 3,
    "transferable": 5
   }
+ },
+ {
+  "id": "pfd-2025-0566",
+  "keep": false,
+  "reason": "Prison ACCT and keyworker failings; prison-only."
+ },
+ {
+  "id": "pfd-2025-0565",
+  "keep": false,
+  "reason": "Prison psychology staffing gap; prison-only."
+ },
+ {
+  "id": "pfd-2025-0556",
+  "keep": true,
+  "reason": "Long-term lorazepam stopped abruptly on admission for ECT by a doctor who had not read the records, with no risk review, no nursing briefing, and observations done as tick-box location checks.",
+  "type": "pitfall",
+  "title": "Never stop long-term benzodiazepines abruptly on admission without a risk review",
+  "lesson": "An older man with treatment-resistant depression and repeated suicide attempts was admitted directly for ECT, bypassing gatekeeping. The admitting doctor did not know he had taken daily lorazepam for 14 months and stopped it abruptly without reading the records, telling him or his family, or alerting nurses to the raised risk. Support workers did intermittent observations as fixed 15-minute location checks with no engagement, ward audits claimed 100%, and he died in an unlocked shower room with a cord he had been allowed to keep.",
+  "setting": "Older adult acute inpatient unit, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The admitting doctor did not know about 14 months of daily lorazepam",
+    "quote": "She was unaware that Steve had been prescribed daily Lorazepam in the community for some 14 months (alongside antidepressant medication)."
+   },
+   {
+    "point": "Medication changes were not passed to nurses, who therefore did not raise observation",
+    "quote": "The reviewing doctor failed to ensure that the nursing (and therefore support worker) staff were made aware of the abrupt medication changes and the potential impact on Steve’s risk and, consequently, their heightened role in risk management through (ongoing) therapeutic observation and engagement;"
+   },
+   {
+    "point": "Intermittent observations were done on a fixed clock with no engagement, and audits missed it",
+    "quote": "Members of support staff demonstrably misunderstood (and appear to still misunderstand) the nature and purpose of Level 2 ‘intermittent’ (4 to 5 times) hourly observations, apparently routinely conducting such observations every 15 minutes on the hour, the quarter past and so on."
+   }
+  ],
+  "qld_transferability": "Fully transferable. Admission medication reconciliation in QLD should include the Viewer or QScript dispensing history, and stopping a dependent benzodiazepine before ECT needs a taper, a conversation with the patient, and a nursing alert. Predictable fixed-interval observations are a common local finding too.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0553",
+  "keep": true,
+  "reason": "Lethal deliberate overdose managed at home because paramedics, GP and crisis line each assumed someone else owned the capacity and Mental Health Act decision.",
+  "type": "pitfall",
+  "title": "Treat a refused medically serious overdose as a medical emergency, not a crisis referral",
+  "lesson": "An older man took a large deliberate overdose of metformin and indapamide and refused hospital. Paramedics and the GP each judged him to have capacity; the crisis line said it would not attend until the next day and told them to ask the GP to request an assessment, and the GP said it was a crisis team matter. He was left at home, deteriorated overnight with lactic acidosis, and died after arrival in hospital the next morning.",
+  "setting": "Ambulance service, primary care and mental health crisis line, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "coercion",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The crisis line deferred a patient the paramedic warned would not survive",
+    "quote": "The paramedic made contact with the clinical access line (CAL) at NHCT who advised that they would not attend until the next day and that they should ask the GP to make a mental health act assessment referral. The paramedic advised them that Mr Kannan would not survive."
+   },
+   {
+    "point": "Each service believed another was responsible for initiating an assessment",
+    "quote": "I heard evidence from NHCT that it would be for either the family, GP or the attending medical practitioner, in this case EMAS, to request a MHA assessment. There is a clear lack of understanding between these service providers as to what actions should be taken and by whom."
+   }
+  ],
+  "qld_transferability": "Transferable. In QLD, ambulance officers and police can use an emergency examination authority under the Public Health Act for someone at imminent risk, and the MHA 2016 provides for a recommendation for assessment; crisis lines should advise on this rather than defer. A capacity assessment in a suicidal person refusing treatment for a lethal overdose deserves a second, senior opinion in real time.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0552",
+  "keep": true,
+  "reason": "Detained patient with an embedded self-harm foreign body and reduced mobility died of PE; no VTE prophylaxis, no joint psychiatry-orthopaedic MDT on removal.",
+  "type": "pitfall",
+  "title": "Reassess VTE risk weekly on mental health wards, especially after self-harm injuries",
+  "lesson": "A detained young woman with repeated foreign-body insertion into an old leg wound was transferred between trusts against her wishes and self-harmed daily. A foreign body was left in her leg after orthopaedics advised against removal, the wound became infected and she became less mobile. Chest pain and leg swelling were met with an ECG but no examination, and she died of a pulmonary embolus; the trust admitted that VTE prophylaxis would probably have saved her.",
+  "setting": "Adult acute inpatient unit and general hospital, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Chest pain and leg swelling were assessed without a physical examination",
+    "quote": "On 26 May 2024, Sophie began to complain of chest pain and swelling to her left leg. An ECG was carried out and reviewed by a doctor, though no physical examination was carried out."
+   },
+   {
+    "point": "Failure to consider VTE prophylaxis was causative",
+    "quote": "The failure to consider VTE prophylaxis was also causative, and had Sophie been prescribed enoxaparin or similar on or around 14 May 2024, she probably would have survived."
+   },
+   {
+    "point": "No mechanism prompted a joint psychiatry and surgical decision on the foreign body",
+    "quote": "There is no embedded mechanism for arranging MDT meetings, or indeed for any liaison or contact between these teams, in such cases."
+   }
+  ],
+  "qld_transferability": "Fully transferable. QLD mental health wards often lack routine VTE reassessment; risk rises with leg wounds, infection, immobility, antipsychotics and restraint. Unilateral leg swelling plus chest pain on a ward needs a Wells score and examination, not just an ECG. Foreign-body self-harm benefits from a scheduled CL-surgical case conference.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0551",
+  "keep": false,
+  "reason": "Commissioning-level concern about ED boarding for mental health crises; not specific enough for a service to act on."
+ },
+ {
+  "id": "pfd-2025-0549",
+  "keep": true,
+  "reason": "Contact frequency reduced at the same MDT that switched antipsychotics; a simple, copyable rule.",
+  "type": "pitfall",
+  "title": "Do not step down contact frequency at the same time as an antipsychotic switch",
+  "lesson": "A man with psychosis had his community contact stepped down from weekly to fortnightly at the same MDT where olanzapine was stopped and risperidone started with gradual titration. The medication change was not weighed in the contact decision, and he died during a psychotic episode with command hallucinations. The coroner accepted it might not have changed the outcome but held that a significant medication change should automatically count when setting contact levels.",
+  "setting": "Community mental health team, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "early-psychosis",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Contact was reduced at the same meeting as a major antipsychotic switch",
+    "quote": "When Mr Dandou-Dambelle was discussed at an ELFT multi disciplinary meeting on 9 April 2025, his level of contact was changed from red (weekly) to amber (fortnightly)."
+   },
+   {
+    "point": "A significant medication change should automatically inform contact level",
+    "quote": "However, in deciding level of contact from the mental health services, it does seem worthy of automatic consideration that the patient’s medication has been altered significantly."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD case review and acuity rating systems: add 'medication change in the last four weeks' as a mandatory field when stepping down contact. A cross-titration window, with partial cover from both drugs, is a known relapse risk period.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0548",
+  "keep": false,
+  "reason": "Police missing-person transfer between forces; police-only."
+ },
+ {
+  "id": "pfd-2025-0542",
+  "keep": true,
+  "reason": "After disclosed deliberate overdoses, GP kept issuing 28-day repeats of amitriptyline, zopiclone, diazepam and pregabalin without review; AOD service concerns not acted on.",
+  "type": "pitfall",
+  "title": "Review and shorten dispensing intervals after any disclosed prescription overdose",
+  "lesson": "A young woman with substance use and repeated overuse of prescribed sedatives told her GP twice that she had overdosed on her prescription medicines, and her drug and alcohol service also emailed the practice about a deliberate overdose. Repeat prescriptions for amitriptyline, diazepam, mirtazapine, pregabalin, zopiclone and lamotrigine continued at 28-day intervals with no review. She died of amitriptyline and zopiclone toxicity.",
+  "setting": "Primary care and community drug and alcohol service, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "substance",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Large 28-day repeat prescriptions continued after a disclosed overdose",
+    "quote": "Although Miss Jones was signposted to Mental Health Services by her GP, her prescription medications do not appear to have been reviewed and the GP surgery continued to prescribe repeat medications in large amounts at 28 day frequency without any further review subsequent to her appointment on 25/2/2025."
+   },
+   {
+    "point": "No rationale was recorded for not reducing supply",
+    "quote": "There is no clinical rationale recorded for the continued prescribing of Miss Jones’s repeat medications in terms of managing Miss Jones’s risk of overdose given her recent disclosure e.g. reducing the frequency to 7 days rather than 28 days."
+   }
+  ],
+  "qld_transferability": "Transferable. In QLD, QScript shows monitored medicines (benzodiazepines, zopiclone, pregabalin) but not amitriptyline, the most lethal drug here. When a mental health or AOD service learns of an overdose it should write explicitly asking the GP to rationalise TCAs and arrange staged supply, rather than assuming the GP will act.",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0541",
+  "keep": false,
+  "reason": "Handover of psychosocial drug support between prisons; prison-only."
+ },
+ {
+  "id": "pfd-2025-0540",
+  "keep": false,
+  "reason": "Height safety of a council car park; estates and local authority action, not a mental health service lesson."
+ },
+ {
+  "id": "pfd-2025-0538",
+  "keep": true,
+  "reason": "CAMHS closed a paediatrician's referral because it lacked phone numbers, costing six weeks; a simple intake rule.",
+  "type": "pitfall",
+  "title": "Never close a referral for missing contact details without chasing the referrer",
+  "lesson": "A community paediatrician referred a traumatised, vulnerable child to CAMHS. The referral had no contact numbers, so it was closed with no further enquiry, and action only began after a second referral 42 days after the first. The delay did not cause the death, but the coroner flagged the absence of any effort to find the missing details.",
+  "setting": "Child and adolescent mental health service intake, NHS Wales",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The referral was closed solely because contact numbers were missing",
+    "quote": "This identified the need for support, care and treatment to be provided to a traumatised, vulnerable child, however as the referral did not contain any contact numbers, the referral was closed without any additional enquiries being made to further the matter."
+   },
+   {
+    "point": "Six weeks were lost before any action",
+    "quote": "A further referral was received on 31 May 2022 and was then accepted by CAMHS, representing a delay of 42 days from the original paediatrician’s referral to any action being taken."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD CYMHS and adult intake. An easy audit: how many referrals were closed or returned for administrative reasons last quarter, and was the referrer contacted each time?",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0536",
+  "keep": false,
+  "reason": "Prison reception screening missing past self-harm history in records; prison-only."
+ },
+ {
+  "id": "pfd-2025-0533",
+  "keep": true,
+  "reason": "Rehabilitation unit relied on individual risk assessments for garden access while an unprotected fire escape gave roof access; environmental audit gap in lower-security settings.",
+  "type": "pitfall",
+  "title": "Audit height and roof access in rehabilitation units, not just acute wards",
+  "lesson": "A forensic patient with schizophrenia, persistent command hallucinations and a past jump from a bridge was on hourly observations in a 10-bed rehabilitation unit, appearing settled and planning discharge. He reached the roof via an unprotected fire escape off the garden and died from a fall. No environmental risk assessment had covered the fire escape; the trust relied on individual risk assessments for garden access.",
+  "setting": "Community-based forensic rehabilitation unit, NHS England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "An unprotected fire escape off the garden gave easy roof access and had never been assessed",
+    "quote": "No environmental risk assessment had been completed regarding how accessible the fire escape was and how it easily provided access to the roof due to inadequate railings at the top of the staircase."
+   },
+   {
+    "point": "The trust relied on individual patient risk assessments instead",
+    "quote": "The trust relied on individual risk assessments when considering what controls were required for individual patients when accessing the garden."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD community care units, secure and extended rehabilitation units, which are often ex-residential buildings with less environmental scrutiny than acute wards. Include fire escapes, roofs and gardens in the annual environmental audit; a settled presentation with ongoing command hallucinations is not low risk.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0530",
+  "keep": false,
+  "reason": "Weekend court liaison and diversion staffing; UK-specific service hours concern without a broader lesson."
+ },
+ {
+  "id": "lit-43156855",
+  "keep": false,
+  "reason": "Interdisciplinary ABA clinic evaluation measuring staff respect and collaboration only."
+ },
+ {
+  "id": "lit-42388464",
+  "keep": false,
+  "reason": "Qualitative needs assessment; no intervention or outcome."
+ },
+ {
+  "id": "lit-42311139",
+  "keep": false,
+  "reason": "Descriptive profile of help-seeking veterans; no service change evaluated."
+ },
+ {
+  "id": "lit-42310539",
+  "keep": true,
+  "reason": "Australian 'missing middle' model embedding tertiary clinicians in headspace, six years and 981 young people, with HoNOSCA and K10 outcomes.",
+  "type": "pearl",
+  "title": "Embed tertiary youth mental health clinicians inside headspace for the missing middle",
+  "lesson": "A Victorian public youth service placed a tertiary-level team inside headspace centres to treat young people aged 12-25 too severe for enhanced primary care but not eligible for public mental health services, and to give specialist consultation to headspace staff. Over six years it saw 981 young people; 67% showed clinically and statistically significant improvement on pre-post measures including HoNOSCA, 81.4% reported improvement on the K10, and 90% were satisfied. It is an uncontrolled pre-post evaluation, so the size of the effect is uncertain.",
+  "setting": "Public infant, child and youth mental health service co-located in headspace centres, Melbourne",
+  "countries": [
+   "AU"
+  ],
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Tertiary interventions were delivered inside trusted headspace sites, with consultation to headspace staff",
+    "quote": "The Youth Engagement & Treatment Team Initiative (YETTI) was implemented in the federal Eastern metropolitan health region of Victoria, Australia, to deliver tertiary-level mental health interventions within trusted headspace sites, and to provide specialist consultation to their staff."
+   },
+   {
+    "point": "Two-thirds improved significantly on symptoms and functioning",
+    "quote": "Pre-post outcome comparisons demonstrated clinically and statistically significant improvements in symptoms and functioning for 67% of the cohort, including reductions in Health of the Nation Outcome Scale Child Adolescent total and scale scores (F = 600.48, df = 1,582, p < 0.001)."
+   }
+  ],
+  "qld_transferability": "Highly transferable: QLD has the same headspace and HHS split and the same missing-middle gap. A CYMHS or youth mental health team could outpost clinicians into headspace with shared-care rules. The lack of a comparison group means the improvement partly reflects regression to the mean.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42304544",
+  "keep": false,
+  "reason": "Study protocol without results."
+ },
+ {
+  "id": "lit-42299379",
+  "keep": false,
+  "reason": "University cooking curriculum; not mental health service practice."
+ },
+ {
+  "id": "lit-42299025",
+  "keep": false,
+  "reason": "US paediatric ED opioid alerts with small absolute gains; limited relevance to QLD adolescent presentations."
+ },
+ {
+  "id": "lit-42297549",
+  "keep": false,
+  "reason": "Narrative description of bridging models with no outcome data."
+ },
+ {
+  "id": "lit-42297546",
+  "keep": false,
+  "reason": "Descriptive account of a crisis continuum; no outcome reported in the abstract."
+ },
+ {
+  "id": "lit-42295108",
+  "keep": false,
+  "reason": "School nurse screening pilot with eight students; feasibility only."
+ },
+ {
+  "id": "lit-42290282",
+  "keep": true,
+  "reason": "Pathway cut routine bloods for paediatric psychiatric admissions from 96% to 21% with no adverse clinical impact; copyable medical clearance change.",
+  "type": "practice-point",
+  "title": "Stop routine blood panels for medically well young people before psychiatric admission",
+  "lesson": "A paediatric ED used a 100-day Lean Six Sigma project to implement an evidence-based pathway for young people needing psychiatric admission. Routine laboratory testing fell from 96% to 20.8% of admissions and admission costs fell 10%, with no adverse impact on clinical outcomes. Testing was kept for clinical indications rather than done as a blanket screen.",
+  "setting": "Paediatric emergency department and inpatient psychiatry unit, Miami",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "physical",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Routine testing fell from almost all to about a fifth of admissions",
+    "quote": "After implementation, routine laboratory testing decreased from 96% to 20.8%."
+   },
+   {
+    "point": "Costs fell with no harm detected",
+    "quote": "Overall costs associated with psychiatry admission in our institution decreased by 10%, with no adverse impact on clinical outcomes."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD EDs and adolescent units where blanket 'medical clearance' bloods delay transfer. Keep targeted tests (drug screen when it changes management, baseline metabolic bloods once on the unit for antipsychotic starts). US cost framing does not carry over, but ED length of stay does.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42289751",
+  "keep": false,
+  "reason": "Qualitative study of quality managers and national indicator appeals; no clinical lesson."
+ },
+ {
+  "id": "lit-42285644",
+  "keep": false,
+  "reason": "Vascular surgery follow-up review; not mental health."
+ },
+ {
+  "id": "lit-42267427",
+  "keep": false,
+  "reason": "Hepatology expert opinion on MASLD care pathways; not mental health."
+ },
+ {
+  "id": "lit-42266862",
+  "keep": false,
+  "reason": "General hospital nursing delirium guideline implementation; intervention and effect too loosely reported to copy."
+ },
+ {
+  "id": "lit-42266066",
+  "keep": false,
+  "reason": "Qualitative analysis of public videos; no service change or outcome."
+ },
+ {
+  "id": "lit-42261584",
+  "keep": true,
+  "reason": "Australian inpatient audit of prazosin for post-traumatic nightmares with outcomes and tolerability; useful local data given the contested trial evidence.",
+  "type": "practice-point",
+  "title": "Prazosin for post-traumatic nightmares on acute wards: worth a trial, watch blood pressure",
+  "lesson": "An audit of 50 adult inpatients on Monash Health acute wards prescribed prazosin for post-traumatic nightmares for at least 7 days found median CGI-S fell from 5 to 2 by discharge, with median CGI-I of 2 ('much improved'). Discontinuation, mostly for dizziness or hypotension, occurred in 12 of 114 patients started. There was no control group and ratings were retrospective and subjective, and admission itself confounds improvement.",
+  "setting": "Acute adult public psychiatric inpatient units, Melbourne",
+  "countries": [
+   "AU"
+  ],
+  "themes": [
+   "psychopharm"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Severity improved markedly by discharge",
+    "quote": "The median CGI-S improved from 5 (\"markedly ill\") to 2 (\"borderline mentally ill\"), representing a 3-point reduction (p < .01)."
+   },
+   {
+    "point": "About one in ten stopped, mostly for dizziness or hypotension",
+    "quote": "Prazosin was discontinued in 12 of 114 patients, most commonly due to dizziness or hypotension."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD acute units; prazosin is TGA-registered and PBS-listed for hypertension, so this is off-label use. The large negative US veterans trial means this uncontrolled audit should not be over-read, but a time-limited trial with orthostatic BP checks and a target-symptom rating is reasonable.",
+  "scores": {
+   "actionable": 4,
+   "evidence": 1,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42261533",
+  "keep": false,
+  "reason": "Education session measuring knowledge in ten residents; education-only."
+ },
+ {
+  "id": "lit-42260818",
+  "keep": false,
+  "reason": "Meta-analysis of holographic scraping for insomnia; not a service change and low-quality trial base."
+ },
+ {
+  "id": "lit-42249697",
+  "keep": false,
+  "reason": "Home visiting programme with depressive-symptom change reported without figures; too vague to act on."
+ },
+ {
+  "id": "lit-42243960",
+  "keep": false,
+  "reason": "Qualitative peer counsellor experiences; no outcome."
+ },
+ {
+  "id": "lit-42241060",
+  "keep": false,
+  "reason": "Opinion piece on US outcome benchmarks."
+ },
+ {
+  "id": "lit-42240824",
+  "keep": false,
+  "reason": "US maternal health policy analysis."
  }
 ]

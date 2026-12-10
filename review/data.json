@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:45+00:00",
+ "generated": "2026-12-10T18:47+00:00",
  "harvested": {
   "pfd": 160,
   "lit": 320
@@ -41,12 +41,12 @@
   {
    "file": "2026-12-11-0442.json",
    "date": "2026-12-11",
-   "decided": 25,
-   "kept": 16,
-   "accepted": 16,
+   "decided": 63,
+   "kept": 26,
+   "accepted": 26,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 39,
+   "quotes": 61,
    "quotes_failed": 0
   }
  ],
@@ -91,6 +91,51 @@
     "transferable": 5
    },
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hannah-booth-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-11",
+   "score": 16
+  },
+  {
+   "cid": "PFD-2025-0552",
+   "id": "pfd-2025-0552",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Reassess VTE risk weekly on mental health wards, especially after self-harm injuries",
+   "lesson": "A detained young woman with repeated foreign-body insertion into an old leg wound was transferred between trusts against her wishes and self-harmed daily. A foreign body was left in her leg after orthopaedics advised against removal, the wound became infected and she became less mobile. Chest pain and leg swelling were met with an ECG but no examination, and she died of a pulmonary embolus; the trust admitted that VTE prophylaxis would probably have saved her.",
+   "setting": "Adult acute inpatient unit and general hospital, NHS England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "physical"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Chest pain and leg swelling were assessed without a physical examination",
+     "quote": "On [date], [name] began to complain of chest pain and swelling to her left leg. An ECG was carried out and reviewed by a doctor, though no physical examination was carried out."
+    },
+    {
+     "point": "Failure to consider VTE prophylaxis was causative",
+     "quote": "The failure to consider VTE prophylaxis was also causative, and had [name] been prescribed enoxaparin or similar on or around [date], she probably would have survived."
+    },
+    {
+     "point": "No mechanism prompted a joint psychiatry and surgical decision on the foreign body",
+     "quote": "There is no embedded mechanism for arranging MDT meetings, or indeed for any liaison or contact between these teams, in such cases."
+    }
+   ],
+   "qld": "Fully transferable. QLD mental health wards often lack routine VTE reassessment; risk rises with leg wounds, infection, immobility, antipsychotics and restraint. Unilateral leg swelling plus chest pain on a ward needs a Wells score and examination, not just an ECG. Foreign-body self-harm benefits from a scheduled CL-surgical case conference.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-towle-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
@@ -238,6 +283,96 @@
    "score": 15
   },
   {
+   "cid": "PFD-2025-0556",
+   "id": "pfd-2025-0556",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Never stop long-term benzodiazepines abruptly on admission without a risk review",
+   "lesson": "An older man with treatment-resistant depression and repeated suicide attempts was admitted directly for ECT, bypassing gatekeeping. The admitting doctor did not know he had taken daily lorazepam for 14 months and stopped it abruptly without reading the records, telling him or his family, or alerting nurses to the raised risk. Support workers did intermittent observations as fixed 15-minute location checks with no engagement, ward audits claimed 100%, and he died in an unlocked shower room with a cord he had been allowed to keep.",
+   "setting": "Older adult acute inpatient unit, NHS England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "psychopharm",
+    "suicide",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The admitting doctor did not know about 14 months of daily lorazepam",
+     "quote": "She was unaware that Steve had been prescribed daily Lorazepam in the community for some 14 months (alongside antidepressant medication)."
+    },
+    {
+     "point": "Medication changes were not passed to nurses, who therefore did not raise observation",
+     "quote": "The reviewing doctor failed to ensure that the nursing (and therefore support worker) staff were made aware of the abrupt medication changes and the potential impact on Steve’s risk and, consequently, their heightened role in risk management through (ongoing) therapeutic observation and engagement;"
+    },
+    {
+     "point": "Intermittent observations were done on a fixed clock with no engagement, and audits missed it",
+     "quote": "Members of support staff demonstrably misunderstood (and appear to still misunderstand) the nature and purpose of Level 2 ‘intermittent’ (4 to 5 times) hourly observations, apparently routinely conducting such observations every 15 minutes on the hour, the quarter past and so on."
+    }
+   ],
+   "qld": "Fully transferable. Admission medication reconciliation in QLD should include the Viewer or QScript dispensing history, and stopping a dependent benzodiazepine before ECT needs a taper, a conversation with the patient, and a nursing alert. Predictable fixed-interval observations are a common local finding too.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-neville-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-11",
+   "score": 15
+  },
+  {
+   "cid": "PFD-2025-0549",
+   "id": "pfd-2025-0549",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Do not step down contact frequency at the same time as an antipsychotic switch",
+   "lesson": "A man with psychosis had his community contact stepped down from weekly to fortnightly at the same MDT where olanzapine was stopped and risperidone started with gradual titration. The medication change was not weighed in the contact decision, and he died during a psychotic episode with command hallucinations. The coroner accepted it might not have changed the outcome but held that a significant medication change should automatically count when setting contact levels.",
+   "setting": "Community mental health team, NHS England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "psychopharm",
+    "early-psychosis",
+    "community"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Contact was reduced at the same meeting as a major antipsychotic switch",
+     "quote": "When Mr [name] was discussed at an ELFT multi disciplinary meeting on [date], his level of contact was changed from red (weekly) to amber (fortnightly)."
+    },
+    {
+     "point": "A significant medication change should automatically inform contact level",
+     "quote": "However, in deciding level of contact from the mental health services, it does seem worthy of automatic consideration that the patient’s medication has been altered significantly."
+    }
+   ],
+   "qld": "Directly transferable to QLD case review and acuity rating systems: add 'medication change in the last four weeks' as a mandatory field when stepping down contact. A cross-titration window, with partial cover from both drugs, is a known relapse risk period.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evan-dandou-dambelle-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-11",
+   "score": 15
+  },
+  {
    "cid": "PFD-2026-0023",
    "id": "pfd-2026-0023",
    "source": "pfd",
@@ -318,6 +453,49 @@
     "transferable": 5
    },
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wendy-eyles-prevention-of-future-death-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-11",
+   "score": 14
+  },
+  {
+   "cid": "PFD-2025-0542",
+   "id": "pfd-2025-0542",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Review and shorten dispensing intervals after any disclosed prescription overdose",
+   "lesson": "A young woman with substance use and repeated overuse of prescribed sedatives told her GP twice that she had overdosed on her prescription medicines, and her drug and alcohol service also emailed the practice about a deliberate overdose. Repeat prescriptions for amitriptyline, diazepam, mirtazapine, pregabalin, zopiclone and lamotrigine continued at 28-day intervals with no review. She died of amitriptyline and zopiclone toxicity.",
+   "setting": "Primary care and community drug and alcohol service, NHS England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "psychopharm",
+    "substance",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Large 28-day repeat prescriptions continued after a disclosed overdose",
+     "quote": "Although Miss [name] was signposted to Mental Health Services by her GP, her prescription medications do not appear to have been reviewed and the GP surgery continued to prescribe repeat medications in large amounts at 28 day frequency without any further review subsequent to her appointment on [date]."
+    },
+    {
+     "point": "No rationale was recorded for not reducing supply",
+     "quote": "There is no clinical rationale recorded for the continued prescribing of Miss [name]’s repeat medications in terms of managing Miss [name]’s risk of overdose given her recent disclosure e.g. reducing the frequency to 7 days rather than 28 days."
+    }
+   ],
+   "qld": "Transferable. In QLD, QScript shows monitored medicines (benzodiazepines, zopiclone, pregabalin) but not amitriptyline, the most lethal drug here. When a mental health or AOD service learns of an overdose it should write explicitly asking the GP to rationalise TCAs and arrange staged supply, rather than assuming the GP will act.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danielle-jones-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
@@ -589,6 +767,133 @@
    "score": 13
   },
   {
+   "cid": "PFD-2025-0553",
+   "id": "pfd-2025-0553",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Treat a refused medically serious overdose as a medical emergency, not a crisis referral",
+   "lesson": "An older man took a large deliberate overdose of metformin and indapamide and refused hospital. Paramedics and the GP each judged him to have capacity; the crisis line said it would not attend until the next day and told them to ask the GP to request an assessment, and the GP said it was a crisis team matter. He was left at home, deteriorated overnight with lactic acidosis, and died after arrival in hospital the next morning.",
+   "setting": "Ambulance service, primary care and mental health crisis line, NHS England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "suicide",
+    "coercion",
+    "physical"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The crisis line deferred a patient the paramedic warned would not survive",
+     "quote": "The paramedic made contact with the clinical access line (CAL) at NHCT who advised that they would not attend until the next day and that they should ask the GP to make a mental health act assessment referral. The paramedic advised them that Mr [name] would not survive."
+    },
+    {
+     "point": "Each service believed another was responsible for initiating an assessment",
+     "quote": "I heard evidence from NHCT that it would be for either the family, GP or the attending medical practitioner, in this case EMAS, to request a MHA assessment. There is a clear lack of understanding between these service providers as to what actions should be taken and by whom."
+    }
+   ],
+   "qld": "Transferable. In QLD, ambulance officers and police can use an emergency examination authority under the Public Health Act for someone at imminent risk, and the MHA 2016 provides for a recommendation for assessment; crisis lines should advise on this rather than defer. A capacity assessment in a suicidal person refusing treatment for a lethal overdose deserves a second, senior opinion in real time.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gunaratnam-kannan-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-11",
+   "score": 13
+  },
+  {
+   "cid": "PFD-2025-0533",
+   "id": "pfd-2025-0533",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Audit height and roof access in rehabilitation units, not just acute wards",
+   "lesson": "A forensic patient with schizophrenia, persistent command hallucinations and a past jump from a bridge was on hourly observations in a 10-bed rehabilitation unit, appearing settled and planning discharge. He reached the roof via an unprotected fire escape off the garden and died from a fall. No environmental risk assessment had covered the fire escape; the trust relied on individual risk assessments for garden access.",
+   "setting": "Community-based forensic rehabilitation unit, NHS England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "An unprotected fire escape off the garden gave easy roof access and had never been assessed",
+     "quote": "No environmental risk assessment had been completed regarding how accessible the fire escape was and how it easily provided access to the roof due to inadequate railings at the top of the staircase."
+    },
+    {
+     "point": "The trust relied on individual patient risk assessments instead",
+     "quote": "The trust relied on individual risk assessments when considering what controls were required for individual patients when accessing the garden."
+    }
+   ],
+   "qld": "Relevant to QLD community care units, secure and extended rehabilitation units, which are often ex-residential buildings with less environmental scrutiny than acute wards. Include fire escapes, roofs and gardens in the annual environmental audit; a settled presentation with ongoing command hallucinations is not low risk.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ricky-monahan-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-11",
+   "score": 13
+  },
+  {
+   "cid": "LIT-42310539",
+   "id": "lit-42310539",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Embed tertiary youth mental health clinicians inside headspace for the missing middle",
+   "lesson": "A Victorian public youth service placed a tertiary-level team inside headspace centres to treat young people aged 12-25 too severe for enhanced primary care but not eligible for public mental health services, and to give specialist consultation to headspace staff. Over six years it saw 981 young people; 67% showed clinically and statistically significant improvement on pre-post measures including HoNOSCA, 81.4% reported improvement on the K10, and 90% were satisfied. It is an uncontrolled pre-post evaluation, so the size of the effect is uncertain.",
+   "setting": "Public infant, child and youth mental health service co-located in headspace centres, Melbourne",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "service",
+    "community"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Tertiary interventions were delivered inside trusted headspace sites, with consultation to headspace staff",
+     "quote": "The Youth Engagement & Treatment Team Initiative (YETTI) was implemented in the federal Eastern metropolitan health region of Victoria, Australia, to deliver tertiary-level mental health interventions within trusted headspace sites, and to provide specialist consultation to their staff."
+    },
+    {
+     "point": "Two-thirds improved significantly on symptoms and functioning",
+     "quote": "Pre-post outcome comparisons demonstrated clinically and statistically significant improvements in symptoms and functioning for 67% of the cohort, including reductions in Health of the Nation Outcome Scale Child Adolescent total and scale scores (F = 600.48, df = 1,582, p < 0.001)."
+    }
+   ],
+   "qld": "Highly transferable: QLD has the same headspace and HHS split and the same missing-middle gap. A CYMHS or youth mental health team could outpost clinicians into headspace with shared-care rules. The lack of a comparison group means the improvement partly reflects regression to the mean.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42310539/",
+   "doi": "10.1177/10398562261458931",
+   "source_title": "Evaluation of an innovative youth mental health service model - bridging the service gap.",
+   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
+   "year": "2026",
+   "date": "2026-12-11",
+   "score": 13
+  },
+  {
    "cid": "PFD-2026-0012",
    "id": "pfd-2026-0012",
    "source": "pfd",
@@ -716,6 +1021,89 @@
    "score": 12
   },
   {
+   "cid": "PFD-2025-0538",
+   "id": "pfd-2025-0538",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Never close a referral for missing contact details without chasing the referrer",
+   "lesson": "A community paediatrician referred a traumatised, vulnerable child to CAMHS. The referral had no contact numbers, so it was closed with no further enquiry, and action only began after a second referral 42 days after the first. The delay did not cause the death, but the coroner flagged the absence of any effort to find the missing details.",
+   "setting": "Child and adolescent mental health service intake, NHS Wales",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The referral was closed solely because contact numbers were missing",
+     "quote": "This identified the need for support, care and treatment to be provided to a traumatised, vulnerable child, however as the referral did not contain any contact numbers, the referral was closed without any additional enquiries being made to further the matter."
+    },
+    {
+     "point": "Six weeks were lost before any action",
+     "quote": "A further referral was received on [date] and was then accepted by CAMHS, representing a delay of 42 days from the original paediatrician’s referral to any action being taken."
+    }
+   ],
+   "qld": "Transferable to QLD CYMHS and adult intake. An easy audit: how many referrals were closed or returned for administrative reasons last quarter, and was the referrer contacted each time?",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caitlin-imber-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-11",
+   "score": 12
+  },
+  {
+   "cid": "LIT-42290282",
+   "id": "lit-42290282",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Stop routine blood panels for medically well young people before psychiatric admission",
+   "lesson": "A paediatric ED used a 100-day Lean Six Sigma project to implement an evidence-based pathway for young people needing psychiatric admission. Routine laboratory testing fell from 96% to 20.8% of admissions and admission costs fell 10%, with no adverse impact on clinical outcomes. Testing was kept for clinical indications rather than done as a blanket screen.",
+   "setting": "Paediatric emergency department and inpatient psychiatry unit, Miami",
+   "countries": [
+    "US"
+   ],
+   "country_text": "",
+   "themes": [
+    "physical",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Routine testing fell from almost all to about a fifth of admissions",
+     "quote": "After implementation, routine laboratory testing decreased from 96% to 20.8%."
+    },
+    {
+     "point": "Costs fell with no harm detected",
+     "quote": "Overall costs associated with psychiatry admission in our institution decreased by 10%, with no adverse impact on clinical outcomes."
+    }
+   ],
+   "qld": "Transferable to QLD EDs and adolescent units where blanket 'medical clearance' bloods delay transfer. Keep targeted tests (drug screen when it changes management, baseline metabolic bloods once on the unit for antipsychotic starts). US cost framing does not carry over, but ED length of stay does.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42290282/",
+   "doi": "10.1097/pec.0000000000003639",
+   "source_title": "A 100-Day Workout Quality Improvement Project to Improve Value for the Care of Mental Health Conditions in a Pediatric Emergency Department.",
+   "journal": "Pediatric emergency care",
+   "year": "2026",
+   "date": "2026-12-11",
+   "score": 12
+  },
+  {
    "cid": "PFD-2025-0638",
    "id": "pfd-2025-0638",
    "source": "pfd",
@@ -754,6 +1142,47 @@
    "source_title": null,
    "journal": null,
    "year": "2025",
+   "date": "2026-12-11",
+   "score": 11
+  },
+  {
+   "cid": "LIT-42261584",
+   "id": "lit-42261584",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Prazosin for post-traumatic nightmares on acute wards: worth a trial, watch blood pressure",
+   "lesson": "An audit of 50 adult inpatients on Monash Health acute wards prescribed prazosin for post-traumatic nightmares for at least 7 days found median CGI-S fell from 5 to 2 by discharge, with median CGI-I of 2 ('much improved'). Discontinuation, mostly for dizziness or hypotension, occurred in 12 of 114 patients started. There was no control group and ratings were retrospective and subjective, and admission itself confounds improvement.",
+   "setting": "Acute adult public psychiatric inpatient units, Melbourne",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "psychopharm"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Severity improved markedly by discharge",
+     "quote": "The median CGI-S improved from 5 (\"markedly ill\") to 2 (\"borderline mentally ill\"), representing a 3-point reduction (p < .01)."
+    },
+    {
+     "point": "About one in ten stopped, mostly for dizziness or hypotension",
+     "quote": "Prazosin was discontinued in 12 of 114 patients, most commonly due to dizziness or hypotension."
+    }
+   ],
+   "qld": "Directly applicable to QLD acute units; prazosin is TGA-registered and PBS-listed for hypertension, so this is off-label use. The large negative US veterans trial means this uncontrolled audit should not be over-read, but a time-limited trial with orthostatic BP checks and a target-symptom rating is reasonable.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 1,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42261584/",
+   "doi": "10.1177/10398562261458938",
+   "source_title": "Prazosin for post-traumatic nightmares: A clinical audit in acute public psychiatric unit patients.",
+   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
+   "year": "2026",
    "date": "2026-12-11",
    "score": 11
   },
@@ -6951,6 +7380,320 @@
    "reason": "Risk assessment without collateral, safety plan resting on a husband who was never consulted or told he could give information despite withdrawn consent.",
    "outcome": "accepted",
    "cid": "PFD-2025-0571"
+  },
+  {
+   "id": "pfd-2025-0566",
+   "title": "Prevention of Future Deaths report 2025-0566 (Lancashire with Blackburn and Darwen)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-taylor-prevention-of-future-deaths-report-2/",
+   "date": "2026-12-11",
+   "reason": "Prison ACCT and keyworker failings; prison-only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0565",
+   "title": "Prevention of Future Deaths report 2025-0565 (Lancashire with Blackburn and Darwen)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-taylor-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Prison psychology staffing gap; prison-only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0556",
+   "title": "Prevention of Future Deaths report 2025-0556 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-neville-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Long-term lorazepam stopped abruptly on admission for ECT by a doctor who had not read the records, with no risk review, no nursing briefing, and observations done as tick-box location checks.",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0556"
+  },
+  {
+   "id": "pfd-2025-0553",
+   "title": "Prevention of Future Deaths report 2025-0553 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gunaratnam-kannan-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Lethal deliberate overdose managed at home because paramedics, GP and crisis line each assumed someone else owned the capacity and Mental Health Act decision.",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0553"
+  },
+  {
+   "id": "pfd-2025-0552",
+   "title": "Prevention of Future Deaths report 2025-0552 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-towle-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Detained patient with an embedded self-harm foreign body and reduced mobility died of PE; no VTE prophylaxis, no joint psychiatry-orthopaedic MDT on removal.",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0552"
+  },
+  {
+   "id": "pfd-2025-0551",
+   "title": "Prevention of Future Deaths report 2025-0551 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/patricia-genders-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Commissioning-level concern about ED boarding for mental health crises; not specific enough for a service to act on.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0549",
+   "title": "Prevention of Future Deaths report 2025-0549 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evan-dandou-dambelle-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Contact frequency reduced at the same MDT that switched antipsychotics; a simple, copyable rule.",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0549"
+  },
+  {
+   "id": "pfd-2025-0548",
+   "title": "Prevention of Future Deaths report 2025-0548 (Northamptonshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexander-mccormack-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Police missing-person transfer between forces; police-only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0542",
+   "title": "Prevention of Future Deaths report 2025-0542 (Black Country)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danielle-jones-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "After disclosed deliberate overdoses, GP kept issuing 28-day repeats of amitriptyline, zopiclone, diazepam and pregabalin without review; AOD service concerns not acted on.",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0542"
+  },
+  {
+   "id": "pfd-2025-0541",
+   "title": "Prevention of Future Deaths report 2025-0541 (East Riding and Hull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/declan-carr-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Handover of psychosocial drug support between prisons; prison-only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0540",
+   "title": "Prevention of Future Deaths report 2025-0540 (Derby and Derbyshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/saranveer-sihota-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Height safety of a council car park; estates and local authority action, not a mental health service lesson.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0538",
+   "title": "Prevention of Future Deaths report 2025-0538 (North Wales (East and Central))",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caitlin-imber-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "CAMHS closed a paediatrician's referral because it lacked phone numbers, costing six weeks; a simple intake rule.",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0538"
+  },
+  {
+   "id": "pfd-2025-0536",
+   "title": "Prevention of Future Deaths report 2025-0536 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/steven-davidson-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Prison reception screening missing past self-harm history in records; prison-only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0533",
+   "title": "Prevention of Future Deaths report 2025-0533 (Birmingham and Solihull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ricky-monahan-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Rehabilitation unit relied on individual risk assessments for garden access while an unprotected fire escape gave roof access; environmental audit gap in lower-security settings.",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0533"
+  },
+  {
+   "id": "pfd-2025-0530",
+   "title": "Prevention of Future Deaths report 2025-0530 (Northamptonshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-appleby-prevention-of-future-deaths-report/",
+   "date": "2026-12-11",
+   "reason": "Weekend court liaison and diversion staffing; UK-specific service hours concern without a broader lesson.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43156855",
+   "title": "A Programmatic Evaluation of Interdisciplinary Collaboration at a Center-Based Organization.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156855/",
+   "date": "2026-12-11",
+   "reason": "Interdisciplinary ABA clinic evaluation measuring staff respect and collaboration only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42388464",
+   "title": "Reaching the Unreached: Unmet Needs and the Promise of Telehealth Among People with Mobility Disabilities in Low-Resource Areas in Alabama.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42388464/",
+   "date": "2026-12-11",
+   "reason": "Qualitative needs assessment; no intervention or outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42311139",
+   "title": "Trauma exposure and clinical presentation of UK veterans seeking specialist veteran mental health care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42311139/",
+   "date": "2026-12-11",
+   "reason": "Descriptive profile of help-seeking veterans; no service change evaluated.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42310539",
+   "title": "Evaluation of an innovative youth mental health service model - bridging the service gap.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42310539/",
+   "date": "2026-12-11",
+   "reason": "Australian 'missing middle' model embedding tertiary clinicians in headspace, six years and 981 young people, with HoNOSCA and K10 outcomes.",
+   "outcome": "accepted",
+   "cid": "LIT-42310539"
+  },
+  {
+   "id": "lit-42304544",
+   "title": "Understanding sustainability of measurement-based care in child and adolescent mental health services: a study protocol.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42304544/",
+   "date": "2026-12-11",
+   "reason": "Study protocol without results.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42299379",
+   "title": "Tailoring and Evaluating a Culinary and Nutrition Curriculum for College Students: The College Cooking Connection.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42299379/",
+   "date": "2026-12-11",
+   "reason": "University cooking curriculum; not mental health service practice.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42299025",
+   "title": "Improving Naloxone and Buprenorphine Provision in the Pediatric Emergency Department Through Education and Chief Complaint-Triggered Screening.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42299025/",
+   "date": "2026-12-11",
+   "reason": "US paediatric ED opioid alerts with small absolute gains; limited relevance to QLD adolescent presentations.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42297549",
+   "title": "Bridging the Gap: Models of Rapid Access Child and Adolescent Psychiatric Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42297549/",
+   "date": "2026-12-11",
+   "reason": "Narrative description of bridging models with no outcome data.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42297546",
+   "title": "Continuum of Crisis Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42297546/",
+   "date": "2026-12-11",
+   "reason": "Descriptive account of a crisis continuum; no outcome reported in the abstract.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42295108",
+   "title": "Implementation of a School Nurse-Led Case-Finding and Targeted Anxiety Testing Protocol (SBIRT-Informed) in an Elementary School: A Quality Improvement Initiative.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42295108/",
+   "date": "2026-12-11",
+   "reason": "School nurse screening pilot with eight students; feasibility only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42290282",
+   "title": "A 100-Day Workout Quality Improvement Project to Improve Value for the Care of Mental Health Conditions in a Pediatric Emergency Department.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42290282/",
+   "date": "2026-12-11",
+   "reason": "Pathway cut routine bloods for paediatric psychiatric admissions from 96% to 21% with no adverse clinical impact; copyable medical clearance change.",
+   "outcome": "accepted",
+   "cid": "LIT-42290282"
+  },
+  {
+   "id": "lit-42289751",
+   "title": "From exception to insight: a phenomenological study of quality managers' perspectives on the individual appeals in the National Healthcare Quality Program.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42289751/",
+   "date": "2026-12-11",
+   "reason": "Qualitative study of quality managers and national indicator appeals; no clinical lesson.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42285644",
+   "title": "Lost to follow-up: A narrative review of socioeconomic, psychosocial, and systemic barriers to aortic dissection surveillance.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42285644/",
+   "date": "2026-12-11",
+   "reason": "Vascular surgery follow-up review; not mental health.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42267427",
+   "title": "MASLD as a reflection of fragmented care between primary care and specialist care: an expert opinion.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42267427/",
+   "date": "2026-12-11",
+   "reason": "Hepatology expert opinion on MASLD care pathways; not mental health.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42266862",
+   "title": "Implementation of the Registered Nurses' Association of Ontario Best Practice Guidelines for delirium-specific recommendations in a digital practice setting at Humber River Health, Canada.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42266862/",
+   "date": "2026-12-11",
+   "reason": "General hospital nursing delirium guideline implementation; intervention and effect too loosely reported to copy.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42266066",
+   "title": "Exploring the Psychological Mechanisms of Gender Transition and Detransition.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42266066/",
+   "date": "2026-12-11",
+   "reason": "Qualitative analysis of public videos; no service change or outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42261584",
+   "title": "Prazosin for post-traumatic nightmares: A clinical audit in acute public psychiatric unit patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42261584/",
+   "date": "2026-12-11",
+   "reason": "Australian inpatient audit of prazosin for post-traumatic nightmares with outcomes and tolerability; useful local data given the contested trial evidence.",
+   "outcome": "accepted",
+   "cid": "LIT-42261584"
+  },
+  {
+   "id": "lit-42261533",
+   "title": "Enhancing Psychiatry Residents' Knowledge and Comfort With Clozapine Prescribing Through Educational Interventions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42261533/",
+   "date": "2026-12-11",
+   "reason": "Education session measuring knowledge in ten residents; education-only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42260818",
+   "title": "Efficacy and safety of holographic scraping in insomnia: A systematic review and meta-analysis of randomized controlled trials.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42260818/",
+   "date": "2026-12-11",
+   "reason": "Meta-analysis of holographic scraping for insomnia; not a service change and low-quality trial base.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42249697",
+   "title": "The Parent Support Team Programme: A Mixed-Methods Evaluation of an Early Intervention-Focused Child and Family Health Nursing Programme.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42249697/",
+   "date": "2026-12-11",
+   "reason": "Home visiting programme with depressive-symptom change reported without figures; too vague to act on.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42243960",
+   "title": "Exploring the experiences of peer counsellors providing remote behavioural activation therapy for antenatal depression: a qualitative study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42243960/",
+   "date": "2026-12-11",
+   "reason": "Qualitative peer counsellor experiences; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42241060",
+   "title": "Mental health benchmarks in the United States: An unheeded call to action.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42241060/",
+   "date": "2026-12-11",
+   "reason": "Opinion piece on US outcome benchmarks.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42240824",
+   "title": "Towards Equitable Maternal Health: A Policy Analysis of the Black Maternal Health Momnibus Act - Implications for Nursing Leadership, Implementation, and Equity.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42240824/",
+   "date": "2026-12-11",
+   "reason": "US maternal health policy analysis.",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -8113,386 +8856,6 @@
    "journal": "Pain reports",
    "preview": "Introduction Clinical guidelines for persistent pain recommend screening for psychosocial factors. However, little is known about whether completing a structured depression questionnaire within a clinical encounter is associated with subsequent depressive symptom trajectories. Objective To evaluate whether exposure to such a questionnaire is associated with depressive symptoms at 6-month follow-up, and, if so, whether the association remains after removing the effects of referral to, or engagement with, psychological care. Methods We analysed clinical audit data from patients with persistent pain who were quasi-randomly allocated to complete full depression screening using the Patient Health",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42240824",
-   "source": "lit",
-   "title": "Towards Equitable Maternal Health: A Policy Analysis of the Black Maternal Health Momnibus Act - Implications for Nursing Leadership, Implementation, and Equity.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42240824/",
-   "year": "2026",
-   "journal": "Journal of racial and ethnic health disparities",
-   "preview": "Background Black women in the United States face disproportionately high maternal mortality and morbidity due to structural racism, socioeconomic inequities, geographic barriers, and fragmented care systems. The Black Maternal Health Momnibus Act seeks to address these systemic drivers. Purpose This paper uses the Health Policy Triangle to evaluate the Momnibus Act's alignment with maternal health equity evidence, identify implementation strengths and challenges, and outline implications for nursing leadership. Methods A qualitative document analysis of legislative texts, policy briefs, stakeholder communications, and peer-reviewed literature was conducted. Materials were coded using open an",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42241060",
-   "source": "lit",
-   "title": "Mental health benchmarks in the United States: An unheeded call to action.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42241060/",
-   "year": "2026",
-   "journal": "Journal of consulting and clinical psychology",
-   "preview": "Despite longstanding calls for standardized benchmarks in U.S. outpatient mental health care, none are widely adopted, limiting the ability to evaluate outcomes, compare providers, and advance measurement-based care (MBC). Benchmarks-defined as expected outcome distributions adjusted for diagnosis, severity, and treatment dose-would make care quality observable and actionable. Their absence reflects systemic barriers, including fragmented leadership, misaligned incentives, and limited adoption of routine outcomes monitoring, rather than technical constraints. This gap obscures variability in outcomes, weakens quality improvement efforts, and hinders enforcement of mental health parity. Drawi",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42243960",
-   "source": "lit",
-   "title": "Exploring the experiences of peer counsellors providing remote behavioural activation therapy for antenatal depression: a qualitative study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42243960/",
-   "year": "2026",
-   "journal": "BMC psychology",
-   "preview": "Purpose Growing evidence shows that peer-support and peer-led counselling is beneficial for people with antenatal depression, however, little is known about the experiences of peer counsellors (PCs) in providing support. Understanding PCs' experiences is essential for determining whether a peer-led model of care is appropriate for improving access to mental health support in pregnancy. This qualitative research aimed to capture the personal impact and experiences of PCs delivering Behavioral Activation Therapy for antenatal depression within a randomized trial. Participants were recruited from the Prediction, Prevention & Interventions for Preterm Birth (P3 Cohort) involved in the Peer-Admin",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42249697",
-   "source": "lit",
-   "title": "The Parent Support Team Programme: A Mixed-Methods Evaluation of an Early Intervention-Focused Child and Family Health Nursing Programme.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42249697/",
-   "year": "2026",
-   "journal": "Journal of advanced nursing",
-   "preview": "Aims The Parent Support Team (PST) is an intensive early intervention home visiting programme delivered by child and family health nurses to families with infants aged 0-6 months experiencing psychosocial and health vulnerabilities. In contrast, mainstream services provide universal clinic-based care and scheduled developmental checks. This mixed-methods study aimed to: (1) describe demographic and psychosocial characteristics, service activity and well-baby check attendance among PST clients compared with mainstream service clients; (2) evaluate changes in maternal depressive symptoms following PST engagement; and (3) explore client experiences, including perceived outcomes and facilitators",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42260818",
-   "source": "lit",
-   "title": "Efficacy and safety of holographic scraping in insomnia: A systematic review and meta-analysis of randomized controlled trials.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42260818/",
-   "year": "2026",
-   "journal": "Medicine",
-   "preview": "Background Insomnia is a common chronic disease affecting an increasing number of people. Holographic scraping has been widely used in patients with insomnia. However, the efficacy of holographic scraping in the treatment of insomnia is controversial, and systematic reviews and meta-analyses are lacking. Therefore, this study aimed to evaluate the efficacy and safety of holographic scraping in the treatment of insomnia. Methods From database establishment to June 2024, 2 researchers searched PubMed, Web of Science, Embase, Cochrane Library, China National Knowledge Infrastructure, Wan-fang Date, China Biology Medicine, and China Science and Technology Journal Database. The Cochrane Risk of B",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42261533",
-   "source": "lit",
-   "title": "Enhancing Psychiatry Residents' Knowledge and Comfort With Clozapine Prescribing Through Educational Interventions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42261533/",
-   "year": "2026",
-   "journal": "Cureus",
-   "preview": "Introduction Clozapine is the most effective antipsychotic for treatment-resistant schizophrenia but remains underutilized due to safety concerns and monitoring complexity. Recent discontinuation of the Clozapine Risk Evaluation and Mitigation Strategy (REMS) program reduced regulatory barriers but shifted responsibility for monitoring to clinicians. Psychiatry residents may lack adequate training and confidence to prescribe clozapine safely in this new context. The goal of this study is to evaluate the impact of a structured educational intervention on psychiatry residents' knowledge of clozapine prescribing and management. Methods This study was a single-institution quality improvement stu",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42261584",
-   "source": "lit",
-   "title": "Prazosin for post-traumatic nightmares: A clinical audit in acute public psychiatric unit patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42261584/",
-   "year": "2026",
-   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-   "preview": "ObjectivePost-traumatic nightmares (PTNs) are a debilitating symptom of post-traumatic stress disorder (PTSD), yet evidence for pharmacological treatment remains inconsistent. This audit examined the effectiveness and tolerability of prazosin for PTNs in an Australian inpatient psychiatric population.MethodA clinical audit with pre-test post-test analysis was conducted using records from Monash Health wards. Adult patients ( n = 50) prescribed prazosin for PTNs for ≥7 days were included. Symptom severity was measured using the Clinical Global Impression-Severity (CGI-S) scale at treatment initiation and discharge, and clinical response using the Clinical Global Impression-Improvement (CGI-I)",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42266066",
-   "source": "lit",
-   "title": "Exploring the Psychological Mechanisms of Gender Transition and Detransition.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42266066/",
-   "year": "2026",
-   "journal": "Journal of sex & marital therapy",
-   "preview": "This qualitative study investigates the retrospective psychological mechanisms of initial gender transition and subsequent detransition. While recent quantitative studies have established high rates of psychiatric comorbidity among detransitioners, the explanation for these comorbidities remains unknown. A two-step qualitative clinical audit and qualitative content analysis were conducted on public video transcripts from 37 detransitioners (25 females, 12 males). Five overlapping retrospective pathways to transition emerged: (1) Neurocognitive conditions; (2) Prior sexual abuse and dissociation; (3) Social contagion and digital amplification; (4) Ego-dystonic sexuality; and (5) Fear of emerg",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42266862",
-   "source": "lit",
-   "title": "Implementation of the Registered Nurses' Association of Ontario Best Practice Guidelines for delirium-specific recommendations in a digital practice setting at Humber River Health, Canada.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42266862/",
-   "year": "2026",
-   "journal": "International journal of nursing sciences",
-   "preview": "Objective This study aimed to outline and evaluate three key implementation strategies undertaken by Humber River Health (HRH) nursing leadership to support the sustained implementation of the delirium, dementia & depression Best Practice Guideline (BPG). Methods In 2017, HRH embarked on a high-reliability journey, prioritizing consistent quality and safe care delivery by implementing the Registered Nurses' Association of Ontario (RNAO) Best Practice Guidelines (BPGs). Based on the implementation guidelines, the hospital has also adopted three measures: the use of electronic medical records \"DocOpt\", embedding the content of delirium into staff training, and constructing health risk blocks w",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42267427",
-   "source": "lit",
-   "title": "MASLD as a reflection of fragmented care between primary care and specialist care: an expert opinion.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42267427/",
-   "year": "2026",
-   "journal": "Revista espanola de enfermedades digestivas",
-   "preview": "Metabolic dysfunction-associated steatotic liver disease (MASLD) has emerged as a systemic condition that extends beyond the liver and closely intersects with the cardiovascular-kidney-metabolic spectrum. However, this pathophysiological understanding contrasts with a fragmented model of care in which Primary Care and Gastroenterology/Hepatology often approach the same disease from partially disconnected perspectives. Two recent Spanish surveys illustrate this gap: specialists in Gastroenterology/Hepatology show strong awareness of fibrosis as the main prognostic determinant and broad access to elastography, whereas Primary Care physicians display a more robust cardiometabolic perspective bu",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42285644",
-   "source": "lit",
-   "title": "Lost to follow-up: A narrative review of socioeconomic, psychosocial, and systemic barriers to aortic dissection surveillance.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42285644/",
-   "year": "2026",
-   "journal": "Seminars in vascular surgery",
-   "preview": "Aortic dissection is a devastating diagnosis associated with high morbidity and mortality. After surgical or medical treatment, guideline-based imaging surveillance and clinical follow-up are critical. Despite this, rates of follow-up remain significantly low, which poses a considerable threat if complications are not recognized and addressed. Our qualitative study of patients post-dissection identified multiple barriers to maintaining follow-up after dissection repair, including patient-level perceptions as well as broader socioeconomic, psychosocial, and system-level factors. We conducted a review on the existing literature surrounding poor surveillance, highlighting known deficits and bar",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42289751",
-   "source": "lit",
-   "title": "From exception to insight: a phenomenological study of quality managers' perspectives on the individual appeals in the National Healthcare Quality Program.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42289751/",
-   "year": "2026",
-   "journal": "Israel journal of health policy research",
-   "preview": "Background National quality indicators play a crucial role in monitoring hospital performance and fostering accountability. However, standardized indicators often fail to capture the intricate realities of clinical practice. To mitigate this limitation, Israel's National Program for Quality Indicators for general, geriatric, and psychiatric hospitals has implemented an individual appeals process, enabling hospitals to request case-based exclusions from indicator calculations when performance deviations arise from factors beyond their control. After three years of this initiative, our goal is to investigate the experiences of hospital Quality Managers (QMs) with the individual appeals track, ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42290282",
-   "source": "lit",
-   "title": "A 100-Day Workout Quality Improvement Project to Improve Value for the Care of Mental Health Conditions in a Pediatric Emergency Department.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42290282/",
-   "year": "2026",
-   "journal": "Pediatric emergency care",
-   "preview": "Background The escalating mental health crisis among children has led to increased visits to the emergency department. Routine laboratory testing in children with behavioral and mental health (BMH) concerns is a common practice but rarely identifies clinically meaningful abnormalities. Objective We aimed to reduce low-value care for patients requiring admission to our inpatient psychiatry unit by decreasing unnecessary testing and costs by 25%. Methods We conducted a \"100-day workout quality initiative\" which used Lean Six Sigma methodology to implement an evidenced-based clinical pathway. Results After implementation, routine laboratory testing decreased from 96% to 20.8%. Overall costs ass",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42295108",
-   "source": "lit",
-   "title": "Implementation of a School Nurse-Led Case-Finding and Targeted Anxiety Testing Protocol (SBIRT-Informed) in an Elementary School: A Quality Improvement Initiative.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42295108/",
-   "year": "2026",
-   "journal": "The Journal of school nursing : the official publication of the National Association of School Nurses",
-   "preview": "Anxiety disorders are among the most common pediatric mental health concerns, affecting nearly one in ten U.S. children, and often present as unexplained somatic complaints in school health offices. In rural Montana, limited access to behavioral health care compounds these challenges. This quality improvement project tested a nurse-led case-finding protocol (≥3 unexplained somatic visits in 6 weeks) followed by targeted anxiety screening using the Screen for Child Anxiety Related Emotional Disorders (SCARED) administered in both child self-report (SCARED-c) and parent-report (SCARED-p) versions, within a Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework. Of 430 stude",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42297546",
-   "source": "lit",
-   "title": "Continuum of Crisis Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42297546/",
-   "year": "2026",
-   "journal": "Child and adolescent psychiatric clinics of North America",
-   "preview": "Nationwide Children's Hospital has built an integrated crisis continuum to meet the urgent mental and behavioral health needs of youth and families. Spanning telehealth, mobile response, outpatient stabilization, emergency psychiatric care, and intensive short-term treatment, this model reduces psychiatric boarding, improves access, and prioritizes family engagement. Supported by innovative funding and partnerships, the continuum leverages evidence-based practices and continuous quality improvement to address the ongoing youth mental health crisis and suicide risk in this population. Future directions include policy advocacy, workforce expansion, and clinical innovation to sustain and scale ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42297549",
-   "source": "lit",
-   "title": "Bridging the Gap: Models of Rapid Access Child and Adolescent Psychiatric Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42297549/",
-   "year": "2026",
-   "journal": "Child and adolescent psychiatric clinics of North America",
-   "preview": "As pediatric mental health needs continue to rise across the country, there is an escalating deficit of child and adolescent psychiatric specialists. In an effort to meet this increasing need, many health systems have explored multiple innovative options to expedite and expand care delivery. The bridging model of care is a burgeoning area of care delivery in child and adolescent psychiatry nationwide. As a model, it improves efficiency of and access to care and is therefore able to reduce systemic stress by providing pressure release at various points across the continuum of care.",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42299025",
-   "source": "lit",
-   "title": "Improving Naloxone and Buprenorphine Provision in the Pediatric Emergency Department Through Education and Chief Complaint-Triggered Screening.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42299025/",
-   "year": "2026",
-   "journal": "Pediatric emergency care",
-   "preview": "Objective Opioid use disorder (OUD) among US adolescents represents a public health crisis, with overdose deaths becoming a leading cause of mortality. Despite their efficacy, naloxone and buprenorphine remain underutilized. The pediatric emergency department (PED) presents an intervention opportunity, as many adolescents with OUD present there before fatal overdoses. This quality improvement initiative examined the use of education and hybrid screening to improve the provision of naloxone and buprenorphine in the PED. Methods A multifaceted OUD screening and treatment protocol was implemented in a PED using Best Practice Alerts (BPA) triggered by specific chief complaints (CC), alerting pro",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42299379",
-   "source": "lit",
-   "title": "Tailoring and Evaluating a Culinary and Nutrition Curriculum for College Students: The College Cooking Connection.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42299379/",
-   "year": "2026",
-   "journal": "American journal of lifestyle medicine",
-   "preview": "This study focuses on the development and evaluation of a tailored culinary nutrition education pilot program targeting the diet quality and cooking self-efficacy of university students. This program, titled the College Cooking Connection (CCC), was informed by community-based participatory research (CBPR), social cognitive theory (SCT), and evidence-based curricula. Moreover, the CCC curriculum was preemptively evaluated by experts for perceived feasibility and acceptability in a college student population. Success of learner objectives and perceived change in skills and knowledge were assessed using post-lesson evaluations and surveys. Clarity and feasibility of lesson objectives and conte",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42304544",
-   "source": "lit",
-   "title": "Understanding sustainability of measurement-based care in child and adolescent mental health services: a study protocol.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42304544/",
-   "year": "2026",
-   "journal": "Implementation science communications",
-   "preview": "Background Measurement-based care (MBC) is the routine use of patient-reported outcome measures to inform treatment planning in mental health care. MBC provides clinicians with real-time indicators of clients' symptoms and functioning, and organizations with aggregate outcome data to inform service evaluation. While our understanding of how to implement MBC is growing, there is very little evidence on how to sustain MBC within child and adolescent mental health services (CAMHS). The purpose of this project is to describe the conditions, and processes that promote sustainment of MBC in eight community child and adolescent mental health treatment programs. Methods We will use an explanatory, s",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42310539",
-   "source": "lit",
-   "title": "Evaluation of an innovative youth mental health service model - bridging the service gap.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42310539/",
-   "year": "2026",
-   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-   "preview": "BackgroundWith rising youth mental health needs, there is an urgent call for new service models that are cost-effective, accessible, and non-duplicative. The Youth Engagement & Treatment Team Initiative (YETTI) was implemented in the federal Eastern metropolitan health region of Victoria, Australia, to deliver tertiary-level mental health interventions within trusted headspace sites, and to provide specialist consultation to their staff.MethodOver six years, YETTI supported 981 young people aged 12-25 years (and families/carers) whose severe and complex mental ill-health was beyond the remit of enhanced primary care but did not meet eligibility for public mental health services.ResultsPre-po",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42311139",
-   "source": "lit",
-   "title": "Trauma exposure and clinical presentation of UK veterans seeking specialist veteran mental health care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42311139/",
-   "year": "2026",
-   "journal": "Occupational medicine (Oxford, England)",
-   "preview": "Background Military veterans are at elevated risk of mental health conditions, including Post-Traumatic Stress Disorder (PTSD), Complex-PTSD (C-PTSD), depression and anxiety, among others. To address this need, in April 2023, the National Health Service (NHS) launched Op COURAGE, a specialized mental health service for veterans. Aims To describe the demographics, military history, trauma-related factors and clinical presentation, including comorbidities, of UK help-seeking veterans. Methods This retrospective study used data collected from a service evaluation involving veterans referred for support at an Op COURAGE service. Clinical data were gathered through self-report measures completed ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42388464",
-   "source": "lit",
-   "title": "Reaching the Unreached: Unmet Needs and the Promise of Telehealth Among People with Mobility Disabilities in Low-Resource Areas in Alabama.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42388464/",
-   "year": "2026",
-   "journal": "Disabilities (Basel, Switzerland)",
-   "preview": "Background Adults with disabilities living in low-resource communities experience persistent inequities in access to healthcare, mental health services, and community participation. However, qualitative data capturing lived experiences in the Deep South remain limited. This study aimed to identify priority needs among adults with mobility disabilities residing in economically distressed communities near Birmingham, Alabama, to inform future telehealth programming. Methods Fifteen adults (mean age = 60 ± 10 years), predominantly African American and female, completed semi-structured phone interviews exploring basic needs, neighborhood accessibility, health priorities, and perceived supports. ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-43156855",
-   "source": "lit",
-   "title": "A Programmatic Evaluation of Interdisciplinary Collaboration at a Center-Based Organization.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43156855/",
-   "year": "2026",
-   "journal": "Behavior analysis in practice",
-   "preview": "Autism spectrum disorder (ASD) is a multifaceted neurodevelopmental condition that affects an estimated 1 in 31 children in the United States. ASD frequently co-occurs with a wide range of developmental, emotional, sensory, and medical conditions necessitating a multifaceted and coordinated approach to care. In this paper, we describe the programmatic evaluation of a transformation of an applied behavior analysis (ABA) focused multidisciplinary therapy clinic into an interdisciplinary ASD therapy center. Using a quality improvement Plan-Do-Study-Act framework, we outline our process for building integrated teams, cultivating interdisciplinary collaboration, and enhancing respect among discip",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0530",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0530 (Northamptonshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-appleby-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "I understand that the Liaison and Diversion Team at Northampton has not operated a Saturday Court Service for several years. Previously an ‘On Call’ service has been provided. I am concerned that this lack of service could give rise to future deaths.",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0533",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0533 (Birmingham and Solihull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ricky-monahan-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. Mr [name] was in a 10 bedded rehabilitation unit and was detained under S37 of the Mental Health Act. There was an unprotected fire escape at the rear of the building which could be easily accessed from the garden which in turn gave easy access to the roof. No environmental risk assessment had been completed regarding how accessible the fire escape was and how it easily provided access to the roof due to inadequate railings at the top of the staircase. The trust relied on individual risk assessments when considering what controls were required for individual patients when accessing the garden.\n2. The inquest heard how there are no current guidelines setting out what protections are requi",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0536",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0536 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/steven-davidson-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) Health care staff at HMP Chelmsford say that they are:\n(i) not able to navigate the System One records sufficiently well to find information about previous incidents of self-harm in prison; and/or\n(ii) not sufficiently aware of the importance of searching the records made by clinicians during previous prison stays when conducting reception health screens and/or reviews of a prisoner’s mental health needs.\n(iii) May not be sufficiently trained to understand and utilise System One records to find previous history, including incidents of self-harm in custody.",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0538",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0538 (North Wales (East and Central))",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caitlin-imber-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "On [date], CAMHS received a referral from a community paediatrician dated [date]. This identified the need for support, care and treatment to be provided to a traumatised, vulnerable child, however as the referral did not contain any contact numbers, the referral was closed without any additional enquiries being made to further the matter.\n\nA further referral was received on [date] and was then accepted by CAMHS, representing a delay of 42 days from the original paediatrician’s referral to any action being taken.\n\nWhilst this was not contributory to Caiti’s death, I am concerned by the apparent lack of effort to locate missing information and progress a referral and I conside",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0540",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0540 (Derby and Derbyshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/saranveer-sihota-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "It is reported to me that the [REDACTED] has a relatively low wall to it. Given the height of the top floor there appears to be a clear risk that, either deliberately or accidentally, people might fall to the ground with high chance of death. I am not aware of what barriers there may be to the perimeters of the lower floors.\n\nThe police officer who enquired into Sunny’s death has provided the following list of incidents to me (please note this was a quick search which is believed to be an underestimate of the number, and notably does not include Sunny’s tragic death): -\n\n[REDACTED]\n\nI note that Sunny instructed the taxi driver to travel directly from the mental health unit to the [REDACTED],",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0541",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0541 (East Riding and Hull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/declan-carr-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "Mr [name] was receiving psycho-social support regarding his substance misuse from healthcare services whilst he was in HMP Hull. He was due to have a further appointment with them on [date]. However, on this date Mr [name] was transferred to HMP Humber. HMP Humber were not made aware that Mr [name] was receiving psycho-social support and there was no handover to the support services in HMP Humber. There was then no support in place for Mr [name]. During the inquest I heard evidence that if Mr [name] had been receiving clinical support for drug misuse there would have been a handover for that to continue. I was also made aware that HMP Humber and HMP Hull now have a local policy in place to all",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0542",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0542 (Black Country)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danielle-jones-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. Miss [name] had a background of substance abuse, previous and recent (prescription) overdose. Miss [name] self-disclosed overuse of GP prescribed Diazepam on [date], [date], and [date]. Miss [name] also reported depleted GP prescribed Zopiclone medication on [date].\n\n2. She had a telephone consultation with her GP on [date] where she disclosed an overdose of her prescription medication and had a further telephone appointment with her GP on [date] where she repeated the same information.\n\n3. Miss [name] was being supported by Cranstoun Drug & Alcohol Service. Miss [name] attended for an appointment with Cranstoun on [date] where she confirmed that a recent tablet ingestion w",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0548",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0548 (Northamptonshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexander-mccormack-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "The court heard evidence that when transferring missing persons cases between forces, the transfer is accepted by completion of a signed transfer document. Assuming primacy of an investigation does not depend on the importing of a COMPACT file. However, the court also heard that until a transfer of information is complete, the receiving force may not be able to accurately assess the risk and fully take ownership of the investigation. This gives rise to a concern that this could lead to delay in formulating lines of inquiry.\n\nThe court heard evidence that whilst new recruits to the force, and those promoted internally, are trained on COMPACT and importing cases, this is not covered on the ind",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0549",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0549 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evan-dandou-dambelle-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "When Mr [name] was discussed at an ELFT multi disciplinary meeting on [date], his level of contact was changed from red (weekly) to amber (fortnightly). This was the last MDT before his death.\n\nThis was also the point when the consultant psychiatrist decided to stop his olanzapine that day and commence risperidone, titrating it up gradually. However, the psychiatrist did not suggest that, in deciding the level of contact (red being weekly; amber fortnightly; and green monthly), the medication change was worthy of particular consideration.\n\nEven if the consultant had raised the medication change for particular consideration, the team might still have decided to move [name]",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0551",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0551 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/patricia-genders-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "Please also refer to for the jury’s findings of fact, which accompany this report and contain the circumstances of Tricia Genders’ death, and Section 4 of the Record of Inquest (the narrative conclusion).\n\nMy concern is that despite significant ongoing efforts by the various partner agencies (particularly the hospital trust (University Hospitals Sussex NHS Foundation Trust (“UHS”)), the trust making most of the mental health provision in this area (Sussex Partnership NHS Foundation Trust (“SPFT”)), the local authorities (West Sussex and Brighton and Hove) and the police, there is still far too much use of A&E space for those in mental health crisis, pending finding a dedicated mental health ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0552",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0552 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-towle-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. Lack of joint agency policy/cross-sector working between physical and mental health trusts in relation to the insertion of foreign bodies\n\nI heard evidence that it would have been beneficial in [name]’s case for there to have been an MDT between [name]’s psychiatric team (NHCT) and her physical health team (Orthopaedics and Anaesthesia at SFH). The reason that this would have been of assistance is due to the complexity of cases where there are physical and mental health considerations in play for decisions around the management of a foreign body.\n\nThere is no embedded mechanism for arranging MDT meetings, or indeed for any liaison or contact between these teams, in such cases. Similarly, ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0553",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0553 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gunaratnam-kannan-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "• Lack of joint agency working/policy work on the Mental Capacity Act assessments and Mental Health Act assessments setting out the roles and remit of service providers.\n• Lack of training of service providers on the Mental Capacity Act assessments and the process for referrals for Mental Health Act assessments.\n\nI heard evidence at the inquest from EMAS that it would be for the NHCT crisis team to attend for a MHA assessment if the patient was deemed to have capacity and that EMAS do not make referrals for Mental Health Act assessments. I heard evidence from NHCT that it would be for either the family, GP or the attending medical practitioner, in this case EMAS, to request a MHA assessment.",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0556",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0556 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-neville-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. There was a failure on the part of EPUT nursing and (particularly) support staff to appropriately undertake and record the required therapeutic engagement and interaction observations. Members of support staff demonstrably misunderstood (and appear to still misunderstand) the nature and purpose of Level 2 ‘intermittent’ (4 to 5 times) hourly observations, apparently routinely conducting such observations every 15 minutes on the hour, the quarter past and so on. Whilst the observations, when made, recorded the location of the patient and (very occasionally) noted what the patient may be doing, nothing was recorded in respect of an interaction or therapeutic engagement, as required by Trust",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0565",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0565 (Lancashire with Blackburn and Darwen)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-taylor-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "Evidence was heard that PPG Healthcare who are now responsible for healthcare at HMP Garth have not had any psychologist resource for prisoners at HMP Garth unless they have been victims of sexual assault. Even then, evidence was heard about waiting lists of many months. Evidence was also heard that a decision had not been taken to fill psychologist resource gaps by locum cover, despite those gaps having existed for 6 months.",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "pfd-2025-0566",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0566 (Lancashire with Blackburn and Darwen)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-taylor-prevention-of-future-deaths-report-2/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) Evidence was heard that despite several prison officers being aware of a serious incident of self-harm involving a prisoner with a history of self-harm, an Assessment, Care in Custody Teamwork process (ACCT) was not opened. No evidence was provided confirming all prison officers were ACCT trained and/or were all aware of their responsibilities in relation to ACCT\n\n(2) Evidence was also heard that keyworker sessions were not being carried out as they should have been with a prisoner who had been identified as in need of support through the keyworker scheme. A prison officer with keyworker responsibilities gave evidence that they did not know how frequently keyworker sessions should take p",
-   "harvested": "2026-12-10"
   }
  ]
 }
