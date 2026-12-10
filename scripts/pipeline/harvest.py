@@ -43,10 +43,12 @@ BASE = 'AND HAS_ABSTRACT:y AND SRC:MED'
 LIT_QUERY = (
     '(TITLE_ABS:"quality improvement" OR TITLE_ABS:"service evaluation" OR TITLE_ABS:"service improvement" OR '
     'TITLE_ABS:"clinical audit" OR TITLE_ABS:"model of care" OR TITLE_ABS:"service model" OR '
-    'TITLE_ABS:"pilot programme" OR TITLE_ABS:"pilot program" OR TITLE_ABS:"implementation") '
+    'TITLE_ABS:"pilot programme" OR TITLE_ABS:"pilot program" OR TITLE_ABS:"before and after") '
     f'AND {MH_TITLE} {BASE} AND PUB_YEAR:[2015 TO 2026]'
 )
 
+MH_ANY = ('(TITLE_ABS:psychiatr* OR TITLE_ABS:"mental health" OR TITLE_ABS:"mental illness" OR TITLE_ABS:psychos* '
+          'OR TITLE_ABS:schizophreni* OR TITLE_ABS:suicid* OR TITLE_ABS:depress* OR TITLE_ABS:bipolar)')
 OUTCOME = '(TITLE_ABS:evaluat* OR TITLE_ABS:outcome* OR TITLE_ABS:reduc* OR TITLE_ABS:improv* OR TITLE_ABS:effect*)'
 
 # Topic library (plan W2, theme x setting). Rotated nightly, relevance-ranked, any year from
@@ -251,9 +253,9 @@ def harvest_topics(pipe: Path, n_topics: int, per_topic: int, dry: bool = False)
     out = []
     for k in range(n_topics):
         name, q = TOPICS[(start + k) % len(TOPICS)]
-        query = f"({q}) AND {OUTCOME} {BASE} AND PUB_YEAR:[2005 TO 2026]"
-        try:
-            out += harvest_lit(pipe, per_topic, max_pages=5, query=query, sort=None, topic=name,
+        query = f"({q}) AND {MH_ANY} AND {OUTCOME} {BASE} AND PUB_YEAR:[2005 TO 2026]"
+        try:  # most-cited first: the seminal evaluations of each model, then down the list night by night
+            out += harvest_lit(pipe, per_topic, max_pages=5, query=query, sort="CITED desc", topic=name,
                                priority=2, seen=seen, dry=dry)
         except Exception as e:
             print(f"::warning::topic {name}: {type(e).__name__}: {e}")
