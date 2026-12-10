@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:48+00:00",
+ "generated": "2026-12-10T18:49+00:00",
  "harvested": {
   "pfd": 160,
   "lit": 320
@@ -41,7 +41,7 @@
   {
    "file": "2026-12-11-0442.json",
    "date": "2026-12-11",
-   "decided": 87,
+   "decided": 100,
    "kept": 30,
    "accepted": 30,
    "dropped_quotes": 0,
@@ -8055,6 +8055,110 @@
    "date": "2026-12-11",
    "reason": "Spine surgery outcome scale validation.",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-42133930",
+   "title": "Promoting Trust and Engagement Through Health Literacy Education: Enhancing the Therapeutic Alliance with People Hospitalized for Acute Psychiatric Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42133930/",
+   "date": "2026-12-11",
+   "reason": "Inpatient digital health literacy class measuring satisfaction only.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42126729",
+   "title": "Uncertainty of Fit - Serving People with Borderline Personality Disorder on an Assertive Community Treatment Team Setting: Experiences and Perspectives of Clinicians from a Flexible ACT Team.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42126729/",
+   "date": "2026-12-11",
+   "reason": "Qualitative clinician perspectives on BPD in ACT; no outcome.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42121659",
+   "title": "The Paradox of Digital Monitoring: A Cross-Sectional Study of mHealth Adoption and Its Association with Psychological Distress Among Pregnant Women in Romania.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42121659/",
+   "date": "2026-12-11",
+   "reason": "Cross-sectional association study of mHealth use and distress; no service change.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42121633",
+   "title": "Health Workers Perceptions of Quality in Mental Healthcare at District Hospitals in Johannesburg, South Africa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42121633/",
+   "date": "2026-12-11",
+   "reason": "Health worker perception survey; no intervention.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42118774",
+   "title": "Moving toward integrated care for perinatal opioid use disorder and mental health in an urban safety-net hospital: A formative implementation evaluation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42118774/",
+   "date": "2026-12-11",
+   "reason": "Formative qualitative evaluation before implementation; no outcomes.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42114852",
+   "title": "The Sustained Student Integration Model: A Longitudinal Framework for Doctor of Nursing Practice Project Integration in Nurse Practitioner-Led Interdisciplinary Practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42114852/",
+   "date": "2026-12-11",
+   "reason": "Academic framework for nursing student projects; not mental health practice.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42108169",
+   "title": "Service Use and Engagement in Youth Mental Healthcare: National Trends in Jigsaw (2017-2022).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42108169/",
+   "date": "2026-12-11",
+   "reason": "Service utilisation trends in a youth service; descriptive, no change tested.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42106956",
+   "title": "Continuity of Care as Suicide Prevention: Measures and Models to Consider for Nurses Serving People With Experiences of Homelessness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42106956/",
+   "date": "2026-12-11",
+   "reason": "Conceptual practice application of a continuity scale; no data.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42103380",
+   "title": "Model of care to promote recovery in older people with long COVID: findings from interviews and a co-design workshop.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42103380/",
+   "date": "2026-12-11",
+   "reason": "Long COVID co-design study; no outcome and not mental health service practice.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42103104",
+   "title": "Development and psychometric evaluation of the Liver Disease Stigma Scale (LDSS).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42103104/",
+   "date": "2026-12-11",
+   "reason": "Stigma scale psychometrics.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42096381",
+   "title": "Multidisciplinary eConsults to Optimize Safe Opioid Prescribing: A Pilot Program.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42096381/",
+   "date": "2026-12-11",
+   "reason": "Opioid eConsult pilot reporting significance without effect sizes; too thin to act on.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42092271",
+   "title": "Beyond Injury: Length of Stay and Rehabilitation Disparities in Houseless Trauma Patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42092271/",
+   "date": "2026-12-11",
+   "reason": "Trauma registry length-of-stay disparities; not mental health service practice.",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42091143",
+   "title": "Optimising the utility of patient-reported outcome measurements during recovery after orthopaedic extremity fractures: protocol for a multicentre prospective cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42091143/",
+   "date": "2026-12-11",
+   "reason": "Orthopaedic PROM cohort protocol.",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -8847,136 +8951,6 @@
    "journal": "Midwifery",
    "preview": "Background/problem Scotland has a strong policy foundation for continuity of midwifery care; however, there is no research strategy informed by the perceptions of consumers of maternity services. Aim To develop a Scottish research mission, vision, and agenda for continuity of midwifery care informed by women's perspectives. Methods An exploratory survey was conducted, using an online questionnaire. Structural text reduction, interquartile ranking, and prioritisation were used to develop and validate the mission and vision statements. Factors informing the relationship between the strategy and its implementation were mapped using the Tailored Implementation for Chronic Diseases framework. Par",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42091143",
-   "source": "lit",
-   "title": "Optimising the utility of patient-reported outcome measurements during recovery after orthopaedic extremity fractures: protocol for a multicentre prospective cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42091143/",
-   "year": "2026",
-   "journal": "BMJ open",
-   "preview": "Introduction Recovery after extremity fracture is influenced by injury-related impairments, functional capacity, symptom severity and psychosocial well-being, emphasising the need for patient-reported outcome measures (PROMs). Despite increasing adoption of Patient-Reported Outcomes Measurement Information System (PROMIS) and legacy PROMs in orthopaedic research, substantial knowledge gaps remain regarding their measurement properties, comparability and clinical utility, particularly in fracture populations. Our aim is to develop meaningful guidance to clinicians regarding the use of PROMs in treating orthopaedic fracture patients. Methods A prospective cohort of 1500 patients across 14 cent",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42092271",
-   "source": "lit",
-   "title": "Beyond Injury: Length of Stay and Rehabilitation Disparities in Houseless Trauma Patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42092271/",
-   "year": "2026",
-   "journal": "The Journal of surgical research",
-   "preview": "Introduction Houseless trauma patients (HTPs) face triple the complications and nearly double the mortality of nonhouseless trauma patients (nHTPs), which may be related to a higher burden of undiagnosed or untreated chronic conditions. This study aims to explore whether HTPs have a longer length of stay (LOS) and encounter more difficulties in accessing rehabilitation services compared to nHTPs. We hypothesize that HTPs, as compared to nHTPs, have longer LOS and decreased access to rehabilitation services. Methods The 2021-2023 Trauma Quality Improvement Program database was queried for admitted adult HTPs. HTPs were compared to nHTPs. The LOS for surviving HTPs and nHTPs was compared in a ",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42096381",
-   "source": "lit",
-   "title": "Multidisciplinary eConsults to Optimize Safe Opioid Prescribing: A Pilot Program.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42096381/",
-   "year": "2026",
-   "journal": "Journal of pain & palliative care pharmacotherapy",
-   "preview": "Managing chronic pain is challenging for primary care physicians (PCPs). Sixty percent do not feel confident in pain management skills, which negatively impacts patients. We developed a multidisciplinary electronic consult (eConsult) program that integrates primary care, psychiatry, and pharmacy to guide safe, evidence-based long-term opioid therapy (LTOT). Patients were referred by their care team or identified via chart review as being on LTOT. The E-consult team was comprised of two PCPs, one consult-liaison psychiatrist, and three pharmacists, as well as rotating trainees in the three specialties (internal medicine, psychiatry, and pharmacy). eConsults reviewed medical and psychiatric hi",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42103104",
-   "source": "lit",
-   "title": "Development and psychometric evaluation of the Liver Disease Stigma Scale (LDSS).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42103104/",
-   "year": "2026",
-   "journal": "JHEP reports : innovation in hepatology",
-   "preview": "Background & aims Chronic liver disease (CLD) is increasingly prevalent, and stigma remains a barrier to care, particularly for alcohol-associated liver disease (ALD). No validated instruments measure liver disease-specific stigma. Thus, we developed and evaluate here the Liver Disease Stigma Scale (LDSS). Methods We conducted a cross-sectional study of 211 patients from inpatient and outpatient hepatology services at a tertiary center. Participants were categorized as ALD (n = 128) or non-ALD (n = 83). The LDSS assessed internalized, anticipated (family and healthcare), and experienced (family and healthcare) stigma. Psychometric evaluation included exploratory factor analysis (EFA), intern",
-   "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42103380",
-   "source": "lit",
-   "title": "Model of care to promote recovery in older people with long COVID: findings from interviews and a co-design workshop.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42103380/",
-   "year": "2026",
-   "journal": "BMJ open",
-   "preview": "Objectives This study aimed to co-design a tailored model of care for older people with long COVID. Design Using a human-centred design approach, semistructured interviews were conducted with patients and health professionals from a long COVID service to explore their experiences. Insights were further developed during a co-design workshop involving patients, health professionals and community members who identified as older people and who had experience with chronic illness. Key themes were identified and used to map an ideal patient journey and inform the final model of care. Setting Long COVID outpatient service in a tertiary hospital in Adelaide, South Australia. Participants Four patien",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42106956",
-   "source": "lit",
-   "title": "Continuity of Care as Suicide Prevention: Measures and Models to Consider for Nurses Serving People With Experiences of Homelessness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42106956/",
-   "year": "2026",
-   "journal": "Journal of the American Psychiatric Nurses Association",
-   "preview": "Background People with experiences of homelessness are at higher risk for suicide-related thoughts, behaviors, and deaths by suicide compared to those without homeless experience. This complex risk can be tied in part to extreme social need and multimorbidity. To meet these needs and reduce this risk, people with experiences of homelessness frequently require care from multiple providers. Continuity of care is protective against suicide risk, with care coordination playing a central role. Despite the importance of continuity of care in suicide prevention and the potential for mental health nurses to provide care coordination, few studies have explored this potential in relation to people wit",
-   "harvested": "2026-12-07"
-  },
-  {
-   "id": "lit-42108169",
-   "source": "lit",
-   "title": "Service Use and Engagement in Youth Mental Healthcare: National Trends in Jigsaw (2017-2022).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42108169/",
-   "year": "2026",
-   "journal": "Early intervention in psychiatry",
-   "preview": "Background Early intervention in youth mental health is essential, with up to 75% of mental health difficulties emerging before the age of 25. Over the past two decades, enhanced primary care models, such as Jigsaw in Ireland, have been developed to provide free, accessible, evidence-based mental health support for young people aged 12-25 years. Understanding trends in service utilisation and factors driving engagement is critical for service improvement. Objectives This study examines (1) trends in service utilisation within Jigsaw and (2) factors associated with session attendance, such as demographic, service-related, and contextual. Methods Secondary analysis of routine clinical data was",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42114852",
-   "source": "lit",
-   "title": "The Sustained Student Integration Model: A Longitudinal Framework for Doctor of Nursing Practice Project Integration in Nurse Practitioner-Led Interdisciplinary Practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42114852/",
-   "year": "2026",
-   "journal": "Journal of doctoral nursing practice",
-   "preview": "Background: Doctor of Nursing Practice (DNP) projects frequently encounter challenges related to variability in design, limited sustainability, and misalignment with organizational priorities, reducing their long-term impact on practice transformation. There is a growing need for structured academic-practice models that embed DNP scholarship within existing quality improvement (QI) infrastructures to enhance rigor, continuity, and sustainability. Objective: To describe the development and implementation of the Sustained Student Integration Model (SSIM), a longitudinal framework designed to integrate DNP student projects into the ongoing QI infrastructure of a nurse practitioner (NP)-led inte",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42118774",
-   "source": "lit",
-   "title": "Moving toward integrated care for perinatal opioid use disorder and mental health in an urban safety-net hospital: A formative implementation evaluation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42118774/",
-   "year": "2026",
-   "journal": "Journal of health services research & policy",
-   "preview": "BackgroundOpioid use disorder (OUD) among pregnant and parenting individuals in the U.S. is a major public health concern. Current policies and procedures are not conducive to effective management of OUD in perinatal patients, who require multidisciplinary approaches. These approaches can challenge rigid healthcare structures, protocols, and staff beliefs. A formative evaluation was conducted of an integrated model of care, introduced as a first step in a system change process to provide comprehensive care to patients with perinatal OUD.MethodsRapid qualitative analysis was conducted of interviews with hospital staff (n = 19), staff at local organizations serving the population (n = 15), and",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42121633",
-   "source": "lit",
-   "title": "Health Workers Perceptions of Quality in Mental Healthcare at District Hospitals in Johannesburg, South Africa.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42121633/",
-   "year": "2026",
-   "journal": "Healthcare (Basel, Switzerland)",
-   "preview": "Background Mental healthcare has emerged as a major public health issue in the aftermath of COVID-19 worldwide due to global health system challenges which hinder effective healthcare. In this, there is a knowledge gap on research exploring the perceived quality of mental healthcare amongst hospital-based health workers with a particular focus on knowledge and practice, organization and system, and job satisfaction factors for an insight towards strengthening ongoing effort for the realization of the universal health coverage goal of the comprehensive global mental health action plans. The aim of this study was to assess health workers' perceptions of quality in mental healthcare at three di",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42121659",
-   "source": "lit",
-   "title": "The Paradox of Digital Monitoring: A Cross-Sectional Study of mHealth Adoption and Its Association with Psychological Distress Among Pregnant Women in Romania.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42121659/",
-   "year": "2026",
-   "journal": "Healthcare (Basel, Switzerland)",
-   "preview": "Background: Digital health (mHealth) interventions are increasingly integrated into maternity care to improve health literacy and reassure expectant mothers. However, the \"double-edged sword\" of continuous monitoring may be associated with heightened anxiety. This study aimed to describe mHealth usage patterns and investigate the association between technology engagement and mental health outcomes among pregnant women in Romania, where perinatal distress is a significant public health challenge. Methods: This observational, cross-sectional study included 100 pregnant and immediate postpartum women at a tertiary maternity unit in Romania. Participants were stratified into mHealth Users (n = 5",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42126729",
-   "source": "lit",
-   "title": "Uncertainty of Fit - Serving People with Borderline Personality Disorder on an Assertive Community Treatment Team Setting: Experiences and Perspectives of Clinicians from a Flexible ACT Team.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42126729/",
-   "year": "2026",
-   "journal": "Community mental health journal",
-   "preview": "People with Borderline Personality Disorder (PBPD) have been historically excluded from Assertive Community Treatment (ACT) teams. The 'gold standard' ACT service model in community psychiatry aims to serve people with serious mental illness (SMI), typically diagnosed with psychotic and mood disorders. For various clinical, administrative, and model innovation reasons, PBPD are notably present on ACT teams, presenting unique clinical challenges; yet clinician perspectives and experiences are little known. Qualitative study using semi-structured interviews and thematic analysis on experiences and perspectives of clinicians from a well-established ACT team in an academic setting that transitio",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42133930",
-   "source": "lit",
-   "title": "Promoting Trust and Engagement Through Health Literacy Education: Enhancing the Therapeutic Alliance with People Hospitalized for Acute Psychiatric Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42133930/",
-   "year": "2026",
-   "journal": "Issues in mental health nursing",
-   "preview": "People seeking health information online face barriers in evaluating that information, often relying on unvetted sources that may contribute to distress, misinformation, or mistrust of providers. In this project, we piloted a nurse-librarian-led quality improvement intervention: a weekly class teaching people hospitalized for acute psychiatric care how to assess the credibility of online health content. The class was designed to foster patient engagement, improve digital health literacy, and build therapeutic trust. Pre- and post-intervention survey data showed increases in patient satisfaction with involvement in care decisions. Patients reported the class was helpful, enjoyable, and confid",
-   "harvested": "2026-12-10"
   }
  ]
 }
