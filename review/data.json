@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:47+00:00",
+ "generated": "2026-12-11T09:49+00:00",
  "harvested": {
   "pfd": 240,
   "lit": 408
@@ -53,6 +53,18 @@
    "quotes_failed": 0,
    "below_bar": 9,
    "corroborated": 1
+  },
+  {
+   "file": "2026-12-11-1948.json",
+   "date": "2026-12-11",
+   "decided": 32,
+   "kept": 7,
+   "accepted": 5,
+   "dropped_quotes": 0,
+   "dropped_other": 0,
+   "quotes": 12,
+   "quotes_failed": 0,
+   "corroborated": 2
   }
  ],
  "curated": [
@@ -96,7 +108,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "perinatal mental health",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hannah-booth-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -144,12 +156,57 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "physical health on mental health wards",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-towle-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
    "year": "2025",
+   "date": "2026-12-11",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-35662314",
+   "id": "lit-35662314",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Use peer workers to help patients complete and share psychiatric advance directives",
+   "lesson": "In a 7-site French RCT of 394 adults with schizophrenia, bipolar I or schizoaffective disorder and a compulsory admission in the past year, a trained peer worker helped complete a psychiatric advance directive and share it with relatives and psychiatrists. Compulsory admission at 12 months fell from 39.9% to 27.0%, with no change in overall admissions, and gains in empowerment and recovery scores.",
+   "setting": "Public mental health facilities, France",
+   "countries": [
+    "FR"
+   ],
+   "country_text": "France",
+   "themes": [
+    "coercion",
+    "task-shifting"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Peer worker assists completion and sharing of the directive",
+     "quote": "The PW-PAD group was invited to fill out a PAD form and meet a peer worker who was trained to assist in completing and sharing the form with relatives and psychiatrists."
+    },
+    {
+     "point": "Compulsory admission fell by 13 percentage points",
+     "quote": "In the PW-PAD group, 27.0% had compulsory admissions compared with 39.9% in the control group (risk difference, -0.13; 95% CI, -0.22 to -0.04; P = .007)."
+    }
+   ],
+   "qld": "Strong fit: the Mental Health Act 2016 requires advance health directives to be considered before and during treatment authorities, and QLD services already employ peer workers. The gap is usually that directives are never written or never reach the treating team; a peer-facilitated pathway after an involuntary admission is cheap to pilot.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 5,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "advance directives and supported decision-making",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35662314/",
+   "doi": "10.1001/jamapsychiatry.2022.1627",
+   "source_title": "Effect of Psychiatric Advance Directives Facilitated by Peer Workers on Compulsory Admission Among People With Mental Illness: A Randomized Clinical Trial.",
+   "journal": "JAMA psychiatry",
+   "year": "2022",
    "date": "2026-12-11",
    "score": 16,
    "seen_in": 1
@@ -193,7 +250,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "physical health on mental health wards",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-pugh-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -243,7 +300,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "risk across medical boarding",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/warren-green-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -292,7 +349,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "family collateral and information sharing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joanna-chamberlain-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -342,7 +399,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "medication changes on admission",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-neville-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -388,12 +445,102 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "medication changes on admission",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evan-dandou-dambelle-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
    "year": "2025",
+   "date": "2026-12-11",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-30102174",
+   "id": "lit-30102174",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Offer peer-led recovery workbook sessions on discharge from home treatment",
+   "lesson": "In an RCT across six English crisis resolution teams (n=441), up to ten sessions with a peer support worker completing a personal recovery workbook, including recovery goals and a crisis plan, reduced readmission to acute care within a year from 38% to 29% compared with the workbook posted alone. Confidence intervals were wide but the intervention is cheap and uses an existing workforce.",
+   "setting": "Crisis resolution and home treatment teams, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "task-shifting",
+    "community"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Up to ten peer sessions working through a recovery workbook and crisis plan",
+     "quote": "Participants in the intervention group were offered up to ten sessions with a peer support worker who supported them in completing a personal recovery workbook, including formulation of personal recovery goals and crisis plans."
+    },
+    {
+     "point": "Readmission within one year fell from 38% to 29%",
+     "quote": "64 (29%) of 218 participants in the intervention versus 83 (38%) of 216 in the control group were readmitted to acute care within 1 year (odds ratio 0·66, 95% CI 0·43-0·99; p=0·0438)."
+    }
+   ],
+   "qld": "Maps directly onto QLD acute care teams and peer workforce. The control arm (workbook by post) shows the active ingredient is the peer contact, not the document.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "peer workforce models",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30102174/",
+   "doi": "10.1016/s0140-6736(18)31470-3",
+   "source_title": "Peer-supported self-management for people discharged from a mental health crisis team: a randomised controlled trial.",
+   "journal": "Lancet (London, England)",
+   "year": "2018",
+   "date": "2026-12-11",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-23010488",
+   "id": "lit-23010488",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Titrate clozapine slowly and avoid starting valproate during the first month",
+   "lesson": "An Australian case-control study of 105 clozapine myocarditis cases and 296 controls found risk rose 26% for each extra 250 mg given in the first nine days, more than doubled with concomitant sodium valproate (OR 2.59), and rose 31% per decade of age. Onset fell between days 10 and 33, supporting monitoring to day 28.",
+   "setting": "Australian clozapine services",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "",
+   "themes": [
+    "clozapine",
+    "physical"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Faster titration and valproate both raised risk",
+     "quote": "In multivariate analysis, the risk of myocarditis increased by 26% for each additional 250mg of clozapine administered in the first nine days of clozapine titration (odds ratio 1.26; 95% confidence interval 1.02-1.55; p=0.03) and concomitant sodium valproate more than doubled the risk (2.59; 1.51-4.42; 0.001)."
+    },
+    {
+     "point": "Practical recommendation",
+     "quote": "Clozapine should be initiated by slow dose titration and sodium valproate is best avoided, if clinically feasible, during this period."
+    }
+   ],
+   "qld": "Australian data, Australian monitoring regime; fully applicable. Worth building into inpatient titration charts, where pressure to reach target dose quickly is greatest.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "clozapine physical health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23010488/",
+   "doi": "10.1016/j.schres.2012.08.018",
+   "source_title": "Rapid clozapine dose titration and concomitant sodium valproate increase the risk of myocarditis with clozapine: a case-control study.",
+   "journal": "Schizophrenia research",
+   "year": "2012",
    "date": "2026-12-11",
    "score": 15,
    "seen_in": 1
@@ -437,7 +584,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "crisis team discharge risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-vidler-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -483,7 +630,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "means restriction in prescribing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danielle-jones-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -529,7 +676,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "screening without follow-through",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42238971/",
    "doi": "10.1097/pr9.0000000000001453",
    "source_title": "Effect of depression screening on future depressive symptoms in a persistent pain population: mediation analysis.",
@@ -538,6 +685,102 @@
    "date": "2026-12-11",
    "score": 14,
    "seen_in": 1
+  },
+  {
+   "cid": "LIT-26166187",
+   "id": "lit-26166187",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Implement the ten Safewards interventions to cut ward conflict and containment",
+   "lesson": "A pragmatic cluster RCT across 31 acute wards in 15 English hospitals tested the ten Safewards interventions, which target staff-patient relationships. On shifts with incidents, conflict events fell by 15% and containment events (including restraint, seclusion and PRN) by 23.2% relative to a control intervention.",
+   "setting": "Acute adult psychiatric wards, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "",
+   "themes": [
+    "coercion"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Containment fell by about a quarter and conflict by 15%",
+     "quote": "The rate of containment events for the experimental intervention was reduced by 23.2% (95% CI 9.9-35.5%)."
+    },
+    {
+     "point": "The mechanism is relational and low cost",
+     "quote": "Simple interventions aiming to improve staff relationships with patients can reduce the frequency of conflict and containment."
+    }
+   ],
+   "qld": "Directly transferable; Safewards has been rolled out in Victoria and parts of QLD, and fits the MHA 2016 Chief Psychiatrist policy on reducing seclusion and restraint. The useful question for a QLD unit is fidelity: which of the ten are actually running.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 4,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "restrictive practice and sedation",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26166187/",
+   "doi": "10.1016/j.ijnurstu.2015.05.001",
+   "source_title": "Reducing conflict and containment rates on acute psychiatric wards: The Safewards cluster randomised controlled trial.",
+   "journal": "International journal of nursing studies",
+   "year": "2015",
+   "date": "2026-12-11",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-23771480",
+   "id": "lit-23771480",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Six Core Strategies halved seclusion in high-security wards without raising violence",
+   "lesson": "In a Finnish national secure hospital, four high-security wards for men with psychosis were randomised; intervention wards trained staff, patients and doctors in the Six Core Strategies for six months, then ran six months of supervised implementation. Patient-days with seclusion, restraint or room observation fell from 30% to 15%, with no rise in violence. It answers the usual objection that coercion reduction is unsafe in the most violent populations.",
+   "setting": "High-security forensic wards, Finland",
+   "countries": [
+    "FI"
+   ],
+   "country_text": "",
+   "themes": [
+    "coercion"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Six months training then six months supervised implementation",
+     "quote": "In the intervention wards, staff, patients, and doctors were trained for six months in applying six core strategies to prevent seclusion-restraint; six months of supervised intervention followed."
+    },
+    {
+     "point": "No increase in violence",
+     "quote": "Seclusion and restraint were prevented without an increase of violence in wards for men with schizophrenia and violent behavior."
+    }
+   ],
+   "qld": "Relevant to QLD high secure and forensic units, where seclusion rates are highest and the safety objection is strongest. Small trial (four wards), so treat as proof of feasibility rather than an effect size.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21272110/",
+     "id": "lit-21272110",
+     "title": "Effectiveness of six core strategies based on trauma informed care in reducing seclusions and restraints at a child and adolescent psychiatric hospital.",
+     "date": "2026-12-11",
+     "quote": "Comparatively, in final six months of study following the training program, there were 31 episodes (6 seclusions/25 restraints) involving 11 children and adolescents (females 7/males 4)."
+    }
+   ],
+   "cluster": "restrictive practice and sedation",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23771480/",
+   "doi": "10.1176/appi.ps.201200393",
+   "source_title": "Cluster-randomized controlled trial of reducing seclusion and restraint in secured care of men with schizophrenia.",
+   "journal": "Psychiatric services (Washington, D.C.)",
+   "year": "2013",
+   "date": "2026-12-11",
+   "score": 14,
+   "seen_in": 2
   },
   {
    "cid": "PFD-2026-0028",
@@ -574,7 +817,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "discharge risk handover",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wayne-walton-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -624,7 +867,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "family collateral and information sharing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-taylor-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -669,7 +912,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "ward environmental safety",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/valerie-gibson-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -719,7 +962,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "family collateral and information sharing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/diana-grant-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -765,7 +1008,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "ed presentations and community teams",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ethel-robertson-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -810,7 +1053,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "post-discharge follow-up",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/suzanne-ellerby-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -856,7 +1099,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "overdose and medical seriousness",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gunaratnam-kannan-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -901,7 +1144,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "ward environmental safety",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ricky-monahan-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -946,7 +1189,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "youth service models",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42310539/",
    "doi": "10.1177/10398562261458931",
    "source_title": "Evaluation of an innovative youth mental health service model - bridging the service gap.",
@@ -991,7 +1234,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "older adult inpatient care",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42225373/",
    "doi": "10.1136/bmjoq-2025-003988",
    "source_title": "Multidisciplinary approach to reducing falls for people with dementia on an older adult mental health ward.",
@@ -1041,7 +1284,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "collateral from first responders",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/simon-moss-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1095,7 +1338,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "medication reconciliation",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/elise-sebastian-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1145,7 +1388,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "organic workup in psychosis",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mia-lucas-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1198,7 +1441,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ruairi-stewart-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1243,7 +1486,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "means restriction in prescribing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-burns-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1288,7 +1531,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "ed medical clearance",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42373068/",
    "doi": "10.1016/j.jaac.2026.06.015",
    "source_title": "Reducing Unnecessary Medical Screening for Pediatric Psychiatric Admissions in the Emergency Department: A Quality Improvement Approach to Implementing Choosing Wisely Recommendations.",
@@ -1333,7 +1576,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "shared and private prescribing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louis-saunders-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1382,7 +1625,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "risk to family and others",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caroline-adeyelu-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1432,7 +1675,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "shared and private prescribing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oliver-robinson-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1482,7 +1725,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "rescinding detention",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/linda-fury-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1531,7 +1774,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "referral triage and access",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42536132/",
    "doi": "10.1007/s10597-026-01702-w",
    "source_title": "Reducing Outpatient Psychiatry Wait Times Through Structured Triage and Telephone Consultation: A Quality Improvement Initiative.",
@@ -1576,7 +1819,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "youth service models",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42473051/",
    "doi": "10.1177/10398562261462855",
    "source_title": "Systemic interventions to reduce child and youth mental health admissions and emergency department crisis presentations in a regional setting.",
@@ -1621,7 +1864,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "restrictive practice and sedation",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42332413/",
    "doi": "10.1177/10398562261455834",
    "source_title": "Enhancing safety and compliance in acute behavioural disturbance management: Pilot of proposed update to zuclopenthixol acetate guidelines in a regional PICU.",
@@ -1666,7 +1909,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "crisis team discharge risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tania-jarman-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1712,7 +1955,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hilary-chapman-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1761,7 +2004,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "absconding and awol",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mansoor-zaman-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1807,7 +2050,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "family collateral and information sharing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/micheala-finch-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1852,7 +2095,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/roger-leadbeater-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1897,7 +2140,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "supervision while awaiting assessment",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martin-bryant-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -1942,7 +2185,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "lethal means counselling",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42535177/",
    "doi": "10.1097/pq9.0000000000000903",
    "source_title": "Improving Pediatric Emergency Department Lethal Means Safety Documentation Rates for Adolescents with Mental Health Concerns.",
@@ -1987,7 +2230,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "physical health on mental health wards",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42528278/",
    "doi": "10.1177/10398562261474432",
    "source_title": "Emergency department physical health assessment prior to acute inpatient psychiatric admission: A service evaluation.",
@@ -2037,7 +2280,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "discharge risk handover",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-stewart-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2086,7 +2329,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "observation quality",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lajos-mandrik-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2135,7 +2378,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "clozapine physical health",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kiefer-fraser-phillips-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2189,7 +2432,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "waiting for a bed",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barry-harmer-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2239,7 +2482,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "means restriction in prescribing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-adams-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2296,7 +2539,7 @@
      "quote": "It can cause confusion and detriment to the patient if medication changes are not communicated between parties and represents a risk to patient safety."
     }
    ],
-   "cluster": "",
+   "cluster": "shared and private prescribing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wendy-eyles-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2341,7 +2584,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "safety planning quality",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42725545/",
    "doi": "10.1111/inm.70345",
    "source_title": "From Plan to Practice: Embedding Safety Planning in Inpatient Mental Health Care.",
@@ -2387,7 +2630,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "physical health in community care",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42662472/",
    "doi": "10.1016/j.joclim.2026.100726",
    "source_title": "Preventing heat-related illness in people with severe and persistent mental illness: a quality improvement educational intervention.",
@@ -2437,7 +2680,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kristian-allen-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2482,7 +2725,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "referral triage and access",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-whelan-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2527,7 +2770,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "crisis line response",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hollie-loraine-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2573,7 +2816,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "gp communication",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/melanie-pinnell-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2622,7 +2865,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/delwyn-preece-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2667,8 +2910,16 @@
     "surprising": 4,
     "transferable": 4
    },
-   "corroborating": [],
-   "cluster": "",
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30253321/",
+     "id": "lit-30253321",
+     "title": "The family-oriented open dialogue approach in the treatment of first-episode psychosis: Nineteen-year outcomes.",
+     "date": "2026-12-11",
+     "quote": "Over the entire follow-up, the figures for durations of hospital treatment, disability allowances, and the need for neuroleptics remained significantly lower with OD group."
+    }
+   ],
+   "cluster": "open dialogue and family-network models",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42648300/",
    "doi": "10.1016/s2215-0366(26)00229-4",
    "source_title": "Open Dialogue versus treatment as usual for adults presenting in crisis to mental health services in England (the ODDESSI Trial): a multisite cluster-randomised trial.",
@@ -2676,7 +2927,7 @@
    "year": "2026",
    "date": "2026-12-09",
    "score": 15,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2026-0235",
@@ -2713,7 +2964,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "interagency detention communication",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/edward-muwanga-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2763,7 +3014,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "disengagement as risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-moore-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2809,7 +3060,7 @@
     "transferable": 3
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "capacity after overdose",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-day-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2855,7 +3106,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "risk assessment ownership",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-roomes-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2900,7 +3151,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "crisis line response",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jardine-williams-2-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -2945,7 +3196,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "older adult inpatient care",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42857582/",
    "doi": "10.7759/cureus.115979",
    "source_title": "Improving the Documentation of Clinical Frailty and Resuscitation Status on a Psychiatric Older Adult Ward: A Quality Improvement Project.",
@@ -2990,7 +3241,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "ed medical clearance",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42714355/",
    "doi": "10.1016/j.jen.2026.08.001",
    "source_title": "Streamlining Medical Clearance for Psychiatric Patients in the Emergency Department: A Quality Improvement Initiative.",
@@ -3035,7 +3286,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "family collateral and information sharing",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42707947/",
    "doi": "10.7759/cureus.114159",
    "source_title": "Improving Communication With Relatives on an Older Adult Mental Health Inpatient Ward: A Quality Improvement Project.",
@@ -3081,7 +3332,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "consultation-liaison pharmacy",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42702915/",
    "doi": "10.1002/jac5.70290",
    "source_title": "Implementation of a Pharmacy-Led Psychotropic Stewardship Pilot Program at an Academic Medical Center.",
@@ -3131,7 +3382,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/katharine-corrigan-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3176,7 +3427,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "restrictive practice and sedation",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42879691/",
    "doi": "10.3928/02793695-20261009-02",
    "source_title": "Management of Self-Harm in Adolescent Inpatient Settings Without Physical Restraint: A Service Evaluation of Physical Health Outcomes from a Least Restrictive Practice Unit.",
@@ -3221,7 +3472,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "post-discharge follow-up",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/miriam-roach-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3267,7 +3518,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "means restriction in prescribing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alison-thomas-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3316,7 +3567,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "restrictive practice and sedation",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jake-read-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3362,7 +3613,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "medication reconciliation",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-joyce-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3408,7 +3659,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "disengagement as risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ollie-lee-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3458,7 +3709,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "risk to family and others",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/somtera-bibi-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3508,7 +3759,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-chapman-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3558,7 +3809,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "disengagement as risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-day-prevention-of-future-deaths-report-2/",
    "doi": null,
    "source_title": null,
@@ -3604,7 +3855,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "supervision while awaiting assessment",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/abbigail-smith-3-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3649,7 +3900,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "risk assessment ownership",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-evans-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3694,7 +3945,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "police and ed interface",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43069528/",
    "doi": "10.12927/cjnl.2026.27976",
    "source_title": "Improving Transfer of Care From Police to Mental Health Emergency Services for Patients Brought to Hospital Under the <i>Mental Health Act</i>.",
@@ -3739,7 +3990,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "eating disorder medical risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/karen-graham-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3784,7 +4035,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "risk to family and others",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bernadetter-roasario-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3830,7 +4081,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "ward environmental safety",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/natalia-cestaro-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
@@ -3875,7 +4126,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "restrictive practice and sedation",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121053/",
    "doi": "10.1192/bjb.2026.10334",
    "source_title": "Trauma-informed team formulation in acute adult in-patient services: mixed-methods evaluation.",
@@ -3920,7 +4171,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "safety planning quality",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43053670/",
    "doi": "10.1027/0227-5910/a001081",
    "source_title": "From Risk to Safety? Moving Away From Suicide Risk Stratification and Scales.",
@@ -3964,7 +4215,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "discharge risk handover",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43099798/",
    "doi": "10.1192/bjb.2026.10339",
    "source_title": "Small changes, no new technology: improving extended discharge document completion and timeliness in a forensic psychiatry in-patient service.",
@@ -4008,7 +4259,7 @@
     "transferable": 5
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "service evaluation methods",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43046869/",
    "doi": "10.1177/10398562261502239",
    "source_title": "When consumers do not respond: Lessons from a lived experience-led mental health oral health initiative.",
@@ -4053,7 +4304,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "post-discharge follow-up",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43012373/",
    "doi": "10.1097/qmh.0000000000000603",
    "source_title": "Remote Outreach Follow-Up After Acute Mental Healthcare Utilization: Feasibility and Challenges.",
@@ -4098,7 +4349,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "youth service models",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42998961/",
    "doi": "10.1016/j.cppeds.2026.101984",
    "source_title": "The bridge crisis clinic: an ambulatory crisis stabilization model within the pediatric behavioral health crisis continuum.",
@@ -4143,7 +4394,7 @@
     "transferable": 4
    },
    "corroborating": [],
-   "cluster": "",
+   "cluster": "post-discharge follow-up",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42953896/",
    "doi": "10.1097/pq9.0000000000000944",
    "source_title": "Leveraging Primary Care Resources Through Quality Improvement to Increase Follow-up After Mental Health Emergency Department Visits.",
@@ -7443,6 +7694,269 @@
    "date": "2026-12-11",
    "reason": "Orthopaedic PROM cohort protocol.",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-38418998",
+   "title": "The effectiveness, implementation, and experiences of peer support approaches for mental health: a systematic umbrella review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38418998/",
+   "date": "2026-12-11",
+   "reason": "Umbrella review of mostly low-quality reviews; no specific copyable change with an outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-36964523",
+   "title": "The effectiveness of peer support from a person with lived experience of mental health challenges for young people with anxiety and depression: a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36964523/",
+   "date": "2026-12-11",
+   "reason": "Systematic review concluding limited evidence; nothing actionable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-35662314",
+   "title": "Effect of Psychiatric Advance Directives Facilitated by Peer Workers on Compulsory Admission Among People With Mental Illness: A Randomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35662314/",
+   "date": "2026-12-11",
+   "reason": "Multicentre RCT, peer-facilitated advance directives cut compulsory admissions by 13 points; novel to the collection",
+   "outcome": "accepted",
+   "cid": "LIT-35662314"
+  },
+  {
+   "id": "lit-34446502",
+   "title": "Long COVID and the mental and physical health of children and young people: national matched cohort study protocol (the CLoCk study).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34446502/",
+   "date": "2026-12-11",
+   "reason": "Protocol without results; long COVID cohort",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-33362650",
+   "title": "Compassion: From Its Evolution to a Psychotherapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33362650/",
+   "date": "2026-12-11",
+   "reason": "Theoretical paper on compassion; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32996442",
+   "title": "Effectiveness of a housing support team intervention with a recovery-oriented approach on hospital and emergency department use by homeless people with severe mental illness: a randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32996442/",
+   "date": "2026-12-11",
+   "reason": "Housing First RCT: well-known model (cf. At Home/Chez Soi); no admission reduction, modest novelty for QLD readers",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30332925",
+   "title": "Open Dialogue: A Review of the Evidence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30332925/",
+   "date": "2026-12-11",
+   "reason": "Low-quality evidence review; Open Dialogue RCT already in collection",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30261942",
+   "title": "Barriers to using clozapine in treatment-resistant schizophrenia: systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30261942/",
+   "date": "2026-12-11",
+   "reason": "Barriers review with no intervention outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30253321",
+   "title": "The family-oriented open dialogue approach in the treatment of first-episode psychosis: Nineteen-year outcomes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30253321/",
+   "date": "2026-12-11",
+   "reason": "19-year register follow-up of Open Dialogue FEP cohort; corroborates existing OD item on fewer hospital days",
+   "outcome": "merged: same lesson as LIT-42648300",
+   "cid": "LIT-42648300"
+  },
+  {
+   "id": "lit-30102174",
+   "title": "Peer-supported self-management for people discharged from a mental health crisis team: a randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30102174/",
+   "date": "2026-12-11",
+   "reason": "Lancet RCT; peer-facilitated self-management after crisis team discharge cut 1-year readmission 38% to 29%",
+   "outcome": "accepted",
+   "cid": "LIT-30102174"
+  },
+  {
+   "id": "lit-29880453",
+   "title": "Prescriber and institutional barriers and facilitators of clozapine use: A systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29880453/",
+   "date": "2026-12-11",
+   "reason": "Barriers review; no evaluated change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29732913",
+   "title": "Augmentation strategies for clozapine refractory schizophrenia: A systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29732913/",
+   "date": "2026-12-11",
+   "reason": "Pharmacological meta-analysis of poor-quality trials; not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29146567",
+   "title": "Self-Guided Web-Based Interventions: Scoping Review on User Needs and the Potential of Embodied Conversational Agents to Address Them.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29146567/",
+   "date": "2026-12-11",
+   "reason": "Scoping review on e-health conversational agents; not actionable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28457208",
+   "title": "The Choice Project: Peer Workers Promoting Shared Decision Making at a Youth Mental Health Service.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28457208/",
+   "date": "2026-12-11",
+   "reason": "Outcome limited to perceived involvement and satisfaction",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28412887",
+   "title": "Preventing and De-escalating Aggressive Behavior Among Adult Psychiatric Patients: A Systematic Review of the Evidence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28412887/",
+   "date": "2026-12-11",
+   "reason": "Review with low/insufficient strength of evidence; Six Core Strategies already familiar",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28401843",
+   "title": "Circle of Security-Parenting: A randomized controlled trial in Head Start.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28401843/",
+   "date": "2026-12-11",
+   "reason": "Parenting RCT with null primary outcomes; not a mental health service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27568074",
+   "title": "Are mental toughness and mental health contradictory concepts in elite sport? A narrative review of theory and evidence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27568074/",
+   "date": "2026-12-11",
+   "reason": "Sports psychology narrative review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26166187",
+   "title": "Reducing conflict and containment rates on acute psychiatric wards: The Safewards cluster randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26166187/",
+   "date": "2026-12-11",
+   "reason": "Safewards cluster RCT, 31 wards: conflict -15%, containment -23%; foundational model missing from the collection",
+   "outcome": "accepted",
+   "cid": "LIT-26166187"
+  },
+  {
+   "id": "lit-25879674",
+   "title": "Implementation of the Crisis Resolution Team model in adult mental health settings: a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25879674/",
+   "date": "2026-12-11",
+   "reason": "Review unable to draw confident conclusions about CRT components",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25734732",
+   "title": "Effect of scattered-site housing using rent supplements and intensive case management on housing stability among homeless adults with mental illness: a randomized trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25734732/",
+   "date": "2026-12-11",
+   "reason": "Housing stability outcome only, no mental health service change for a psychiatric service to copy",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25390579",
+   "title": "Health interventions for people who are homeless.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25390579/",
+   "date": "2026-12-11",
+   "reason": "General narrative review on homelessness",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25303955",
+   "title": "Hikikomori in Spain: A descriptive study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25303955/",
+   "date": "2026-12-11",
+   "reason": "Descriptive case series; no intervention outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24992284",
+   "title": "Developing a change model for peer worker interventions in mental health services: a qualitative research study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24992284/",
+   "date": "2026-12-11",
+   "reason": "Qualitative change-model study without outcomes",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24692752",
+   "title": "Resource-oriented therapeutic models in psychiatry: conceptual review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24692752/",
+   "date": "2026-12-11",
+   "reason": "Conceptual review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24548312",
+   "title": "Safewards: a new model of conflict and containment on psychiatric wards.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24548312/",
+   "date": "2026-12-11",
+   "reason": "Model description without outcomes; Safewards RCT kept instead",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24233347",
+   "title": "Geographic and clinical variation in clozapine use in the United States.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24233347/",
+   "date": "2026-12-11",
+   "reason": "US prescribing variation; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23771480",
+   "title": "Cluster-randomized controlled trial of reducing seclusion and restraint in secured care of men with schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23771480/",
+   "date": "2026-12-11",
+   "reason": "Cluster RCT in high-security wards: Six Core Strategies halved coercion days without more violence",
+   "outcome": "accepted",
+   "cid": "LIT-23771480"
+  },
+  {
+   "id": "lit-23705767",
+   "title": "Introducing peer worker roles into UK mental health service teams: a qualitative analysis of the organisational benefits and challenges.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23705767/",
+   "date": "2026-12-11",
+   "reason": "Qualitative organisational study; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23477647",
+   "title": "Peer support in adult mental health services: a metasynthesis of qualitative findings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23477647/",
+   "date": "2026-12-11",
+   "reason": "Qualitative metasynthesis; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23010488",
+   "title": "Rapid clozapine dose titration and concomitant sodium valproate increase the risk of myocarditis with clozapine: a case-control study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23010488/",
+   "date": "2026-12-11",
+   "reason": "Australian case-control quantifying titration speed and valproate as myocarditis risks; directly actionable",
+   "outcome": "accepted",
+   "cid": "LIT-23010488"
+  },
+  {
+   "id": "lit-21272110",
+   "title": "Effectiveness of six core strategies based on trauma informed care in reducing seclusions and restraints at a child and adolescent psychiatric hospital.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21272110/",
+   "date": "2026-12-11",
+   "reason": "Pre-post audit of Six Core Strategies in a youth hospital; corroborates the Finnish cluster RCT",
+   "outcome": "merged: same lesson as LIT-23771480",
+   "cid": "LIT-23771480"
+  },
+  {
+   "id": "lit-21069690",
+   "title": "Clozapine versus other atypical antipsychotics for schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21069690/",
+   "date": "2026-12-11",
+   "reason": "Cochrane drug comparison; not a service change",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -7607,316 +8121,6 @@
    "harvested": "2026-12-11"
   },
   {
-   "id": "lit-21069690",
-   "source": "lit",
-   "title": "Clozapine versus other atypical antipsychotics for schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21069690/",
-   "year": "2010",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background Clozapine is an atypical antipsychotic demonstrated to be superior in the treatment of refractory schizophrenia which causes fewer movement disorders. Clozapine, however, entails a significant risk of serious blood disorders such as agranulocytosis which could be potentially fatal. Currently there are a number of newer antipsychotics which have been developed with the purpose to find both a better tolerability profile and a superior effectiveness. Objectives To compare the clinical effects of clozapine with other atypical antipsychotics (such as amisulpride, aripiprazole, olanzapine, quetiapine, risperidone, sertindole, ziprasidone and zotepine) in the treatment of schizophrenia a",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-21272110",
-   "source": "lit",
-   "title": "Effectiveness of six core strategies based on trauma informed care in reducing seclusions and restraints at a child and adolescent psychiatric hospital.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21272110/",
-   "year": "2011",
-   "journal": "Journal of child and adolescent psychiatric nursing : official publication of the Association of Child and Adolescent Psychiatric Nurses, Inc",
-   "preview": "Objective The purpose of the study was to determine the effectiveness of six core strategies based on trauma informed care in reducing the use of seclusion and restraints with hospitalized youth. Methods The hospital staff received training in March 2005 in six core strategies that are based on trauma informed care. Medical records were reviewed for youth admitted between July 2004 and March 2007. Data were collected on demographics, including age, gender, ethnicity, number of admissions, type of admissions, length of stay, psychiatric diagnosis, number of seclusions, and restraints. Results Four hundred fifty-eight youth (females 276/males 182) were admitted between July 2004 and March 2007",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-23010488",
-   "source": "lit",
-   "title": "Rapid clozapine dose titration and concomitant sodium valproate increase the risk of myocarditis with clozapine: a case-control study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23010488/",
-   "year": "2012",
-   "journal": "Schizophrenia research",
-   "preview": "Background Despite the implementation of cardiac monitoring guidelines, clozapine-induced myocarditis continues to cause deaths in Australia, and the risk is a barrier to prescription of this effective drug for the treatment of schizophrenia. This study was designed to identify clinical and phenotypic risk factors for clozapine-induced myocarditis. Method Possible cases of clozapine related myocarditis occurring between June 1993 and November 2009 and a comparative group of controls taking clozapine for at least 45days without cardiac disease were documented from the patients' medical records. Results 105 cases, with time to onset of 10-33days, and 296 controls were included in the study. In",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-23477647",
-   "source": "lit",
-   "title": "Peer support in adult mental health services: a metasynthesis of qualitative findings.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23477647/",
-   "year": "2013",
-   "journal": "Psychiatric rehabilitation journal",
-   "preview": "Objectives Peer support involves people in recovery from psychiatric disability offering support to others in the same situation. It is based on the belief that people who have endured and overcome a psychiatric disability can offer useful support, encouragement, and hope to their peers. Although several quantitative reviews on the effectiveness of peer support have been conducted, qualitative studies were excluded. This study aimed to synthesize findings from these studies. Method A qualitative metasynthesis was conducted, involving examination, critical comparison, and synthesis of 27 published studies. The experiences of peer support workers, their nonpeer colleagues, and the recipients o",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-23705767",
-   "source": "lit",
-   "title": "Introducing peer worker roles into UK mental health service teams: a qualitative analysis of the organisational benefits and challenges.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23705767/",
-   "year": "2013",
-   "journal": "BMC health services research",
-   "preview": "Background The provision of peer support as a component of mental health care, including the employment of Peer Workers (consumer-providers) by mental health service organisations, is increasingly common internationally. Peer support is strongly advocated as a strategy in a number of UK health and social care policies. Approaches to employing Peer Workers are proliferating. There is evidence to suggest that Peer Worker-based interventions reduce psychiatric inpatient admission and increase service user (consumer) empowerment. In this paper we seek to address a gap in the empirical literature in understanding the organisational challenges and benefits of introducing Peer Worker roles into men",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-23771480",
-   "source": "lit",
-   "title": "Cluster-randomized controlled trial of reducing seclusion and restraint in secured care of men with schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23771480/",
-   "year": "2013",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective This randomized controlled trial studied whether seclusion and restraint could be prevented in the psychiatric care of persons with schizophrenia without an increase of violence. Methods Over the course of a year, 13 wards of a secured national psychiatric hospital in Finland received information about seclusion and restraint prevention. Four high-security wards (N=88 beds) for men with psychotic illness were then stratified by coercion rates and randomly assigned to two equal groups. In the intervention wards, staff, patients, and doctors were trained for six months in applying six core strategies to prevent seclusion-restraint; six months of supervised intervention followed. Pois",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-24233347",
-   "source": "lit",
-   "title": "Geographic and clinical variation in clozapine use in the United States.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24233347/",
-   "year": "2014",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Antipsychotic medications are largely ineffective for approximately 30% of patients with schizophrenia that is considered \"treatment resistant.\" Clozapine is the only antipsychotic approved for treatment-resistant schizophrenia, but it is rarely used. This nationwide study examined predictors of clozapine use to help identify ways to optimize its use. Methods A retrospective study using U.S. Medicaid claims data from 45 states was conducted among 326,119 individuals with a schizophrenia spectrum disorder (ICD-9-CM code 295.X) who initiated one or more antipsychotic treatment episodes between January 2002 and December 2005. Multivariable logistic regression models were used to calcu",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-24548312",
-   "source": "lit",
-   "title": "Safewards: a new model of conflict and containment on psychiatric wards.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24548312/",
-   "year": "2014",
-   "journal": "Journal of psychiatric and mental health nursing",
-   "preview": "Conflict (aggression, self-harm, suicide, absconding, substance/alcohol use and medication refusal) and containment (as required medication, coerced intramuscular medication, seclusion, manual restraint, special observation, etc.) place patients and staff at risk of serious harm. The frequency of these events varies between wards, but there are few explanations as to why this is so, and a coherent model is lacking. This paper proposes a comprehensive explanatory model of these differences, and sketches the implications on methods for reducing risk and coercion in inpatient wards. This Safewards Model depicts six domains of originating factors: the staff team, the physical environment, outsid",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-24692752",
-   "source": "lit",
-   "title": "Resource-oriented therapeutic models in psychiatry: conceptual review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24692752/",
-   "year": "2014",
-   "journal": "The British journal of psychiatry : the journal of mental science",
-   "preview": "Background Like other medical specialties, psychiatry has traditionally sought to develop treatments targeted at ameliorating a deficit of the patient. However, there are different therapeutic models that focus on utilising patients' personal and social resources instead of ameliorating presumed deficits. A synopsis of such models might help to guide further research and improve therapeutic interventions. Aims To conduct a conceptual review of resource-oriented therapeutic models in psychiatry, in order to identify their shared characteristics. Method The literature was searched to identify a range of resource-oriented therapeutic models, particularly for patients with severe mental illness.",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-24992284",
-   "source": "lit",
-   "title": "Developing a change model for peer worker interventions in mental health services: a qualitative research study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24992284/",
-   "year": "2015",
-   "journal": "Epidemiology and psychiatric sciences",
-   "preview": "Aims A range of peer worker roles are being introduced into mental health services internationally. There is some evidence that attests to the benefits of peer workers for the people they support but formal trial evidence in inconclusive, in part because the change model underpinning peer support-based interventions is underdeveloped. Complex intervention evaluation guidance suggests that understandings of how an intervention is associated with change in outcomes should be modelled, theoretically and empirically, before the intervention can be robustly evaluated. This paper aims to model the change mechanisms underlying peer worker interventions. Methods In a qualitative, comparative case st",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-25303955",
-   "source": "lit",
-   "title": "Hikikomori in Spain: A descriptive study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25303955/",
-   "year": "2015",
-   "journal": "The International journal of social psychiatry",
-   "preview": "Background Social withdrawal behaviour is a major health problem that is becoming increasingly important, being necessary studies that investigate its psychopathology and existence in different cultures. Aims To describe the clinical and socio-demographic characteristics of hikikomori individuals in Spain. Method Participants were 200 subjects referred to the Crisis Resolution Home Treatment (CRHT) because of social isolation. The definition of hikikomori was the state of avoiding social engagement with generally persistent withdrawal into one's residence for at least 6 months. Socio-demographic and clinical data were analysed, including Severity of Psychiatric Illness (SPI), Global Assessme",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-25390579",
-   "source": "lit",
-   "title": "Health interventions for people who are homeless.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25390579/",
-   "year": "2014",
-   "journal": "Lancet (London, England)",
-   "preview": "Homelessness has serious implications for the health of individuals and populations. Primary health-care programmes specifically tailored to homeless individuals might be more effective than standard primary health care. Standard case management, assertive community treatment, and critical time intervention are effective models of mental health-care delivery. Housing First, with immediate provision of housing in independent units with support, improves outcomes for individuals with serious mental illnesses. Many different types of interventions, including case management, are effective in the reduction of substance misuse. Interventions that provide case management and supportive housing hav",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-25734732",
-   "source": "lit",
-   "title": "Effect of scattered-site housing using rent supplements and intensive case management on housing stability among homeless adults with mental illness: a randomized trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25734732/",
-   "year": "2015",
-   "journal": "JAMA",
-   "preview": "Importance Scattered-site housing with Intensive Case Management (ICM) may be an appropriate and less-costly option for homeless adults with mental illness who do not require the treatment intensity of Assertive Community Treatment. Objective To examine the effect of scattered-site housing with ICM services on housing stability and generic quality of life among homeless adults with mental illness and moderate support needs for mental health services. Design, setting, and participants The At Home/Chez Soi project was an unblinded, randomized trial. From October 2009 to July 2011, participants (N = 1198) were recruited in 4 Canadian cities (Vancouver, Winnipeg, Toronto, and Montreal), randomiz",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-25879674",
-   "source": "lit",
-   "title": "Implementation of the Crisis Resolution Team model in adult mental health settings: a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25879674/",
-   "year": "2015",
-   "journal": "BMC psychiatry",
-   "preview": "Background Crisis Resolution Teams (CRTs) aim to offer an alternative to hospital admission during mental health crises, providing rapid assessment, home treatment, and facilitation of early discharge from hospital. CRTs were implemented nationally in England following the NHS Plan of 2000. Single centre studies suggest CRTs can reduce hospital admissions and increase service users' satisfaction: however, there is also evidence that model implementation and outcomes vary considerably. Evidence on crucial characteristics of effective CRTs is needed to allow team functioning to be optimised. This review aims to establish what evidence, if any, is available regarding the characteristics of effe",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-26166187",
-   "source": "lit",
-   "title": "Reducing conflict and containment rates on acute psychiatric wards: The Safewards cluster randomised controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26166187/",
-   "year": "2015",
-   "journal": "International journal of nursing studies",
-   "preview": "Background Acute psychiatric wards manage patients whose actions may threaten safety (conflict). Staff act to avert or minimise harm (containment). The Safewards model enabled the identification of ten interventions to reduce the frequency of both. Objective To test the efficacy of these interventions. Design A pragmatic cluster randomised controlled trial with psychiatric hospitals and wards as the units of randomisation. The main outcomes were rates of conflict and containment. Participants Staff and patients in 31 randomly chosen wards at 15 randomly chosen hospitals. Results For shifts with conflict or containment incidents, the experimental condition reduced the rate of conflict events ",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-27568074",
-   "source": "lit",
-   "title": "Are mental toughness and mental health contradictory concepts in elite sport? A narrative review of theory and evidence.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27568074/",
-   "year": "2017",
-   "journal": "Journal of science and medicine in sport",
-   "preview": "Objective Athlete development and management encompass a complex interaction of biological, psychological, and social factors. Within elite sport, multidisciplinary sport science and medicine teams play an important role in achieving an optimal balance between preventing athlete ill-health and optimizing health and performance. The psychological aspects of athlete health and performance have gained increased attention over the past two decades, with much of this research concerned with the mental health of athletes and the concept of mental toughness. Recently, it was proposed that mental health and mental toughness are contradictory concepts in the world of elite sport. Although an interest",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-28401843",
-   "source": "lit",
-   "title": "Circle of Security-Parenting: A randomized controlled trial in Head Start.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28401843/",
-   "year": "2017",
-   "journal": "Development and psychopathology",
-   "preview": "Although evidence shows that attachment insecurity and disorganization increase risk for the development of psychopathology (Fearon, Bakermans-Kranenburg, van IJzendoorn, Lapsley, & Roisman, 2010; Groh, Roisman, van IJzendoorn, Bakermans-Kranenburg, & Fearon, 2012), implementation challenges have precluded dissemination of attachment interventions on the broad scale at which they are needed. The Circle of Security-Parenting Intervention (COS-P; Cooper, Hoffman, & Powell, 2009), designed with broad implementation in mind, addresses this gap by training community service providers to use a manualized, video-based program to help caregivers provide a secure base and a safe haven for their child",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-28412887",
-   "source": "lit",
-   "title": "Preventing and De-escalating Aggressive Behavior Among Adult Psychiatric Patients: A Systematic Review of the Evidence.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28412887/",
-   "year": "2017",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective The project goal was to compare the effectiveness of strategies to prevent and de-escalate aggressive behaviors among psychiatric patients in acute care settings, including interventions for reducing use of seclusion and restraint. Methods Relevant databases were systematically reviewed for comparative studies of violence prevention and de-escalation strategies involving adult psychiatric patients in acute care settings. Studies (trials and cohort studies) were required to report on aggression or seclusion or restraint outcomes. Both risk of bias, an indicator of quality of individual studies, and strength of evidence (SOE) for each outcome were independently assessed by two study ",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-28457208",
-   "source": "lit",
-   "title": "The Choice Project: Peer Workers Promoting Shared Decision Making at a Youth Mental Health Service.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28457208/",
-   "year": "2017",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective In youth mental health services, consumer participation is essential, but few implementation strategies exist to engage young consumers. This project evaluated an intervention implemented in an Australian youth mental health service that utilized peer workers to promote shared decision making via an online tool. Methods All new clients ages 16-25 were invited to participate in this nonrandomized comparative study, which used a historical comparison group (N=80). Intervention participants (N=149) engaged with a peer worker and used the online tool before and during their intake assessment. Pre- and postintake data were collected for both groups; measures included decisional conflict",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-29146567",
-   "source": "lit",
-   "title": "Self-Guided Web-Based Interventions: Scoping Review on User Needs and the Potential of Embodied Conversational Agents to Address Them.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29146567/",
-   "year": "2017",
-   "journal": "Journal of medical Internet research",
-   "preview": "Background Web-based mental health interventions have evolved from innovative prototypes to evidence-based and clinically applied solutions for mental diseases such as depression and anxiety. Open-access, self-guided types of these solutions hold the promise of reaching and treating a large population at a reasonable cost. However, a considerable factor that currently hinders the effectiveness of these self-guided Web-based interventions is the high level of nonadherence. The absence of a human caregiver apparently has a negative effect on user adherence. It is unknown to what extent this human support can be handed over to the technology of the intervention to mitigate this negative effect.",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-29732913",
-   "source": "lit",
-   "title": "Augmentation strategies for clozapine refractory schizophrenia: A systematic review and meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29732913/",
-   "year": "2018",
-   "journal": "The Australian and New Zealand journal of psychiatry",
-   "preview": "Background Although clozapine is the most effective medication for treatment refractory schizophrenia, only 40% of people will meet response criteria. We therefore undertook a systematic review and meta-analysis of global literature on clozapine augmentation strategies. Methods We systematically reviewed PubMed, PsycInfo, Embase, Cochrane Database, Chinese Biomedical Literature Service System and China Knowledge Resource Integrated Database for randomised control trials of augmentation strategies for clozapine resistant schizophrenia. We undertook pairwise meta-analyses of within-class interventions and, where possible, frequentist mixed treatment comparisons to differentiate treatment effec",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-29880453",
-   "source": "lit",
-   "title": "Prescriber and institutional barriers and facilitators of clozapine use: A systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29880453/",
-   "year": "2018",
-   "journal": "Schizophrenia research",
-   "preview": "Background As clozapine is under-prescribed in persons with treatment-resistant schizophrenia (TRS), it is necessary to better identify the determinants of health inequalities in access to clozapine use. Objective To identify mental health professionals' characteristics or attitudes and institutional characteristics facilitating or limiting clozapine prescribing. Method We systematically searched multiple electronic databases for articles reporting: (i) mental health professionals' attitudes and characteristics favoring or limiting clozapine prescribing; (ii) institutional characteristics associated with variations in clozapine prescribing; (iii) interventions aimed at enhancing clozapine pr",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-30102174",
-   "source": "lit",
-   "title": "Peer-supported self-management for people discharged from a mental health crisis team: a randomised controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30102174/",
-   "year": "2018",
-   "journal": "Lancet (London, England)",
-   "preview": "Background High resource expenditure on acute care is a challenge for mental health services aiming to focus on supporting recovery, and relapse after an acute crisis episode is common. Some evidence supports self-management interventions to prevent such relapses, but their effect on readmissions to acute care following a crisis is untested. We tested whether a self-management intervention facilitated by peer support workers could reduce rates of readmission to acute care for people discharged from crisis resolution teams, which provide intensive home treatment following a crisis. Methods We did a randomised controlled superiority trial recruiting participants from six crisis resolution team",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-30253321",
-   "source": "lit",
-   "title": "The family-oriented open dialogue approach in the treatment of first-episode psychosis: Nineteen-year outcomes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30253321/",
-   "year": "2018",
-   "journal": "Psychiatry research",
-   "preview": "Open Dialogue (OD) is a family-oriented early intervention approach which has demonstrated good outcomes in the treatment of first-episode psychosis (FEP). Nevertheless, more evidence is needed. In this register-based cohort study the long-term outcomes of OD were evaluated through a comparison with a control group over a period of approximately 19 years. We examined the mortality, the need for psychiatric treatment, and the granting of disability allowances. Data were obtained from Finnish national registers regarding all OD patients whose treatment for FEP commenced within the time of the original interventions (total N = 108). The control group consisted of all Finnish FEP patients who ha",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-30261942",
-   "source": "lit",
-   "title": "Barriers to using clozapine in treatment-resistant schizophrenia: systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30261942/",
-   "year": "2019",
-   "journal": "BJPsych bulletin",
-   "preview": "Aims and methodTo systematically review the literature on barriers to the use of clozapine and identify any interventions for optimizing clozapine use in treatment-resistant schizophrenia. Journal databases were searched from 1972 to March 2018. The following search terms were used: treatment-resistant schizophrenia, clozapine, barriers, use, prescription rates, implementation, clozaril and prescribing practices. Following a review of the literature, 15 papers were included in the review. RESULTS: The major barriers that were identified included mandatory blood testing, fear of serious side-effects and lack of adherence by the patients, difficulty in identifying suitable patients, service fr",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-30332925",
-   "source": "lit",
-   "title": "Open Dialogue: A Review of the Evidence.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30332925/",
-   "year": "2019",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Emerging evidence for Open Dialogue (OD) has generated considerable interest. Evidence comes from a range of methodologies (case study, qualitative, and naturalistic designs), which have not been synthesized as a whole. The objective of this review was to synthesize this literature. Methods A systematic search of the databases PubMed, CINAHL, Scopus, Web of Science and PsycINFO included studies published until January 2018. A total of 1,777 articles were screened. By use of a textual narrative synthesis, studies were scrutinized for relevance and quality. Results Twenty-three studies were included in the review; they included mixed-methods, qualitative, and quantitative designs and",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-32996442",
-   "source": "lit",
-   "title": "Effectiveness of a housing support team intervention with a recovery-oriented approach on hospital and emergency department use by homeless people with severe mental illness: a randomised controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32996442/",
-   "year": "2020",
-   "journal": "Epidemiology and psychiatric sciences",
-   "preview": "Aims Many people who are homeless with severe mental illnesses are high users of healthcare services and social services, without reducing widen health inequalities in this vulnerable population. This study aimed to determine whether independent housing with mental health support teams with a recovery-oriented approach (Housing First (HF) program) for people who are homeless with severe mental disorders improves hospital and emergency department use. Methods We did a randomised controlled trial in four French cities: Lille, Marseille, Paris and Toulouse. Participants were eligible if they were 18 years or older, being absolutely homeless or precariously housed, with a diagnosis of schizophre",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-33362650",
-   "source": "lit",
-   "title": "Compassion: From Its Evolution to a Psychotherapy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33362650/",
-   "year": "2020",
-   "journal": "Frontiers in psychology",
-   "preview": "The concept, benefits and recommendations for the cultivation of compassion have been recognized in the contemplative traditions for thousands of years. In the last 30 years or so, the study of compassion has revealed it to have major physiological and psychological effects influencing well-being, addressing mental health difficulties, and promoting prosocial behavior. This paper outlines an evolution informed biopsychosocial, multicomponent model to caring behavior and its derivative \"compassion\" that underpins newer approaches to psychotherapy. The paper explores the origins of caring motives and the nature and biopsychosocial functions of caring-attachment behavior. These include providin",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-34446502",
-   "source": "lit",
-   "title": "Long COVID and the mental and physical health of children and young people: national matched cohort study protocol (the CLoCk study).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34446502/",
-   "year": "2021",
-   "journal": "BMJ open",
-   "preview": "Introduction There is uncertainty surrounding the diagnosis, prevalence, phenotype, duration and treatment of Long COVID. This study aims to (A) describe the clinical phenotype of post-COVID symptomatology in children and young people (CYP) with laboratory-confirmed SARS-CoV-2 infection compared with test-negative controls, (B) produce an operational definition of Long COVID in CYP, and (C) establish its prevalence in CYP. Methods and analysis A cohort study of SARS-CoV-2-positive CYP aged 11-17 years compared with age, sex and geographically matched SARS-CoV-2 test-negative CYP. CYP aged 11-17 testing positive and negative for SARS-CoV-2 infection will be identified and contacted 3, 6, 12 a",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-35662314",
-   "source": "lit",
-   "title": "Effect of Psychiatric Advance Directives Facilitated by Peer Workers on Compulsory Admission Among People With Mental Illness: A Randomized Clinical Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/35662314/",
-   "year": "2022",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance Reducing the use of coercion in mental health care is crucial from a human rights and public health perspective. Psychiatric advance directives (PADs) are promising tools that may reduce compulsory admissions. Assessments of PADs have included facilitation by health care agents but not facilitation by peer workers. Objective To determine the efficacy of PADs facilitated by peer workers (PW-PAD) in people with mental disorders. Design, setting, and participants A multicenter randomized clinical trial was conducted in 7 French mental health facilities. Adults with a DSM-5 diagnosis of schizophrenia, bipolar I disorder, or schizoaffective disorder who had a compulsory admission in th",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-36964523",
-   "source": "lit",
-   "title": "The effectiveness of peer support from a person with lived experience of mental health challenges for young people with anxiety and depression: a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/36964523/",
-   "year": "2023",
-   "journal": "BMC psychiatry",
-   "preview": "Background Peer workers support individuals experiencing mental health challenges by drawing on their shared lived experience. Peer support has become increasingly popular for young people with anxiety and depression, but the evidence base is unclear. This systematic review aimed to understand the effectiveness of peer support for youth depression and anxiety (either primary or comorbid), and to understand in which contexts, for whom, and why peer support works. Methods A systematic search was conducted with the Orygen Evidence Finder, Embase, MEDLINE, and PsycInfo from January 1980 to July 2022. Controlled trials of interventions to improve mental health in young people (mean age 14-24), de",
-   "harvested": "2026-12-11"
-  },
-  {
    "id": "lit-38279909",
    "source": "lit",
    "title": "Non-psychologist practitioners' views of cognitive assessment reports: An evaluation of a learning disability child and adolescent mental health service.",
@@ -7925,16 +8129,6 @@
    "journal": "Journal of intellectual disabilities : JOID",
    "preview": "This report details a service evaluation for a learning disability child and adolescent mental health service. The project aimed to explore nonpsychologist healthcare professionals' views of the accessibility and utility of cognitive assessment reports produced in the service. Semistructured interviews were conducted with eight healthcare professionals. Thematic analysis identified three themes: value of reports, readability, and acknowledging multiple audiences, each with supplementary subthemes. The following were recommended: shorter reports; simpler language; examples and recommendations pertinent and applicable to individual clients (supported by the case holder if the assessor is unfam",
    "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-38418998",
-   "source": "lit",
-   "title": "The effectiveness, implementation, and experiences of peer support approaches for mental health: a systematic umbrella review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/38418998/",
-   "year": "2024",
-   "journal": "BMC medicine",
-   "preview": "Background Peer support for mental health is recommended across international policy guidance and provision. Our systematic umbrella review summarises evidence on the effectiveness, implementation, and experiences of paid peer support approaches for mental health. Methods We searched MEDLINE, EMBASE, PsycINFO, The Campbell Collaboration, and The Cochrane Database of Systematic Reviews (2012-2022) for reviews of paid peer support interventions for mental health. The AMSTAR2 assessed quality. Results were synthesised narratively, with implementation reported using the CFIR (Consolidated Framework for Implementation Research). The protocol was registered with PROSPERO (registration number: CRD4",
-   "harvested": "2026-12-11"
   },
   {
    "id": "lit-40441481",

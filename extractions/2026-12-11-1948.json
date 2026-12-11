@@ -1,0 +1,364 @@
+[
+ {
+  "id": "lit-38418998",
+  "keep": false,
+  "reason": "Umbrella review of mostly low-quality reviews; no specific copyable change with an outcome"
+ },
+ {
+  "id": "lit-36964523",
+  "keep": false,
+  "reason": "Systematic review concluding limited evidence; nothing actionable"
+ },
+ {
+  "id": "lit-35662314",
+  "keep": true,
+  "reason": "Multicentre RCT, peer-facilitated advance directives cut compulsory admissions by 13 points; novel to the collection",
+  "type": "pearl",
+  "title": "Use peer workers to help patients complete and share psychiatric advance directives",
+  "lesson": "In a 7-site French RCT of 394 adults with schizophrenia, bipolar I or schizoaffective disorder and a compulsory admission in the past year, a trained peer worker helped complete a psychiatric advance directive and share it with relatives and psychiatrists. Compulsory admission at 12 months fell from 39.9% to 27.0%, with no change in overall admissions, and gains in empowerment and recovery scores.",
+  "setting": "Public mental health facilities, France",
+  "countries": [
+   "FR"
+  ],
+  "country_text": "France",
+  "themes": [
+   "coercion",
+   "task-shifting"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Peer worker assists completion and sharing of the directive",
+    "quote": "The PW-PAD group was invited to fill out a PAD form and meet a peer worker who was trained to assist in completing and sharing the form with relatives and psychiatrists."
+   },
+   {
+    "point": "Compulsory admission fell by 13 percentage points",
+    "quote": "In the PW-PAD group, 27.0% had compulsory admissions compared with 39.9% in the control group (risk difference, -0.13; 95% CI, -0.22 to -0.04; P = .007)."
+   }
+  ],
+  "qld_transferability": "Strong fit: the Mental Health Act 2016 requires advance health directives to be considered before and during treatment authorities, and QLD services already employ peer workers. The gap is usually that directives are never written or never reach the treating team; a peer-facilitated pathway after an involuntary admission is cheap to pilot.",
+  "cluster": "advance directives and supported decision-making",
+  "scores": {
+   "actionable": 4,
+   "evidence": 5,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-34446502",
+  "keep": false,
+  "reason": "Protocol without results; long COVID cohort"
+ },
+ {
+  "id": "lit-33362650",
+  "keep": false,
+  "reason": "Theoretical paper on compassion; no service change"
+ },
+ {
+  "id": "lit-32996442",
+  "keep": false,
+  "reason": "Housing First RCT: well-known model (cf. At Home/Chez Soi); no admission reduction, modest novelty for QLD readers"
+ },
+ {
+  "id": "lit-30332925",
+  "keep": false,
+  "reason": "Low-quality evidence review; Open Dialogue RCT already in collection"
+ },
+ {
+  "id": "lit-30261942",
+  "keep": false,
+  "reason": "Barriers review with no intervention outcome"
+ },
+ {
+  "id": "lit-30253321",
+  "keep": true,
+  "reason": "19-year register follow-up of Open Dialogue FEP cohort; corroborates existing OD item on fewer hospital days",
+  "type": "pearl",
+  "title": "Open Dialogue cohort used fewer hospital days and neuroleptics over 19 years",
+  "lesson": "Finnish register comparison of 108 Open Dialogue first-episode psychosis patients against 1763 national controls found lower hospital days, disability allowances and neuroleptic use over 19 years, with similar suicide rates. Observational, so confounding by setting is likely.",
+  "setting": "Western Lapland, Finland",
+  "countries": [
+   "FI"
+  ],
+  "themes": [
+   "early-psychosis",
+   "family"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Lower hospital days, disability and neuroleptic use sustained over 19 years",
+    "quote": "Over the entire follow-up, the figures for durations of hospital treatment, disability allowances, and the need for neuroleptics remained significantly lower with OD group."
+   }
+  ],
+  "qld_transferability": "Observational evidence only; adds durability to the cluster RCT finding already in the collection.",
+  "cluster": "open dialogue and family-network models",
+  "same_as": "LIT-42648300",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-30102174",
+  "keep": true,
+  "reason": "Lancet RCT; peer-facilitated self-management after crisis team discharge cut 1-year readmission 38% to 29%",
+  "type": "pearl",
+  "title": "Offer peer-led recovery workbook sessions on discharge from home treatment",
+  "lesson": "In an RCT across six English crisis resolution teams (n=441), up to ten sessions with a peer support worker completing a personal recovery workbook, including recovery goals and a crisis plan, reduced readmission to acute care within a year from 38% to 29% compared with the workbook posted alone. Confidence intervals were wide but the intervention is cheap and uses an existing workforce.",
+  "setting": "Crisis resolution and home treatment teams, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "task-shifting",
+   "community"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Up to ten peer sessions working through a recovery workbook and crisis plan",
+    "quote": "Participants in the intervention group were offered up to ten sessions with a peer support worker who supported them in completing a personal recovery workbook, including formulation of personal recovery goals and crisis plans."
+   },
+   {
+    "point": "Readmission within one year fell from 38% to 29%",
+    "quote": "64 (29%) of 218 participants in the intervention versus 83 (38%) of 216 in the control group were readmitted to acute care within 1 year (odds ratio 0·66, 95% CI 0·43-0·99; p=0·0438)."
+   }
+  ],
+  "qld_transferability": "Maps directly onto QLD acute care teams and peer workforce. The control arm (workbook by post) shows the active ingredient is the peer contact, not the document.",
+  "cluster": "peer workforce models",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-29880453",
+  "keep": false,
+  "reason": "Barriers review; no evaluated change"
+ },
+ {
+  "id": "lit-29732913",
+  "keep": false,
+  "reason": "Pharmacological meta-analysis of poor-quality trials; not a service change"
+ },
+ {
+  "id": "lit-29146567",
+  "keep": false,
+  "reason": "Scoping review on e-health conversational agents; not actionable"
+ },
+ {
+  "id": "lit-28457208",
+  "keep": false,
+  "reason": "Outcome limited to perceived involvement and satisfaction"
+ },
+ {
+  "id": "lit-28412887",
+  "keep": false,
+  "reason": "Review with low/insufficient strength of evidence; Six Core Strategies already familiar"
+ },
+ {
+  "id": "lit-28401843",
+  "keep": false,
+  "reason": "Parenting RCT with null primary outcomes; not a mental health service change"
+ },
+ {
+  "id": "lit-27568074",
+  "keep": false,
+  "reason": "Sports psychology narrative review"
+ },
+ {
+  "id": "lit-26166187",
+  "keep": true,
+  "reason": "Safewards cluster RCT, 31 wards: conflict -15%, containment -23%; foundational model missing from the collection",
+  "type": "pearl",
+  "title": "Implement the ten Safewards interventions to cut ward conflict and containment",
+  "lesson": "A pragmatic cluster RCT across 31 acute wards in 15 English hospitals tested the ten Safewards interventions, which target staff-patient relationships. On shifts with incidents, conflict events fell by 15% and containment events (including restraint, seclusion and PRN) by 23.2% relative to a control intervention.",
+  "setting": "Acute adult psychiatric wards, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "coercion"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Containment fell by about a quarter and conflict by 15%",
+    "quote": "The rate of containment events for the experimental intervention was reduced by 23.2% (95% CI 9.9-35.5%)."
+   },
+   {
+    "point": "The mechanism is relational and low cost",
+    "quote": "Simple interventions aiming to improve staff relationships with patients can reduce the frequency of conflict and containment."
+   }
+  ],
+  "qld_transferability": "Directly transferable; Safewards has been rolled out in Victoria and parts of QLD, and fits the MHA 2016 Chief Psychiatrist policy on reducing seclusion and restraint. The useful question for a QLD unit is fidelity: which of the ten are actually running.",
+  "cluster": "restrictive practice and sedation",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-25879674",
+  "keep": false,
+  "reason": "Review unable to draw confident conclusions about CRT components"
+ },
+ {
+  "id": "lit-25734732",
+  "keep": false,
+  "reason": "Housing stability outcome only, no mental health service change for a psychiatric service to copy"
+ },
+ {
+  "id": "lit-25390579",
+  "keep": false,
+  "reason": "General narrative review on homelessness"
+ },
+ {
+  "id": "lit-25303955",
+  "keep": false,
+  "reason": "Descriptive case series; no intervention outcome"
+ },
+ {
+  "id": "lit-24992284",
+  "keep": false,
+  "reason": "Qualitative change-model study without outcomes"
+ },
+ {
+  "id": "lit-24692752",
+  "keep": false,
+  "reason": "Conceptual review"
+ },
+ {
+  "id": "lit-24548312",
+  "keep": false,
+  "reason": "Model description without outcomes; Safewards RCT kept instead"
+ },
+ {
+  "id": "lit-24233347",
+  "keep": false,
+  "reason": "US prescribing variation; no intervention"
+ },
+ {
+  "id": "lit-23771480",
+  "keep": true,
+  "reason": "Cluster RCT in high-security wards: Six Core Strategies halved coercion days without more violence",
+  "type": "pearl",
+  "title": "Six Core Strategies halved seclusion in high-security wards without raising violence",
+  "lesson": "In a Finnish national secure hospital, four high-security wards for men with psychosis were randomised; intervention wards trained staff, patients and doctors in the Six Core Strategies for six months, then ran six months of supervised implementation. Patient-days with seclusion, restraint or room observation fell from 30% to 15%, with no rise in violence. It answers the usual objection that coercion reduction is unsafe in the most violent populations.",
+  "setting": "High-security forensic wards, Finland",
+  "countries": [
+   "FI"
+  ],
+  "themes": [
+   "coercion"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Six months training then six months supervised implementation",
+    "quote": "In the intervention wards, staff, patients, and doctors were trained for six months in applying six core strategies to prevent seclusion-restraint; six months of supervised intervention followed."
+   },
+   {
+    "point": "No increase in violence",
+    "quote": "Seclusion and restraint were prevented without an increase of violence in wards for men with schizophrenia and violent behavior."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD high secure and forensic units, where seclusion rates are highest and the safety objection is strongest. Small trial (four wards), so treat as proof of feasibility rather than an effect size.",
+  "cluster": "restrictive practice and sedation",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-23705767",
+  "keep": false,
+  "reason": "Qualitative organisational study; no outcome"
+ },
+ {
+  "id": "lit-23477647",
+  "keep": false,
+  "reason": "Qualitative metasynthesis; no outcome"
+ },
+ {
+  "id": "lit-23010488",
+  "keep": true,
+  "reason": "Australian case-control quantifying titration speed and valproate as myocarditis risks; directly actionable",
+  "type": "practice-point",
+  "title": "Titrate clozapine slowly and avoid starting valproate during the first month",
+  "lesson": "An Australian case-control study of 105 clozapine myocarditis cases and 296 controls found risk rose 26% for each extra 250 mg given in the first nine days, more than doubled with concomitant sodium valproate (OR 2.59), and rose 31% per decade of age. Onset fell between days 10 and 33, supporting monitoring to day 28.",
+  "setting": "Australian clozapine services",
+  "countries": [
+   "AU"
+  ],
+  "themes": [
+   "clozapine",
+   "physical"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Faster titration and valproate both raised risk",
+    "quote": "In multivariate analysis, the risk of myocarditis increased by 26% for each additional 250mg of clozapine administered in the first nine days of clozapine titration (odds ratio 1.26; 95% confidence interval 1.02-1.55; p=0.03) and concomitant sodium valproate more than doubled the risk (2.59; 1.51-4.42; 0.001)."
+   },
+   {
+    "point": "Practical recommendation",
+    "quote": "Clozapine should be initiated by slow dose titration and sodium valproate is best avoided, if clinically feasible, during this period."
+   }
+  ],
+  "qld_transferability": "Australian data, Australian monitoring regime; fully applicable. Worth building into inpatient titration charts, where pressure to reach target dose quickly is greatest.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-21272110",
+  "keep": true,
+  "reason": "Pre-post audit of Six Core Strategies in a youth hospital; corroborates the Finnish cluster RCT",
+  "type": "pearl",
+  "title": "Six Core Strategies cut youth inpatient seclusion and restraint episodes by two thirds",
+  "lesson": "After staff training in the Six Core Strategies at a US child and adolescent psychiatric hospital, seclusion and restraint episodes fell from 93 in the first six months to 31 in the final six months.",
+  "setting": "Child and adolescent psychiatric hospital, United States",
+  "countries": [
+   "US"
+  ],
+  "themes": [
+   "coercion"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Episodes fell from 93 to 31",
+    "quote": "Comparatively, in final six months of study following the training program, there were 31 episodes (6 seclusions/25 restraints) involving 11 children and adolescents (females 7/males 4)."
+   }
+  ],
+  "qld_transferability": "Supports the same strategy in adolescent units.",
+  "cluster": "restrictive practice and sedation",
+  "same_as": "LIT-23771480",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-21069690",
+  "keep": false,
+  "reason": "Cochrane drug comparison; not a service change"
+ }
+]
