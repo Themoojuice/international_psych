@@ -1,0 +1,20 @@
+{
+ "id": "lit-43154072",
+ "source": "lit",
+ "url": "https://pubmed.ncbi.nlm.nih.gov/43154072/",
+ "doi": "10.1016/j.neunet.2026.109982",
+ "title": "Uncovering neural signatures of convulsive therapy in depression using massive EEG time-series feature extraction.",
+ "journal": "Neural networks : the official journal of the International Neural Network Society",
+ "year": "2026",
+ "affiliations": [
+  "Cognitive Neuroscience Unit, School of Psychology, Deakin University, Burwood, Victoria, Australia. Electronic address: a.hill@deakin.edu.au.",
+  "Department of Brain Sciences, Imperial College London, London, United Kingdom.",
+  "Cognitive Neuroscience Unit, School of Psychology, Deakin University, Burwood, Victoria, Australia."
+ ],
+ "text": "TITLE: Uncovering neural signatures of convulsive therapy in depression using massive EEG time-series feature extraction.\n\nABSTRACT: Background Convulsive therapies, including electroconvulsive therapy (ECT) and magnetic seizure therapy (MST), are highly effective for treatment-resistant depression; however, their neural mechanisms remain incompletely understood. We tested whether a data-driven framework applying a massive time-series feature library to electroencephalography (EEG) could reveal novel insights into changes in functional brain dynamics following convulsive therapy and provide preliminary markers of response. Methods Resting-state EEG was analysed before and after a course of ECT or MST in 42 patients. Data were pooled and reduced to three principal components (PCs) capturing 78.1% of total variance, then >7,000 time-series features per PC were extracted from each patient using the highly comparative time-series analysis (hctsa) framework. Linear support vector machines (SVMs) classified pre- versus post-treatment EEG for each PC using five-fold cross-validation grouped by participant. A separate exploratory linear SVM also tested whether baseline features could predict clinical response. Results hctsa-based classifiers distinguished pre- from post-treatment EEG for each PC (accuracy 64.3-78.6%, p FDR FDR Conclusions Data-driven analysis using a diverse time-series feature library can uncover novel EEG signatures of brain changes following convulsive therapy. These findings may help clarify treatment-related changes in neural dynamics and inform future research on EEG markers of treatment response.",
+ "preview": "Background Convulsive therapies, including electroconvulsive therapy (ECT) and magnetic seizure therapy (MST), are highly effective for treatment-resistant depression; however, their neural mechanisms remain incompletely understood. We tested whether a data-driven framework applying a massive time-series feature library to electroencephalography (EEG) could reveal novel insights into changes in functional brain dynamics following convulsive therapy and provide preliminary markers of response. Methods Resting-state EEG was analysed before and after a course of ECT or MST in 42 patients. Data were pooled and reduced to three principal components (PCs) capturing 78.1% of total variance, then >7",
+ "harvested": "2026-12-11",
+ "priority": 1,
+ "topic": null,
+ "language": "eng"
+}
