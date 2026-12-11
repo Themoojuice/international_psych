@@ -26,6 +26,21 @@ from pathlib import Path
 from common import COUNTRIES, THEMES, deidentify, leaks, quote_ok, read_json, write_json
 
 TYPES = {"pitfall", "pearl", "practice-point"}
+MIN_SCORE = 13          # sum of the four 1-5 scores; below this an item is logged, not staged
+DUP_THRESHOLD = 0.5     # word-set overlap on title + lesson that counts as the same lesson
+STOP = set("""a an and are as at be been before but by can do does for from has have in into is it its
+not of on or so that the their them then there these they this to was were when where which while who
+will with without after any all also more most no only other over same than through under up very what
+patient patients staff service services team teams mental health care""".split())
+
+
+def words(text: str) -> set[str]:
+    import re
+    return {w for w in re.findall(r"[a-z][a-z\-]{2,}", text.lower()) if w not in STOP}
+
+
+def overlap(a: set[str], b: set[str]) -> float:
+    return len(a & b) / max(1, min(len(a), len(b)))
 SCORE_KEYS = ("actionable", "evidence", "surprising", "transferable")
 
 
@@ -67,6 +82,9 @@ def candidate_md(item: dict) -> str:
     ]
     for p in item["points"]:
         lines += [f"- {p['point']}", f"  > {p['quote']}"]
+    if item.get("corroborating"):
+        lines += ["", f"**Also seen in {len(item['corroborating'])} other source(s):**", ""]
+        lines += [f"- {c['url']}" for c in item["corroborating"]]
     lines += ["", f"**Transferability to QLD (judgement):** {item['qld']}", ""]
     return "\n".join(lines)
 
@@ -120,6 +138,24 @@ def main() -> int:
                 counts["dropped_other"] += 1
                 log.append({**entry, "outcome": "dropped: identifier or missing fields"})
                 continue
+            scores_clean = {k: max(1, min(5, int(scores.get(k, 3) or 3))) for k in SCORE_KEYS}
+            ws = words(d["title"] + " " + d["lesson"])
+            same = None
+            want = str(d.get("same_as") or "").strip()
+            for prev in curated:
+                if (want and prev["cid"] == want) or overlap(ws, prev["_words"]) >= DUP_THRESHOLD:
+                    same = prev
+                    break
+            if same is not None:
+                same["corroborating"].append({"url": rec["url"], "id": rid, "title": rec.get("title"),
+                                              "date": date, "quote": points[0]["quote"]})
+                counts["corroborated"] = counts.get("corroborated", 0) + 1
+                log.append({**entry, "outcome": f"merged: same lesson as {same['cid']}", "cid": same["cid"]})
+                continue
+            if sum(scores_clean.values()) < MIN_SCORE:
+                counts["below_bar"] = counts.get("below_bar", 0) + 1
+                log.append({**entry, "outcome": f"below bar (score {sum(scores_clean.values())})"})
+                continue
             countries = [c for c in (d.get("countries") or [rec.get("country")]) if c in COUNTRIES]
             item = {
                 "cid": ("PFD-" if rec["source"] == "pfd" else "LIT-") + rid.split("-", 1)[1],
@@ -137,7 +173,10 @@ def main() -> int:
                 else ("evaluation"),
                 "points": points[:4],
                 "qld": (d.get("qld_transferability") or "").strip(),
-                "scores": {k: max(1, min(5, int(scores.get(k, 3) or 3))) for k in SCORE_KEYS},
+                "scores": scores_clean,
+                "corroborating": [],
+                "cluster": (d.get("cluster") or "").strip().lower()[:60],
+                "_words": ws,
                 "url": rec["url"],
                 "doi": rec.get("doi"),
                 "source_title": rec.get("title") if rec["source"] == "lit" else None,
@@ -157,6 +196,13 @@ def main() -> int:
                 (pipe / "done" / src).mkdir(parents=True, exist_ok=True)
                 shutil.move(str(q), pipe / "done" / src / f"{key}.json")
         runs.append({"file": ef.name, "date": date, **counts})
+
+    labels = read_json(pipe / "clusters.json", {}) or {}
+    for it in curated:
+        if not it.get("cluster") and labels.get(it["cid"]):
+            it["cluster"] = str(labels[it["cid"]]).strip().lower()[:60]
+        it.pop("_words", None)
+        it["seen_in"] = 1 + len(it["corroborating"])
 
     cand_dir = pipe / "candidates"
     if cand_dir.exists():
@@ -178,6 +224,7 @@ def main() -> int:
         "harvested": harvested,
         "runs": runs,
         "curated": sorted(curated, key=lambda x: (x["date"], x["score"]), reverse=True),
+        "min_score": MIN_SCORE,
         "log": log[-2000:],
         "queue": queue,
     })

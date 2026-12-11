@@ -16,9 +16,18 @@ cd pipe && git checkout -B pipeline-data origin/pipeline-data && cd ..
 python3 scripts/pipeline/stage.py --pipe pipe/      # idempotent; shows what is queued
 ```
 
+## Before you start: know what is already in the collection
+
+`python3 scripts/pipeline/show.py --pipe pipe/ --index` lists every curated item grouped by
+cluster. Read it first. If any items show "(no cluster)", give each one a short cluster label
+(2-5 words, lower case, e.g. "unescorted leave decisions", "post-discharge follow-up",
+"clozapine physical health") by writing `pipe/clusters.json` as `{"PFD-2026-0041": "unescorted leave decisions", ...}`.
+Reuse labels; aim for clusters that a psychiatrist would recognise as one recurring lesson.
+
 ## Loop
 
-Work through the queue, newest first, up to **100 records** or until it is empty.
+Work through the queue up to **100 records** or until it is empty. `show.py` serves topic-library
+papers first, then newest harvest first.
 
 1. `python3 scripts/pipeline/show.py --pipe pipe/ --n 8 --skip <ids already in tonight's file>`
 2. For each record decide and, if kept, extract (rules below).
@@ -42,6 +51,8 @@ Work through the queue, newest first, up to **100 records** or until it is empty
  "evidence": "evaluation",             // rct|meta|registry|evaluation|guideline|qualitative|practice|heuristic
  "points": [{"point": "What happened / what worked", "quote": "exact sentence from the source"}],
  "qld_transferability": "1-3 sentences, your judgement",
+ "cluster": "short recurring-lesson label, reused from --index where it fits",
+ "same_as": "PFD-2026-0041",          // optional: set when this is the SAME lesson as an existing item
  "scores": {"actionable": 4, "evidence": 3, "surprising": 3, "transferable": 4}}
 ```
 
@@ -58,7 +69,16 @@ Keep only what a Queensland psychiatrist or public mental health service could a
   models in mental health that report an outcome (even a before/after audit) and describe a
   change a service could copy. Drop protocols without results, pure prevalence surveys,
   education-only evaluations measuring satisfaction, and anything with no actionable change.
-- Expect to keep roughly a third. Be strict: a short, excellent list beats a long, mediocre one.
+- **Target a keep rate of about 20%.** Be strict: a short, excellent list beats a long, mediocre one.
+- **Novelty first.** Before keeping, check the index. If the lesson is already there, either set
+  `same_as` to that item (the checker adds this source as corroboration, which is valuable:
+  "seen in 4 coroner reports" makes a pitfall stronger) or drop it. Keep a near-duplicate as a
+  new item only when it adds a genuinely different, specific action.
+- **Prefer pearls with numbers and named models.** A keeper names what was done, by whom,
+  and what changed, with the figure from the source. "Improved staff confidence" alone is not a keeper.
+- **Non-English records** (LANGUAGE not eng): judge them on the English abstract; these are the
+  least-competed seam, so keep good ones even if the setting is unfamiliar. Say the country.
+- The checker drops anything scoring under 13 in total. Score honestly; don't inflate to pass.
 
 ## Extraction rules
 
@@ -81,4 +101,5 @@ gh api -X POST repos/themoojuice/international_psych/actions/workflows/pages.yml
 ```
 
 Push only to `pipeline-data`. Never push to `main` or open a PR from this task.
-End with a three-line summary: records decided, items accepted, quotes that failed the check.
+End with a four-line summary: records decided, items accepted, items merged as corroboration,
+quotes that failed the check.

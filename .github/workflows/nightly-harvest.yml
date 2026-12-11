@@ -14,8 +14,15 @@ on:
         description: "Coroner reports to queue"
         default: "40"
       lit:
-        description: "Papers to queue"
-        default: "80"
+        description: "Papers to queue from the general QI feed"
+        default: "40"
+      topics:
+        description: "Topic queries to rotate through tonight"
+        default: "6"
+      dry_run:
+        description: "Test queries only, write nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -47,9 +54,14 @@ jobs:
       - name: Harvest
         run: |
           cd scripts/pipeline
-          python3 harvest.py --pipe ../../pipe --pfd "${{ inputs.pfd || '40' }}" --lit "${{ inputs.lit || '80' }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 harvest.py --pipe ../../pipe --dry-run
+            exit 0
+          fi
+          python3 harvest.py --pipe ../../pipe --pfd "${{ inputs.pfd || '40' }}" --lit "${{ inputs.lit || '40' }}" --topics "${{ inputs.topics || '6' }}"
           python3 stage.py --pipe ../../pipe
       - name: Push
+        if: ${{ inputs.dry_run != true }}
         run: |
           cd pipe
           git add -A
