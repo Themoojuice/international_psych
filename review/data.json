@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:39+00:00",
+ "generated": "2026-12-11T16:40+00:00",
  "harvested": {
   "pfd": 240,
   "lit": 408
@@ -69,12 +69,12 @@
   {
    "file": "2026-12-12-0237.json",
    "date": "2026-12-12",
-   "decided": 42,
-   "kept": 7,
-   "accepted": 7,
+   "decided": 102,
+   "kept": 11,
+   "accepted": 11,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 17,
+   "quotes": 26,
    "quotes_failed": 0
   }
  ],
@@ -273,6 +273,55 @@
    "seen_in": 1
   },
   {
+   "cid": "LIT-43061337",
+   "id": "lit-43061337",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Suspect IV iron, not refeeding, when hypophosphataemia in anorexia resists replacement",
+   "lesson": "In an adolescent with restricting anorexia nervosa (BMI 13.2) given intravenous iron during nutritional rehabilitation, hypophosphataemia persisted despite oral and IV phosphate. Renal phosphate wasting (low %TRP and TmP/GFR) and intact FGF23 rising from 36 to over 780 pg/mL showed an iron-induced mechanism, which settled after iron was stopped. When phosphate will not correct on refeeding, check iron exposure and renal phosphate handling before escalating replacement or slowing feeding.",
+   "setting": "Inpatient nutritional rehabilitation, Japan",
+   "countries": [
+    "JP"
+   ],
+   "country_text": "Japan",
+   "themes": [
+    "physical",
+    "psychopharm"
+   ],
+   "evidence": "heuristic",
+   "points": [
+    {
+     "point": "Hypophosphataemia persisted despite escalating replacement after IV iron",
+     "quote": "Hypophosphatemia developed despite prophylactic phosphate supplementation and persisted despite escalation of oral supplementation and the addition of intravenous phosphate replacement."
+    },
+    {
+     "point": "FGF23 rose roughly twentyfold, then fell after iron withdrawal",
+     "quote": "Serial measurements demonstrated a transition from a normal pre-exposure intact FGF23 concentration (36.4 pg/mL) to marked FGF23 excess (782-838 pg/mL), followed by a progressive decline after iron withdrawal."
+    },
+    {
+     "point": "Do not assume refeeding",
+     "quote": "Hypophosphatemia during nutritional rehabilitation in AN should not automatically be attributed to refeeding-related mechanisms."
+    }
+   ],
+   "qld": "Highly relevant: ferric carboxymaltose, the IV iron most associated with FGF23-mediated hypophosphataemia, is the usual IV iron in QLD hospitals, and eating disorder admissions often receive it. Single case, so treat as a diagnostic prompt, not a protocol.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "eating disorder medical risk",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43061337/",
+   "doi": "10.1002/pcn5.70448",
+   "source_title": "FGF23-mediated hypophosphatemia following saccharated ferric oxide administration during nutritional rehabilitation in anorexia nervosa: A case report.",
+   "journal": "PCN reports : psychiatry and clinical neurosciences",
+   "year": "2026",
+   "date": "2026-12-12",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
    "cid": "PFD-2025-0322",
    "id": "pfd-2025-0322",
    "source": "pfd",
@@ -405,6 +454,143 @@
    "year": "2025",
    "date": "2026-12-12",
    "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-42837971",
+   "id": "lit-42837971",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Name delirium explicitly in notes and handover, and prepare families, with audit and feedback",
+   "lesson": "In a 48-bed Australian quaternary ICU, chart review found probable delirium in 65% of sampled admissions but the word 'delirium' documented in only 23%. A nurse-led, consumer co-designed program (champions, bedside prompts, standard terminology, a family admission pack and 'This is Me' tool, audit and feedback) raised shifts meeting all CAM-ICU documentation requirements from 26.5% to 65.9%. Outcomes are process measures only.",
+   "setting": "Quaternary adult ICU, South Australia",
+   "countries": [
+    "AU"
+   ],
+   "country_text": "Australia",
+   "themes": [
+    "organic",
+    "family",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Delirium present but rarely named",
+     "quote": "In our 48-bed intensive care unit (ICU), baseline chart review identified probable delirium in 65% of sampled admissions, yet the term \"delirium\" was documented in only 23% of medical records."
+    },
+    {
+     "point": "Screening documentation reliability more than doubled",
+     "quote": "Confusion Assessment Method for the ICU screening documentation reliability improved significantly: shifts meeting all documentation requirements increased from 26.5% to 65.9%"
+    }
+   ],
+   "qld": "Same health system structure and same national delirium clinical care standard (ACSQHC), so it transfers directly; C-L teams can borrow the explicit-naming and family-preparation components for medical wards. No patient-outcome data.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "delirium recognition",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42837971/",
+   "doi": "10.1016/j.aucc.2026.101704",
+   "source_title": "Increasing the visibility of delirium as a hospital acquired complication: A consumer co-designed, nurse-led quality improvement program in a quaternary intensive care unit.",
+   "journal": "Australian critical care : official journal of the Confederation of Australian Critical Care Nurses",
+   "year": "2026",
+   "date": "2026-12-12",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-42043871",
+   "id": "lit-42043871",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Co-locate an alcohol clinician in the liver clinic to raise AUD treatment uptake",
+   "lesson": "A Veterans Health Administration hepatology clinic embedded a behavioural health provider with a hepatologist referral workflow for unhealthy alcohol use, which affected about one in five clinic patients. Referred patients were more likely to receive AUD psychotherapy or pharmacotherapy and had 35.2 versus 10.3 pharmacotherapy fill days over 6 months, though only 24% of eligible patients were referred.",
+   "setting": "General hepatology clinic, US Veterans Health Administration",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "substance",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Co-located provider with referral workflow",
+     "quote": "This quality improvement pilot integrated a behavioral health provider (BHP) into the hepatology clinic at one Veterans Health Administration site and assessed its impact on alcohol use disorder (AUD) treatment."
+    },
+    {
+     "point": "More treatment in referred patients, but referral gap",
+     "quote": "Referral to a co-located BHP was associated with a higher likelihood of receiving AUD treatment and a greater amount of AUD treatment, but gaps in referral remain and need to be addressed."
+    }
+   ],
+   "qld": "Transferable as an addiction C-L model: a QLD ATODS or C-L clinician sessionally in hepatology clinics. Acamprosate and naltrexone are PBS-listed, so the pharmacotherapy gap is about uptake, not access. Non-randomised; referred patients were likely more motivated.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "integrated addiction care in medical clinics",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42043871/",
+   "doi": "10.1097/hc9.0000000000000956",
+   "source_title": "Integrated behavioral care in general hepatology increases alcohol use disorder treatment in veterans.",
+   "journal": "Hepatology communications",
+   "year": "2026",
+   "date": "2026-12-12",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-42065842",
+   "id": "lit-42065842",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Have assistant psychologists deliver brief named skills packages within crisis home treatment",
+   "lesson": "An English crisis resolution home treatment team had assistant psychologists and trainee associate psychology practitioners deliver two brief skills-based packages (Crisis Toolbox and Emotion Coping Skills). Across 490 service users over almost five years, CORE-10 distress fell by a mean 8.6 points and mental health confidence rose by 13.5 points. The design is uncontrolled pre-post during a crisis episode, so some change is natural resolution.",
+   "setting": "Crisis resolution home treatment team, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "task-shifting",
+    "psychotherapy",
+    "community"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Named packages delivered by non-registered psychology roles",
+     "quote": "This study aimed to quantitatively examine routine outcome change associated with two brief, skills-based interventions (the Crisis Toolbox (CTB) and the Emotion Coping Skills (ECS)) delivered by APs and TAPPs in one CRHTT."
+    },
+    {
+     "point": "Large routine-outcome improvement",
+     "quote": "There was a statistically significant effect in improving scores on both measures at the post-intervention timepoint (CORE-10: 8.636, 95% CI [7.810 to 9.461], t(297) = 20.586, p < .001; MHCS: -13.537, 95% CI [-14.827 to -12.237], t{293) = -20.568, p < .001)."
+    }
+   ],
+   "qld": "QLD acute care teams rarely offer structured psychological input during a crisis episode; provisional psychologists or psychology assistants could deliver a manualised skills package. The UK associate practitioner role has no exact QLD equivalent.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "crisis home treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42065842/",
+   "doi": "10.1007/s10597-026-01650-5",
+   "source_title": "Routine Outcome Changes Associated with Brief Psychological Interventions Delivered by Assistant Psychologists and Trainee Associate Psychology Practitioners in a Crisis Resolution and Home Treatment Team.",
+   "journal": "Community mental health journal",
+   "year": "2026",
+   "date": "2026-12-12",
+   "score": 13,
    "seen_in": 1
   },
   {
@@ -9923,6 +10109,490 @@
    "date": "2026-12-12",
    "reason": "Meta-analysis of surgical QoL measures; not actionable for psychiatry services",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-43061337",
+   "title": "FGF23-mediated hypophosphatemia following saccharated ferric oxide administration during nutritional rehabilitation in anorexia nervosa: A case report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43061337/",
+   "date": "2026-12-12",
+   "reason": "Case report but a sharp, transferable pearl: IV iron causes FGF23-mediated phosphate wasting that mimics refeeding hypophosphataemia in anorexia nervosa; IV iron is widely used in Australia",
+   "outcome": "accepted",
+   "cid": "LIT-43061337"
+  },
+  {
+   "id": "lit-43133072",
+   "title": "Direct Mechanisms that Link Metabolic and Bariatric Surgery to Mental Health and Psychological Outcomes - A Scoping Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133072/",
+   "date": "2026-12-12",
+   "reason": "Scoping review of mechanisms; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43123330",
+   "title": "Temporal changes in service use incidence for psychiatric and neurodevelopmental disorders among children and young people entering specialised healthcare (2010-2023): a Finnish register-based study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123330/",
+   "date": "2026-12-12",
+   "reason": "Register incidence trends; descriptive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43117694",
+   "title": "Pilot Study of a Video Curriculum Designed to Enhance Psychiatric Training in Autism Spectrum and Intellectual Developmental Disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43117694/",
+   "date": "2026-12-12",
+   "reason": "Education-only evaluation of knowledge and comfort",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43117635",
+   "title": "Depressive Symptom Profiles Among People with HIV Modeled Before and After Antiretroviral Therapy Commenced During Early Infection.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43117635/",
+   "date": "2026-12-12",
+   "reason": "Latent profile study of depression after HIV diagnosis; descriptive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43116515",
+   "title": "Evaluation of an Early Structured Nurse-Led Intervention for Third-Party Applicants During a First Involuntary Psychiatric Hospitalization: The VécuTiersPsy Pilot Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43116515/",
+   "date": "2026-12-12",
+   "reason": "Nurse-led support for third-party applicants: primary outcome null, non-randomised; third-party application not a QLD pathway",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43112931",
+   "title": "Comprehensive Approaches to Screening, Diagnosing, and Managing Substance Use Disorder: A Dual Perspective on Inpatient and Outpatient Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112931/",
+   "date": "2026-12-12",
+   "reason": "Narrative review of adolescent SUD care",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43036569",
+   "title": "Neurophysiological changes following intensive Naikan therapy in a patient with recurrent depressive episodes later diagnosed with bipolar II disorder: A case report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43036569/",
+   "date": "2026-12-12",
+   "reason": "Single case of Naikan therapy EEG changes",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43035381",
+   "title": "Changes in the Number of Patients With Drug Overdose due to Deliberate Self-Harm Transported to the Hospital Emergency Department During the Past 12 Years.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43035381/",
+   "date": "2026-12-12",
+   "reason": "Descriptive overdose trends in one ED",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42999674",
+   "title": "Implementing \"Community-based approach for lowering stress through mindfulness in Chicago\" (CALM-Chicago) for depression and hypertension: Study protocol of a proof-of-concept trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42999674/",
+   "date": "2026-12-12",
+   "reason": "Protocol without results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42994061",
+   "title": "The prevalence of mental health service use after long-term minor-to-moderate motor vehicle crash injury: a retrospective cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42994061/",
+   "date": "2026-12-12",
+   "reason": "Service-use prevalence after injury; descriptive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42973239",
+   "title": "Real-World Status of Augmentation Therapy With Atypical Antipsychotics in Major Depressive Disorder: A Claims Database Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42973239/",
+   "date": "2026-12-12",
+   "reason": "Claims database prescribing patterns; descriptive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42837971",
+   "title": "Increasing the visibility of delirium as a hospital acquired complication: A consumer co-designed, nurse-led quality improvement program in a quaternary intensive care unit.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42837971/",
+   "date": "2026-12-12",
+   "reason": "Australian ICU QI with numbers: delirium named in a third of probable cases, co-designed program doubled screening documentation reliability; relevant to C-L",
+   "outcome": "accepted",
+   "cid": "LIT-42837971"
+  },
+  {
+   "id": "lit-42936003",
+   "title": "Suicide deaths in Ireland before and during the first year of COVID-19: What changed?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42936003/",
+   "date": "2026-12-12",
+   "reason": "Descriptive suicide characteristics before and during COVID",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42908336",
+   "title": "The potential of psychological intervention to decrease the risk of anxiety and depression in pulmonary fibrosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42908336/",
+   "date": "2026-12-12",
+   "reason": "Small uncontrolled psychological intervention in ILD clinic",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42905249",
+   "title": "Long-Term Real-World Outcomes Among Patients with Major Depressive Disorder with Anxiety-Related Diagnosis Taking Brexpiprazole as Augmentation with Antidepressant Treatment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42905249/",
+   "date": "2026-12-12",
+   "reason": "Industry-funded real-world brexpiprazole outcomes; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42904467",
+   "title": "Healthcare utilization and costs associated with dextromethorphan-bupropion versus selected other branded treatments for major depressive disorder: a US real-world study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42904467/",
+   "date": "2026-12-12",
+   "reason": "Industry cost analysis; US-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42900034",
+   "title": "Youth Mental Health-Related Emergency Department Visits After Hurricane Helene: A Difference-in-Differences Analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42900034/",
+   "date": "2026-12-12",
+   "reason": "Post-disaster ED visit trends; descriptive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42854872",
+   "title": "The effects of cognitive-behavioural therapy (CBT) on heart rate variability (HRV) in people with depression and/or anxiety disorders: A systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42854872/",
+   "date": "2026-12-12",
+   "reason": "CBT and HRV mechanism meta-analysis",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42844674",
+   "title": "Increases in Regional Brain Volume and Thickness Following ECT and Relationships With Changes in Depressive Symptoms and Peripheral Inflammation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42844674/",
+   "date": "2026-12-12",
+   "reason": "ECT imaging mechanism study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42834366",
+   "title": "Universal Suicide Risk Screening in a Safety-Net Health System: Findings From 5.2 Million Encounters.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42834366/",
+   "date": "2026-12-12",
+   "reason": "Universal screening raised detection only; no outcome, and overlaps existing screening-without-follow-through item",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42785233",
+   "title": "Subjective and objective memory effects after electroconvulsive therapy for depressive disorders - systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42785233/",
+   "date": "2026-12-12",
+   "reason": "ECT memory meta-analysis; informative but not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42762242",
+   "title": "Accelerated TMS is associated with changes of subgenual cingulate-default mode network coupling in depression: an observational 7 Tesla fMRI study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42762242/",
+   "date": "2026-12-12",
+   "reason": "aTMS fMRI mechanism",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42744747",
+   "title": "National Trends in Types of Hospice Disenrollment Among Older Adults With Dementia, 2012-2019.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42744747/",
+   "date": "2026-12-12",
+   "reason": "US hospice disenrollment trends",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42065842",
+   "title": "Routine Outcome Changes Associated with Brief Psychological Interventions Delivered by Assistant Psychologists and Trainee Associate Psychology Practitioners in a Crisis Resolution and Home Treatment Team.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42065842/",
+   "date": "2026-12-12",
+   "reason": "Large CRHTT service evaluation of named brief skills packages delivered by non-registered psychology staff; task-shifting model a QLD acute care team could copy, though uncontrolled",
+   "outcome": "accepted",
+   "cid": "LIT-42065842"
+  },
+  {
+   "id": "lit-42043871",
+   "title": "Integrated behavioral care in general hepatology increases alcohol use disorder treatment in veterans.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42043871/",
+   "date": "2026-12-12",
+   "reason": "QI pilot: co-located behavioural health provider in hepatology tripled AUD pharmacotherapy days; concrete integration model",
+   "outcome": "accepted",
+   "cid": "LIT-42043871"
+  },
+  {
+   "id": "lit-42726684",
+   "title": "Variability, Reliability, and Multilevel Determinants of Care Quality for Substance Use Disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42726684/",
+   "date": "2026-12-12",
+   "reason": "Measurement reliability of SUD quality metrics; US health-plan specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42720742",
+   "title": "Personalized prediction of treatment response during the acute phase of schizophrenia based on the connectome-based predictive model.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42720742/",
+   "date": "2026-12-12",
+   "reason": "Neuroimaging prediction model",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42082283",
+   "title": "Lean management enhances antimicrobial stewardship in a Chinese psychiatric hospital: a quality improvement study on aetiological submission rates.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42082283/",
+   "date": "2026-12-12",
+   "reason": "Antimicrobial stewardship sample submission; not a mental health lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42082212",
+   "title": "Can the GAD-7 be used to create valid, reliable, feasible and actionable outcome-focused paediatric anxiety quality measures for use across specialty and paediatric treatment settings?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42082212/",
+   "date": "2026-12-12",
+   "reason": "Protocol without results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42076827",
+   "title": "Co-Development and Validation of a Patient-Reported Experience Measure for Trans and Gender Diverse Young People: A Multi-Stage Participatory Study Protocol.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42076827/",
+   "date": "2026-12-12",
+   "reason": "Protocol without results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42048473",
+   "title": "Incorporating Family Members Into Treatment for Perinatal Psychiatric Disorders: A Pilot Program.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42048473/",
+   "date": "2026-12-12",
+   "reason": "Feasibility and satisfaction only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42048472",
+   "title": "Improving Access to Mental Health Care for Youth in Rhode Island: The Pediatric Psychiatry Resource Network.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42048472/",
+   "date": "2026-12-12",
+   "reason": "Descriptive program report, utilisation only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42048470",
+   "title": "Pediatric Integrated Behavioral Health: A Primary Care Transformation Effort in Rhode Island.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42048470/",
+   "date": "2026-12-12",
+   "reason": "Narrative program description without outcome data",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42045082",
+   "title": "Mental Health Assessments and Models of Care in the Emergency Department: A Narrative Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42045082/",
+   "date": "2026-12-12",
+   "reason": "Narrative review of five studies",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42031232",
+   "title": "Collaborative Care Model for Perinatal Wellness Support Services - Population-Level Upstream Systems Change (COMPASS+): A Hybrid Type 2 Cluster Randomized Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42031232/",
+   "date": "2026-12-12",
+   "reason": "Trial protocol without results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42019137",
+   "title": "Implementation and service impact of anti-amyloid therapy in a psychiatry-led dementia care program: Real-world evidence from a Japanese regional dementia center.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42019137/",
+   "date": "2026-12-12",
+   "reason": "Billing and activity data for anti-amyloid therapy; planning interest only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41951218",
+   "title": "Addressing the Psychological Needs of Adolescents During the Wait Time for Mental Health Treatment: Service Design Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41951218/",
+   "date": "2026-12-12",
+   "reason": "Service design blueprint without outcomes",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41926769",
+   "title": "Measuring Severe Maternal Morbidity: Current Practices, Challenges, and Opportunities.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41926769/",
+   "date": "2026-12-12",
+   "reason": "Obstetric morbidity measurement review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41922947",
+   "title": "Pathways to Mental Health Care: The Role of Religion and Spirituality in Help Seeking for Psychosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41922947/",
+   "date": "2026-12-12",
+   "reason": "Pathways-to-care qualitative; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41887458",
+   "title": "Quality Improvement: Disseminating Pragmatic Approaches to Advancing Pediatric Mental Health Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41887458/",
+   "date": "2026-12-12",
+   "reason": "Generic QI dissemination commentary",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41883356",
+   "title": "A GP drop-in clinic model providing holistic community care in family hubs: Service evaluation findings and next steps.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41883356/",
+   "date": "2026-12-12",
+   "reason": "GP drop-in family hub; not mental health specific, no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41849857",
+   "title": "Understanding the impact of an integrated Housing First, mental health, and addiction service model for youth experiencing homelessness and concurrent disorders: Early findings at 12 months.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41849857/",
+   "date": "2026-12-12",
+   "reason": "Housing First for youth improved housing stability; housing outcome only and small, overlaps standard Housing First evidence",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41847352",
+   "title": "State of the Art: Observation Units in the Emergency Department, an Interim Practice Update and Policy Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41847352/",
+   "date": "2026-12-12",
+   "reason": "ED observation unit policy review; not mental health specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41839813",
+   "title": "Evaluation of an Integrated Behavioral Health Care Clinical Service Line for Depression: A Quality Improvement Initiative.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41839813/",
+   "date": "2026-12-12",
+   "reason": "Naturalistic US integrated clinic outcomes without comparator",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41818770",
+   "title": "The Role of State Perinatal Quality Collaboratives in Addressing Maternal Morbidity and Mortality.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41818770/",
+   "date": "2026-12-12",
+   "reason": "Perinatal quality collaboratives overview; US-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41801726",
+   "title": "Pilot evaluation of a competency-based training for integrated care in specialty medicine.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41801726/",
+   "date": "2026-12-12",
+   "reason": "Training pilot without patient outcomes",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41792892",
+   "title": "HIV Stigma, Perceived Social Support and Secrecy Strategies: Three Key Aspects of Mental Health Nursing for Individuals Living With HIV and Depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41792892/",
+   "date": "2026-12-12",
+   "reason": "Nursing commentary on HIV stigma",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41770104",
+   "title": "Impact of Pharmacist-Led Risk Mitigation Strategies for Veterans Prescribed Concurrent Benzodiazepine and Opioid Medications with or Without a Stimulant.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41770104/",
+   "date": "2026-12-12",
+   "reason": "Small engagement-only pharmacist QI; no clinical outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41762692",
+   "title": "Model psychosocial care for youth with inflammatory bowel disease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41762692/",
+   "date": "2026-12-12",
+   "reason": "Model description for IBD psychosocial care without outcomes",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41759611",
+   "title": "Effect of picture-based indoor green walls on the physical and mental health of college students.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41759611/",
+   "date": "2026-12-12",
+   "reason": "Green-wall pictures in students; off-target",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41734673",
+   "title": "Navigating national acute trauma: Developing and implementing a crisis mental health service for evacuated civilians following the October 7, 2023, attack in Israel.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41734673/",
+   "date": "2026-12-12",
+   "reason": "Volunteer post-attack evacuee service; feasibility only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41711536",
+   "title": "Psychoeducational Group Development Based on Community Needs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41711536/",
+   "date": "2026-12-12",
+   "reason": "Psychoeducation group development; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41693632",
+   "title": "The competency framework for mental health practitioners in primary care settings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41693632/",
+   "date": "2026-12-12",
+   "reason": "Competency framework",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41690608",
+   "title": "Optimizing cardiac telerehabilitation programs: psychological, social, and implementation factors.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41690608/",
+   "date": "2026-12-12",
+   "reason": "Cardiac telerehab review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41679996",
+   "title": "Multidisciplinary Care Considerations for Children with Facial Clefts.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41679996/",
+   "date": "2026-12-12",
+   "reason": "Cleft care review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41664440",
+   "title": "Five-year Outcomes From a Career Exploration Pilot Program for Developmental & Behavioral Pediatrics.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41664440/",
+   "date": "2026-12-12",
+   "reason": "Training pipeline program",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41632632",
+   "title": "Health-Related Outcome Improvements Via the ACCESS Open Minds Youth Mental Health Service Transformation Project in Edmonton, Canada: Amélioration des résultats en matière de santé grâce au projet de transformation des services de santé mentale jeunes d'ACCESS Open Minds/Esprits ouverts à Edmonton, Canada.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41632632/",
+   "date": "2026-12-12",
+   "reason": "ACCESS Open Minds matched DiD shows modest HoNOS gain; close to existing headspace-type youth service items, low novelty",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41549765",
+   "title": "Reframing the Risks of Deep Brain Stimulation: A Comparison of 2.8 Million Elective Surgeries From the NSQIP Database.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41549765/",
+   "date": "2026-12-12",
+   "reason": "DBS surgical risk database comparison",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41527880",
+   "title": "Unpacking Mechanisms of Rapid Response for Mental State Deterioration: A Realist-Informed Analysis of Field Observations in Acute Hospital Settings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41527880/",
+   "date": "2026-12-12",
+   "reason": "DIvERT mental state deterioration response: observational realist study, 20 responses, no outcome data",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -10187,36 +10857,6 @@
    "harvested": "2026-12-10"
   },
   {
-   "id": "lit-41527880",
-   "source": "lit",
-   "title": "Unpacking Mechanisms of Rapid Response for Mental State Deterioration: A Realist-Informed Analysis of Field Observations in Acute Hospital Settings.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41527880/",
-   "year": "2026",
-   "journal": "Journal of clinical nursing",
-   "preview": "Background Managing patients' mental state deterioration in acute hospital settings is a critical challenge, requiring prompt specialised intervention to mitigate adverse outcomes. Current responses vary widely across health systems. Integrating rapid response systems that incorporate mental health expertise offers a promising approach to reduce risks and adverse outcomes. Aims To evaluate how a response system manages patient mental state deterioration in acute hospital settings, focusing on the mechanisms driving system effectiveness, for whom it works and under what circumstances, using a realist-informed theory-testing approach with field observation. Methods We conducted non-participant",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41549765",
-   "source": "lit",
-   "title": "Reframing the Risks of Deep Brain Stimulation: A Comparison of 2.8 Million Elective Surgeries From the NSQIP Database.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41549765/",
-   "year": "2026",
-   "journal": "Annals of neurology",
-   "preview": "Objective Deep brain stimulation (DBS) is an established surgical therapy for movement disorders, epilepsy, and psychiatric conditions, yet remains underutilized due to perceived risks. We therefore endeavored to compare the safety of DBS to other common elective procedures to provide context for its relative risk. Methods This retrospective cohort study utilized the American College of Surgeons National Surgical Quality Improvement Program (NSQIP) database, encompassing diverse referral and community hospitals across the United States from 2015 to 2021. Patients with DBS were compared with those receiving one of the 16 most common elective procedures. The primary outcome of interest was the",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41632632",
-   "source": "lit",
-   "title": "Health-Related Outcome Improvements Via the ACCESS Open Minds Youth Mental Health Service Transformation Project in Edmonton, Canada: Amélioration des résultats en matière de santé grâce au projet de transformation des services de santé mentale jeunes d'ACCESS Open Minds/Esprits ouverts à Edmonton, Canada.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41632632/",
-   "year": "2026",
-   "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-   "preview": "ObjectiveGrowing efforts to transform youth mental health (YMH) services rest on the assumption that they will produce superior outcomes to those of traditional services. We therefore aimed to determine whether implementation of a broad YMH service model in Edmonton, Alberta (the largest site in the pan-Canadian ACCESS Open Minds [AOM] network) resulted in greater improvements in individual-level outcomes compared to a matched control group seen at non-AOM community mental health services.MethodThis retrospective cohort study used data on the Health of Nation Outcomes Scale (HoNOS) collected by trained clinicians, in youth aged 15-25 attending AOM or comparator services for any mental health",
-   "harvested": "2026-12-10"
-  },
-  {
    "id": "lit-41632715",
    "source": "lit",
    "title": "Feasibility of a Multicomponent Protocol to Promote Dreaming during Surgical Anesthesia.",
@@ -10227,16 +10867,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41664440",
-   "source": "lit",
-   "title": "Five-year Outcomes From a Career Exploration Pilot Program for Developmental & Behavioral Pediatrics.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41664440/",
-   "year": "2026",
-   "journal": "Journal of developmental and behavioral pediatrics : JDBP",
-   "preview": "Objective To evaluate the impact of a national career exploration program, Exploring DBP , on trainee interest in pursuing exploring developmental-behavioral pediatrics (DBP) fellowship, and to describe participant demographics, knowledge gains, and perceived barriers to entering the field. Method Presurvey and postsurvey results were analyzed from the program's 2019 to 2023 cohorts assessing demographics, DBP knowledge, program satisfaction, and likelihood to apply for fellowship. Data were analyzed descriptively. Qualitative responses were analyzed to explore career decision factors. Results From 2019 to 2023, 239 participants completed the program (50.1% residents, 44.8% medical students,",
-   "harvested": "2026-12-10"
-  },
-  {
    "id": "lit-41672136",
    "source": "lit",
    "title": "Editorial: Stratified, Stepped Care for Youth at Risk for Suicidal Behavior.",
@@ -10245,36 +10875,6 @@
    "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
    "preview": "In this issue of JAACAP, Asarnow and colleagues report the results of their innovative, elegantly conducted clinical trial that assessed the added value of stratified, stepped care (SSC) for youth at risk for suicidal behavior in a health system that was already implementing a Zero Suicide quality improvement (ZSQI) program. 1 SSC is designed to match the intensity of intervention with the assessed suicidal risk. Although SSC + ZSQI did not differ from ZSQI alone on the study's primary outcome, namely, the 12-month incidence of suicide attempts (SAs), it did reduce the rate of all self-harm behavior, primarily driven by a reduction in non-suicidal self-injury (NSSI). This effect was most pro",
    "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-41679996",
-   "source": "lit",
-   "title": "Multidisciplinary Care Considerations for Children with Facial Clefts.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41679996/",
-   "year": "2026",
-   "journal": "Oral and maxillofacial surgery clinics of North America",
-   "preview": "This article outlines a multidisciplinary clinical pathway for the care of children with cleft lip and/or palate, spanning prenatal diagnosis through adolescence. It details coordinated roles of surgical, medical, dental, and allied health providers; emphasizes standardized protocols for cleft lip, palate, and alveolar repair; and highlights strategies for quality improvement and pathway maintenance. Key considerations include perioperative best practices, speech and hearing management, genetic evaluation, and psychosocial support to ensure optimal long-term functional, esthetic, and mental health outcomes.",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41690608",
-   "source": "lit",
-   "title": "Optimizing cardiac telerehabilitation programs: psychological, social, and implementation factors.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41690608/",
-   "year": "2026",
-   "journal": "Current problems in cardiology",
-   "preview": "Background Cardiac telerehabilitation (tele-CR) uses home-based or hybrid delivery to provide multidisciplinary cardiac rehabilitation reducing travel and time barriers. However, tele-CR outcomes may be influenced by engagement, therapeutic relationships, and contextual and implementation constraints. This narrative review synthesizes evidence on psychological, social, and implementation factors that optimize tele-CR uptake, adherence, and effectiveness. Methods We conducted a targeted literature search in PubMed, Scopus, PsycINFO, and Embase (January 2021-January 2026). We included randomized and observational studies, qualitative and mixed-methods research, and systematic reviews/meta-anal",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41693632",
-   "source": "lit",
-   "title": "The competency framework for mental health practitioners in primary care settings.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41693632/",
-   "year": "2026",
-   "journal": "Psychology and psychotherapy",
-   "preview": "Background The current Mental Health Practitioner (MHP) workforce within NHS primary care is without a competency framework to guide job planning, interviews and service provision. Aims This paper aims to present an inclusive level-based framework for MHPs in primary care. Materials and methods The competency framework is based on previous frameworks and the results of service evaluation projects. Research into other existing competency frameworks allowed for the expansion of the identified competencies to ensure a thorough and complete framework was produced. The document was circulated to stakeholders and sense checked with colleagues working in primary care mental health service delivery.",
-   "harvested": "2026-12-10"
   },
   {
    "id": "lit-41700810",
@@ -10297,16 +10897,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41711536",
-   "source": "lit",
-   "title": "Psychoeducational Group Development Based on Community Needs.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41711536/",
-   "year": "2026",
-   "journal": "The Journal of nursing education",
-   "preview": "Background Psychoeducation is an evidence-based intervention with demonstrated effectiveness throughout nursing literature. Time frame constraints and robust curriculum requirements in graduate nursing education necessitate that faculty incorporate learning strategies that develop students across multiple domains. Method The study, implemented as a quality improvement program, used a cross-sectional design to evaluate the quality of a psychoeducational curriculum approach for Psychiatric-Mental Health Nurse Practitioner (PMHNP) graduate nursing students. Data included enrollment logs and student responses obtained through verbal debriefing. Descriptive statistics and thematic analysis were e",
-   "harvested": "2026-12-10"
-  },
-  {
    "id": "lit-41732040",
    "source": "lit",
    "title": "Multidisciplinary perspectives on quality improvement areas for consultation-liaison psychiatry services in Australian hospitals.",
@@ -10315,126 +10905,6 @@
    "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
    "preview": "ObjectiveThis study investigated the perspectives of multidisciplinary staff regarding consultation-liaison psychiatry (CLP) services in Australian public hospitals.MethodA cross-sectional survey was distributed to CLP service providers (CLP staff and managers) and non-CLP hospital staff (allied health professionals, peer workers, and medical staff from Victoria and Tasmania). The survey assessed perceptions of response times, satisfaction, and areas for improvement in bed-based CLP service provision. Open-ended responses were analysed thematically.ResultsA total of 222 staff from diverse disciplines and settings participated. Most participants (65%) reported that patients were reviewed with",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-41734673",
-   "source": "lit",
-   "title": "Navigating national acute trauma: Developing and implementing a crisis mental health service for evacuated civilians following the October 7, 2023, attack in Israel.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41734673/",
-   "year": "2026",
-   "journal": "Psychiatry research",
-   "preview": "Background This study describes the rapid development and implementation of a community-based mental health intervention for civilians evacuated during the October 7, 2023, terrorist attack in Israel. Methods Applied at the Yearim Hotel, the services were led by volunteer professionals and based on an integration of existing guidelines with ongoing needed adaptations. Services encompassed a mental health clinic, therapeutic art studio, and a coordinated model of care emphasizing interdisciplinary collaboration. Evaluation of the services drew on its utilization data and qualitative interviews with volunteer clinicians, members of the managerial team and evacuees. Results Findings demonstrate",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41759611",
-   "source": "lit",
-   "title": "Effect of picture-based indoor green walls on the physical and mental health of college students.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41759611/",
-   "year": "2026",
-   "journal": "Environmental pollution (Barking, Essex : 1987)",
-   "preview": "With increasing social focus on college students' physical and mental health, picture-based indoor green walls emerge as a practical indoor space-integrated solution. The purpose of this study was to investigate the effects of picture-based indoor green wall exposure on the physical and mental health of college students. We conducted a 4-week intervention study of 311 undergraduate students in Shijiazhuang, China. Changes in their psychological responses were measured under conditions of exposure to non-green walls, a picture-based small green wall, and picture-based large green walls. Linear mixed-effects models were used to evaluate the relationship between green wall exposure and health i",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41762692",
-   "source": "lit",
-   "title": "Model psychosocial care for youth with inflammatory bowel disease.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41762692/",
-   "year": "2026",
-   "journal": "Inflammatory bowel diseases",
-   "preview": "Background Youth with inflammatory bowel diseases (IBDs) are at an increased risk for mental health concerns compared to healthy peers. Given the unique psychosocial risk factors involved in living with IBD, it can be challenging to identify what level of psychological support is needed, which professionals may be best suited to intervene, and what setting would be appropriate. Methods In this narrative review we have applied the pediatric psychosocial preventative health model (PPPHM) to pediatric IBD by delineating 3 tiers of psychosocial need and associated evidence-based psychological interventions. Results The PPPHM describes universal, targeted, and clinical/treatment psychosocial need",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41770104",
-   "source": "lit",
-   "title": "Impact of Pharmacist-Led Risk Mitigation Strategies for Veterans Prescribed Concurrent Benzodiazepine and Opioid Medications with or Without a Stimulant.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41770104/",
-   "year": "2026",
-   "journal": "Journal of pain & palliative care pharmacotherapy",
-   "preview": "Introduction Concurrent use of benzodiazepines (BZDs) and opioids increases the risk of overdose by 3-4 times compared to opioids alone. In 2016, boxed warnings and medication guides were added to these medications to highlight the risks of sedation, respiratory depression, coma, and death. Stimulants oppose the central nervous system effects of these agents; thus masking sedation and can lead to potential unintentional overdose. With this knowledge, the objective of this study was to enhance risk mitigation interventions in patients prescribed BZD and opioids with or without stimulants. Methods This single-center, prospective quality-improvement study evaluated patient engagement in pharmac",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41792892",
-   "source": "lit",
-   "title": "HIV Stigma, Perceived Social Support and Secrecy Strategies: Three Key Aspects of Mental Health Nursing for Individuals Living With HIV and Depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41792892/",
-   "year": "2026",
-   "journal": "Journal of psychiatric and mental health nursing",
-   "preview": "Introduction Understanding the psychosocial factors behind depression in people living with HIV is crucial for improving mental health nursing practice and related treatment outcomes. Aim To examine the psychosocial variables and underlying mechanisms affecting depression in HIV-positive individuals. Methods The study utilised a cross-sectional design and administered a self-reported survey among 429 individuals living with HIV. Depressive symptoms, HIV stigma, perceived social support and preoccupation with secrecy were assessed using the Nine-item Patient Health Questionnaire, Berger HIV Stigma Scale, Medical Outcomes Study-Social Support Survey, and Preoccupation with Secrecy Survey, resp",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41801726",
-   "source": "lit",
-   "title": "Pilot evaluation of a competency-based training for integrated care in specialty medicine.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41801726/",
-   "year": "2026",
-   "journal": "Families, systems & health : the journal of collaborative family healthcare",
-   "preview": "Introduction The Veterans Health Administration (VHA) has expanded efforts to integrate mental and behavioral health professionals into outpatient specialty medicine clinics. However, existing training models are tailored to primary care, and specialty medicine settings have unique differences. This project aimed to adapt and evaluate VHA's Primary Care Mental Health Integration Competency Training for mental and behavioral health professionals embedded in specialty medicine clinics. Method Using a Plan-Do-Study-Act framework, the Integrated Care Competency Training program was developed and refined across two cohorts of mental and behavioral health providers integrated into specialty medici",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41818770",
-   "source": "lit",
-   "title": "The Role of State Perinatal Quality Collaboratives in Addressing Maternal Morbidity and Mortality.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41818770/",
-   "year": "2026",
-   "journal": "Obstetrics and gynecology",
-   "preview": "State Perinatal Quality Collaboratives (PQCs) exist in all 50 states, the District of Columbia, and the Armed Forces. All PQCs work to reduce preventable maternal morbidity and mortality through statewide implementation of evidence-based practices. PQCs have been successful in improving outcomes through key strategies, including strong hospital engagement; use of quality-improvement (QI) methodology such as rapid-cycle data review, collaborative learning, and supplemental technical assistance; and strategic partnerships. Here we provide examples of ways four state PQCs have implemented these strategies and their successes. Many PQCs focus on improving in-hospital care with initiatives relate",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41839813",
-   "source": "lit",
-   "title": "Evaluation of an Integrated Behavioral Health Care Clinical Service Line for Depression: A Quality Improvement Initiative.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41839813/",
-   "year": "2026",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective In this naturalistic study, the authors examined clinical outcomes among patients treated for new episodes of depression in an integrated multisite outpatient behavioral health care model. Psychotherapy, medication management (MM), and transcranial magnetic stimulation (TMS) were provided at each clinic location. Methods Utilization rates, treatment adherence, and outcomes were measured with the Patient Health Questionnaire and Generalized Anxiety Disorder scales and evaluated over 6 months for 2,160 patients (mean age=37.4 years, 63% female) treated between January 2022 and January 2024. Chi-square, Fisher's exact, and Kruskal-Wallis tests as well as analysis of variance were used",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41847352",
-   "source": "lit",
-   "title": "State of the Art: Observation Units in the Emergency Department, an Interim Practice Update and Policy Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41847352/",
-   "year": "2026",
-   "journal": "Journal of the American College of Emergency Physicians open",
-   "preview": "Emergency department observation units (EDOUs) provide an essential model of care to address emergency department crowding, preventable hospital admissions, and rising health-care costs through protocol-driven, short-term management of patients requiring further evaluation or treatment. This interim update to the 2013 American College of Emergency Physicians Policy Resource and Education Paper reviews the current state of observation medicine, highlighting structural and staffing principles, professional billing models, and evolving applications across diverse clinical conditions, including geriatrics, toxicology, psychiatry, oncology, and chest pain. Recent developments in telehealth integr",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41849857",
-   "source": "lit",
-   "title": "Understanding the impact of an integrated Housing First, mental health, and addiction service model for youth experiencing homelessness and concurrent disorders: Early findings at 12 months.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41849857/",
-   "year": "2026",
-   "journal": "Social science & medicine (1982)",
-   "preview": "This paper reports early outcome findings from the Restart Project, a community-based, longitudinal research demonstration study examining the integration of Housing First for Youth (HF4Y), mental health, and addiction services to better support youth experiencing homelessness and co-occurring mental health and substance use problems in Kelowna, British Columbia, and Toronto, Ontario, Canada. A cohort of 72 youth aged 16-23 was recruited between 2020 and 2023 and followed for 24 months. Quantitative outcomes were assessed at baseline and 12 months, and qualitative interviews were conducted with a subsample at 18 months. At 12 months, participants in the Restart HF4Y group had significantly g",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41883356",
-   "source": "lit",
-   "title": "A GP drop-in clinic model providing holistic community care in family hubs: Service evaluation findings and next steps.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41883356/",
-   "year": "2026",
-   "journal": "Public health in practice (Oxford, England)",
-   "preview": "Objectives The first few years of life are vital in building the foundations for a child's healthy development, with the needs of the whole family having an impact on how children grow and develop. In addition, many families living in deprived areas face multiple barriers and inequalities in accessing high quality primary care.A new approach to improving access to primary care was developed in the form of a drop-in GP clinic based in a Family Hub. The model allows families with young children to see a GP as a whole family, with no appointment time restrictions, and the ability to see the same GP at every contact. This provides continuity of care and the opportunity to deliver preventative an",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41887458",
-   "source": "lit",
-   "title": "Quality Improvement: Disseminating Pragmatic Approaches to Advancing Pediatric Mental Health Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41887458/",
-   "year": "2026",
-   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-   "preview": "With greater attention to mental health at key child health-serving institutions in the United States, including the engagement of the Children's Hospital Association in declaring a pediatric mental health emergency in 2020 1 and major investments in children's mental health by philanthropists and health systems, 2-4 the opportunities to advance children's mental health services in the United States have never been greater.",
-   "harvested": "2026-12-10"
   },
   {
    "id": "lit-41902362",
@@ -10467,26 +10937,6 @@
    "harvested": "2026-12-08"
   },
   {
-   "id": "lit-41922947",
-   "source": "lit",
-   "title": "Pathways to Mental Health Care: The Role of Religion and Spirituality in Help Seeking for Psychosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41922947/",
-   "year": "2026",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Numerous studies have emphasized the vital role of religion and spirituality in living with and receiving care for mental health challenges. To illuminate the diversity of religious and spiritual responses to psychosis, the authors conducted a narrative literature review with three religious worldviews to illustrate how religious and spiritual traditions can shape meaning making, help seeking, and coping among individuals experiencing first-episode psychosis. Christian, Muslim, and Indigenous American traditions differ widely in their explanatory models, the role of spiritual leaders in care pathways, and their degree of alignment with psychiatric systems. Rather than assuming a single model",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41926769",
-   "source": "lit",
-   "title": "Measuring Severe Maternal Morbidity: Current Practices, Challenges, and Opportunities.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41926769/",
-   "year": "2026",
-   "journal": "Obstetrics and gynecology",
-   "preview": "There is broad consensus that measuring severe maternal morbidity (SMM) is critical to improving maternal health. Despite 50 years of effort by national, international, and professional organizations, determining the ideal SMM measure remains a work in progress. Various SMM measures have been proposed and evolved to fulfill different purposes: population surveillance, hospital-level trends and comparisons, and case reviews for quality improvement. This review examines definitions, strengths, limitations and challenges in data collection for the most-used SMM measures. Also discussed are proposals to expand these measures to include postpartum complications, mental health, and substance use d",
-   "harvested": "2026-12-10"
-  },
-  {
    "id": "lit-41947295",
    "source": "lit",
    "title": "The Organizational Well-Being Inventory.",
@@ -10495,16 +10945,6 @@
    "journal": "Psychiatric services (Washington, D.C.)",
    "preview": "Behavioral health care systems are contending with a long-standing workforce well-being crisis characterized by high rates of burnout, turnover, and absenteeism. Intensified by the COVID-19 pandemic, providers have long faced excessive workloads, emotional exhaustion, and limited organizational support. The Organizational Well-Being Inventory (OWBI) is a free continuous quality improvement tool developed to assess organizational practices that influence staff well-being, including work climate, diversity and inclusion, and professional quality of life. The OWBI provides actionable data to promote staff well-being, improve retention, and advance high-value mental health care.",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-41951218",
-   "source": "lit",
-   "title": "Addressing the Psychological Needs of Adolescents During the Wait Time for Mental Health Treatment: Service Design Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41951218/",
-   "year": "2026",
-   "journal": "JMIR formative research",
-   "preview": "Background Adolescents waiting for mental health treatment often experience significant unmet psychological needs, including severe psychological distress, increased use of maladaptive coping strategies, and feelings of abandonment. However, current wait time support offerings across the mental health sector are sparse and lack clear evidence of effectiveness. Objective Using design thinking, this early report describes the development of a service blueprint for a new model of care (While We Wait) designed to address the psychological needs of adolescents during the wait time for mental health treatment in Australia through targeted support from general practitioners (GPs) and brief, self-di",
-   "harvested": "2026-12-10"
   },
   {
    "id": "lit-41992478",
@@ -10557,26 +10997,6 @@
    "harvested": "2026-12-07"
   },
   {
-   "id": "lit-42019137",
-   "source": "lit",
-   "title": "Implementation and service impact of anti-amyloid therapy in a psychiatry-led dementia care program: Real-world evidence from a Japanese regional dementia center.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42019137/",
-   "year": "2026",
-   "journal": "General hospital psychiatry",
-   "preview": "Background Amyloid-targeting antibody therapies for Alzheimer's disease require substantial diagnostic infrastructure including amyloid PET imaging, repeated MRI monitoring, and specialized clinical evaluation. In Japan, psychiatrists frequently lead dementia diagnosis and treatment in general hospitals through designated Regional Dementia Medical Centers; however, the real-world service impact of implementing these therapies in psychiatry-led dementia care remains poorly described. Methods We conducted a retrospective analysis of administrative and billing data from a Regional Dementia Medical Center at Kakogawa Central City Hospital, Japan. Data included amyloid PET imaging, anti-amyloid m",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42031232",
-   "source": "lit",
-   "title": "Collaborative Care Model for Perinatal Wellness Support Services - Population-Level Upstream Systems Change (COMPASS+): A Hybrid Type 2 Cluster Randomized Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42031232/",
-   "year": "2026",
-   "journal": "Contemporary clinical trials",
-   "preview": "Perinatal mood and anxiety disorders (PMADs) are the most common complication of pregnancy, affecting 600,000 to 900,000 birthing people in the United States annually. Less-than-optimal outcomes necessitates innovations in care delivery to better meet the needs of birthing people. The perinatal Collaborative Care Model (pCCM) represents one promising approach to improving patient outcomes. The pCCM includes a Care Manager, patient registry, and weekly clinical huddles, collectively designed to reflect the committment to ensuring all patients referred to the pCCM achieve remission of their mental health symptoms. While CCMs show great success in Primary Care settings, research on their effica",
-   "harvested": "2026-12-10"
-  },
-  {
    "id": "lit-42035891",
    "source": "lit",
    "title": "Examining associations between patient experience and post-treatment recovery outcomes among individuals who completed an inpatient addiction treatment program.",
@@ -10597,16 +11017,6 @@
    "harvested": "2026-12-08"
   },
   {
-   "id": "lit-42043871",
-   "source": "lit",
-   "title": "Integrated behavioral care in general hepatology increases alcohol use disorder treatment in veterans.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42043871/",
-   "year": "2026",
-   "journal": "Hepatology communications",
-   "preview": "Background Hepatology visits present an opportunity to engage patients with alcohol-associated liver disease in care. This quality improvement pilot integrated a behavioral health provider (BHP) into the hepatology clinic at one Veterans Health Administration site and assessed its impact on alcohol use disorder (AUD) treatment. Methods and results Hepatologists across Veterans Health Administration facilities developed a workflow to refer patients with signs of unhealthy alcohol use to a BHP co-located in the hepatology clinic. Data during the first year of BHP integration (December 2022 to January 2024) were obtained through chart reviews and the Veterans Health Administration Corporate Dat",
-   "harvested": "2026-12-10"
-  },
-  {
    "id": "lit-42044294",
    "source": "lit",
    "title": "The Comparative Effectiveness of a Group Therapy for Overcontrol (Group Radical Openness) When Delivered In-Person vs. Remotely: Findings from a Retrospective Naturalistic Service Evaluation.",
@@ -10615,46 +11025,6 @@
    "journal": "Journal of clinical psychology",
    "preview": "Objectives Group Radical Openness (GRO) is a group therapy for the treatment of costly and harmful overcontrol. The COVID-19 pandemic necessitated the remote delivery of GRO, notwithstanding its highly interpersonal therapeutic focus. Based on positive service user feedback, the option to attend remotely was maintained after the pandemic. This service review evaluates this continued provision, through an assessment of the comparative effectiveness of GRO within in-person and videoconferencing (VC) formats. Methods A retrospective naturalistic evaluation of routine pre- and post- clinical outcome data was conducted at a not-for-profit mental health service in Ireland. The in-person and VC-GRO",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42045082",
-   "source": "lit",
-   "title": "Mental Health Assessments and Models of Care in the Emergency Department: A Narrative Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42045082/",
-   "year": "2026",
-   "journal": "Emergency medicine Australasia : EMA",
-   "preview": "Emergency departments are seeing an increase in mental health presentations across the globe; however, there are no standard mental health assessment models of care currently being used in emergency departments. This narrative review aims to search the literature and report the mental health models of care used globally. This narrative review conducted a search of 4 medical databases, Medline Complete, CINAHL, Embase and PsychINFO; the research team screened titles and abstracts and reviewed the full text. Risk of bias and quality assessment was conducted by 2 independent researchers. A total of 2461 articles were identified for title and abstract screening; of these, 84 were reviewed in ful",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42048470",
-   "source": "lit",
-   "title": "Pediatric Integrated Behavioral Health: A Primary Care Transformation Effort in Rhode Island.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42048470/",
-   "year": "2026",
-   "journal": "Rhode Island medical journal (2013)",
-   "preview": "In 2021, the U.S. Surgeon General issued an advisory on youth mental health, stating that the challenges that youth are facing are unprecedented, hard to navigate, and significantly impacting their mental health.1 Through statewide quality improvement and collaborative learning models, the Care Transformation Collaborative of Rhode Island (CTC-RI) and PCMH-Kids have implemented innovative, pediatric integrated behavioral health (IBH) models to support pediatric medical homes in addressing youth mental health needs, reduce stigma, increase access, and improve care coordination. Early efforts focused on a traditional IBH model and practices were financially responsible for the IBH clinician; d",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42048472",
-   "source": "lit",
-   "title": "Improving Access to Mental Health Care for Youth in Rhode Island: The Pediatric Psychiatry Resource Network.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42048472/",
-   "year": "2026",
-   "journal": "Rhode Island medical journal (2013)",
-   "preview": "Child Psychiatry Access Programs (CPAPs) were developed to address the increasing prevalence of pediatric mental and behavioral health issues and the growing workforce shortage of pediatric mental health specialists. This article will discuss the origin of CPAPs, data to support their importance and impact, and the development of Rhode Island's CPAP, The Pediatric Psychiatry Resource Network, or PediPRN. Data is collected for the purposes of evaluation and quality improvement. Seventy-four percent of the pediatric-serving primary care practices in Rhode Island have utilized PediPRN. PediPRN has provided 3,173 consultations to 465 professionals and has trained over 80 PPCPs with overall high ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42048473",
-   "source": "lit",
-   "title": "Incorporating Family Members Into Treatment for Perinatal Psychiatric Disorders: A Pilot Program.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42048473/",
-   "year": "2026",
-   "journal": "Rhode Island medical journal (2013)",
-   "preview": "Introduction and objective Though perinatal psychiatric disorders affect the entire family, most perinatal mental health interventions only include mothers. Here, we detail the implementation of a single-session, virtual, family support group for partners and family members of mothers with perinatal psychiatric disorders. Methods The family support group was created within a mother-baby partial hospital program for people experiencing perinatal psychiatric disorders. Patients in the program provided consent to contact their partner or family member. This person was offered participation in a complementary, one-hour virtual support group. Led by a clinical psychologist, the support group was ",
-   "harvested": "2026-12-10"
   },
   {
    "id": "lit-42061753",
@@ -10667,46 +11037,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-42065842",
-   "source": "lit",
-   "title": "Routine Outcome Changes Associated with Brief Psychological Interventions Delivered by Assistant Psychologists and Trainee Associate Psychology Practitioners in a Crisis Resolution and Home Treatment Team.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42065842/",
-   "year": "2026",
-   "journal": "Community mental health journal",
-   "preview": "Psychological interventions are recommended for people under Crisis Resolution Home Treatment Teams (CRHTTs). Non-registered psychology roles (Assistant Psychologists (APs) and Trainee Associate Psychological Practitioners (TAPPs)) are potentially both cost and clinically effective for delivering brief interventions in CRHTTs. This study aimed to quantitatively examine routine outcome change associated with two brief, skills-based interventions (the Crisis Toolbox (CTB) and the Emotion Coping Skills (ECS)) delivered by APs and TAPPs in one CRHTT. A retrospective service evaluation of 490 service users who accessed either the CTB or ECS between June 2020 and February 2025 was employed. The Cl",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42076827",
-   "source": "lit",
-   "title": "Co-Development and Validation of a Patient-Reported Experience Measure for Trans and Gender Diverse Young People: A Multi-Stage Participatory Study Protocol.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42076827/",
-   "year": "2026",
-   "journal": "Health expectations : an international journal of public participation in health care and health policy",
-   "preview": "Background Trans and gender diverse (trans) young people experience higher rates of physical and mental ill-health due to chronic exposure to gender minority stress. Consequently, trans young people report higher health and mental healthcare service utilisation. Disconcertingly, negative experiences of healthcare services are prevalent among trans young people, especially those with additional marginalised identities and backgrounds who experience multiple forms of marginalisation. Patient-reported experience measures (PREM) are auseful tool for improving patients' healthcare experiences however existing PREMs are not relevant, appropriate, nor inclusive of the unique healthcare experiences ",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42082212",
-   "source": "lit",
-   "title": "Can the GAD-7 be used to create valid, reliable, feasible and actionable outcome-focused paediatric anxiety quality measures for use across specialty and paediatric treatment settings?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42082212/",
-   "year": "2026",
-   "journal": "BMJ open",
-   "preview": "Introduction Paediatric anxiety disorders are among the most common psychiatric disorders of childhood and adolescence, affecting between 15% and 30% of youth. Rates rose sharply during the COVID-19 pandemic, and untreated anxiety is associated with impaired functioning and increased risk of depression, suicidality and substance use in adulthood. Evidence-based treatments such as cognitive-behavioural therapy and selective serotonin reuptake inhibitors are highly effective yet remain underused, while non-recommended treatments, including benzodiazepines, are often prescribed. Despite the public health burden, there are currently no endorsed outcome-focused quality measures for paediatric anx",
-   "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-42082283",
-   "source": "lit",
-   "title": "Lean management enhances antimicrobial stewardship in a Chinese psychiatric hospital: a quality improvement study on aetiological submission rates.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42082283/",
-   "year": "2026",
-   "journal": "BMJ open quality",
-   "preview": "Background Antimicrobial resistance poses a significant threat to global health, exacerbated by the misuse of antibiotics. The aetiology examinations are crucial for rational antibiotic use but often inadequate in clinical practices. This study aimed to improve the aetiological submission rate before therapeutic antibiotic use (aetiological submission; AS rate) in a provincial psychiatric hospital in China using lean management to improve antimicrobial stewardship. Methods A quality improvement initiative was conducted from June 2021 to April 2022 by employing the Define, Measure, Analyze, Improve, Control (DMAIC) lean model. The effectiveness of the intervention was evaluated by comparing t",
-   "harvested": "2026-12-10"
-  },
-  {
    "id": "lit-42085801",
    "source": "lit",
    "title": "A continuity of midwifery care research strategy - the voices of Scottish childbearing women.",
@@ -10715,266 +11045,6 @@
    "journal": "Midwifery",
    "preview": "Background/problem Scotland has a strong policy foundation for continuity of midwifery care; however, there is no research strategy informed by the perceptions of consumers of maternity services. Aim To develop a Scottish research mission, vision, and agenda for continuity of midwifery care informed by women's perspectives. Methods An exploratory survey was conducted, using an online questionnaire. Structural text reduction, interquartile ranking, and prioritisation were used to develop and validate the mission and vision statements. Factors informing the relationship between the strategy and its implementation were mapped using the Tailored Implementation for Chronic Diseases framework. Par",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42720742",
-   "source": "lit",
-   "title": "Personalized prediction of treatment response during the acute phase of schizophrenia based on the connectome-based predictive model.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42720742/",
-   "year": "2026",
-   "journal": "European archives of psychiatry and clinical neuroscience",
-   "preview": "Background Schizophrenia shows great variability in symptoms and treatment response. Integrating neuroimaging techniques with data-driven models may help to predict patient responses and develop personalized therapies. Methods Using functional connectivity (FC) changes before and after treatment as the neuroimaging feature and reduction rate (RR) of different symptom dimensions as the clinical feature, this study established a prediction model for the acute-phase treatment response of patients with schizophrenia using the connectome-based predictive modeling (CPM) method. The model was then validated in independent samples. Transcriptome-neuroimaging correlation analysis was conducted to ide",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42726684",
-   "source": "lit",
-   "title": "Variability, Reliability, and Multilevel Determinants of Care Quality for Substance Use Disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42726684/",
-   "year": "2026",
-   "journal": "Medical care",
-   "preview": "Objective Two quality measures, initiation and engagement in substance use disorder (SUD) treatment (IET), have been adopted by stakeholders. Further evidence is needed to inform optimal use of these measures to support quality improvement efforts. The objective of this study was to examine variability, reliability, and multilevel correlates of IET. Methods Retrospective cohort study of members of a large integrated health system in the Pacific Northwest. Descriptive statistics were used to characterize variation in quality. Mixed-effects models with random intercepts were applied to quantify variability and reliability at different health system levels. We examined associations between qual",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42744747",
-   "source": "lit",
-   "title": "National Trends in Types of Hospice Disenrollment Among Older Adults With Dementia, 2012-2019.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42744747/",
-   "year": "2026",
-   "journal": "Journal of the American Geriatrics Society",
-   "preview": "Background Older adults with dementia in hospice have a higher risk of disenrollment (\"live discharge\"), which is a often a disruptive care transition for patients. High hospice disenrollment among older adults with dementia has drawn federal scrutiny related to Medicare Hospice Benefit integrity concerns. We examined national trends in hospice disenrollment, 2012-2019, among older adults with dementia by agency-reported reason and hospice ownership, considering two federal policies implemented in that period: 2014 Improving Medicare Post-Acute Care Transformation (IMPACT) Act and 2016 Hospice Payment Reform. Methods Serial cross-sectional study of all Medicare hospice enrollees 65+ admitted",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42762242",
-   "source": "lit",
-   "title": "Accelerated TMS is associated with changes of subgenual cingulate-default mode network coupling in depression: an observational 7 Tesla fMRI study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42762242/",
-   "year": "2026",
-   "journal": "European archives of psychiatry and clinical neuroscience",
-   "preview": "Background Accelerated transcranial magnetic stimulation (aTMS) is an effective treatment for depression, but its neurobiological mechanisms of action remain to be elucidated. This study used high-resolution 7-Tesla MRI to investigate changes in resting-state functional connectivity (rs-FC) of the subgenual anterior cingulate cortex (sgACC) following a treatment series of aTMS. We hypothesized a decrease in sgACC rs-FC with key cortical regions of the default mode network (DMN), reflecting a downregulation of a network that is overactive in depression. Methods Twenty-two patients with current depression underwent 7-Tesla MRI scans before and after a two-week aTMS treatment series (24,000 pul",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42785233",
-   "source": "lit",
-   "title": "Subjective and objective memory effects after electroconvulsive therapy for depressive disorders - systematic review and meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42785233/",
-   "year": "2026",
-   "journal": "Journal of psychiatric research",
-   "preview": "Introduction Both objective and subjective memory functioning may be affected by electroconvulsive therapy (ECT). However, the relationship between objectively measured memory performance and subjective memory complaints has not been systematically examined. Methods PubMed, Embase, Web of Science, Scopus, CINAHL were searched for studies of patients with a major depressive episode treated with ECT, assessing both subjective and objective memory, before and after an ECT course. Four separate meta-analyses examined the change within subjects in immediate recall, delayed recall, and autobiographical memory and subjective memory functioning. Results Twelve studies involving 837 participants were",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42834366",
-   "source": "lit",
-   "title": "Universal Suicide Risk Screening in a Safety-Net Health System: Findings From 5.2 Million Encounters.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42834366/",
-   "year": "2026",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective The authors aimed to examine whether universal suicide risk screening was associated with increased identification of suicide risk across demographic and clinical subgroups. Methods This retrospective observational study analyzed electronic health record data from 5,219,858 encounters at a safety-net health system (2010-2020). The primary outcome was encounter-level suicide risk identification. Multivariable logistic regression was used to estimate adjusted odds ratios (AORs) comparing the periods before and after implementation of universal screening. Results Suicide risk was identified in 0.7% of preimplementation encounters and 3.5% of postimplementation encounters (AOR=5.8, 95%",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42837971",
-   "source": "lit",
-   "title": "Increasing the visibility of delirium as a hospital acquired complication: A consumer co-designed, nurse-led quality improvement program in a quaternary intensive care unit.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42837971/",
-   "year": "2026",
-   "journal": "Australian critical care : official journal of the Confederation of Australian Critical Care Nurses",
-   "preview": "Background Delirium is common in critically ill patients but is frequently under-recognised, inconsistently documented, and poorly explained to families. In our 48-bed intensive care unit (ICU), baseline chart review identified probable delirium in 65% of sampled admissions, yet the term \"delirium\" was documented in only 23% of medical records. Objectives The objective of this study was to increase the visibility of delirium as a hospital-acquired complication through reliable screening, explicit interdisciplinary documentation, and consumer co-designed family engagement. Methods We conducted a nurse-led quality improvement program in a quaternary adult ICU. The program was co-designed with ",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42844674",
-   "source": "lit",
-   "title": "Increases in Regional Brain Volume and Thickness Following ECT and Relationships With Changes in Depressive Symptoms and Peripheral Inflammation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42844674/",
-   "year": "2026",
-   "journal": "The journal of ECT",
-   "preview": "Objectives Treatment-resistant depression (TRD) is highly prevalent and debilitating. Electroconvulsive therapy (ECT) is an efficacious intervention for TRD. This study sought to clarify ECT's mechanisms by examining relationships between ECT-induced changes in regional brain volume and in peripheral inflammatory markers in TRD, and associations between these structural neural changes and clinical outcomes. Methods Volume/thickness of 8 corticolimbic regions of interest (ROIs) were identified before and after index series ECT in n=44 TRD subjects. Changes in ROI size were assessed using MANCOVA in TRD compared with healthy controls. Regressions within TRD then assessed ROI changes in associa",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42854872",
-   "source": "lit",
-   "title": "The effects of cognitive-behavioural therapy (CBT) on heart rate variability (HRV) in people with depression and/or anxiety disorders: A systematic review and meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42854872/",
-   "year": "2026",
-   "journal": "International journal of psychophysiology : official journal of the International Organization of Psychophysiology",
-   "preview": "Introduction Cognitive-behavioural therapy (CBT) is a widely used intervention for depression and anxiety. However, its effectiveness is typically evaluated using subjective self-report symptom scales, which are susceptible to bias. It is hypothesised that improvements in clinical symptoms following CBT may be accompanied by improvements in physiological regulation, particularly heart rate variability (HRV), which has been proposed as a marker of emotion regulation. We conducted a systematic review with meta-analysis to examine the effects of CBT on HRV in adults with depression and/or anxiety disorders. Methods Following a pre-registered protocol (PROSPERO: CRD420251040957), we searched Emb",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42900034",
-   "source": "lit",
-   "title": "Youth Mental Health-Related Emergency Department Visits After Hurricane Helene: A Difference-in-Differences Analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42900034/",
-   "year": "2026",
-   "journal": "The Journal of adolescent health : official publication of the Society for Adolescent Medicine",
-   "preview": "Purpose Extreme weather can disrupt social supports, schooling, and access to behavioral health services, potentially affecting youth mental health. This study examined changes in youth mental health-related emergency department (ED) visits following Hurricane Helene (2024). Methods ED surveillance data from North Carolina (2022-2024) were used to assess mental health-related visits among youth aged 5-26. A difference-in-difference (DID) design compared FEMA-designated disaster counties with nondeclared counties before and after the storm. Multilevel intersectional analyses evaluated risk by sex, race/ethnicity, age, and insurance. Results Anxiety-related ED visits increased in disaster-expo",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42904467",
-   "source": "lit",
-   "title": "Healthcare utilization and costs associated with dextromethorphan-bupropion versus selected other branded treatments for major depressive disorder: a US real-world study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42904467/",
-   "year": "2026",
-   "journal": "Journal of medical economics",
-   "preview": "Aims This study aimed to evaluate healthcare resource utilization (HCRU) and costs among adults with major depressive disorder (MDD) initiating dextromethorphan-bupropion (AUVELITY) versus cariprazine, brexpiprazole, or esketamine. Methods Using Merative MarketScan Commercial and Medicare claims data (January 2021-March 2024), adults initiating dextromethorphan-bupropion or a selected branded comparator between January 2022 and March 2024 were identified and assigned to mutually exclusive treatment cohorts (index date = first prescription claim). Eligible patients had ≥ 1 pre-index MDD diagnosis and continuous medical and pharmacy enrollment for 6 months before and after index. Comparator co",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42905249",
-   "source": "lit",
-   "title": "Long-Term Real-World Outcomes Among Patients with Major Depressive Disorder with Anxiety-Related Diagnosis Taking Brexpiprazole as Augmentation with Antidepressant Treatment.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42905249/",
-   "year": "2026",
-   "journal": "Neurology and therapy",
-   "preview": "Introduction Patients with major depressive disorder (MDD) often experience comorbid anxiety diagnoses, associated with poorer treatment responses. Although adjunctive therapies show efficacy in patients with comorbid anxiety in randomized controlled trials, evidence supporting their effectiveness in real-world settings remains limited. This study characterized real-world clinical outcomes in patients with MDD with and without evidence of an anxiety-related diagnosis who were treated with adjunctive brexpiprazole. Methods This analysis considered subsets of patients with MDD with and without comorbid anxiety from a retrospective study of linked electronic medical records and claims data. Pat",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42908336",
-   "source": "lit",
-   "title": "The potential of psychological intervention to decrease the risk of anxiety and depression in pulmonary fibrosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42908336/",
-   "year": "2026",
-   "journal": "Annals of medicine",
-   "preview": "Background Emotional distress in pulmonary fibrosis remains under-recognised and poorly addressed. This study assessed changes in anxiety and depressive symptoms following an individualised psychological intervention. Methods Single-centre, single-arm before-and-after observational study of an individualised psychological intervention delivered in routine ILD care, combining acceptance and commitment therapy, humanistic-existential techniques, and psychophysiological interventions. Anxiety and depressive symptoms were assessed with the Hospital Anxiety and Depression Scale (HADS) before and after the intervention. Patient- and caregiver-reported experience measures (PREMs) were collected. Re",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42936003",
-   "source": "lit",
-   "title": "Suicide deaths in Ireland before and during the first year of COVID-19: What changed?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42936003/",
-   "year": "2026",
-   "journal": "Journal of mood and anxiety disorders",
-   "preview": "Public health emergencies such as the COVID-19 pandemic have raised concerns regarding their impact on suicide risk, through increased social isolation, healthcare disruption, and economic stress. International evidence on suicide trends during the first year of the pandemic is mixed; there is limited peer-reviewed research examining suicide deaths in Ireland during this period. The study aimed to compare sociodemographic, mental health, and physical health characteristics of individuals who died by suicide in Ireland before and after the onset of the COVID-19 pandemic, and to identify the distinguishing characteristics of individuals whose deaths involved documented COVID-19-related risk fa",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42973239",
-   "source": "lit",
-   "title": "Real-World Status of Augmentation Therapy With Atypical Antipsychotics in Major Depressive Disorder: A Claims Database Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42973239/",
-   "year": "2026",
-   "journal": "Neuropsychopharmacology reports",
-   "preview": "Background This study investigated pharmacotherapy treatment patterns, focusing on atypical antipsychotics (AAP) augmentation therapy, in patients with major depressive disorder (MDD) who initiated antidepressant monotherapy in Japan. Methods This retrospective cohort study was conducted using a large Japanese claims database. Patients with MDD aged ≥ 18 years who were subsequently prescribed antidepressants between June 2013 and June 2020 were enrolled. We identified patients who initiated antidepressant monotherapy as the first line of treatment (LOT1). Treatment patterns, including the number, duration, and sequence of LOTs, were examined before and after AAP augmentation therapy. Results",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42994061",
-   "source": "lit",
-   "title": "The prevalence of mental health service use after long-term minor-to-moderate motor vehicle crash injury: a retrospective cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42994061/",
-   "year": "2026",
-   "journal": "Injury",
-   "preview": "Background Minor to moderate motor vehicle crash (MVC) injuries can lead to persistent psychological distress, yet evidence regarding mental health service (MHS) use is limited. This study aimed to estimate the prevalence and characterise the determinants of MHS use after minor to moderate MVC injury. Methods This retrospective cohort study examined Australians with work-related, MVC injuries and workers' compensation claims exceeding 24 months duration. Claims and services data were linked with healthcare records to capture MHS use before and after injury. The injured group was divided into severity sub-groups based on hospital admission status (hospitalised, non-hospitalised). A community ",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-42999674",
-   "source": "lit",
-   "title": "Implementing \"Community-based approach for lowering stress through mindfulness in Chicago\" (CALM-Chicago) for depression and hypertension: Study protocol of a proof-of-concept trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42999674/",
-   "year": "2026",
-   "journal": "Contemporary clinical trials communications",
-   "preview": "Background Community-based mental health interventions hold potential to reach communities who are less likely to engage in traditional clinic-based services. Partnering with community members and organizations to develop a community-informed approach increases the likelihood of successful implementation of these interventions. We will evaluate the effectiveness and implementation of an adapted mindfulness-based stress reduction intervention among Black/African American adults with comorbid depression and hypertension. Methods This trial is a single-arm, type 1 hybrid effectiveness-implementation study. We will recruit Black/African American adults (≥18 years) with elevated depressive sympto",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43035381",
-   "source": "lit",
-   "title": "Changes in the Number of Patients With Drug Overdose due to Deliberate Self-Harm Transported to the Hospital Emergency Department During the Past 12 Years.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43035381/",
-   "year": "2026",
-   "journal": "Neuropsychopharmacology reports",
-   "preview": "Aims Recently, over-the-counter (OTC) drug overdoses have increased. This study aimed to clarify the clinical characteristics and temporal trends of acute drug overdose and explore effective countermeasures in emergency medical settings. Methods This retrospective study included patients admitted to our hospital for acute drug overdose due to deliberate self-harm between January 2012 and December 2023. Data collected from medical records included sex, age, ingested substances, implementation of advanced interventions, and outcomes. Cases were categorized as prescription drugs only or OTC drugs present. Comparisons were made before and after the COVID-19 pandemic. Severe cases were defined as",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43036569",
-   "source": "lit",
-   "title": "Neurophysiological changes following intensive Naikan therapy in a patient with recurrent depressive episodes later diagnosed with bipolar II disorder: A case report.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43036569/",
-   "year": "2026",
-   "journal": "PCN reports : psychiatry and clinical neurosciences",
-   "preview": "Background Intensive Naikan therapy is a structured Japanese psychotherapy involving systematic reflection on interpersonal relationships; however, its neurophysiological correlates remain unclear. We herein report changes in resting-state electroencephalography (EEG), the P300 event-related potential, and standardized low-resolution brain electromagnetic tomography (sLORETA)-estimated source activity after intensive Naikan therapy. Case presentation A 29-year-old man with recurrent depressive episodes and anxiety about family relationships and future employment underwent 7 days of inpatient intensive Naikan therapy. He was later diagnosed with bipolar II disorder after a hypomanic episode d",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43061337",
-   "source": "lit",
-   "title": "FGF23-mediated hypophosphatemia following saccharated ferric oxide administration during nutritional rehabilitation in anorexia nervosa: A case report.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43061337/",
-   "year": "2026",
-   "journal": "PCN reports : psychiatry and clinical neurosciences",
-   "preview": "Background Hypophosphatemia is a clinically important complication of nutritional rehabilitation in patients with anorexia nervosa (AN). Refeeding-related hypophosphatemia is often suspected initially. However, persistent hypophosphatemia despite phosphate supplementation or an atypical biochemical pattern should prompt evaluation for alternative causes. Intravenous iron is a recognized cause of fibroblast growth factor 23 (FGF23)-mediated hypophosphatemia. However, longitudinal documentation of intact FGF23 and renal phosphate handling before and after intravenous iron exposure during nutritional rehabilitation for severe AN remains limited. Case presentation A 17-year-old female with restr",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43112931",
-   "source": "lit",
-   "title": "Comprehensive Approaches to Screening, Diagnosing, and Managing Substance Use Disorder: A Dual Perspective on Inpatient and Outpatient Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43112931/",
-   "year": "2026",
-   "journal": "Pediatrics in review",
-   "preview": "Adolescent substance use care suffers from substantial practice deficits that hinder early detection and effective intervention. In 2023, 31% of eighth graders and 52% of twelfth graders reported lifetime alcohol use, 12% to 31% experimented with cannabis, and 17% to 32% with nicotine vaping. Overdose fatalities among US adolescents surged by 109% between 2019 and 2023, largely driven by illicit fentanyl use. Although the American Academy of Pediatrics recommends annual screening for alcohol, tobacco, and drug use beginning at age 11 years, fewer than half of pediatricians consistently employ validated tools such as the Car, Relax, Alone, Forget, Friends, Trouble model and Screening to Brief",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43116515",
-   "source": "lit",
-   "title": "Evaluation of an Early Structured Nurse-Led Intervention for Third-Party Applicants During a First Involuntary Psychiatric Hospitalization: The VécuTiersPsy Pilot Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43116515/",
-   "year": "2026",
-   "journal": "International journal of mental health nursing",
-   "preview": "Third-party applicants occupy a distinctive legal and emotional position when initiating involuntary psychiatric hospitalization for a close person. This prospective, single-centre, sequential before-and-after pilot study evaluated a manual-guided nurse-led intervention delivered in a psychiatric emergency department. Adults acting as the third-party applicant during a close person's first involuntary psychiatric hospitalization were enrolled between March 2018 and November 2019. The Before cohort received usual care plus scheduled research assessments; the After cohort received the same assessments plus a 60-min face-to-face early nursing intervention and structured telephone follow-up at M",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43117635",
-   "source": "lit",
-   "title": "Depressive Symptom Profiles Among People with HIV Modeled Before and After Antiretroviral Therapy Commenced During Early Infection.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43117635/",
-   "year": "2026",
-   "journal": "AIDS and behavior",
-   "preview": "Depression is common following HIV diagnosis, yet depressive symptoms may emerge in heterogeneous patterns that change over time. This study characterized depressive symptom subtypes during the first year after HIV diagnosis and examined demographic, HIV disease marker, and psychosocial predictors of subtype membership. Data were drawn from 167 adults newly diagnosed with HIV in the Sabes cohort in Peru. Item-level depressive symptoms were assessed at diagnosis and 48 weeks later. Depressive symptom subtypes were identified at each timepoint, and subtype transitions and predictors of membership were examined. At diagnosis, five depressive symptom subtypes were identified: low overall depress",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43117694",
-   "source": "lit",
-   "title": "Pilot Study of a Video Curriculum Designed to Enhance Psychiatric Training in Autism Spectrum and Intellectual Developmental Disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43117694/",
-   "year": "2026",
-   "journal": "Academic psychiatry : the journal of the American Association of Directors of Psychiatric Residency Training and the Association for Academic Psychiatry",
-   "preview": "Objective Shortfalls in psychiatric care for patients with autism spectrum disorder (ASD) and intellectual developmental disorder (IDD) are perpetuated by pervasive training deficiencies. To address this challenge, we piloted nine video lectures covering fundamentals of clinical care in ASD/IDD for general residency (GEN) and child and adolescent psychiatry fellowship (CAP) programs. Methods Program directors (PDs) were invited to select and incorporate three or more online video lectures into their curriculum. PDs reported on their trainees' pre-existing ASD/IDD training, their impressions of lectures, and the lectures' educational impact. Before and after viewing each lecture, trainees ano",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43123330",
-   "source": "lit",
-   "title": "Temporal changes in service use incidence for psychiatric and neurodevelopmental disorders among children and young people entering specialised healthcare (2010-2023): a Finnish register-based study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123330/",
-   "year": "2026",
-   "journal": "Social psychiatry and psychiatric epidemiology",
-   "preview": "Purpose Despite rising demand for youth psychiatric services, comprehensive analyses of long-term service use incidence and temporal changes remain scarce. Methods We focused on all individuals aged 0-24 residing in the largest Finnish district for public specialised care between 2010 and 2023 (approximately 400,000 individuals annually, totalling 5.6 million person-years). Incident service use for psychiatric and neurodevelopmental diagnoses was calculated based on electronic health care data. We identified change points in time trends and quantified them as annual percentage change (APC) before and after change points. Analyses were stratified by age, sex, service type, and diagnostic grou",
-   "harvested": "2026-12-11"
-  },
-  {
-   "id": "lit-43133072",
-   "source": "lit",
-   "title": "Direct Mechanisms that Link Metabolic and Bariatric Surgery to Mental Health and Psychological Outcomes - A Scoping Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133072/",
-   "year": "2026",
-   "journal": "Obesity surgery",
-   "preview": "Mental health outcomes after metabolic and bariatric surgery (MBS) are well described, but the direct biological routes producing them are not. This scoping review mapped the extent and nature of the evidence on mechanisms that directly link MBS-related anatomical, hormonal and humoral changes to mental health and psychological outcomes, excluding any indirect psychosocial pathways. Three databases were searched from 1 January 2000 to 30 June 2026; 282 items were charted. Fifty-two candidate mechanisms were identified across four broad categories: gut-brain signaling; intestinal flora ecology and absorption; neuro-genetic, neuroendocrine, peptidergic and cross-addiction processes; and pharma",
-   "harvested": "2026-12-11"
   }
  ]
 }

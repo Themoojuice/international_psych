@@ -438,5 +438,435 @@
   "id": "lit-43135779",
   "keep": false,
   "reason": "Meta-analysis of surgical QoL measures; not actionable for psychiatry services"
+ },
+ {
+  "id": "lit-43061337",
+  "keep": true,
+  "reason": "Case report but a sharp, transferable pearl: IV iron causes FGF23-mediated phosphate wasting that mimics refeeding hypophosphataemia in anorexia nervosa; IV iron is widely used in Australia",
+  "type": "pearl",
+  "title": "Suspect IV iron, not refeeding, when hypophosphataemia in anorexia resists replacement",
+  "lesson": "In an adolescent with restricting anorexia nervosa (BMI 13.2) given intravenous iron during nutritional rehabilitation, hypophosphataemia persisted despite oral and IV phosphate. Renal phosphate wasting (low %TRP and TmP/GFR) and intact FGF23 rising from 36 to over 780 pg/mL showed an iron-induced mechanism, which settled after iron was stopped. When phosphate will not correct on refeeding, check iron exposure and renal phosphate handling before escalating replacement or slowing feeding.",
+  "setting": "Inpatient nutritional rehabilitation, Japan",
+  "countries": [
+   "JP"
+  ],
+  "country_text": "Japan",
+  "themes": [
+   "physical",
+   "psychopharm"
+  ],
+  "evidence": "heuristic",
+  "points": [
+   {
+    "point": "Hypophosphataemia persisted despite escalating replacement after IV iron",
+    "quote": "Hypophosphatemia developed despite prophylactic phosphate supplementation and persisted despite escalation of oral supplementation and the addition of intravenous phosphate replacement."
+   },
+   {
+    "point": "FGF23 rose roughly twentyfold, then fell after iron withdrawal",
+    "quote": "Serial measurements demonstrated a transition from a normal pre-exposure intact FGF23 concentration (36.4 pg/mL) to marked FGF23 excess (782-838 pg/mL), followed by a progressive decline after iron withdrawal."
+   },
+   {
+    "point": "Do not assume refeeding",
+    "quote": "Hypophosphatemia during nutritional rehabilitation in AN should not automatically be attributed to refeeding-related mechanisms."
+   }
+  ],
+  "qld_transferability": "Highly relevant: ferric carboxymaltose, the IV iron most associated with FGF23-mediated hypophosphataemia, is the usual IV iron in QLD hospitals, and eating disorder admissions often receive it. Single case, so treat as a diagnostic prompt, not a protocol.",
+  "cluster": "eating disorder medical risk",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-43133072",
+  "keep": false,
+  "reason": "Scoping review of mechanisms; no service change"
+ },
+ {
+  "id": "lit-43123330",
+  "keep": false,
+  "reason": "Register incidence trends; descriptive"
+ },
+ {
+  "id": "lit-43117694",
+  "keep": false,
+  "reason": "Education-only evaluation of knowledge and comfort"
+ },
+ {
+  "id": "lit-43117635",
+  "keep": false,
+  "reason": "Latent profile study of depression after HIV diagnosis; descriptive"
+ },
+ {
+  "id": "lit-43116515",
+  "keep": false,
+  "reason": "Nurse-led support for third-party applicants: primary outcome null, non-randomised; third-party application not a QLD pathway"
+ },
+ {
+  "id": "lit-43112931",
+  "keep": false,
+  "reason": "Narrative review of adolescent SUD care"
+ },
+ {
+  "id": "lit-43036569",
+  "keep": false,
+  "reason": "Single case of Naikan therapy EEG changes"
+ },
+ {
+  "id": "lit-43035381",
+  "keep": false,
+  "reason": "Descriptive overdose trends in one ED"
+ },
+ {
+  "id": "lit-42999674",
+  "keep": false,
+  "reason": "Protocol without results"
+ },
+ {
+  "id": "lit-42994061",
+  "keep": false,
+  "reason": "Service-use prevalence after injury; descriptive"
+ },
+ {
+  "id": "lit-42973239",
+  "keep": false,
+  "reason": "Claims database prescribing patterns; descriptive"
+ },
+ {
+  "id": "lit-42837971",
+  "keep": true,
+  "reason": "Australian ICU QI with numbers: delirium named in a third of probable cases, co-designed program doubled screening documentation reliability; relevant to C-L",
+  "type": "practice-point",
+  "title": "Name delirium explicitly in notes and handover, and prepare families, with audit and feedback",
+  "lesson": "In a 48-bed Australian quaternary ICU, chart review found probable delirium in 65% of sampled admissions but the word 'delirium' documented in only 23%. A nurse-led, consumer co-designed program (champions, bedside prompts, standard terminology, a family admission pack and 'This is Me' tool, audit and feedback) raised shifts meeting all CAM-ICU documentation requirements from 26.5% to 65.9%. Outcomes are process measures only.",
+  "setting": "Quaternary adult ICU, South Australia",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Australia",
+  "themes": [
+   "organic",
+   "family",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Delirium present but rarely named",
+    "quote": "In our 48-bed intensive care unit (ICU), baseline chart review identified probable delirium in 65% of sampled admissions, yet the term \"delirium\" was documented in only 23% of medical records."
+   },
+   {
+    "point": "Screening documentation reliability more than doubled",
+    "quote": "Confusion Assessment Method for the ICU screening documentation reliability improved significantly: shifts meeting all documentation requirements increased from 26.5% to 65.9%"
+   }
+  ],
+  "qld_transferability": "Same health system structure and same national delirium clinical care standard (ACSQHC), so it transfers directly; C-L teams can borrow the explicit-naming and family-preparation components for medical wards. No patient-outcome data.",
+  "cluster": "delirium recognition",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42936003",
+  "keep": false,
+  "reason": "Descriptive suicide characteristics before and during COVID"
+ },
+ {
+  "id": "lit-42908336",
+  "keep": false,
+  "reason": "Small uncontrolled psychological intervention in ILD clinic"
+ },
+ {
+  "id": "lit-42905249",
+  "keep": false,
+  "reason": "Industry-funded real-world brexpiprazole outcomes; no service change"
+ },
+ {
+  "id": "lit-42904467",
+  "keep": false,
+  "reason": "Industry cost analysis; US-specific"
+ },
+ {
+  "id": "lit-42900034",
+  "keep": false,
+  "reason": "Post-disaster ED visit trends; descriptive"
+ },
+ {
+  "id": "lit-42854872",
+  "keep": false,
+  "reason": "CBT and HRV mechanism meta-analysis"
+ },
+ {
+  "id": "lit-42844674",
+  "keep": false,
+  "reason": "ECT imaging mechanism study"
+ },
+ {
+  "id": "lit-42834366",
+  "keep": false,
+  "reason": "Universal screening raised detection only; no outcome, and overlaps existing screening-without-follow-through item"
+ },
+ {
+  "id": "lit-42785233",
+  "keep": false,
+  "reason": "ECT memory meta-analysis; informative but not a service change"
+ },
+ {
+  "id": "lit-42762242",
+  "keep": false,
+  "reason": "aTMS fMRI mechanism"
+ },
+ {
+  "id": "lit-42744747",
+  "keep": false,
+  "reason": "US hospice disenrollment trends"
+ },
+ {
+  "id": "lit-42065842",
+  "keep": true,
+  "reason": "Large CRHTT service evaluation of named brief skills packages delivered by non-registered psychology staff; task-shifting model a QLD acute care team could copy, though uncontrolled",
+  "type": "practice-point",
+  "title": "Have assistant psychologists deliver brief named skills packages within crisis home treatment",
+  "lesson": "An English crisis resolution home treatment team had assistant psychologists and trainee associate psychology practitioners deliver two brief skills-based packages (Crisis Toolbox and Emotion Coping Skills). Across 490 service users over almost five years, CORE-10 distress fell by a mean 8.6 points and mental health confidence rose by 13.5 points. The design is uncontrolled pre-post during a crisis episode, so some change is natural resolution.",
+  "setting": "Crisis resolution home treatment team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "task-shifting",
+   "psychotherapy",
+   "community"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Named packages delivered by non-registered psychology roles",
+    "quote": "This study aimed to quantitatively examine routine outcome change associated with two brief, skills-based interventions (the Crisis Toolbox (CTB) and the Emotion Coping Skills (ECS)) delivered by APs and TAPPs in one CRHTT."
+   },
+   {
+    "point": "Large routine-outcome improvement",
+    "quote": "There was a statistically significant effect in improving scores on both measures at the post-intervention timepoint (CORE-10: 8.636, 95% CI [7.810 to 9.461], t(297) = 20.586, p < .001; MHCS: -13.537, 95% CI [-14.827 to -12.237], t{293) = -20.568, p < .001)."
+   }
+  ],
+  "qld_transferability": "QLD acute care teams rarely offer structured psychological input during a crisis episode; provisional psychologists or psychology assistants could deliver a manualised skills package. The UK associate practitioner role has no exact QLD equivalent.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42043871",
+  "keep": true,
+  "reason": "QI pilot: co-located behavioural health provider in hepatology tripled AUD pharmacotherapy days; concrete integration model",
+  "type": "practice-point",
+  "title": "Co-locate an alcohol clinician in the liver clinic to raise AUD treatment uptake",
+  "lesson": "A Veterans Health Administration hepatology clinic embedded a behavioural health provider with a hepatologist referral workflow for unhealthy alcohol use, which affected about one in five clinic patients. Referred patients were more likely to receive AUD psychotherapy or pharmacotherapy and had 35.2 versus 10.3 pharmacotherapy fill days over 6 months, though only 24% of eligible patients were referred.",
+  "setting": "General hepatology clinic, US Veterans Health Administration",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "substance",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Co-located provider with referral workflow",
+    "quote": "This quality improvement pilot integrated a behavioral health provider (BHP) into the hepatology clinic at one Veterans Health Administration site and assessed its impact on alcohol use disorder (AUD) treatment."
+   },
+   {
+    "point": "More treatment in referred patients, but referral gap",
+    "quote": "Referral to a co-located BHP was associated with a higher likelihood of receiving AUD treatment and a greater amount of AUD treatment, but gaps in referral remain and need to be addressed."
+   }
+  ],
+  "qld_transferability": "Transferable as an addiction C-L model: a QLD ATODS or C-L clinician sessionally in hepatology clinics. Acamprosate and naltrexone are PBS-listed, so the pharmacotherapy gap is about uptake, not access. Non-randomised; referred patients were likely more motivated.",
+  "cluster": "integrated addiction care in medical clinics",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42726684",
+  "keep": false,
+  "reason": "Measurement reliability of SUD quality metrics; US health-plan specific"
+ },
+ {
+  "id": "lit-42720742",
+  "keep": false,
+  "reason": "Neuroimaging prediction model"
+ },
+ {
+  "id": "lit-42082283",
+  "keep": false,
+  "reason": "Antimicrobial stewardship sample submission; not a mental health lesson"
+ },
+ {
+  "id": "lit-42082212",
+  "keep": false,
+  "reason": "Protocol without results"
+ },
+ {
+  "id": "lit-42076827",
+  "keep": false,
+  "reason": "Protocol without results"
+ },
+ {
+  "id": "lit-42048473",
+  "keep": false,
+  "reason": "Feasibility and satisfaction only"
+ },
+ {
+  "id": "lit-42048472",
+  "keep": false,
+  "reason": "Descriptive program report, utilisation only"
+ },
+ {
+  "id": "lit-42048470",
+  "keep": false,
+  "reason": "Narrative program description without outcome data"
+ },
+ {
+  "id": "lit-42045082",
+  "keep": false,
+  "reason": "Narrative review of five studies"
+ },
+ {
+  "id": "lit-42031232",
+  "keep": false,
+  "reason": "Trial protocol without results"
+ },
+ {
+  "id": "lit-42019137",
+  "keep": false,
+  "reason": "Billing and activity data for anti-amyloid therapy; planning interest only"
+ },
+ {
+  "id": "lit-41951218",
+  "keep": false,
+  "reason": "Service design blueprint without outcomes"
+ },
+ {
+  "id": "lit-41926769",
+  "keep": false,
+  "reason": "Obstetric morbidity measurement review"
+ },
+ {
+  "id": "lit-41922947",
+  "keep": false,
+  "reason": "Pathways-to-care qualitative; no service change"
+ },
+ {
+  "id": "lit-41887458",
+  "keep": false,
+  "reason": "Generic QI dissemination commentary"
+ },
+ {
+  "id": "lit-41883356",
+  "keep": false,
+  "reason": "GP drop-in family hub; not mental health specific, no outcome"
+ },
+ {
+  "id": "lit-41849857",
+  "keep": false,
+  "reason": "Housing First for youth improved housing stability; housing outcome only and small, overlaps standard Housing First evidence"
+ },
+ {
+  "id": "lit-41847352",
+  "keep": false,
+  "reason": "ED observation unit policy review; not mental health specific"
+ },
+ {
+  "id": "lit-41839813",
+  "keep": false,
+  "reason": "Naturalistic US integrated clinic outcomes without comparator"
+ },
+ {
+  "id": "lit-41818770",
+  "keep": false,
+  "reason": "Perinatal quality collaboratives overview; US-specific"
+ },
+ {
+  "id": "lit-41801726",
+  "keep": false,
+  "reason": "Training pilot without patient outcomes"
+ },
+ {
+  "id": "lit-41792892",
+  "keep": false,
+  "reason": "Nursing commentary on HIV stigma"
+ },
+ {
+  "id": "lit-41770104",
+  "keep": false,
+  "reason": "Small engagement-only pharmacist QI; no clinical outcome"
+ },
+ {
+  "id": "lit-41762692",
+  "keep": false,
+  "reason": "Model description for IBD psychosocial care without outcomes"
+ },
+ {
+  "id": "lit-41759611",
+  "keep": false,
+  "reason": "Green-wall pictures in students; off-target"
+ },
+ {
+  "id": "lit-41734673",
+  "keep": false,
+  "reason": "Volunteer post-attack evacuee service; feasibility only"
+ },
+ {
+  "id": "lit-41711536",
+  "keep": false,
+  "reason": "Psychoeducation group development; no outcome"
+ },
+ {
+  "id": "lit-41693632",
+  "keep": false,
+  "reason": "Competency framework"
+ },
+ {
+  "id": "lit-41690608",
+  "keep": false,
+  "reason": "Cardiac telerehab review"
+ },
+ {
+  "id": "lit-41679996",
+  "keep": false,
+  "reason": "Cleft care review"
+ },
+ {
+  "id": "lit-41664440",
+  "keep": false,
+  "reason": "Training pipeline program"
+ },
+ {
+  "id": "lit-41632632",
+  "keep": false,
+  "reason": "ACCESS Open Minds matched DiD shows modest HoNOS gain; close to existing headspace-type youth service items, low novelty"
+ },
+ {
+  "id": "lit-41549765",
+  "keep": false,
+  "reason": "DBS surgical risk database comparison"
+ },
+ {
+  "id": "lit-41527880",
+  "keep": false,
+  "reason": "DIvERT mental state deterioration response: observational realist study, 20 responses, no outcome data"
  }
 ]
