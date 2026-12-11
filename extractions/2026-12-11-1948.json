@@ -1072,5 +1072,309 @@
   "id": "pfd-2025-0452",
   "keep": false,
   "reason": "Police resourcing; police-only"
+ },
+ {
+  "id": "pfd-2025-0437",
+  "keep": false,
+  "reason": "Ambulance outcome coding; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2025-0436",
+  "keep": true,
+  "reason": "Nurse-led ED discharge after sudden apparent recovery from same-day suicidal behaviour; corroborates liaison discharge escalation",
+  "type": "pitfall",
+  "title": "Sudden apparent wellness after same-day self-harm was discharged without psychiatrist review",
+  "lesson": "A patient whose presentation shifted to apparently well shortly after suicidal behaviour was discharged from ED by a senior psychiatric nurse without psychiatrist review, and died the next day.",
+  "setting": "ED psychiatric liaison, London",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Abrupt change to apparently well after recent suicidal acts",
+    "quote": "Where there is a significant change in presentation when assessed suggesting that the patient is now well, when either the same day, or a short time before presentation, acts of self-harm, suicidal behaviour or thoughts were present."
+   }
+  ],
+  "qld_transferability": "Corroborates psychiatrist review before liaison discharge when risk information conflicts.",
+  "cluster": "risk assessment ownership",
+  "same_as": "PFD-2025-0516",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0434",
+  "keep": false,
+  "reason": "Transport planning for a dementia patient and police/ambulance delays; narrow"
+ },
+ {
+  "id": "pfd-2025-0431",
+  "keep": false,
+  "reason": "General hospital fluid balance; ED clearance point already covered"
+ },
+ {
+  "id": "pfd-2025-0426",
+  "keep": true,
+  "reason": "Fatal lisdexamfetamine cardiac toxicity: remote titration reliant on self-reported observations, verbal-only advice",
+  "type": "pitfall",
+  "title": "Check heart rate and BP yourself during stimulant titration and give side-effect advice in writing",
+  "lesson": "A patient prescribed lisdexamfetamine died of cardiac toxicity. Doses rise over months, so someone who tolerated early doses can develop adverse effects later; remote consultations left prescribers relying on patient-supplied heart rate and blood pressure, and verbal advice given only at the start is easily forgotten by people with ADHD.",
+  "setting": "ADHD prescribing, NHS and private sector, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "psychopharm",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Late adverse effects during gradual titration",
+    "quote": "As the dosage of Elvanse may increase gradually over a period of months, there is the potential for a patient that has previously tolerated the medication to develop adverse side effects."
+   },
+   {
+    "point": "Remote care relies on unreliable self-measured observations",
+    "quote": "The practice of remote consultations may mean that prescribers are reliant upon patients providing heart rate and blood pressure data outside of the consultation."
+   }
+  ],
+  "qld_transferability": "Relevant given the surge in adult ADHD prescribing in QLD, much of it via telehealth private practice. Practical rule: in-person or GP-verified observations at each dose step, and a written side-effect sheet. The QLD stimulant approval process does not itself require this.",
+  "cluster": "shared and private prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0424",
+  "keep": true,
+  "reason": "Team relied on clozapine clinic for mental state monitoring; subtherapeutic level and stated wish to stop not escalated",
+  "type": "pitfall",
+  "title": "Do not let the clozapine clinic stand in for mental state review",
+  "lesson": "A community team relied on five-minute clozapine clinic visits (bloods, vital signs, a chat) to monitor a patient's mental state. A markedly subtherapeutic clozapine level went unactioned despite her claiming adherence, and her statements that clozapine was not working, that she wanted to stop it and did not accept the diagnosis were not escalated to the psychiatrist; she was told to wait for her appointment. She fell from height days later.",
+  "setting": "Community mental health team and clozapine clinic, eastern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "clozapine",
+   "early-psychosis"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Clinic was not designed for mental state monitoring",
+    "quote": "EPUT mental health team were relying on the clozapine clinic staff to monitor Ms Ahmetaj’s mental health, but this was not the purpose of the clinic."
+   },
+   {
+    "point": "Subtherapeutic level not acted on",
+    "quote": "This subtherapeutic level was not acted upon and was contrary to:"
+   },
+   {
+    "point": "Wish to stop treatment not escalated",
+    "quote": "These matters were not escalated to the psychiatrist and Ms Ahmetaj was informed to continue her clozapine and wait for her appointment on 1 July and there was no consideration of the risk of relapse of psychosis."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD clozapine clinics run as monitoring services. Two controls: a level well below the expected range (relative to dose and smoking) is a same-week psychiatrist review trigger, and statements of wanting to stop clozapine are escalated, not deferred.",
+  "cluster": "clozapine monitoring",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0421",
+  "keep": false,
+  "reason": "CAMHS transition, depot location and s117 knowledge; vague and UK-structure-specific"
+ },
+ {
+  "id": "pfd-2025-0419",
+  "keep": false,
+  "reason": "Custody sergeant knowledge of liaison and diversion; police-only"
+ },
+ {
+  "id": "pfd-2025-0417",
+  "keep": true,
+  "reason": "Voluntary patient's off-ward safety plan not read or replicated; corroborates leave visibility item",
+  "type": "pitfall",
+  "title": "Off-ward safety plans for a voluntary patient were not carried across staff",
+  "lesson": "Nursing and medical staff repeatedly failed to read and replicate the plan for a voluntary patient's safety off the ward, so leave was permitted when it should not have been; review templates still had no place for leave safety.",
+  "setting": "Acute adult ward, London",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Templates still lacked a slot for leave safety",
+    "quote": "For example, on the Day 2 checklist for review there was no placeholder for leave/off ward safety management."
+   }
+  ],
+  "qld_transferability": "Corroborates making leave conditions visible, including for voluntary patients.",
+  "cluster": "unescorted leave decisions",
+  "same_as": "PFD-2026-0241",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0416",
+  "keep": false,
+  "reason": "Prolonged ED holding without legal authority under the MHA 1983; legal problem specific to England (QLD MHA 2016 provides examination and assessment authorities); ED boarding lesson already present"
+ },
+ {
+  "id": "pfd-2025-0415",
+  "keep": false,
+  "reason": "Commissioning of crisis text services in England; policy level"
+ },
+ {
+  "id": "pfd-2025-0399",
+  "keep": true,
+  "reason": "Medically unstable overdose patient removed from ED by police after prone restraint watched by clinicians; liaison could not assess and did not escalate",
+  "type": "pitfall",
+  "title": "Intervene when police restrain an overdose patient prone in ED, and never defer assessment to custody",
+  "lesson": "A man arrested after an overdose was held prone by police in ED for over 20 minutes while senior clinicians watched without intervening, then removed to custody on a form police read as a discharge notice, though he was not medically fit. The liaison team found him too unresponsive to assess, did not escalate or plan to return, and suggested reassessment in police custody. The ED doctor did not intervene when he was taken.",
+  "setting": "Emergency department and psychiatric liaison, southern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "coercion",
+   "physical",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Clinicians watched and did not intervene",
+    "quote": "There were a number of senior clinicians and nursing staff present and seen to be watching the restraint of Brian. None of those senior individuals asserted their authority and made enquiry or intervened."
+   },
+   {
+    "point": "Liaison could not assess and did not escalate",
+    "quote": "When the mental health team did attend, they felt unable to assess Brian due to his unresponsiveness but did not escalate their concerns or communicate effectively with medical staff or police."
+   },
+   {
+    "point": "Reassessment in custody recommended despite instability",
+    "quote": "The mental health team suggested reassessment in police custody, despite Brian’s ongoing medical instability."
+   }
+  ],
+  "qld_transferability": "Applies to QLD EDs where QPS bring people under emergency examination authorities or arrest. Clinical staff retain a duty of care during police restraint on hospital premises; liaison staff who cannot assess should document why, tell the ED doctor, and set a time to return. Judgement: 'reassess in the watch house' should never be the plan for an unresolved overdose.",
+  "cluster": "police and ed interface",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0391",
+  "keep": false,
+  "reason": "Prison safer-cell bedding, ACCT and officer training; prison-only"
+ },
+ {
+  "id": "pfd-2025-0389",
+  "keep": false,
+  "reason": "Command of medical emergencies in prison; prison-only"
+ },
+ {
+  "id": "pfd-2025-0388",
+  "keep": false,
+  "reason": "Prison emergency command structure; prison-only"
+ },
+ {
+  "id": "pfd-2025-0383",
+  "keep": false,
+  "reason": "Police/ambulance joint policy on ABD and s136 conveyance; police-ambulance structure specific to England"
+ },
+ {
+  "id": "pfd-2025-0376",
+  "keep": false,
+  "reason": "Prison hooch and in-possession medication; prison-only"
+ },
+ {
+  "id": "pfd-2025-0375",
+  "keep": true,
+  "reason": "Family and friends never contacted for collateral; repeat coroner concern; corroborates assessor owning collateral",
+  "type": "pitfall",
+  "title": "Family and friends were not contacted for collateral, a repeated coroner concern",
+  "lesson": "A patient's wider family and friends were never contacted, and the coroner noted a prior report to the same trust on the same failing; agency staff, a large share of the frontline, had no risk assessment training.",
+  "setting": "Community mental health services, southern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "family",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Family not contacted",
+    "quote": "Wider family and friends of the deceased perspective were not contacted."
+   }
+  ],
+  "qld_transferability": "Corroborates the assessor owning collateral.",
+  "cluster": "family collateral and information sharing",
+  "same_as": "PFD-2026-0270",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0373",
+  "keep": false,
+  "reason": "Crisis team lacked GP record access; coroner could not link it to outcome, and QLD HHS staff already have The Viewer and My Health Record"
+ },
+ {
+  "id": "pfd-2025-0369",
+  "keep": false,
+  "reason": "Supported accommodation provider's medication-holding policy; housing provider policy rather than a mental health service lesson"
+ },
+ {
+  "id": "pfd-2025-0364",
+  "keep": false,
+  "reason": "Prison in-reach staffing and prison systems; prison-only"
+ },
+ {
+  "id": "pfd-2025-0363",
+  "keep": false,
+  "reason": "Police/ambulance s136 policy confusion; police-ambulance only"
+ },
+ {
+  "id": "pfd-2025-0356",
+  "keep": false,
+  "reason": "GP reasonable adjustments for learning disability during a pulmonary embolism; physical health in primary care"
+ },
+ {
+  "id": "pfd-2025-0349",
+  "keep": false,
+  "reason": "UK shotgun licensing regulation; legislative, not transferable to a service"
+ },
+ {
+  "id": "pfd-2025-0344",
+  "keep": false,
+  "reason": "Cross-region IT interoperability in England; QLD statewide CIMHA largely addresses this"
  }
 ]
