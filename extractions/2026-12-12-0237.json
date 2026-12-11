@@ -1,0 +1,442 @@
+[
+ {
+  "id": "pfd-2025-0338",
+  "keep": false,
+  "reason": "Immigration removal centre rule 35 reporting and visiting; detention-estate specific"
+ },
+ {
+  "id": "pfd-2025-0337",
+  "keep": false,
+  "reason": "National ME/CFS service provision; no actionable mental health service lesson"
+ },
+ {
+  "id": "pfd-2025-0334",
+  "keep": false,
+  "reason": "GP chronic disease review templates; primary care, generic"
+ },
+ {
+  "id": "pfd-2025-0329",
+  "keep": false,
+  "reason": "Annual ECG on long-term antipsychotic; cause of death undetermined and lesson is standard monitoring"
+ },
+ {
+  "id": "pfd-2025-0323",
+  "keep": false,
+  "reason": "Crisis team capacity; no contribution found, concern too general"
+ },
+ {
+  "id": "pfd-2025-0322",
+  "keep": true,
+  "reason": "Post-overdose transfer without cardiac monitoring handover and with own medication left at bedside; liaison-relevant",
+  "type": "pitfall",
+  "title": "After an overdose admission, hand over cardiac monitoring and remove the patient's own medicines",
+  "lesson": "A patient admitted after repeated overdoses of a QT-prolonging drug was transferred from ED to a ward with an instruction for cardiac monitoring that never reached the ward, and was found unresponsive unmonitored. Further unused medication was found among her belongings. Liaison teams should confirm that monitoring orders travel with the patient, and that the patient's own medicines are removed on any self-poisoning admission.",
+  "setting": "Acute general hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "physical",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Monitoring instruction lost at ED-to-ward transfer",
+    "quote": "When nursing staff took her to the ward, they did not give any handover and certainly no instructions about cardiac monitoring."
+   },
+   {
+    "point": "Own medication left with the patient",
+    "quote": "Patient's own medication found in her belongings which had been with her after her death, allowing her the opportunity to take another overdose."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD hospitals where C-L psychiatry reviews overdose patients on medical wards; fits existing medication-safety and property search policies.",
+  "cluster": "overdose and medical seriousness",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0318",
+  "keep": false,
+  "reason": "Call for national anti-ligature policy; no service-level action"
+ },
+ {
+  "id": "pfd-2025-0317",
+  "keep": true,
+  "reason": "PICU step-down failed to carry the warning sign (withdrawal) and identified needs to the acute ward; distinct from existing discharge items",
+  "type": "pitfall",
+  "title": "Carry PICU-identified warning signs and needs into the acute ward step-down plan",
+  "lesson": "A detained patient with chronic suicide risk was stepped down from PICU to an acute ward; PICU staff had identified withdrawal as her key warning sign and listed needs for the transition, but most were not implemented and acute ward staff did not recognise her withdrawal. Treat step-down as a transition with a written relapse signature that the receiving ward actively monitors, and audit that observations actually sight the patient.",
+  "setting": "Acute inpatient ward after PICU, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Step-down needs identified but not delivered",
+    "quote": "Numerous risks and needs were identified for the step down / discharge process, but most of these (which significantly impacted Ms Crane’s risk to self) were not facilitated."
+   },
+   {
+    "point": "PICU's key warning sign not recognised on the acute ward",
+    "quote": "The fact of Ms Crane becoming withdrawn had been identified by staff in PICU as a significant risk factor for Ms Crane."
+   }
+  ],
+  "qld_transferability": "Transfers directly to QLD PICU-to-acute ward moves within the same facility, which are often treated as internal bed moves rather than transitions of care.",
+  "cluster": "picu step-down",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0314",
+  "keep": true,
+  "reason": "Adolescent restrictive eating: CAMHS discharged via parent without seeing the young person, and telephone-only dietetics on self-reported weight missed red-zone BMI",
+  "type": "pitfall",
+  "title": "Never close an eating disorder referral without seeing and weighing the young person",
+  "lesson": "An adolescent with autism and escalating food restriction was referred urgently by a physician, but CAMHS discharged her after the parent cancelled, without ever speaking to her. Dietetic reviews were all by telephone using self-reported weights, and a calculated BMI below 13 (red on MEED) triggered no escalation; she died after admission in advanced starvation. Eating disorder pathways need a face-to-face weight and observations rule, and non-attendance should prompt exploration, not closure.",
+  "setting": "CAMHS and community dietetics, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "physical",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Discharged without direct contact",
+    "quote": "(a) I am concerned the deceased was discharged from CAMHS on 12/12/2023 without being seen face to face or spoken to directly."
+   },
+   {
+    "point": "Telephone-only assessment with no recorded weight",
+    "quote": "I am concerned that whilst telephone assessments expedited contact there was no in person face to face assessment to record weight or to take and record clinical observations."
+   },
+   {
+    "point": "Red-zone BMI not escalated",
+    "quote": "I am concerned that there was no escalation of care or onward referral, and I am concerned about staff’s understanding of the Medical Emergencies in Eating Disorders (MEED) guidelines."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD CYMHS and eating disorder pathways, which use MEED-equivalent medical risk thresholds; telehealth-heavy rural services are especially exposed to self-reported weights.",
+  "cluster": "eating disorder medical risk",
+  "scores": {
+   "actionable": 5,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0313",
+  "keep": false,
+  "reason": "Private pain specialist prescribing after flagged risk; lesson sits with non-psychiatric prescriber and overlaps means-restriction cluster"
+ },
+ {
+  "id": "pfd-2025-0297",
+  "keep": true,
+  "reason": "Detained patient used ward internet access to research and buy toxic means and smuggled them back from leave; novel ward safety lesson",
+  "type": "pitfall",
+  "title": "Ask detained patients about online means research and search thoroughly after leave",
+  "lesson": "A detained inpatient with a phone and internet access ordered toxic plant material to her home, researched methods online, and brought it back hidden after leave despite person and room searches. Wi-fi blocking is easily bypassed by mobile data, so services should routinely and curiously ask about online activity, treat online purchases and method research as a risk item in formulation, and tighten post-leave searches for high-risk patients.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Means obtained online while detained",
+    "quote": "She was able to order legally available, but toxic, plant material (including [REDACTED]) online and have them delivered to her home address."
+   },
+   {
+    "point": "Smuggled back after leave despite searches",
+    "quote": "On return from limited leave on 12 May 2024 she managed to bring some of the needles bought online back in to Meadowfield, hidden in her socks; despite personal and room searches these were not found."
+   },
+   {
+    "point": "Technical blocks are bypassed by mobile data",
+    "quote": "However, the blocks can be easily circumvented by using 4G or 5G, and – as I know you will be aware – malign sites and searches often use euphemisms or seemingly innocent language and descriptions to avoid detection."
+   }
+  ],
+  "qld_transferability": "QLD units allow phone access under least-restrictive principles of the Mental Health Act 2016, so the lesson is about clinical enquiry and post-leave search, not blanket bans.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0296",
+  "keep": false,
+  "reason": "Commissioning gap for prescribed opioid dependence; not a service-level psychiatric action"
+ },
+ {
+  "id": "pfd-2025-0294",
+  "keep": false,
+  "reason": "BLS mandatory training compliance; generic workforce issue, no causal contribution"
+ },
+ {
+  "id": "pfd-2025-0290",
+  "keep": false,
+  "reason": "GP telephone consultations and family input; primary care, overlaps family collateral cluster"
+ },
+ {
+  "id": "pfd-2025-0285",
+  "keep": false,
+  "reason": "National gap in autism crisis provision; systemic, no service action"
+ },
+ {
+  "id": "pfd-2025-0283",
+  "keep": false,
+  "reason": "Concern limited to accuracy of post-incident investigation tool"
+ },
+ {
+  "id": "pfd-2025-0278",
+  "keep": true,
+  "reason": "Tribunal discharge straight from PICU with no family or probation engagement, then supervised-medication instruction not followed by home treatment team",
+  "type": "pitfall",
+  "title": "Have a rapid discharge protocol for when a tribunal discharges straight from PICU",
+  "lesson": "A tribunal ended detention of a paranoid, substance-using patient directly from PICU; the discharge policy did not anticipate this, so family and probation, both key risk mitigations, were not engaged, and a later home-treatment instruction to supervise medication was not followed or escalated. Services should have a same-day protocol for tribunal-directed discharge that convenes carers and justice agencies, and should track that post-discharge instructions are actually delivered.",
+  "setting": "PICU and crisis home treatment team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "coercion",
+   "family",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Policy did not anticipate tribunal discharge from PICU",
+    "quote": "My principal concern was that the Trust’s Discharge Policy did not seem to specifically envisage discharge to the community by a Tribunal directly from the PICU."
+   },
+   {
+    "point": "Family and probation excluded from planning",
+    "quote": "The Probation Service was not informed of the discharge meeting and should have been invited and participated; and Mr Donald’s family were unable to contribute effectively to the discharge process."
+   },
+   {
+    "point": "Supervised medication instruction not delivered",
+    "quote": "By 24 July 2022, a decision had been made that Mr Donald should be supervised when taking his medication, but this direction was not adhered to in the following days."
+   }
+  ],
+  "qld_transferability": "QLD's Mental Health Review Tribunal can revoke a treatment authority with immediate effect, so the same unplanned discharge occurs here; a written rapid-discharge checklist (family, community team, probation or forensic liaison) is easily adopted.",
+  "cluster": "tribunal-directed discharge",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0277",
+  "keep": false,
+  "reason": "Council housing allocation; not a mental health service action"
+ },
+ {
+  "id": "pfd-2025-0270",
+  "keep": false,
+  "reason": "Dietetic service website wording; no link to death"
+ },
+ {
+  "id": "pfd-2025-0263",
+  "keep": false,
+  "reason": "Same inquest as pfd-2025-0262, which carries the lesson"
+ },
+ {
+  "id": "pfd-2025-0262",
+  "keep": true,
+  "reason": "Refusal to let family be told of discharge after a near-jump was accepted without exploration; family was one of few levers",
+  "type": "pitfall",
+  "title": "Explore, don't just accept, a refusal to tell family about discharge after a crisis",
+  "lesson": "After police removed a man from a cliff edge, a Mental Health Act assessment did not detain him and he declined to have his mother told of his discharge; clinicians accepted this without exploring it, while she had been told he would be kept safe. He died the next day. When the assessing team has few levers, ask why the patient refuses, encourage consent, warn of the risk, and record the reasoning for both the non-admission and the confidentiality decision.",
+  "setting": "Mental Health Act assessment at a place of safety, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Refusal accepted without enquiry",
+    "quote": "There was no evidence that this decision by Callum was explored or tested by the clinicians – instead it simply appeared to have been accepted by the clinicians without further enquiry."
+   },
+   {
+    "point": "Professional guidance supports exploring refusal",
+    "quote": "If an adult patient who has capacity to make the decision refuses to consent to information being disclosed that you consider necessary for their protection, you should explore their reasons for this."
+   }
+  ],
+  "qld_transferability": "The Mental Health Act 2016 and Hospital and Health Boards Act permit disclosure to family to lessen a serious risk; the lesson is the habit of exploring refusal and documenting it, which transfers directly to QLD acute assessments.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0261",
+  "keep": false,
+  "reason": "Council housing responsibility dispute"
+ },
+ {
+  "id": "pfd-2025-0260",
+  "keep": false,
+  "reason": "Housing provider response to cuckooing"
+ },
+ {
+  "id": "pfd-2025-0259",
+  "keep": false,
+  "reason": "National social housing supply"
+ },
+ {
+  "id": "pfd-2025-0258",
+  "keep": false,
+  "reason": "Poisons regulation for online sellers; Home Office only"
+ },
+ {
+  "id": "pfd-2025-0257",
+  "keep": false,
+  "reason": "Poisons regulation and ambulance delay; no mental health service action"
+ },
+ {
+  "id": "pfd-2025-0256",
+  "keep": false,
+  "reason": "Poisons regulation; Home Office only"
+ },
+ {
+  "id": "pfd-2025-0255",
+  "keep": true,
+  "reason": "Voluntary inpatient known to hold an online-bought lethal poison on the ward; possession managed conservatively because of informal status and capacity",
+  "type": "pitfall",
+  "title": "Act on known possession of a lethal substance on the ward, whatever the legal status",
+  "lesson": "A voluntary inpatient with high self-harm risk who had already self-poisoned with an internet-sourced chemical acquired more on the ward and took some; staff knew she still held it but managed this conservatively because she was informal and had capacity, and she died from a hidden supply. Informal status does not prevent a search, removal or reconsidering legal status; an MDT reading of overdoses as 'communication' should not displace means removal when the agent is rapidly lethal.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Further supply obtained and taken on the ward",
+    "quote": "In February 2020, the deceased had acquired a further quantity of [REDACTED] whilst on ward and self-ingested a small quantity by reason of an act of self-harm, informing healthcare staff of her actions resulting in medical intervention."
+   },
+   {
+    "point": "Known possession managed conservatively because of voluntary status",
+    "quote": "Healthcare staff were aware of the deceased’s ongoing possession of [REDACTED] and the high risk of self-harm with significant risk of deliberate or inadvertent overdose and her presumed or known possession of [REDACTED] was managed conservatively by reason of the deceased’s status as a voluntary inpatient who had been continually assessed to have capacity."
+   }
+  ],
+  "qld_transferability": "Directly relevant: QLD units hold many voluntary patients and the Mental Health Act 2016 permits searches of involuntary patients, while voluntary patients can be asked to surrender items or reassessed; the lesson is not to let legal status stand in for a means-removal plan.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43160323",
+  "keep": false,
+  "reason": "Descriptive hospitalisation trends; no service change"
+ },
+ {
+  "id": "lit-43159526",
+  "keep": false,
+  "reason": "Exercise and IGF-1 mechanism study; not a service intervention"
+ },
+ {
+  "id": "lit-43158922",
+  "keep": false,
+  "reason": "Retrospective rTMS symptom-network analysis; no service change"
+ },
+ {
+  "id": "lit-43158816",
+  "keep": false,
+  "reason": "Narrative review of delirium RNA biomarkers; not actionable"
+ },
+ {
+  "id": "lit-43158265",
+  "keep": false,
+  "reason": "Rhinoplasty PROMs; not a mental health service intervention"
+ },
+ {
+  "id": "lit-43156904",
+  "keep": false,
+  "reason": "Descriptive EHR cohort of autism diagnosis timing; no service change"
+ },
+ {
+  "id": "lit-43154072",
+  "keep": false,
+  "reason": "EEG machine-learning mechanism study"
+ },
+ {
+  "id": "lit-43150648",
+  "keep": false,
+  "reason": "Materials science; off-topic"
+ },
+ {
+  "id": "lit-43150479",
+  "keep": false,
+  "reason": "Pilates in pregnancy; not a service change, weak design"
+ },
+ {
+  "id": "lit-43148926",
+  "keep": false,
+  "reason": "Small rTMS vs CBT trial on cognitive outcomes; not a service model"
+ },
+ {
+  "id": "lit-43144958",
+  "keep": false,
+  "reason": "Environmental exposure epidemiology"
+ },
+ {
+  "id": "lit-43142775",
+  "keep": false,
+  "reason": "Loneliness and work absenteeism epidemiology"
+ },
+ {
+  "id": "lit-43135787",
+  "keep": false,
+  "reason": "Uncontrolled student mindfulness pre-post; no service lesson"
+ },
+ {
+  "id": "lit-43135779",
+  "keep": false,
+  "reason": "Meta-analysis of surgical QoL measures; not actionable for psychiatry services"
+ }
+]
