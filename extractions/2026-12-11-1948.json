@@ -360,5 +360,717 @@
   "id": "lit-21069690",
   "keep": false,
   "reason": "Cochrane drug comparison; not a service change"
+ },
+ {
+  "id": "lit-20942996",
+  "keep": false,
+  "reason": "TIPS early detection: quasi-experimental, well-known model; scores below bar for QLD novelty"
+ },
+ {
+  "id": "lit-19955389",
+  "keep": false,
+  "reason": "Guideline summary from 2009; no specific change"
+ },
+ {
+  "id": "lit-19619299",
+  "keep": false,
+  "reason": "IPV attitudes survey; not mental health service"
+ },
+ {
+  "id": "lit-19617275",
+  "keep": false,
+  "reason": "Narrative review of restraint reduction elements; covered by kept trials"
+ },
+ {
+  "id": "lit-19491314",
+  "keep": false,
+  "reason": "Narrative review of disengagement; lesson already in collection"
+ },
+ {
+  "id": "lit-18606949",
+  "keep": false,
+  "reason": "OPUS 5-year: clinical gains washed out; familiar result"
+ },
+ {
+  "id": "lit-18272735",
+  "keep": false,
+  "reason": "General hospital heat mortality; heatwave item already in collection"
+ },
+ {
+  "id": "lit-17914003",
+  "keep": false,
+  "reason": "Implementation fidelity report; no patient outcome"
+ },
+ {
+  "id": "lit-17906239",
+  "keep": false,
+  "reason": "Narrative list of seclusion reduction elements; covered by kept trials"
+ },
+ {
+  "id": "lit-17631513",
+  "keep": true,
+  "reason": "Meta-regression showing intensive case management only reduces bed use where baseline use is high; useful targeting rule",
+  "type": "practice-point",
+  "title": "Target intensive case management at people who use a lot of hospital care",
+  "lesson": "A meta-regression of 29 RCTs (5961 participants) found intensive case management reduced hospital days mainly where baseline or control-group hospital use was high; benefit was marginal where bed use was already low. Team organisation along ACT lines mattered more than ACT staffing ratios.",
+  "setting": "Community mental health services, international trials",
+  "countries": [],
+  "country_text": "International (UK-led review)",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Effect depends on baseline bed use",
+    "quote": "Intensive case management works best when participants tend to use a lot of hospital care and less well when they do not."
+   },
+   {
+    "point": "Organisation matters more than staffing ratios",
+    "quote": "The benefits of intensive case management might be marginal in settings that have already achieved low rates of bed use, and team organisation is more important than the details of staffing."
+   }
+  ],
+  "qld_transferability": "Supports using prior bed-day thresholds as entry criteria for QLD mobile intensive treatment teams rather than diagnosis or clinician concern alone. Judgement: the finding is old but has held up in later ACT literature.",
+  "cluster": "intensive community treatment targeting",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-16103032",
+  "keep": true,
+  "reason": "RCT: 24-hour crisis resolution team cut 8-week admissions (OR 0.19); crisis home treatment absent from collection",
+  "type": "pearl",
+  "title": "Run crisis resolution home treatment around the clock to avert admissions",
+  "lesson": "In an RCT of 260 inner-London residents in crises severe enough for admission to be considered, access to a 24-hour crisis resolution team cut admission in the following eight weeks (OR 0.19), though compulsory admissions did not fall significantly. National English data later showed areas with round-the-clock teams had larger admission falls than areas with daytime-only teams.",
+  "setting": "Inner-city crisis resolution team, England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Admissions fell sharply; compulsory admissions did not",
+    "quote": "Patients in the experimental group were less likely to be admitted to hospital in the eight weeks after the crisis (odds ratio 0.19, 95% confidence interval 0.11 to 0.32), though compulsory admission was not significantly reduced."
+   }
+  ],
+  "qld_transferability": "QLD acute care teams vary widely in after-hours home visiting. The 24-hour element appears to be the active ingredient; daytime-only gatekeeping teams should not expect the trial effect.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-17077435",
+  "keep": true,
+  "reason": "National observational data corroborating the 24-hour CRT effect",
+  "type": "pearl",
+  "title": "Round-the-clock crisis teams were linked to larger falls in admissions",
+  "lesson": "Across 229 English areas, admissions fell 10% more where crisis teams were in place from 2001 and 23% more where those teams were on call around the clock; assertive outreach was not associated with fewer admissions.",
+  "setting": "English local health areas",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "23% greater fall with 24-hour teams",
+    "quote": "By the end of the study admissions had fallen by 10% more in the 34 areas with crisis resolution teams in place since 2001, and by 23% more in the 12 of these on call around the clock than in the 130 areas without such teams by 2003/4."
+   }
+  ],
+  "qld_transferability": "Corroborates the 24-hour component.",
+  "cluster": "crisis home treatment",
+  "same_as": "LIT-16103032",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-16540702",
+  "keep": false,
+  "reason": "Drug efficacy trial (CUtLASS 2); not a service change and well known"
+ },
+ {
+  "id": "lit-16141449",
+  "keep": false,
+  "reason": "OPUS 2-year: EI model already standard in QLD"
+ },
+ {
+  "id": "lit-15792289",
+  "keep": false,
+  "reason": "Opinion piece on consumer involvement"
+ },
+ {
+  "id": "lit-15278098",
+  "keep": false,
+  "reason": "Preclinical pharmacology"
+ },
+ {
+  "id": "pfd-2025-0529",
+  "keep": false,
+  "reason": "Cardiac monitor alarm design in ED resus; equipment issue, no mental health lesson"
+ },
+ {
+  "id": "pfd-2025-0522",
+  "keep": true,
+  "reason": "Community patient transferred from crisis team never seen face to face, no risk or crisis plan; transferable contact-floor lesson",
+  "type": "pitfall",
+  "title": "Set a face-to-face contact floor after transfer from crisis care to a community team",
+  "lesson": "After months of daily crisis team input following a suicide attempt, a patient transferred to a distant community team was never seen in person by her care coordinator over three to four months, with no risk assessment, care plan or crisis plan, even after reporting suicidal thoughts. Catchment allocation by GP practice rather than residence made home visits impractical, and the team's audit missed the absent risk assessment. Phone-only care also cut the family out.",
+  "setting": "Community mental health team, southern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "community",
+   "suicide",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No in-person contact for months after transfer",
+    "quote": "I am concerned that Naomi was never seen face to face by her care co-ordinator over the 3–4 month period that she was under the care of the CMHT."
+   },
+   {
+    "point": "Audit did not catch missing risk assessments",
+    "quote": "In addition I heard that the process for auditing risk assessment compliance had not identified this failure in respect of Naomi’s care."
+   },
+   {
+    "point": "Phone-only contact excluded family",
+    "quote": "I am concerned that the Andover CMHT do not appear to have considered how to keep a person’s family involved in their care (when there is the appropriate consent to do so) when meetings with the care co-ordinator take place over the phone and not face to face."
+   }
+  ],
+  "qld_transferability": "Highly relevant to large QLD catchments where travel pushes community teams toward phone review. A practical rule: first contact after acute care transfer is face to face, and a care plan and risk formulation exist before the crisis team closes.",
+  "cluster": "disengagement as risk",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0520",
+  "keep": true,
+  "reason": "Coroner endorses minimum in-person review for community patients; corroborates face-to-face floor",
+  "type": "pitfall",
+  "title": "Remote review missed a hard-to-reach patient's severe self-neglect",
+  "lesson": "A capacitous, likely autistic, agoraphobic patient with longstanding restrictive eating was managed largely online and by fragmented services until she died of malnutrition; the coroner endorsed a local rule of in-person review at least six-monthly.",
+  "setting": "Community mental health services, southern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "community",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Minimum in-person review",
+    "quote": "I was encouraged by evidence I heard from SPFT that in their development of a Care Plan Approach and the inception of Community Mental Health Teams there will be a local policy requirement for MH Practitioners to see patients in person at least six monthly."
+   }
+  ],
+  "qld_transferability": "Corroborates the face-to-face contact floor.",
+  "cluster": "disengagement as risk",
+  "same_as": "PFD-2025-0522",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0519",
+  "keep": false,
+  "reason": "Military chain-of-command and review process concerns; not transferable to a civilian MH service"
+ },
+ {
+  "id": "pfd-2025-0516",
+  "keep": true,
+  "reason": "Liaison discharge ignored a documented specific suicide plan, no medical escalation, and no action when patient left agitated",
+  "type": "pitfall",
+  "title": "Reconcile the triage note's stated suicide plan before any liaison discharge",
+  "lesson": "A known patient sent by his GP for possible admission had a specific jumping plan recorded at ED triage, but the liaison nurse attributed the presentation to social stressors, recorded no plan or intent, did not escalate to a doctor or involve home treatment, and completed no risk documentation. When he repeated the threat to another worker and then left agitated, no one reassessed or alerted the crisis team, GP or family, and the service's own review found no fault.",
+  "setting": "ED psychiatric liaison, London",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Triage recorded the plan; the liaison assessment did not",
+    "quote": "When the Deceased attended the hospital, the Accident and Emergency team’s triage notes included express reference to his specific suicide plan and attached the GP’s letter of referral."
+   },
+   {
+    "point": "No escalation, medication review or crisis team referral",
+    "quote": "The nurse did not take any steps to review the Deceased’s medication or consider admission, or escalate these matters to a doctor, nor did she involve the Crisis or Home Treatment teams for follow up / immediate safeguarding."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD ED mental health liaison. Two concrete controls: any discrepancy between triage/referrer risk information and the assessment must be resolved in the note, and nurse-led discharges where a GP requested admission go past a psychiatrist.",
+  "cluster": "risk assessment ownership",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0510",
+  "keep": true,
+  "reason": "Six-day bed wait at home for a very high-risk patient; corroborates existing waiting-for-a-bed item",
+  "type": "pitfall",
+  "title": "Home treatment cannot hold risk already judged unmanageable in the community",
+  "lesson": "After an assessment found a young man too high risk for community care, no bed was found for six days and short daily home treatment visits were the default; he died on day six.",
+  "setting": "Home treatment team, eastern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Home treatment became responsible by default",
+    "quote": "Nonetheless, and notwithstanding the unanimous clinical view, the non-availability of an EPUT MHAU in-patient bed meant that the HTT were required to attempt to mitigate this unmanageable level of risk in the community, something that the HTT was, as had been anticipated, unable to do."
+   }
+  ],
+  "qld_transferability": "Corroborates the bed-wait lesson.",
+  "cluster": "waiting for a bed",
+  "same_as": "PFD-2026-0203",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0509",
+  "keep": true,
+  "reason": "Perinatal crisis managed by teams untrained in perinatal red flags; specialist team not commissioned for urgent visits; parents not asked",
+  "type": "pitfall",
+  "title": "Give crisis and community teams perinatal red-flag training and urgent perinatal input",
+  "lesson": "A mother with postnatal depression was seen by several crisis and community clinicians over a few weeks before her death. Community teams had no mandatory training in perinatal red flags and were refused it; the expert perinatal team was not commissioned for urgent visits and had to refer back to them. Parents she lived with, who knew of her research and planning, were never asked.",
+  "setting": "Community and crisis mental health services, southern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "family",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Generic teams lack perinatal red-flag training",
+    "quote": "Community Mental Health Teams do not receive mandatory training on the perinatal red flags that are used when assessing patients with postnatal mental health issues."
+   },
+   {
+    "point": "Specialist team cannot do urgent visits",
+    "quote": "However, they are not commissioned to complete urgent visits and must refer patients to the community mental health teams who lack the specialist training and who are likely, due to the reasons outlined above, unaware of the perinatal red flags."
+   }
+  ],
+  "qld_transferability": "QLD perinatal and infant mental health teams are similarly thin and often consultative. The transferable controls: perinatal red flags (recent onset, rapid change, new thoughts of violent self-harm, estrangement from the infant) in acute care team training, and a same-day consult route to the perinatal team for any urgent postnatal assessment.",
+  "cluster": "perinatal mental health",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0507",
+  "keep": true,
+  "reason": "PICU observations inaccurate or falsified, staff on phone during within-eyesight; corroborates observation quality item",
+  "type": "pitfall",
+  "title": "Observation records were inaccurate or falsified across two wards",
+  "lesson": "Repeated coroner concerns about observation quality persisted despite action plans; CCTV showed a staff member on within-eyesight observation facing away and on a phone.",
+  "setting": "Acute ward and PICU, London",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Observations inaccurate or possibly falsified",
+    "quote": "Such concerns included: the level of detail in observation records not meeting the expectations of the Trust’s own policy; the accuracy of timings in some observations was questionable; observations were often not used as a tool to aid therapeutic engagement with patients; and some observations were inaccurate or possibly falsified."
+   }
+  ],
+  "qld_transferability": "Corroborates auditing observation quality against CCTV or spot checks.",
+  "cluster": "observation quality",
+  "same_as": "PFD-2026-0219",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0506",
+  "keep": true,
+  "reason": "Long-stay patient on continuation ECT discharged without completed risk plan; ECT consultant not told of deterioration",
+  "type": "pitfall",
+  "title": "Tell the continuation ECT consultant when a discharged patient deteriorates",
+  "lesson": "A patient with treatment-resistant depression was discharged after more than a year in hospital to a care home on continuation ECT. Post-treatment monitoring was not done, the ECT consultant was not told of her deterioration although frequency changes had helped before, and the discharge care plan and risk assessment flagged as missing were never completed. Visiting staff never checked for them, and the team overrode the care home's wish to escort her despite expressed suicidal risk.",
+  "setting": "Community mental health team and care home, eastern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "mood",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "ECT consultant not told of deterioration",
+    "quote": "Mrs Steedman’s consultant responsible for ongoing Electroconvulsive Therapy (ECT) was not informed of her mental health deterioration."
+   },
+   {
+    "point": "Missing discharge risk documents flagged and never completed",
+    "quote": "The mental health Trust staff involved in the discharge and community care of Mrs Steedman were put on notice by a clinical lead on 16 March 2023 that the care plans, risk assessment and procedures relevant to the discharge had not been completed and were required in addition to the integrated plan that was attached to the email."
+   }
+  ],
+  "qld_transferability": "Applies to QLD patients on outpatient maintenance ECT, often under a different consultant from the community treating team. Build an explicit trigger: any crisis contact or relapse sign prompts a call to the ECT service, because dose frequency is a lever.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0505",
+  "keep": false,
+  "reason": "Online platform jurisdiction and Ofcom powers; no service lesson"
+ },
+ {
+  "id": "pfd-2025-0502",
+  "keep": false,
+  "reason": "Police first-aid training; police-only"
+ },
+ {
+  "id": "pfd-2025-0500",
+  "keep": false,
+  "reason": "Life support training and digital observations on a dementia ward; physical health/estates, resuscitation drill item already present"
+ },
+ {
+  "id": "pfd-2025-0497",
+  "keep": false,
+  "reason": "Prison telephone monitoring; prison-only"
+ },
+ {
+  "id": "pfd-2025-0494",
+  "keep": false,
+  "reason": "National BSL interpreter shortage; workforce policy, little a local QLD service could act on beyond existing interpreter policy"
+ },
+ {
+  "id": "pfd-2025-0488",
+  "keep": false,
+  "reason": "Police failure to notify hospital of release; police-only"
+ },
+ {
+  "id": "pfd-2025-0487",
+  "keep": false,
+  "reason": "Prison cell safety and ACCT process; prison-only"
+ },
+ {
+  "id": "pfd-2025-0479",
+  "keep": true,
+  "reason": "GP repeat prescribing to patients with overdose history without review; corroborates dispensing-interval item",
+  "type": "pitfall",
+  "title": "No system to review repeat prescription volumes for patients with overdose history",
+  "lesson": "A practice had no process to review the frequency and volume of repeat medicines for patients with addiction, self-harm or prior prescription overdose; the patient died of a mirtazapine and pregabalin overdose with alcohol.",
+  "setting": "General practice, eastern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No review of repeat volumes for a high-risk cohort",
+    "quote": "Both GPs confirmed that at the time of Mr Smith’s involvement with the Practice continuing up to and including the date of the inquest, there continued to be no system, policy or process in place to ensure that vulnerable patients with a history of addiction and/or self-harm and/or suicidal ideation and/or prescription medication overdose received or receive appropriate medication reviews to consider the frequency and volume of repeat prescribed medication."
+   }
+  ],
+  "qld_transferability": "Corroborates staged supply and dispensing-interval advice to GPs.",
+  "cluster": "means restriction in prescribing",
+  "same_as": "PFD-2025-0542",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0477",
+  "keep": true,
+  "reason": "Mental health response emailed to GP never arrived; corroborates closing the loop with GPs",
+  "type": "pitfall",
+  "title": "A mental health team's emailed advice never reached the GP",
+  "lesson": "A detailed secondary-care response sent to a practice by email was never received, so the GP who next saw the deteriorating patient did not know of it.",
+  "setting": "Primary care and community mental health, southern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Systemic communication failure between secondary and primary care",
+    "quote": "During the course of the inquest it became clear that there had been a systemic failure in relation to the communication from mental health to primary care on 28 August 2024 and I asked and indicated that I would like both organisations to work together to reflect on the finding in relation to ways of working relative to the interaction between secondary and primary care levels to see if there are any measures that could be undertaken to minimise and ideally exclude the repetition of such an incident occurring again."
+   }
+  ],
+  "qld_transferability": "Corroborates confirming receipt of advice sent to GPs.",
+  "cluster": "gp communication",
+  "same_as": "PFD-2026-0185",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0473",
+  "keep": false,
+  "reason": "Physical deterioration tool in learning disability care; physical health outside MH services"
+ },
+ {
+  "id": "pfd-2025-0471",
+  "keep": true,
+  "reason": "No handover between peer-run crisis respite and the clinical team still holding care",
+  "type": "pitfall",
+  "title": "Build a formal handover between peer-run crisis respite and the treating team",
+  "lesson": "A patient in alcohol withdrawal with worsening mental health died at a survivor-led respite house while still under the clinical care of an NHS intensive support service. There was no formal system for communicating, sharing or handing over information between the two, which both accepted needed fixing.",
+  "setting": "Survivor-led crisis respite and NHS intensive support service, northern England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "substance",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No formal communication channel between respite and clinical team",
+    "quote": "There remains no system for formal communication, sharing and handover of information about patients who are admitted to the respite facility operated by Leeds Survivor-Led Crisis Service, but remain under the clinical care of the Intensive Support Service at Leeds and Yorkshire Partnership Foundation Trust."
+   }
+  ],
+  "qld_transferability": "Directly relevant as QLD expands Crisis Stabilisation Units, Safe Spaces and NGO-run crisis respite alongside HHS acute care teams. Agree in writing who holds clinical responsibility, what risk information goes to the NGO, and how they escalate; alcohol withdrawal in a non-medical setting needs its own plan.",
+  "cluster": "interagency handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0470",
+  "keep": true,
+  "reason": "Clozapine gut hypomotility death: ED discharge despite impending obstruction, and slow resuscitation at a standalone psychiatric hospital",
+  "type": "pitfall",
+  "title": "Treat vomiting and abdominal pain on clozapine as possible obstruction needing CT",
+  "lesson": "A detained patient with known clozapine constipation developed vomiting and severe pain; ED reviewed a plain X-ray without escalation or CT and sent him back, though it showed impending obstruction. He collapsed on the ward, where there was no IV access and 25 minutes of asystole passed before adrenaline. The coroner questioned whether standalone mental health sites can deliver advanced life support and called for red-flag guidance on antipsychotic-induced obstruction.",
+  "setting": "Secure psychiatric hospital and ED, London",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "clozapine",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "ED discharged without escalation despite X-ray signs",
+    "quote": "In A&E an X-ray was conducted and reviewed (at less resolution than in the radiology department) but no escalation for professional advice nor CT scan were sought and he was discharged, arriving back round 2pm."
+   },
+   {
+    "point": "Prolonged asystole before adrenaline on a mental health site",
+    "quote": "Initially no IV line could be found, then none could be inserted. 25 minutes of asystole elapsed before Adrenaline was administered."
+   },
+   {
+    "point": "Need for guidance on clozapine pseudo-obstruction",
+    "quote": "Outstanding is the development with the mental health Trust of an educational package and guidelines for managing suspected acute obstruction, including pseudo-obstruction (a complication of Clozapine) and recognising the rare but potentially fatal risks of anti-psychotics."
+   }
+  ],
+  "qld_transferability": "Directly applicable: QLD has standalone psychiatric sites (e.g. secure and rehabilitation units away from acute hospitals). Two actions: a referral letter that names clozapine hypomotility and requests CT/surgical review when ED is asked to assess, and a realistic ALS plan for sites without co-located acute care.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0466",
+  "keep": true,
+  "reason": "Patient assessed as needing admission removed from bed list before the same day's review",
+  "type": "pitfall",
+  "title": "Never take a patient off the bed waiting list before that day's clinical review",
+  "lesson": "After a week of daily reviews documenting that a patient with complex trauma needed admission and daily review, she was removed from the inpatient bed list less than an hour before a planned practitioner review that day. She died some months later. Removal from a bed list is a clinical decision about risk, not an administrative one.",
+  "setting": "Community crisis and bed management, north-west England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Removed from bed list ahead of the review",
+    "quote": "That Ms Tetley was removed from the inpatient bed list on 25 June at 10:37 hours before an attempted review by a mental health practitioner at 11:30 hours the same day."
+   },
+   {
+    "point": "The coroner's systemic concern",
+    "quote": "I am concerned that there is a risk that patients are removed from the inpatient bed list before an appropriate review that day, by a mental health professional."
+   }
+  ],
+  "qld_transferability": "Applies to QLD bed flow and patient flow meetings. Rule: a patient comes off the bed list only after a documented clinical review that day by someone who has seen or spoken to them, with the reason and the alternative plan recorded.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0465",
+  "keep": false,
+  "reason": "Police missing-person threshold policy; police-only"
+ },
+ {
+  "id": "pfd-2025-0460",
+  "keep": false,
+  "reason": "Anti-choking device availability in restaurants; no mental health lesson"
+ },
+ {
+  "id": "pfd-2025-0455",
+  "keep": true,
+  "reason": "Crisis and liaison teams repeatedly saw no secondary-care role for trauma-driven self-harm with binge drinking; safety plans added nothing",
+  "type": "pitfall",
+  "title": "Do not screen out trauma-driven self-harm with binge drinking as no secondary role",
+  "lesson": "Over three assessments in three months, a woman with escalating self-harm, a river-entry attempt and binge drinking linked her acts to unresolved childhood trauma, yet crisis and liaison teams saw no role for secondary care. Safety plans added nothing beyond the addiction service she already had, the only option offered was to self-refer to a named private therapist, and no multi-agency meeting was called despite several agencies being involved.",
+  "setting": "Crisis and acute hospital liaison teams, north-east England",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "suicide",
+   "substance",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No role seen for secondary services",
+    "quote": "Despite that, secondary mental health services considered there was no role for them in offering support or a treatment pathway to her."
+   },
+   {
+    "point": "Safety plans offered nothing new",
+    "quote": "The safety plans agreed following these assessments were therefore limited and offered Ms Taylor no additional support beyond that which she was already accessing through the Horizons service."
+   },
+   {
+    "point": "No multi-agency meeting",
+    "quote": "Mental health services were aware at the time of the second and third assessments that a number of agencies were involved with Ms Taylor, but no multi-agency meeting or approach was suggested or called by them to consider the most appropriate support for Ms Taylor."
+   }
+  ],
+  "qld_transferability": "Very familiar in QLD, where repeated presentations with self-harm, alcohol and trauma are often bounced between AOD and mental health. Practical triggers: a third crisis assessment in a quarter prompts a case conference with AOD and other agencies, and a safety plan must name at least one new support.",
+  "cluster": "gatekeeping and exclusion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0454",
+  "keep": true,
+  "reason": "Carers' phone video and views not clearly used in safety planning; specific, novel action",
+  "type": "pitfall",
+  "title": "Have a rule for viewing carers' phone videos of the patient's presentation",
+  "lesson": "In the death of a man with schizoaffective disorder, the coroner found staff had been trained to listen to carers but it was unclear whether carers' views shaped the safety plan, and the trust had no guidance on whether to view mobile phone recordings of the patient's presentation. Carer support and capability at home were not checked.",
+  "setting": "Community mental health services, English Midlands",
+  "countries": [
+   "GB"
+  ],
+  "themes": [
+   "family",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No guidance on using video evidence",
+    "quote": "Given the use of mobile phones etc in modern society, I am concerned that there is no clear guidance to staff as to how such evidence should be used."
+   },
+   {
+    "point": "Carers' views not clearly feeding the safety plan",
+    "quote": "However, it remains unclear as to whether any views obtained are subsequently used to inform any follow-up safety plan made by the health care professionals."
+   }
+  ],
+  "qld_transferability": "Families in QLD increasingly bring phone footage of relapse to ED and community reviews. Judgement: watch it, document what it shows as collateral, and say in the plan how it changed (or did not change) the risk formulation. Consent and privacy can be handled under existing collateral rules.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0452",
+  "keep": false,
+  "reason": "Police resourcing; police-only"
  }
 ]
