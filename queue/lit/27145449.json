@@ -1,0 +1,20 @@
+{
+ "id": "lit-27145449",
+ "source": "lit",
+ "url": "https://pubmed.ncbi.nlm.nih.gov/27145449/",
+ "doi": "10.1001/jamapsychiatry.2016.0316",
+ "title": "Prediction of Individual Response to Electroconvulsive Therapy via Machine Learning on Structural Magnetic Resonance Imaging Data.",
+ "journal": "JAMA psychiatry",
+ "year": "2016",
+ "affiliations": [
+  "Department of Psychiatry, University of Muenster, Muenster, Germany.",
+  "Department of Psychiatry, University of Muenster, Muenster, Germany.",
+  "Department of Psychiatry, University of Muenster, Muenster, Germany."
+ ],
+ "text": "TITLE: Prediction of Individual Response to Electroconvulsive Therapy via Machine Learning on Structural Magnetic Resonance Imaging Data.\n\nABSTRACT: Importance Electroconvulsive therapy (ECT) is one of the most effective treatments for severe depression. However, biomarkers that accurately predict a response to ECT remain unidentified. Objective To investigate whether certain factors identified by structural magnetic resonance imaging (MRI) techniques are able to predict ECT response. Design, setting, and participants In this nonrandomized prospective study, gray matter structure was assessed twice at approximately 6 weeks apart using 3-T MRI and voxel-based morphometry. Patients were recruited through the inpatient service of the Department of Psychiatry, University of Muenster, from March 11, 2010, to March 27, 2015. Two patient groups with acute major depressive disorder were included. One group received an ECT series in addition to antidepressants (n = 24); a comparison sample was treated solely with antidepressants (n = 23). Both groups were compared with a sample of healthy control participants (n = 21). Main outcomes and measures Binary pattern classification was used to predict ECT response by structural MRI that was performed before treatment. In addition, univariate analysis was conducted to predict reduction of the Hamilton Depression Rating Scale score by pretreatment gray matter volumes and to investigate ECT-related structural changes. Results One participant in the ECT sample was excluded from the analysis, leaving 67 participants (27 men and 40 women; mean [SD] age, 43.7 [10.6] years). The binary pattern classification yielded a successful prediction of ECT response, with accuracy rates of 78.3% (18 of 23 patients in the ECT sample) and sensitivity rates of 100% (13 of 13 who responded to ECT). Furthermore, a support vector regression yielded a significant prediction of relative reduction in the Hamilton Depression Rating Scale score. The principal findings of the univariate model indicated a positive association between pretreatment subgenual cingulate volume and individual ECT response (Montreal Neurological Institute [MNI] coordinates x = 8, y = 21, z = -18; Z score, 4.00; P Conclusions and relevance A relatively small degree of structural impairment in the subgenual cingulate cortex before therapy seems to be associated with successful treatment with ECT. In the future, neuroimaging techniques could prove to be promising tools for predicting the individual therapeutic effectiveness of ECT.",
+ "preview": "Importance Electroconvulsive therapy (ECT) is one of the most effective treatments for severe depression. However, biomarkers that accurately predict a response to ECT remain unidentified. Objective To investigate whether certain factors identified by structural magnetic resonance imaging (MRI) techniques are able to predict ECT response. Design, setting, and participants In this nonrandomized prospective study, gray matter structure was assessed twice at approximately 6 weeks apart using 3-T MRI and voxel-based morphometry. Patients were recruited through the inpatient service of the Department of Psychiatry, University of Muenster, from March 11, 2010, to March 27, 2015. Two patient groups",
+ "harvested": "2026-12-12",
+ "priority": 2,
+ "topic": "ECT services",
+ "language": "eng"
+}
