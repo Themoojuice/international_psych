@@ -733,5 +733,404 @@
   "id": "pfd-2025-0211",
   "keep": false,
   "reason": "Prison ACCT process; prison-only"
+ },
+ {
+  "id": "pfd-2025-0201",
+  "keep": false,
+  "reason": "Adult social care referral triage failure; social-care management lesson rather than mental health practice"
+ },
+ {
+  "id": "pfd-2025-0200",
+  "keep": true,
+  "reason": "First overnight leave from detention without a written risk/safety summary for family; corroborates written leave plan item; also unfiltered ward wifi",
+  "type": "pitfall",
+  "title": "Give families a short written risk and safety summary before first overnight leave",
+  "lesson": "A detained woman with a closely involved husband went on first overnight leave without any written risk or safety plan; she found hidden keys, took the car and died. The coroner accepted this family knew the risks but noted many families are less involved, and also found that the ward wifi did not block self-harm websites.",
+  "setting": "Acute inpatient unit, south-west England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "coercion",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No written summary for family on first overnight leave",
+    "quote": "Whilst families are not mental health practitioners and are not expected to adopt that role within the community there appears to be an opportunity to supply families with a short, codified document dealing with salient points of risks and safety planning when a patient goes for their first overnight leave since being detained."
+   },
+   {
+    "point": "Ward wifi unfiltered for self-harm content",
+    "quote": "It transpired during the inquest that if an in-patient (detained or voluntary) accesses the secure unit Wi-Fi there are no algorithms or 'search detection features' to prevent access to websites pertaining to self harm and so these can be readily accessed by a group who are already vulnerable due to their acute mental health presentation with some element of inherent risk of suicide."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD authorised mental health services granting leave under treatment authorities; ward wifi filtering is a simple HHS IT request.",
+  "cluster": "unescorted leave decisions",
+  "same_as": "PFD-2026-0111",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0187",
+  "keep": true,
+  "reason": "Therapy put on hold for 22 months awaiting autism assessment in a man with prior near-lethal attempt; highly relevant to long adult ASD waits",
+  "type": "pitfall",
+  "title": "Do not put therapy on hold while a patient waits for an autism assessment",
+  "lesson": "After a near-fatal attempt, a young man's therapy stopped when his therapist left, and a decision on further therapy was then deferred pending an autism assessment that took 22 months. The assessment itself stressed the need for therapy, he went onto a further waiting list, and he died at the same location as the earlier attempt. Diagnostic assessment waits should not gate treatment of current suicidality; treat now and adapt later.",
+  "setting": "Community mental health team, east of England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "diagnosis",
+   "psychotherapy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Therapy decision deferred pending assessment",
+    "quote": "Whilst awaiting his ASD assessment, a decision in respect of therapeutic intervention for Joshua was put on hold, pending the outcome of the ASD assessment."
+   },
+   {
+    "point": "22-month wait",
+    "quote": "Waiting times for ASD assessments are lengthy, and it was not until the autumn of 2020 that a diagnosis was made with the final assessment report being finalised in January 2021, some 22 months after the referral for assessment."
+   }
+  ],
+  "qld_transferability": "Highly relevant: adult autism assessment in QLD public services is scarce and private waits are long; community teams should not let a pending diagnostic question pause risk-relevant treatment.",
+  "cluster": "diagnostic waits blocking treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0185",
+  "keep": false,
+  "reason": "Dual diagnosis and homelessness commissioning concern; systemic and vague"
+ },
+ {
+  "id": "pfd-2025-0184",
+  "keep": true,
+  "reason": "Care coordinator absent with messages unread and no redirection; case not priority-coded so no expected contact; simple operational fix",
+  "type": "pitfall",
+  "title": "Redirect a care coordinator's calls and texts whenever they are away",
+  "lesson": "A man with bipolar disorder deteriorated through an unsettling accommodation move while his care coordinator was on leave then sick leave. The team encouraged contact by text and email, but there was no out-of-office or redirection, so messages from family and supported housing sat unread, and his case had no priority zoning that would have prompted review. Services that invite direct messaging to individual clinicians need automatic redirection during absence and a priority code that sets an expected contact frequency.",
+  "setting": "Community mental health team, London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Messages unread during coordinator absence",
+    "quote": "The community mental health team actively encouraged communication by text message and emails but had no system in place to intervene when the care co-ordinator was not at work and had left no \"out of office\" message."
+   },
+   {
+    "point": "No priority zoning, no expected contact",
+    "quote": "Therefore, there was no expected period for case review or regularity of expected contact."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD community teams where case managers use work mobiles; a team inbox or duty redirection and CIMHA review dates address it.",
+  "cluster": "care coordinator absence cover",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0182",
+  "keep": true,
+  "reason": "Child on home treatment disclosed fear of stepfather and suicidality; safeguarding referral made only after leaving, child left at home",
+  "type": "pitfall",
+  "title": "When a suicidal child discloses fear of a parent at home, act before leaving the house",
+  "lesson": "A 13-year-old on intensive home treatment told the visiting nurse she was frightened of her stepfather, had run away barefoot the night before, and would harm herself or others rather than stay home. The nurse made a safeguarding referral only after leaving, no one considered admission or urgent removal, and she was found hanging later that afternoon. Home treatment staff need a same-visit escalation path (senior clinician, child safety after-hours, admission) when a child's home is itself the risk.",
+  "setting": "Child and adolescent home treatment team, south-east England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Referral after leaving, child left at home",
+    "quote": "This disclosure led to the nurse making a safeguarding referral but this was made after she left Ella's home and no urgent steps were taken to remove Ella either to a hospital bed or to ask social services to consider if she should be removed from the family home."
+   },
+   {
+    "point": "No mechanism for urgent multi-agency decision",
+    "quote": "Evidence heard at the inquest was that this was the procedure in place and there is no shared access to records for all agencies and no way to convene an urgent multi-agency meeting to determine if Ella was safe to remain at home."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD CYMHS acute response and home treatment teams; maps to Child Safety After Hours Service and SCAN team escalation.",
+  "cluster": "child safeguarding in crisis care",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0181",
+  "keep": false,
+  "reason": "Psychological therapy waiting list commissioning; no service-level action beyond funding"
+ },
+ {
+  "id": "pfd-2025-0178",
+  "keep": true,
+  "reason": "Hoarding death; professionals had no way to bring executive dysfunction into capacity assessment; relevant to QLD guardianship and self-neglect work",
+  "type": "pitfall",
+  "title": "Assess executive function, not just understanding, when judging capacity in hoarding and self-neglect",
+  "lesson": "A woman with hoarding disorder and executive dysfunction died in a house fire. Social workers and safeguarding staff told the coroner that capacity guidance did not recognise executive dysfunction, leaving them to judge her on whether she could understand and weigh information, or on nuisance and hazard law, rather than on the disorder driving the behaviour. Psychiatrists asked about capacity in self-neglect should explicitly assess whether the person can act on a decision, not only make it, and document it.",
+  "setting": "Community adult social care, north-east England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "organic",
+   "clinical-skills",
+   "policy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Capacity framework blind to executive dysfunction",
+    "quote": "Currently they are constrained by existing guidance for assessing mental capacity, which does not directly recognise executive dysfunction, or for assessing whether the adult's behaviour constitutes a potentially chargeable criminal or regulatory offence, for example in relation to public nuisance, health hazard, or anti-social behaviour, rather than the root cause of the behaviour - a mental disorder or disorders."
+   }
+  ],
+  "qld_transferability": "QLD Guardianship and Administration Act 2000 capacity test includes making and communicating decisions; the 'frontal lobe paradox' gap is the same. Useful for C-L and older persons' teams asked by QCAT or OPG.",
+  "cluster": "capacity and executive dysfunction",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0172",
+  "keep": true,
+  "reason": "Inpatient ligature emergency: staff missed ligature, no bag-valve ventilation, paramedics not told; concrete emergency-response lessons",
+  "type": "pitfall",
+  "title": "In any unresponsive inpatient, check the neck for a ligature and ventilate with a bag-valve mask",
+  "lesson": "On a specialist psychosis unit, staff responding to an unresponsive patient with known ligature ideation did not find the ligature around his neck, applied a non-rebreathe mask instead of bag-valve ventilation, and did not tell paramedics about his ligature history. A paramedic found and removed the ligature about 20 minutes later. Ward emergency drills should make a neck check and BVM ventilation explicit first steps, and handover to paramedics should include the method of concern.",
+  "setting": "Specialist inpatient psychosis unit, London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Ligature missed by ward responders",
+    "quote": "The NPU staff started an emergency response but did not find the ligature around Mr McDonald's neck."
+   },
+   {
+    "point": "Wrong airway device",
+    "quote": "Artificial ventilation was not applied by the ward staff because of the use of a non-rebreathe oxygen mask rather than a bag-valve mask."
+   },
+   {
+    "point": "Ligature still present prevented effective CPR",
+    "quote": "Due to the continued presence of the ligature it was not possible to administer successful CPR."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD inpatient units; fits Basic Life Support refreshers and ligature-response drills. The AWOL policy points are UK-specific.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0167",
+  "keep": false,
+  "reason": "Ambulance triage software categorisation; ambulance-only"
+ },
+ {
+  "id": "pfd-2025-0166",
+  "keep": false,
+  "reason": "General hospital incident review quality; enhanced observation lesson is generic"
+ },
+ {
+  "id": "pfd-2025-0164",
+  "keep": false,
+  "reason": "Dementia care, housing and social care package failures; not psychiatric practice"
+ },
+ {
+  "id": "pfd-2025-0161",
+  "keep": true,
+  "reason": "Only two contact attempts in seven weeks despite multiple third-party warnings; corroborates disengagement cluster",
+  "type": "pitfall",
+  "title": "Respond assertively to third-party reports of deterioration in a disengaging patient",
+  "lesson": "A woman with schizoaffective disorder disengaging from an enhanced community team generated reports from police, a former partner and housing officers of theft, exploitation and intoxication, yet the team made only two attempts to see her in seven weeks and did not see her in police custody. The coroner accepted a more assertive approach and police liaison could have prevented relapse to detention.",
+  "setting": "Enhanced community mental health team, Yorkshire, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Accepted need for assertive engagement and police liaison",
+    "quote": "It was accepted in evidence a more assertive approach to attempt to engage Claire, and in complex cases generally, could have been used and there could have been better liaison between the police and the enhanced community mental health team when Claire was in custody."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD continuing care and mobile intensive treatment teams; QPS watch-house mental health liaison is the local equivalent.",
+  "cluster": "disengagement as risk",
+  "same_as": "PFD-2026-0210",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0160",
+  "keep": false,
+  "reason": "Police dispatch and taser training; police-only"
+ },
+ {
+  "id": "pfd-2025-0156",
+  "keep": true,
+  "reason": "Urgent crisis assessments of a profoundly deaf patient done without interpreters; clear access lesson for crisis teams",
+  "type": "pitfall",
+  "title": "Pre-arrange sign language interpreting for deaf patients before they reach crisis",
+  "lesson": "A profoundly deaf woman with complex PTSD and deteriorating mental health was repeatedly assessed without a British Sign Language interpreter because none could be found at short notice; urgent assessments in crisis went ahead without one. Lip-reading ability does not make an assessment valid. Services with known deaf patients should set up a named interpreter arrangement or video remote interpreting in the care plan before a crisis.",
+  "setting": "Community mental health services, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "clinical-skills",
+   "culture"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Crisis assessments without interpreters",
+    "quote": "The lack of interpreters available has meant that urgent assessments are being carried out with no interpreters present."
+   },
+   {
+    "point": "Short-notice availability is the failure point",
+    "quote": "This was particularly apparent when mental health staff were seeking an interpreter at short notice for a patient who was in crisis."
+   }
+  ],
+  "qld_transferability": "Auslan interpreter supply in QLD is similarly thin outside Brisbane; QH can use video remote Auslan interpreting, which should be written into care plans for deaf consumers. Assessments under the MHA 2016 require communication support.",
+  "cluster": "interpreters and communication access",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0154",
+  "keep": false,
+  "reason": "Two services on separate record systems; generic interoperability concern"
+ },
+ {
+  "id": "pfd-2025-0153",
+  "keep": true,
+  "reason": "Postnatal OCD deterioration never referred to perinatal service; SPA triage decisions unrecorded; corroborates perinatal cluster",
+  "type": "pitfall",
+  "title": "Route postnatal deterioration to the perinatal mental health service, and record triage decisions",
+  "lesson": "A mother whose OCD worsened after birth was referred to a community team and an OCD group but never to the perinatal mental health service; she died of overdose eight months postpartum. The coroner found GPs, midwives and health visitors were unaware of the service and that daily single-point-of-access triage meetings kept no written record of decisions.",
+  "setting": "Community mental health and perinatal services, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "mood",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Never referred to perinatal service",
+    "quote": "At no time had any health professional referred Leanne to the Perinatal Mental Health Service who could have supported her."
+   },
+   {
+    "point": "Triage decisions unrecorded",
+    "quote": "The Single Point of Access meetings which occur on a daily basis by way of triaging referrals do not provide written records of the discussions had and decisions made."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD HHS perinatal and infant mental health services and intake triage; postnatal onset or worsening of OCD should be a referral trigger.",
+  "cluster": "perinatal mental health",
+  "same_as": "PFD-2025-0509",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0150",
+  "keep": true,
+  "reason": "Private ADHD provider kept prescribing after NHS overdose admission advised stopping; corroborates private-prescriber item",
+  "type": "pitfall",
+  "title": "Send stop-medication advice directly to any private prescriber, not only the GP",
+  "lesson": "After an overdose admission, the discharge letter advised that stimulant medication not be restarted, but the private online ADHD provider never received it and kept prescribing. The coroner found no guidance on information sharing between private neurodevelopmental services and public services treating the same person.",
+  "setting": "Private ADHD service and NHS acute hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "psychopharm",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Stop advice never reached the private prescriber",
+    "quote": "This information was not provided to the private ADHD provider which continued to prescribe Mr Pickett with ADHD medication."
+   }
+  ],
+  "qld_transferability": "Highly relevant to QLD, where private ADHD prescribing has grown fast and stimulants are monitored medicines under the Medicines and Poisons Act 2019; discharge summaries should go to the stimulant prescriber named on QScript.",
+  "cluster": "shared and private prescribing",
+  "same_as": "PFD-2026-0153",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
  }
 ]
