@@ -112,7 +112,7 @@
     { key: "evidence", label: "Evidence claimed", get: (i) => [i.evidence], name: evName, style: "list", order: () => Object.keys(D.vocab.evidence) },
     { key: "program", label: "Named model / service", get: (i) => i.programs, name: (p) => p, style: "list", search: true },
     { key: "lens", label: "Original section", get: (i) => [i.lens], name: (l) => D.vocab.lenses[l] ?? l, style: "list", order: () => Object.keys(D.vocab.lenses) },
-    { key: "prov", label: "Provenance", get: (i) => [i.provenance], name: (p) => p === "contains-recalled" ? "Contains recalled claims" : "Claimed as retrieved", style: "list" },
+    { key: "prov", label: "Provenance", get: (i) => [i.provenance], name: (p) => p === "contains-recalled" ? "Contains recalled claims" : /^pipeline/.test(p || "") ? "Overnight pipeline (quotes checked)" : "Claimed as retrieved", style: "list" },
     { key: "top10", label: "Highlights", get: (i) => (i.top10 ? ["yes"] : []), name: () => "★ Top 10 only", style: "list" },
   ];
 
@@ -508,7 +508,7 @@
         <dt>Themes</dt><dd>${it.themes.map((t) => `<a class="chip" href="#/browse?theme=${t}">${esc(themeName(t))}</a>`).join("")}</dd>
         ${it.programs.length ? `<dt>Model / service</dt><dd>${it.programs.map((p) => `<a class="chip" href="#/browse?program=${encodeURIComponent(p)}">${esc(p)}</a>`).join("")}</dd>` : ""}
         <dt>Evidence claimed</dt><dd><a class="chip" href="#/browse?evidence=${it.evidence}">${esc(evName(it.evidence))}</a></dd>
-        <dt>Provenance</dt><dd>${it.provenance === "contains-recalled" ? "Contains claims marked <span class=\"recalled\">recalled</span>" : "Figures claimed as retrieved, not yet verified"}</dd>
+        <dt>Provenance</dt><dd>${it.provenance === "contains-recalled" ? "Contains claims marked <span class=\"recalled\">recalled</span>" : /^pipeline/.test(it.provenance || "") ? "Overnight pipeline: every quote matched the source word for word; the summary is machine-written and was included on review" : "Figures claimed as retrieved, not yet verified"}</dd>
         <dt>Sources</dt><dd>${it.sources.length ? it.sources.map((s) => /^https?:/.test(s) ? `<a href="${esc(s)}">${esc(s.replace(/^https?:\/\//, "").slice(0, 60))}</a>` : esc(s)).join("<br>") : `<span style="color:var(--muted)">None attached yet. <a href="${issueUrl}">Suggest one</a></span>`}</dd>
         <dt>Original section</dt><dd>${esc(it.section)}</dd>
       </dl>

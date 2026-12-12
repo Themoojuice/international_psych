@@ -8,6 +8,9 @@ scripts/pipeline/NIGHTLY_TASK.md), checks each against its source record, and wr
   pipe/candidates/*.md       accepted items in the content/items format (verification: candidate)
   queue/ -> done/            records that have a decision are moved out of the queue
 
+Include / exclude decisions made on the review page live in pipe/decisions.json (written by
+decide.py); each curated item carries its decision so the page can hide decided items.
+
 Checks: every quote must appear verbatim in the source text (whitespace and curly quotes
 normalised) or the point is dropped; an item with no surviving quote is dropped; PFD text is
 de-identified and any item still containing the deceased's name is dropped; themes and
@@ -69,7 +72,9 @@ def candidate_md(item: dict) -> str:
         f"evidence: {item['evidence']}",
         f"provenance: pipeline-{item['source']}",
         "verification: candidate",
-        f"sources: [{item['url']}]",
+        "sources: [" + ", ".join(dict.fromkeys(
+            [item["url"]] + ([f"https://doi.org/{item['doi']}"] if item.get("doi") else [])
+            + [c["url"] for c in item.get("corroborating", [])])) + "]",
         f"setting: {yq(item['setting'])}",
         "scores: " + " ".join(f"{k}={sc[k]}" for k in SCORE_KEYS),
         f"added: {item['date']}",
@@ -198,7 +203,13 @@ def main() -> int:
         runs.append({"file": ef.name, "date": date, **counts})
 
     labels = read_json(pipe / "clusters.json", {}) or {}
+    decisions = read_json(pipe / "decisions.json", {}) or {}
     for it in curated:
+        d = decisions.get(it["cid"])
+        if d:
+            it["decision"] = d.get("decision")
+            it["decision_note"] = d.get("note", "")
+            it["decided"] = d.get("date")
         if not it.get("cluster") and labels.get(it["cid"]):
             it["cluster"] = str(labels[it["cid"]]).strip().lower()[:60]
         it.pop("_words", None)

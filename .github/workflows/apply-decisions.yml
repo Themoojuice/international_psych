@@ -1,0 +1,100 @@
+name: Apply review decisions
+
+# The review page's "Submit" button opens a pre-filled issue titled "Review decisions ...".
+# When the repo owner opens one, this job records the include / exclude decisions on the
+# pipeline-data branch, copies included items into content/items/ on main (verification:
+# candidate), removes pipeline items that were later excluded, redeploys Pages, then comments
+# on the issue and closes it. Deterministic, free, no model calls.
+
+on:
+  issues:
+    types: [opened, reopened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Issue number to (re)apply"
+        required: true
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: pipeline-data
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (startsWith(github.event.issue.title, 'Review decisions') &&
+       github.event.issue.author_association == 'OWNER')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch the issue body
+        run: |
+          gh api "repos/${{ github.repository }}/issues/$ISSUE" --jq .body > "$RUNNER_TEMP/issue.md"
+          author=$(gh api "repos/${{ github.repository }}/issues/$ISSUE" --jq .user.login)
+          if [ "$author" != "${{ github.repository_owner }}" ]; then
+            echo "::error::Issue $ISSUE was not opened by the repo owner; ignoring"; exit 1
+          fi
+      - name: Record decisions on pipeline-data
+        run: |
+          set -o pipefail
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4; do
+            git fetch -q origin pipeline-data
+            rm -rf pipe; git worktree prune
+            git worktree add -q pipe origin/pipeline-data
+            git -C pipe checkout -q -B pipeline-data origin/pipeline-data
+            (cd scripts/pipeline && python3 decide.py --pipe ../../pipe --record "$RUNNER_TEMP/issue.md" --issue "$ISSUE" && python3 stage.py --pipe ../../pipe) | tee "$RUNNER_TEMP/record.txt"
+            cd pipe
+            git add -A
+            if git diff --cached --quiet; then cd ..; echo "decisions already recorded"; break; fi
+            git commit -q -m "Review decisions from issue #$ISSUE"
+            if git push -q origin pipeline-data; then cd ..; break; fi
+            cd ..; echo "push raced another writer, retrying"; sleep $((attempt * 5))
+          done
+      - name: Promote included items to main
+        run: |
+          set -o pipefail
+          for attempt in 1 2 3 4; do
+            git fetch -q origin main
+            git checkout -q -B main origin/main
+            (cd scripts/pipeline && python3 decide.py --pipe ../../pipe --sync --content ../../content/items) | tee "$RUNNER_TEMP/sync.txt"
+            python3 scripts/build.py
+            git add content/items data/compendium.json
+            if git diff --cached --quiet; then echo "main already up to date"; break; fi
+            git commit -q -m "Promote reviewed items (issue #$ISSUE)"
+            if git push -q origin main; then break; fi
+            echo "push raced another writer, retrying"; sleep $((attempt * 5))
+          done
+      - name: Redeploy Pages
+        run: gh workflow run pages.yml --ref main -R "${{ github.repository }}"
+      - name: Report back on the issue
+        run: |
+          {
+            echo "Applied. The site redeploys in a minute or two."
+            echo
+            echo '```'
+            grep -E "^(recorded|promoted|removed|no candidate)" "$RUNNER_TEMP/record.txt" "$RUNNER_TEMP/sync.txt" -h || true
+            echo '```'
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$ISSUE" -R "${{ github.repository }}" -F "$RUNNER_TEMP/comment.md"
+          gh issue close "$ISSUE" -R "${{ github.repository }}"
+      - name: Say what went wrong
+        if: failure()
+        run: |
+          gh issue comment "$ISSUE" -R "${{ github.repository }}" --body "Could not apply these decisions. See the workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

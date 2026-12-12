@@ -25,7 +25,8 @@ if a.index:
         print(f"## {name} ({len(its)})")
         for it in its:
             seen = f" [seen in {it.get('seen_in', 1)}]" if it.get("seen_in", 1) > 1 else ""
-            print(f"  {it['cid']}: {it['title']}{seen}")
+            dec = {"exclude": " [EXCLUDED by reviewer]", "include": " [INCLUDED on main site]"}.get(it.get("decision"), "")
+            print(f"  {it['cid']}: {it['title']}{seen}{dec}")
     print(f"\n{len(d.get('curated', []))} curated items; minimum score {d.get('min_score')}")
     raise SystemExit(0)
 q = Path(a.pipe) / "queue"

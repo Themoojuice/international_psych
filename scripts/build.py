@@ -43,6 +43,11 @@ def parse_file(path: Path):
                 v = [x.strip() for x in v[1:-1].split(",") if x.strip()]
             else:
                 v = [v] if v else []
+        elif len(v) > 1 and v[0] == v[-1] == '"':
+            try:
+                v = json.loads(v)
+            except json.JSONDecodeError:
+                pass
         meta[k] = v
     body = re.sub(r"<!--.*?-->", "", m.group(2), flags=re.S).strip()
     return meta, body
