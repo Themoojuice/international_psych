@@ -1,0 +1,737 @@
+[
+ {
+  "id": "lit-34287633",
+  "keep": true,
+  "reason": "Large Swedish registry with propensity matching; quantifies ECT suicide benefit by subgroup, informs who to prioritise for ECT on inpatient units",
+  "type": "pearl",
+  "title": "Prioritise ECT for inpatient psychotic depression and over-45s to cut suicide",
+  "lesson": "In a Swedish national register cohort of hospitalised major depression, ECT during admission was associated with lower 12-month suicide (1.1% vs 1.6%, HR 0.72) in a propensity-matched sample of 5525 per group. The benefit concentrated in psychotic depression (HR 0.20) and patients aged 45 and over, with no association under 45. Services can use this to prioritise ECT access for older and psychotically depressed inpatients rather than reserving it as a last resort.",
+  "setting": "National inpatient registers, Sweden",
+  "countries": [
+   "SE"
+  ],
+  "country_text": "Sweden",
+  "themes": [
+   "physical",
+   "suicide",
+   "mood"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Overall 12-month suicide reduction in matched inpatients",
+    "quote": "In the matched sample of 5525 patients in each group, 62 patients (1.1%) in the ECT group and 90 patients (1.6%) in the non-ECT group died of suicide within 12 months (hazard ratio [HR], 0.72; 95% CI, 0.52-0.99)."
+   },
+   {
+    "point": "Benefit concentrated in psychotic depression and older age, absent under 45",
+    "quote": "Electroconvulsive therapy was significantly associated with a decreased risk of suicide in patients with psychotic features (HR, 0.20; 95% CI, 0.08-0.54) and those aged 45 to 64 years (HR, 0.54; 95% CI, 0.30-0.99) or 65 years or older (HR, 0.30; 95% CI, 0.15-0.59), but not in patients aged 44 years or younger (HR, 1.22; 95% CI, 0.68-2.16)."
+   }
+  ],
+  "qld_transferability": "Clinical evidence transfers directly; QLD MHA 2016 requires MHRT approval for ECT in involuntary or non-consenting adults, so the main lever is earlier referral and tribunal applications for psychotic depression rather than a structural change. Residual confounding by indication is possible.",
+  "cluster": "ect access and indications",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-31850801",
+  "keep": false,
+  "reason": "Air pollution epidemiology; no service change"
+ },
+ {
+  "id": "lit-31328245",
+  "keep": false,
+  "reason": "Narrative lithium guide; no evaluated change, standard knowledge"
+ },
+ {
+  "id": "lit-30631748",
+  "keep": false,
+  "reason": "Historical ECT overview; no outcome or service change"
+ },
+ {
+  "id": "lit-29760227",
+  "keep": false,
+  "reason": "Cardiovascular SES review; not mental health"
+ },
+ {
+  "id": "lit-29385954",
+  "keep": false,
+  "reason": "US ECT utilisation claims data; descriptive only"
+ },
+ {
+  "id": "lit-29121268",
+  "keep": false,
+  "reason": "Lithium response GWAS; research, not actionable"
+ },
+ {
+  "id": "lit-28437764",
+  "keep": false,
+  "reason": "Guideline synthesis of lithium use; restates standard practice, no service change"
+ },
+ {
+  "id": "lit-28359862",
+  "keep": true,
+  "reason": "Multicentre double-blind RCT; negative result is actionable for ECT anaesthesia practice",
+  "type": "pearl",
+  "title": "Do not add low-dose ketamine to ECT anaesthesia to protect cognition",
+  "lesson": "In a double-blind RCT across 11 NHS ECT suites (n=79), adding 0.5 mg/kg IV ketamine to ECT anaesthesia gave no benefit on delayed verbal recall after four treatments and more adverse events (45% vs 27%). The trial excluded more than a small to moderate cognitive benefit. ECT services using ketamine as a routine cognitive-sparing adjunct should stop on this basis; ketamine for other anaesthetic reasons is a separate question.",
+  "setting": "NHS ECT suites, northern England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "physical",
+   "mood"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "No cognitive benefit on primary outcome",
+    "quote": "Ketamine (mean 5·17, SD 2·92), when compared with saline (5·54, 3·42), had no benefit on the primary outcome (HVLT-R-DR; difference in means -0·43 [95% CI -1·73 to 0·87])."
+   },
+   {
+    "point": "Authors' conclusion against routine use",
+    "quote": "The results do not support the use of adjunctive low-dose ketamine in routine ECT treatment."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD public and private ECT suites; a local anaesthetic protocol decision with no legislative barrier. Small trial, so it rules out large rather than all benefit.",
+  "cluster": "ect technique and cognition",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-28084667",
+  "keep": false,
+  "reason": "Systematic review of rural task sharing without pooled outcomes or a specific copyable model"
+ },
+ {
+  "id": "lit-28027368",
+  "keep": true,
+  "reason": "Cluster RCT of the Friendship Bench lay-worker model with large effect; relevant to remote and First Nations primary care workforce",
+  "type": "practice-point",
+  "title": "Train supervised lay health workers to deliver six-session problem-solving therapy in primary care",
+  "lesson": "In a cluster RCT across 24 Harare primary care clinics (n=573), the Friendship Bench, six sessions of problem-solving therapy by trained and supervised lay health workers plus optional peer support, more than halved common mental disorder symptom scores at 6 months versus enhanced usual care. Follow-up was 91%. It is a concrete template for using non-clinical community workers under supervision where specialists are scarce.",
+  "setting": "Primary care clinics, Zimbabwe",
+  "countries": [
+   "ZW"
+  ],
+  "country_text": "Zimbabwe",
+  "themes": [
+   "task-shifting",
+   "psychotherapy",
+   "community"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Model: LHW-delivered problem-solving therapy plus peer support",
+    "quote": "The Friendship Bench intervention comprised 6 sessions of individual problem-solving therapy delivered by trained, supervised LHWs plus an optional 6-session peer support program."
+   },
+   {
+    "point": "Six-month outcome",
+    "quote": "Intervention group participants had fewer symptoms than control group participants on the SSQ-14 (3.81; 95% CI, 3.28 to 4.34 vs 8.90; 95% CI, 8.33 to 9.47; adjusted mean difference, -4.86; 95% CI, -5.63 to -4.10; P Conclusions and relevance Among individuals screening positive for common mental disorders in Zimbabwe, LHW-administered, primary care-based problem-solving therapy with education and support compared with standard care plus education and support resulted in improved symptoms at 6 months."
+   }
+  ],
+  "qld_transferability": "Most relevant to remote QLD and Aboriginal and Torres Strait Islander community-controlled health services, where Indigenous health workers could deliver a structured problem-solving package with supervision. Needs cultural adaptation and a funded supervision line; low-income context limits direct effect-size transfer.",
+  "cluster": "lay worker psychological therapy",
+  "scores": {
+   "actionable": 3,
+   "evidence": 5,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-27988143",
+  "keep": false,
+  "reason": "Strong RCT but same lay-counsellor lesson as Friendship Bench kept tonight; dropped to avoid a near-duplicate"
+ },
+ {
+  "id": "lit-27900734",
+  "keep": false,
+  "reason": "Narrative review of lithium side effects; standard knowledge"
+ },
+ {
+  "id": "lit-27145449",
+  "keep": false,
+  "reason": "MRI machine-learning ECT response prediction; research only, n=23"
+ },
+ {
+  "id": "lit-27106681",
+  "keep": false,
+  "reason": "RANZCP schizophrenia guideline abstract; already standard reference, no specific change"
+ },
+ {
+  "id": "lit-26892939",
+  "keep": true,
+  "reason": "Pragmatic national-service RCT directly informing ECT electrode placement and schedule",
+  "type": "pearl",
+  "title": "Default to twice-weekly high-dose right unilateral ECT over bitemporal",
+  "lesson": "In a pragmatic blinded non-inferiority RCT in a national ECT service (n=138), twice-weekly high-dose (6x threshold) right unilateral ECT was non-inferior to moderate-dose bitemporal ECT on depression scores, with no difference in response, remission or 6-month relapse. Unilateral patients reoriented faster and kept more autobiographical memory, a difference that persisted at 6 months. This supports high-dose RUL as the default starting placement in a twice-weekly schedule.",
+  "setting": "National ECT service, Ireland",
+  "countries": [],
+  "country_text": "Ireland",
+  "themes": [
+   "physical",
+   "mood"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Non-inferior antidepressant effect",
+    "quote": "High-dose unilateral ECT was noninferior to bitemporal ECT regarding the 24-item HAM-D scores after the ECT course (mean difference=1.08 points in favor of unilateral ECT [95% CI=-1.67 to 3.84])."
+   },
+   {
+    "point": "Persistent autobiographical memory cost with bitemporal",
+    "quote": "Bitemporal ECT was associated with a lower percent recall of autobiographical information (odds ratio=0.66) that persisted for 6 months."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD ECT services, many of which already run twice-weekly lists; supports protocolising RUL 6x threshold as the default and reserving bitemporal for urgency or non-response.",
+  "cluster": "ect technique and cognition",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-26213985",
+  "keep": true,
+  "reason": "Meta-analysis of 6 RCTs (n=689) with a clear efficacy-cognition trade-off for a choice ECT services make daily",
+  "type": "pearl",
+  "title": "Choose brief over ultrabrief pulse RUL ECT when speed of response matters most",
+  "lesson": "A meta-analysis of six trials (689 patients) found brief-pulse right unilateral ECT slightly more effective than ultrabrief pulse (SMD 0.25) and needing fewer sessions, but with more cognitive side effects across every domain examined. Ultrabrief RUL is not a free win: services that default to it should make pulse width an explicit, documented choice, favouring brief pulse for urgent or severe presentations and ultrabrief where cognition is the priority.",
+  "setting": "Meta-analysis of ECT trials, international",
+  "countries": [],
+  "country_text": "International",
+  "themes": [
+   "physical",
+   "mood"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Efficacy advantage of brief pulse",
+    "quote": "BP RUL ECT was significantly more efficacious in treating depression than UBP RUL ECT (standardized mean difference = 0.25; 95% CI, 0.08–0.41; P = .004) but showed significantly more cognitive side effects in all cognitive domains examined (global cognition, anterograde learning and recall, retrograde memory) (P Conclusions BP compared with UBP RUL ECT was slightly more efficacious in treating depression and required fewer treatment sessions, but led to greater cognitive side effects."
+   },
+   {
+    "point": "Individualise the choice",
+    "quote": "The decision of whether to use BP or UBP RUL ECT should be made on an individual patient basis and should be based on a careful weighing of the relative priorities of efficacy versus minimization of cognitive impairment."
+   }
+  ],
+  "qld_transferability": "Highly relevant: ultrabrief RUL is widely used in Australian ECT services. Fits local ECT protocols and the informed-consent discussion; MHRT applications for ECT can cite the trade-off.",
+  "cluster": "ect technique and cognition",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-26043321",
+  "keep": false,
+  "reason": "Broad review of psychotropic physical risks; no specific service change"
+ },
+ {
+  "id": "lit-26003379",
+  "keep": false,
+  "reason": "Lithium renal/thyroid/parathyroid risk supports monitoring already in standard guidance"
+ },
+ {
+  "id": "lit-25973769",
+  "keep": false,
+  "reason": "Descriptive national ECT utilisation; no evaluated change"
+ },
+ {
+  "id": "lit-25176970",
+  "keep": false,
+  "reason": "Narrative review of depression in COPD"
+ },
+ {
+  "id": "lit-25121789",
+  "keep": false,
+  "reason": "Task-shifting for non-communicable disease; not mental health specific"
+ },
+ {
+  "id": "lit-24249541",
+  "keep": false,
+  "reason": "Cochrane review, low-quality evidence; lay worker lesson already covered by Friendship Bench item tonight"
+ },
+ {
+  "id": "lit-23770934",
+  "keep": false,
+  "reason": "Cognitive trajectory meta-analysis; research, not a service change"
+ },
+ {
+  "id": "lit-23711019",
+  "keep": false,
+  "reason": "Diabetes psychosocial benchmarking survey; not a mental health service change"
+ },
+ {
+  "id": "lit-23076925",
+  "keep": false,
+  "reason": "Collaborative care efficacy is established and already referenced on the main site; no new specific action"
+ },
+ {
+  "id": "lit-22516495",
+  "keep": false,
+  "reason": "Second collaborative care meta-analysis; same established lesson"
+ },
+ {
+  "id": "lit-22391277",
+  "keep": false,
+  "reason": "Narrative lithium review; standard knowledge"
+ },
+ {
+  "id": "lit-22070642",
+  "keep": false,
+  "reason": "Narrative lithium review; standard knowledge"
+ },
+ {
+  "id": "lit-22008420",
+  "keep": false,
+  "reason": "Workforce review; task-shifting lesson already on main site (mhGAP item)"
+ },
+ {
+  "id": "lit-21680251",
+  "keep": false,
+  "reason": "Pain-depression longitudinal analysis; no service change"
+ },
+ {
+  "id": "lit-21672499",
+  "keep": false,
+  "reason": "BDNF biomarker study; research only"
+ },
+ {
+  "id": "lit-21190455",
+  "keep": false,
+  "reason": "TEAMcare collaborative care; established model, primary care medical comorbidity rather than a mental health service change"
+ },
+ {
+  "id": "lit-21167475",
+  "keep": false,
+  "reason": "MMN biomarker for psychosis prediction; research only"
+ },
+ {
+  "id": "lit-21159375",
+  "keep": false,
+  "reason": "MANAS lay counsellor trial; same lesson as Friendship Bench kept tonight"
+ },
+ {
+  "id": "lit-21037211",
+  "keep": false,
+  "reason": "Early intervention service benefits are established and Australian-originated; no new action"
+ },
+ {
+  "id": "lit-20923921",
+  "keep": false,
+  "reason": "Narrative review of SMI healthcare inequality; no evaluated change"
+ },
+ {
+  "id": "lit-20194824",
+  "keep": false,
+  "reason": "Psychosis prediction model; research tool, not a service change"
+ },
+ {
+  "id": "lit-19949195",
+  "keep": false,
+  "reason": "High-potency cannabis risk is well established; no service action"
+ },
+ {
+  "id": "lit-19861668",
+  "keep": true,
+  "reason": "Antipsychotic-naive youth cohort with drug-specific weight gain; overturns the assumption that aripiprazole is weight-neutral in youth",
+  "type": "pearl",
+  "title": "Expect 4 kg or more in 12 weeks with any first antipsychotic in youth, even aripiprazole",
+  "lesson": "In antipsychotic-naive young people aged 4 to 19, about 11 weeks of treatment produced mean weight gain of 8.5 kg with olanzapine, 6.1 kg with quetiapine, 5.3 kg with risperidone and 4.4 kg with aripiprazole, versus 0.2 kg in untreated comparators. No second-generation agent was weight-neutral in this population. Youth services should start weight, waist and metabolic monitoring and lifestyle intervention at initiation whichever agent is chosen, not only for olanzapine.",
+  "setting": "Tertiary child and adolescent inpatient and outpatient clinics, New York, USA",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "psychopharm",
+   "early-psychosis"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Drug-specific weight gain after first exposure",
+    "quote": "After a median of 10.8 weeks (interquartile range, 10.5-11.2 weeks) of treatment, weight increased by 8.5 kg (95% confidence interval [CI], 7.4 to 9.7 kg) with olanzapine (n = 45), by 6.1 kg (95% CI, 4.9 to 7.2 kg) with quetiapine (n = 36), by 5.3 kg (95% CI, 4.8 to 5.9 kg) with risperidone (n = 135), and by 4.4 kg (95% CI, 3.7 to 5.2 kg) with aripiprazole (n = 41) compared with the minimal weight change of 0.2 kg (95% CI, -1.0 to 1.4 kg) in the untreated comparison group (n = 15)."
+   },
+   {
+    "point": "Every agent caused significant gain",
+    "quote": "First-time second-generation antipsychotic medication use was associated with significant weight gain with each medication."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD CYMHS and youth early psychosis services; supports metabolic monitoring at initiation (consistent with the Positive Cardiometabolic Health algorithm) regardless of agent. Non-randomised, tiny comparison group.",
+  "cluster": "antipsychotic metabolic effects in youth",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-19682863",
+  "keep": false,
+  "reason": "Position statement without evaluated change; physical health screening already standard"
+ },
+ {
+  "id": "lit-19470987",
+  "keep": false,
+  "reason": "Primary care depression-pain stepped care; outside psychiatric service scope"
+ },
+ {
+  "id": "lit-19293950",
+  "keep": false,
+  "reason": "Narrative metabolic syndrome review"
+ },
+ {
+  "id": "lit-18836582",
+  "keep": false,
+  "reason": "Conceptual early intervention review"
+ },
+ {
+  "id": "lit-17535948",
+  "keep": false,
+  "reason": "Descriptive VA adherence data; no change tested"
+ },
+ {
+  "id": "lit-17404119",
+  "keep": true,
+  "reason": "Multisite RCT showing dose matters for bipolar depression psychotherapy; supports funding structured therapy beyond brief psychoeducation",
+  "type": "practice-point",
+  "title": "Offer up to 30 sessions of FFT, IPSRT or CBT for bipolar depression, not three",
+  "lesson": "In the STEP-BD trial (n=293, 15 clinics), adding intensive psychotherapy (family-focused therapy, interpersonal and social rhythm therapy or CBT, up to 30 sessions over 9 months) to protocol pharmacotherapy raised one-year recovery from bipolar depression to 64.4% versus 51.5% with a three-session psychoeducation control, with faster recovery (HR 1.47). The three therapies did not differ, so a service can pick whichever it can staff. Brief psychoeducation alone is not an equivalent substitute.",
+  "setting": "Specialist bipolar outpatient clinics, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "psychotherapy",
+   "mood",
+   "family"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Recovery and time to recovery",
+    "quote": "Patients receiving intensive psychotherapy had significantly higher year-end recovery rates (64.4% vs 51.5%) and shorter times to recovery than patients in collaborative care (hazard ratio, 1.47; 95% confidence interval, 1.08-2.00; P = .01)."
+   },
+   {
+    "point": "Modality less important than intensity",
+    "quote": "No statistically significant differences were observed in the outcomes of the 3 intensive psychotherapies."
+   }
+  ],
+  "qld_transferability": "Public community mental health in QLD rarely delivers 20 to 30 structured sessions for bipolar disorder; this supports a business case or referral via Better Access plus private psychology, though Medicare session caps fall short of the trial dose.",
+  "cluster": "bipolar psychotherapy dose",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-17130383",
+  "keep": false,
+  "reason": "Collaborative care meta-analysis; established lesson"
+ },
+ {
+  "id": "lit-16461856",
+  "keep": false,
+  "reason": "Neuroimaging across psychosis stages; research only"
+ },
+ {
+  "id": "pfd-2025-0253",
+  "keep": false,
+  "reason": "Coroner's concerns address online poison retail regulation (Home Office); mental health lesson on online means already held in PFD-2025-0297"
+ },
+ {
+  "id": "pfd-2025-0252",
+  "keep": false,
+  "reason": "Same online poison retail concerns as pfd-2025-0253; regulatory, not a service lesson"
+ },
+ {
+  "id": "pfd-2025-0250",
+  "keep": true,
+  "reason": "Repeated crisis-line disclosures of unshared information never explored, brief SBAR substituted for full assessment, liaison missed the gap after overdose",
+  "type": "pitfall",
+  "title": "When a patient says they have more to tell you, ask what it is and record it",
+  "lesson": "A woman made eight contacts with a crisis service over a month with escalating risk and repeated requests for a medication review. A brief structured review was done instead of a full assessment, with dose errors, and she twice phoned to say she had vital information she had not disclosed; nobody asked what it was. After an overdose, liaison staff did not notice that the full assessment had never happened. Crisis teams should treat an unsolicited 'there is something I didn't tell you' as a prompt for immediate exploration, and liaison should check whether the last contact was a full assessment or a screen.",
+  "setting": "Community crisis team and acute hospital liaison, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Disclosure offer never followed up",
+    "quote": "Mrs Beasley was not asked what the information was."
+   },
+   {
+    "point": "Pattern across multiple experienced clinicians",
+    "quote": "There was a lack of professional curiosity and poor record keeping and rationale for decision-making."
+   },
+   {
+    "point": "Liaison missed that only a screen had been done",
+    "quote": "This should have alerted staff to the fact that an urgent assessment was required when Mrs Beasley attended mental health liaison following an overdose of her medication."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD acute care teams and 1300 MH CALL triage; a triage-versus-assessment flag in CIMHA notes would let liaison see the gap.",
+  "cluster": "risk assessment ownership",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0249",
+  "keep": true,
+  "reason": "Young adult away from home: clinicians encouraged her to tell family rather than asking consent to involve them; corroborates existing family item",
+  "type": "pitfall",
+  "title": "Ask young adults for consent to involve family, not only to tell family themselves",
+  "lesson": "A university student with a long self-harm history was seen by several services after an ED presentation and an overdose; nobody raised involving her family or asked consent to speak with them. The coroner noted the general approach with young people was to encourage them to talk to family rather than asking for consent for professionals to do so.",
+  "setting": "University, primary care and liaison services, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Default approach leaves family involvement to the young person",
+    "quote": "The general approach with young people appears to be to encourage them to discuss their issues with their parents/family rather than asking for consent for the professionals to discuss it with the parents/family."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD youth and university-age presentations; fits MHA 2016 nominated support person provisions.",
+  "cluster": "family collateral and information sharing",
+  "same_as": "PFD-2025-0262",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0248",
+  "keep": true,
+  "reason": "Police did not call the crisis team because services habitually say wait until sober; actionable message for crisis lines and ED interfaces",
+  "type": "pitfall",
+  "title": "Do not make sobriety a precondition for engaging with an intoxicated suicidal person",
+  "lesson": "Police found an intoxicated, paranoid man on a railway bridge stating suicidal intent, and did not contact the crisis team because in their experience mental health services always told them to keep the person safe until sober. They left him at a hostel with a minimal handover and he died hours later. Crisis teams that routinely answer 'call back when sober' teach first responders not to call; services need a pathway that gives advice and a safe place during intoxication rather than deferring all contact.",
+  "setting": "Police and community crisis interface, north-east England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Learned expectation stopped police calling",
+    "quote": "The main reason for this is that, in their shared experience, the mental health services would tell them to safeguard Mr Bradley until he was sufficiently sober to be assessed."
+   },
+   {
+    "point": "Coroner's concern",
+    "quote": "I heard evidence that a person who was suicidal, suffering with mental health concerns and was intoxicated could not be adequately safeguarded until he was sufficiently sober to allow a mental health assessment."
+   }
+  ],
+  "qld_transferability": "Highly relevant to QLD, where QPS emergency examination authorities and co-responder models (e.g. police-mental health co-responder teams) depend on crisis clinicians engaging during intoxication; supports advice-at-the-scene rather than a blanket sobriety rule.",
+  "cluster": "intoxication and crisis assessment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0247",
+  "keep": true,
+  "reason": "Weeks without contact, friend's concern not acted on, missing person procedure not triggered, family misled; corroborates disengagement cluster",
+  "type": "pitfall",
+  "title": "When you cannot reach a patient, trigger the missing-person procedure and tell the family plainly",
+  "lesson": "After an involuntary admission and home treatment, a man with schizophrenia transferred to a community team without a care plan; repeated visits and calls got no response, a friend raised concern, and the team neither reviewed risk nor activated its missing-person procedure, telling family he was 'denying entry'. He was found dead weeks later.",
+  "setting": "Community mental health team, London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Concern from a friend not acted on",
+    "quote": "No action was taken at this time to review the risk of harm to Mr Fraser or to determine whether the Trust's missing person procedure should be activated."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD community teams; aligns with QH missing-person and disengagement procedures.",
+  "cluster": "disengagement as risk",
+  "same_as": "PFD-2026-0210",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0246",
+  "keep": false,
+  "reason": "Police Right Care Right Person call handling; police-only and UK-specific"
+ },
+ {
+  "id": "pfd-2025-0244",
+  "keep": false,
+  "reason": "Police and ambulance RCRP call transfer failure; police-only and UK-specific"
+ },
+ {
+  "id": "pfd-2025-0240",
+  "keep": true,
+  "reason": "Family not told of extent of suicidal ideation after patient said he would tell his wife; unclear policy on gathering vs sharing; corroborates existing item",
+  "type": "pitfall",
+  "title": "Separate information gathering from information sharing in family policy and patient leaflets",
+  "lesson": "A man with rising suicidal ideation said he would tell his wife himself and did not; the service never told her. The coroner found that guidance and the patient leaflet blurred information gathering from family with information sharing to family, so clinicians were unclear when either was allowed.",
+  "setting": "Community mental health services, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "family",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Guidance blurred gathering and sharing",
+    "quote": "The guidance provided to clinicians and nursing staff within the mental health services as to when information sharing and information gathering was to be undertaken with, and from, family members and how such decisions are to be recorded on the standard forms lacked clarity, particularly as regards the distinction between information sharing and information gathering."
+   }
+  ],
+  "qld_transferability": "Transferable; QLD MHA 2016 and Hospital and Health Boards Act confidentiality provisions permit receiving information from family without consent.",
+  "cluster": "family collateral and information sharing",
+  "same_as": "PFD-2025-0571",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0234",
+  "keep": true,
+  "reason": "Patient left to book own follow-up after antidepressant start; corroborates booked-follow-up item",
+  "type": "pitfall",
+  "title": "Book the follow-up appointment for a depressed patient rather than asking them to",
+  "lesson": "A young man started on an antidepressant was twice asked to book his own GP review and never did; he died by suicide two weeks after the second visit. The coroner was concerned that asking patients with depression to arrange their own follow-up predictably fails.",
+  "setting": "General practice, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "task-shifting"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Self-booked follow-up fails in depression",
+    "quote": "This can be difficult for patients who are suffering with mental health difficulties and can result in patients not receiving a follow-up appointment with their GP or any further medication."
+   }
+  ],
+  "qld_transferability": "Applies to QLD GPs and to public clinics that discharge with 'please book a review'.",
+  "cluster": "post-discharge follow-up",
+  "same_as": "PFD-2025-0582",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0227",
+  "keep": false,
+  "reason": "Medication titration letter lost between MH team and GP; medication-handover ownership lessons have been excluded by the reviewer"
+ },
+ {
+  "id": "pfd-2025-0225",
+  "keep": true,
+  "reason": "Supported accommodation staff during inpatient leave did not report deterioration and were assumed to supervise medication; common QLD arrangement",
+  "type": "pitfall",
+  "title": "Tell supported accommodation staff exactly what to report during inpatient leave",
+  "lesson": "A detained patient on leave to supported accommodation damaged his flat and was confused, but staff did not mention this when the ward phoned, and their manager did not expect them to; concerns went instead to a health-and-safety email to the care coordinator. The ward also assumed staff would supervise medication, which the provider was not set up to do and never said so. Leave plans to supported housing should state what the provider can and cannot do, and list the observations that must be phoned through to the ward.",
+  "setting": "Supported accommodation and inpatient unit, London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Deterioration not passed to the ward during leave",
+    "quote": "In the circumstances, these matters not having been raised with the mental health staff deprived the mental health team of an opportunity to assess Mr Reeves' mental state and leave status, and to consider whether or not he should have remained on leave."
+   },
+   {
+    "point": "Unagreed expectation of medication supervision",
+    "quote": "Staff were aware that it was an expectation, from the mental health unit, that the accommodation staff should supervise Mr Reeves' compliance with his medication."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD, where patients on treatment authorities take leave to supported accommodation and NDIS-funded SIL providers; the leave plan under the MHA 2016 can specify reporting expectations.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0219",
+  "keep": false,
+  "reason": "Delayed discharge placement for a medically frail patient; inter-trust placement issue without a specific psychiatric lesson"
+ },
+ {
+  "id": "pfd-2025-0211",
+  "keep": false,
+  "reason": "Prison ACCT process; prison-only"
+ }
+]

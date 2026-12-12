@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:14+00:00",
+ "generated": "2026-12-12T16:40+00:00",
  "harvested": {
   "pfd": 280,
   "lit": 496
@@ -76,9 +76,474 @@
    "dropped_other": 0,
    "quotes": 26,
    "quotes_failed": 0
+  },
+  {
+   "file": "2026-12-13-0237.json",
+   "date": "2026-12-13",
+   "decided": 62,
+   "kept": 14,
+   "accepted": 10,
+   "dropped_quotes": 0,
+   "dropped_other": 0,
+   "quotes": 25,
+   "quotes_failed": 0,
+   "corroborated": 4
   }
  ],
  "curated": [
+  {
+   "cid": "LIT-26213985",
+   "id": "lit-26213985",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Choose brief over ultrabrief pulse RUL ECT when speed of response matters most",
+   "lesson": "A meta-analysis of six trials (689 patients) found brief-pulse right unilateral ECT slightly more effective than ultrabrief pulse (SMD 0.25) and needing fewer sessions, but with more cognitive side effects across every domain examined. Ultrabrief RUL is not a free win: services that default to it should make pulse width an explicit, documented choice, favouring brief pulse for urgent or severe presentations and ultrabrief where cognition is the priority.",
+   "setting": "Meta-analysis of ECT trials, international",
+   "countries": [],
+   "country_text": "International",
+   "themes": [
+    "physical",
+    "mood"
+   ],
+   "evidence": "meta",
+   "points": [
+    {
+     "point": "Efficacy advantage of brief pulse",
+     "quote": "BP RUL ECT was significantly more efficacious in treating depression than UBP RUL ECT (standardized mean difference = 0.25; 95% CI, 0.08–0.41; P = .004) but showed significantly more cognitive side effects in all cognitive domains examined (global cognition, anterograde learning and recall, retrograde memory) (P Conclusions BP compared with UBP RUL ECT was slightly more efficacious in treating depression and required fewer treatment sessions, but led to greater cognitive side effects."
+    },
+    {
+     "point": "Individualise the choice",
+     "quote": "The decision of whether to use BP or UBP RUL ECT should be made on an individual patient basis and should be based on a careful weighing of the relative priorities of efficacy versus minimization of cognitive impairment."
+    }
+   ],
+   "qld": "Highly relevant: ultrabrief RUL is widely used in Australian ECT services. Fits local ECT protocols and the informed-consent discussion; MHRT applications for ECT can cite the trade-off.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "ect technique and cognition",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26213985/",
+   "doi": "10.4088/jcp.14r09145",
+   "source_title": "A Systematic Review and Meta-Analysis of Brief Versus Ultrabrief Right Unilateral Electroconvulsive Therapy for Depression.",
+   "journal": "The Journal of clinical psychiatry",
+   "year": "2015",
+   "date": "2026-12-13",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-28359862",
+   "id": "lit-28359862",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Do not add low-dose ketamine to ECT anaesthesia to protect cognition",
+   "lesson": "In a double-blind RCT across 11 NHS ECT suites (n=79), adding 0.5 mg/kg IV ketamine to ECT anaesthesia gave no benefit on delayed verbal recall after four treatments and more adverse events (45% vs 27%). The trial excluded more than a small to moderate cognitive benefit. ECT services using ketamine as a routine cognitive-sparing adjunct should stop on this basis; ketamine for other anaesthetic reasons is a separate question.",
+   "setting": "NHS ECT suites, northern England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "physical",
+    "mood"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "No cognitive benefit on primary outcome",
+     "quote": "Ketamine (mean 5·17, SD 2·92), when compared with saline (5·54, 3·42), had no benefit on the primary outcome (HVLT-R-DR; difference in means -0·43 [95% CI -1·73 to 0·87])."
+    },
+    {
+     "point": "Authors' conclusion against routine use",
+     "quote": "The results do not support the use of adjunctive low-dose ketamine in routine ECT treatment."
+    }
+   ],
+   "qld": "Directly applicable to QLD public and private ECT suites; a local anaesthetic protocol decision with no legislative barrier. Small trial, so it rules out large rather than all benefit.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "ect technique and cognition",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28359862/",
+   "doi": "10.1016/s2215-0366(17)30077-9",
+   "source_title": "Ketamine augmentation of electroconvulsive therapy to improve neuropsychological and clinical outcomes in depression (Ketamine-ECT): a multicentre, double-blind, randomised, parallel-group, superiority trial.",
+   "journal": "The lancet. Psychiatry",
+   "year": "2017",
+   "date": "2026-12-13",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-26892939",
+   "id": "lit-26892939",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Default to twice-weekly high-dose right unilateral ECT over bitemporal",
+   "lesson": "In a pragmatic blinded non-inferiority RCT in a national ECT service (n=138), twice-weekly high-dose (6x threshold) right unilateral ECT was non-inferior to moderate-dose bitemporal ECT on depression scores, with no difference in response, remission or 6-month relapse. Unilateral patients reoriented faster and kept more autobiographical memory, a difference that persisted at 6 months. This supports high-dose RUL as the default starting placement in a twice-weekly schedule.",
+   "setting": "National ECT service, Ireland",
+   "countries": [],
+   "country_text": "Ireland",
+   "themes": [
+    "physical",
+    "mood"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Non-inferior antidepressant effect",
+     "quote": "High-dose unilateral ECT was noninferior to bitemporal ECT regarding the 24-item HAM-D scores after the ECT course (mean difference=1.08 points in favor of unilateral ECT [95% CI=-1.67 to 3.84])."
+    },
+    {
+     "point": "Persistent autobiographical memory cost with bitemporal",
+     "quote": "Bitemporal ECT was associated with a lower percent recall of autobiographical information (odds ratio=0.66) that persisted for 6 months."
+    }
+   ],
+   "qld": "Directly applicable to QLD ECT services, many of which already run twice-weekly lists; supports protocolising RUL 6x threshold as the default and reserving bitemporal for urgency or non-response.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 4,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "ect technique and cognition",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26892939/",
+   "doi": "10.1176/appi.ajp.2015.15030372",
+   "source_title": "Bitemporal Versus High-Dose Unilateral Twice-Weekly Electroconvulsive Therapy for Depression (EFFECT-Dep): A Pragmatic, Randomized, Non-Inferiority Trial.",
+   "journal": "The American journal of psychiatry",
+   "year": "2016",
+   "date": "2026-12-13",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-19861668",
+   "id": "lit-19861668",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Expect 4 kg or more in 12 weeks with any first antipsychotic in youth, even aripiprazole",
+   "lesson": "In antipsychotic-naive young people aged 4 to 19, about 11 weeks of treatment produced mean weight gain of 8.5 kg with olanzapine, 6.1 kg with quetiapine, 5.3 kg with risperidone and 4.4 kg with aripiprazole, versus 0.2 kg in untreated comparators. No second-generation agent was weight-neutral in this population. Youth services should start weight, waist and metabolic monitoring and lifestyle intervention at initiation whichever agent is chosen, not only for olanzapine.",
+   "setting": "Tertiary child and adolescent inpatient and outpatient clinics, New York, USA",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "psychopharm",
+    "early-psychosis"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Drug-specific weight gain after first exposure",
+     "quote": "After a median of 10.8 weeks (interquartile range, 10.5-11.2 weeks) of treatment, weight increased by 8.5 kg (95% confidence interval [CI], 7.4 to 9.7 kg) with olanzapine (n = 45), by 6.1 kg (95% CI, 4.9 to 7.2 kg) with quetiapine (n = 36), by 5.3 kg (95% CI, 4.8 to 5.9 kg) with risperidone (n = 135), and by 4.4 kg (95% CI, 3.7 to 5.2 kg) with aripiprazole (n = 41) compared with the minimal weight change of 0.2 kg (95% CI, -1.0 to 1.4 kg) in the untreated comparison group (n = 15)."
+    },
+    {
+     "point": "Every agent caused significant gain",
+     "quote": "First-time second-generation antipsychotic medication use was associated with significant weight gain with each medication."
+    }
+   ],
+   "qld": "Directly relevant to QLD CYMHS and youth early psychosis services; supports metabolic monitoring at initiation (consistent with the Positive Cardiometabolic Health algorithm) regardless of agent. Non-randomised, tiny comparison group.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "antipsychotic metabolic effects in youth",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19861668/",
+   "doi": "10.1001/jama.2009.1549",
+   "source_title": "Cardiometabolic risk of second-generation antipsychotic medications during first-time use in children and adolescents.",
+   "journal": "JAMA",
+   "year": "2009",
+   "date": "2026-12-13",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0250",
+   "id": "pfd-2025-0250",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "When a patient says they have more to tell you, ask what it is and record it",
+   "lesson": "A woman made eight contacts with a crisis service over a month with escalating risk and repeated requests for a medication review. A brief structured review was done instead of a full assessment, with dose errors, and she twice phoned to say she had vital information she had not disclosed; nobody asked what it was. After an overdose, liaison staff did not notice that the full assessment had never happened. Crisis teams should treat an unsolicited 'there is something I didn't tell you' as a prompt for immediate exploration, and liaison should check whether the last contact was a full assessment or a screen.",
+   "setting": "Community crisis team and acute hospital liaison, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Disclosure offer never followed up",
+     "quote": "Mrs [name] was not asked what the information was."
+    },
+    {
+     "point": "Pattern across multiple experienced clinicians",
+     "quote": "There was a lack of professional curiosity and poor record keeping and rationale for decision-making."
+    },
+    {
+     "point": "Liaison missed that only a screen had been done",
+     "quote": "This should have alerted staff to the fact that an urgent assessment was required when Mrs [name] attended mental health liaison following an overdose of her medication."
+    }
+   ],
+   "qld": "Directly transferable to QLD acute care teams and 1300 MH CALL triage; a triage-versus-assessment flag in CIMHA notes would let liaison see the gap.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "risk assessment ownership",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/julie-beasley-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-13",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-34287633",
+   "id": "lit-34287633",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Prioritise ECT for inpatient psychotic depression and over-45s to cut suicide",
+   "lesson": "In a Swedish national register cohort of hospitalised major depression, ECT during admission was associated with lower 12-month suicide (1.1% vs 1.6%, HR 0.72) in a propensity-matched sample of 5525 per group. The benefit concentrated in psychotic depression (HR 0.20) and patients aged 45 and over, with no association under 45. Services can use this to prioritise ECT access for older and psychotically depressed inpatients rather than reserving it as a last resort.",
+   "setting": "National inpatient registers, Sweden",
+   "countries": [
+    "SE"
+   ],
+   "country_text": "Sweden",
+   "themes": [
+    "physical",
+    "suicide",
+    "mood"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Overall 12-month suicide reduction in matched inpatients",
+     "quote": "In the matched sample of 5525 patients in each group, 62 patients (1.1%) in the ECT group and 90 patients (1.6%) in the non-ECT group died of suicide within 12 months (hazard ratio [HR], 0.72; 95% CI, 0.52-0.99)."
+    },
+    {
+     "point": "Benefit concentrated in psychotic depression and older age, absent under 45",
+     "quote": "Electroconvulsive therapy was significantly associated with a decreased risk of suicide in patients with psychotic features (HR, 0.20; 95% CI, 0.08-0.54) and those aged [n] to 64 years (HR, 0.54; 95% CI, 0.30-0.99) or 65 years or older (HR, 0.30; 95% CI, 0.15-0.59), but not in patients aged [n] years or younger (HR, 1.22; 95% CI, 0.68-2.16)."
+    }
+   ],
+   "qld": "Clinical evidence transfers directly; QLD MHA 2016 requires MHRT approval for ECT in involuntary or non-consenting adults, so the main lever is earlier referral and tribunal applications for psychotic depression rather than a structural change. Residual confounding by indication is possible.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "ect access and indications",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34287633/",
+   "doi": "10.1001/jamanetworkopen.2021.16589",
+   "source_title": "Electroconvulsive Therapy and the Risk of Suicide in Hospitalized Patients With Major Depressive Disorder.",
+   "journal": "JAMA network open",
+   "year": "2021",
+   "date": "2026-12-13",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-28027368",
+   "id": "lit-28027368",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Train supervised lay health workers to deliver six-session problem-solving therapy in primary care",
+   "lesson": "In a cluster RCT across 24 Harare primary care clinics (n=573), the Friendship Bench, six sessions of problem-solving therapy by trained and supervised lay health workers plus optional peer support, more than halved common mental disorder symptom scores at 6 months versus enhanced usual care. Follow-up was 91%. It is a concrete template for using non-clinical community workers under supervision where specialists are scarce.",
+   "setting": "Primary care clinics, Zimbabwe",
+   "countries": [
+    "ZW"
+   ],
+   "country_text": "Zimbabwe",
+   "themes": [
+    "task-shifting",
+    "psychotherapy",
+    "community"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Model: LHW-delivered problem-solving therapy plus peer support",
+     "quote": "The Friendship Bench intervention comprised 6 sessions of individual problem-solving therapy delivered by trained, supervised LHWs plus an optional 6-session peer support program."
+    },
+    {
+     "point": "Six-month outcome",
+     "quote": "Intervention group participants had fewer symptoms than control group participants on the SSQ-14 (3.81; 95% CI, 3.28 to 4.34 vs 8.90; 95% CI, 8.33 to 9.47; adjusted mean difference, -4.86; 95% CI, -5.63 to -4.10; P Conclusions and relevance Among individuals screening positive for common mental disorders in Zimbabwe, LHW-administered, primary care-based problem-solving therapy with education and support compared with standard care plus education and support resulted in improved symptoms at 6 months."
+    }
+   ],
+   "qld": "Most relevant to remote QLD and Aboriginal and Torres Strait Islander community-controlled health services, where Indigenous health workers could deliver a structured problem-solving package with supervision. Needs cultural adaptation and a funded supervision line; low-income context limits direct effect-size transfer.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 5,
+    "surprising": 3,
+    "transferable": 3
+   },
+   "corroborating": [],
+   "cluster": "lay worker psychological therapy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28027368/",
+   "doi": "10.1001/jama.2016.19102",
+   "source_title": "Effect of a Primary Care-Based Psychological Intervention on Symptoms of Common Mental Disorders in Zimbabwe: A Randomized Clinical Trial.",
+   "journal": "JAMA",
+   "year": "2016",
+   "date": "2026-12-13",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-17404119",
+   "id": "lit-17404119",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Offer up to 30 sessions of FFT, IPSRT or CBT for bipolar depression, not three",
+   "lesson": "In the STEP-BD trial (n=293, 15 clinics), adding intensive psychotherapy (family-focused therapy, interpersonal and social rhythm therapy or CBT, up to 30 sessions over 9 months) to protocol pharmacotherapy raised one-year recovery from bipolar depression to 64.4% versus 51.5% with a three-session psychoeducation control, with faster recovery (HR 1.47). The three therapies did not differ, so a service can pick whichever it can staff. Brief psychoeducation alone is not an equivalent substitute.",
+   "setting": "Specialist bipolar outpatient clinics, United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "psychotherapy",
+    "mood",
+    "family"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Recovery and time to recovery",
+     "quote": "Patients receiving intensive psychotherapy had significantly higher year-end recovery rates (64.4% vs 51.5%) and shorter times to recovery than patients in collaborative care (hazard ratio, 1.47; 95% confidence interval, 1.08-2.00; P = .01)."
+    },
+    {
+     "point": "Modality less important than intensity",
+     "quote": "No statistically significant differences were observed in the outcomes of the 3 intensive psychotherapies."
+    }
+   ],
+   "qld": "Public community mental health in QLD rarely delivers 20 to 30 structured sessions for bipolar disorder; this supports a business case or referral via Better Access plus private psychology, though Medicare session caps fall short of the trial dose.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "bipolar psychotherapy dose",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17404119/",
+   "doi": "10.1001/archpsyc.64.4.419",
+   "source_title": "Psychosocial treatments for bipolar depression: a 1-year randomized trial from the Systematic Treatment Enhancement Program.",
+   "journal": "Archives of general psychiatry",
+   "year": "2007",
+   "date": "2026-12-13",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0248",
+   "id": "pfd-2025-0248",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Do not make sobriety a precondition for engaging with an intoxicated suicidal person",
+   "lesson": "Police found an intoxicated, paranoid man on a railway bridge stating suicidal intent, and did not contact the crisis team because in their experience mental health services always told them to keep the person safe until sober. They left him at a hostel with a minimal handover and he died hours later. Crisis teams that routinely answer 'call back when sober' teach first responders not to call; services need a pathway that gives advice and a safe place during intoxication rather than deferring all contact.",
+   "setting": "Police and community crisis interface, north-east England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "substance"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Learned expectation stopped police calling",
+     "quote": "The main reason for this is that, in their shared experience, the mental health services would tell them to safeguard [name] until he was sufficiently sober to be assessed."
+    },
+    {
+     "point": "Coroner's concern",
+     "quote": "I heard evidence that a person who was suicidal, suffering with mental health concerns and was intoxicated could not be adequately safeguarded until he was sufficiently sober to allow a mental health assessment."
+    }
+   ],
+   "qld": "Highly relevant to QLD, where QPS emergency examination authorities and co-responder models (e.g. police-mental health co-responder teams) depend on crisis clinicians engaging during intoxication; supports advice-at-the-scene rather than a blanket sobriety rule.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "intoxication and crisis assessment",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-bradley-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-13",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0225",
+   "id": "pfd-2025-0225",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Tell supported accommodation staff exactly what to report during inpatient leave",
+   "lesson": "A detained patient on leave to supported accommodation damaged his flat and was confused, but staff did not mention this when the ward phoned, and their manager did not expect them to; concerns went instead to a health-and-safety email to the care coordinator. The ward also assumed staff would supervise medication, which the provider was not set up to do and never said so. Leave plans to supported housing should state what the provider can and cannot do, and list the observations that must be phoned through to the ward.",
+   "setting": "Supported accommodation and inpatient unit, London, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "community",
+    "coercion"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Deterioration not passed to the ward during leave",
+     "quote": "In the circumstances, these matters not having been raised with the mental health staff deprived the mental health team of an opportunity to assess Mr [name]' mental state and leave status, and to consider whether or not he should have remained on leave."
+    },
+    {
+     "point": "Unagreed expectation of medication supervision",
+     "quote": "Staff were aware that it was an expectation, from the mental health unit, that the accommodation staff should supervise Mr [name]' compliance with his medication."
+    }
+   ],
+   "qld": "Directly relevant to QLD, where patients on treatment authorities take leave to supported accommodation and NDIS-funded SIL providers; the leave plan under the MHA 2016 can specify reporting expectations.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "unescorted leave decisions",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-reeves-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-13",
+   "score": 14,
+   "seen_in": 1
+  },
   {
    "cid": "PFD-2025-0314",
    "id": "pfd-2025-0314",
@@ -466,7 +931,15 @@
     "surprising": 3,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ceara-thacker-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0249",
+     "title": "Prevention of Future Deaths report 2025-0249 (Liverpool and the Wirral)",
+     "date": "2026-12-13",
+     "quote": "The general approach with young people appears to be to encourage them to discuss their issues with their parents/family rather than asking for consent for the professionals to discuss it with the parents/family."
+    }
+   ],
    "cluster": "family collateral and information sharing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/callum-hargreaves-4-prevention-of-future-deaths-report/",
    "doi": null,
@@ -478,7 +951,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "LIT-42837971",
@@ -970,7 +1443,15 @@
     "surprising": 3,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-smith-prevention-of-future-deaths-report-2/",
+     "id": "pfd-2025-0240",
+     "title": "Prevention of Future Deaths report 2025-0240 (South Wales Central)",
+     "date": "2026-12-13",
+     "quote": "The guidance provided to clinicians and nursing staff within the mental health services as to when information sharing and information gathering was to be undertaken with, and from, family members and how such decisions are to be recorded on the standard forms lacked clarity, particularly as regards the distinction between information sharing and information gathering."
+    }
+   ],
    "cluster": "family collateral and information sharing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joanna-chamberlain-prevention-of-future-deaths-report/",
    "doi": null,
@@ -982,7 +1463,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0556",
@@ -2302,7 +2783,15 @@
     "surprising": 2,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-powell-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0234",
+     "title": "Prevention of Future Deaths report 2025-0234 (Cheshire)",
+     "date": "2026-12-13",
+     "quote": "This can be difficult for patients who are suffering with mental health difficulties and can result in patients not receiving a follow-up appointment with their GP or any further medication."
+    }
+   ],
    "cluster": "post-discharge follow-up",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/suzanne-ellerby-prevention-of-future-deaths-report/",
    "doi": null,
@@ -2311,7 +2800,7 @@
    "year": "2025",
    "date": "2026-12-11",
    "score": 13,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0553",
@@ -4400,7 +4889,15 @@
     "surprising": 2,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/george-fraser-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0247",
+     "title": "Prevention of Future Deaths report 2025-0247 (London East)",
+     "date": "2026-12-13",
+     "quote": "No action was taken at this time to review the risk of harm to Mr [name] or to determine whether the Trust's missing person procedure should be activated."
+    }
+   ],
    "cluster": "disengagement as risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-moore-prevention-of-future-deaths-report/",
    "doi": null,
@@ -4409,7 +4906,7 @@
    "year": "2026",
    "date": "2026-12-09",
    "score": 14,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2026-0169",
@@ -10782,489 +11279,519 @@
    "date": "2026-12-12",
    "reason": "DIvERT mental state deterioration response: observational realist study, 20 responses, no outcome data",
    "outcome": "screened out"
-  }
- ],
- "queue": [
-  {
-   "id": "lit-16461856",
-   "source": "lit",
-   "title": "Hippocampal and amygdala volumes according to psychosis stage and diagnosis: a magnetic resonance imaging study of chronic schizophrenia, first-episode psychosis, and ultra-high-risk individuals.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16461856/",
-   "year": "2006",
-   "journal": "Archives of general psychiatry",
-   "preview": "Context Magnetic resonance imaging studies have identified hippocampal volume reductions in schizophrenia and amygdala volume enlargements in bipolar disorder, suggesting different medial temporal lobe abnormalities in these conditions. These studies have been limited by small samples and the absence of patients early in the course of illness. Objective To investigate hippocampal and amygdala volumes in a large sample of patients with chronic schizophrenia, patients with first-episode psychosis, and patients at ultra-high risk for psychosis compared with control subjects. Design Cross-sectional comparison between patient groups and controls. Setting Individuals with chronic schizophrenia wer",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-17130383",
-   "source": "lit",
-   "title": "Collaborative care for depression: a cumulative meta-analysis and review of longer-term outcomes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/17130383/",
-   "year": "2006",
-   "journal": "Archives of internal medicine",
-   "preview": "Background Depression is common in primary care but is suboptimally managed. Collaborative care, that is, structured care involving a greater role of nonmedical specialists to augment primary care, has emerged as a potentially effective candidate intervention to improve quality of primary care and patient outcomes. Methods To quantify the short-term and longer-term effectiveness of collaborative care compared with standard care and to understand mechanisms of action by exploring between-study heterogeneity, we conducted a systematic review of randomized controlled trials that compared collaborative care with usual primary care in patients with depression. We searched MEDLINE (from the beginn",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-17404119",
-   "source": "lit",
-   "title": "Psychosocial treatments for bipolar depression: a 1-year randomized trial from the Systematic Treatment Enhancement Program.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/17404119/",
-   "year": "2007",
-   "journal": "Archives of general psychiatry",
-   "preview": "Context Psychosocial interventions have been shown to enhance pharmacotherapy outcomes in bipolar disorder. Objective To examine the benefits of 4 disorder-specific psychotherapies in conjunction with pharmacotherapy on time to recovery and the likelihood of remaining well after an episode of bipolar depression. Design Randomized controlled trial. Setting Fifteen clinics affiliated with the Systematic Treatment Enhancement Program for Bipolar Disorder. Patients A total of 293 referred outpatients with bipolar I or II disorder and depression treated with protocol pharmacotherapy were randomly assigned to intensive psychotherapy (n = 163) or collaborative care (n = 130), a brief psychoeducatio",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-17535948",
-   "source": "lit",
-   "title": "Treatment adherence with lithium and anticonvulsant medications among patients with bipolar disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/17535948/",
-   "year": "2007",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Nonadherence limits the effectiveness of medications among patients with bipolar disorder. This study examined adherence with lithium and anticonvulsant medication among patients with bipolar disorder receiving treatment in Department of Veterans Affairs (VA) settings. Methods Patients receiving treatment in the VA for bipolar disorder during federal fiscal year 2003 (FY03) and receiving lithium or anticonvulsant medication were identified (N=44,637) by using the VA's National Psychosis Registry. Medication adherence was assessed by using the medication possession ratio (MPR) for lithium, valproate or divalproex, carbamazepine, and lamotrigine. Patients were categorized into three ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-18836582",
-   "source": "lit",
-   "title": "Early intervention in psychosis: concepts, evidence and future directions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18836582/",
-   "year": "2008",
-   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
-   "preview": "The rise of the early intervention paradigm in psychotic disorders represents a maturing of the therapeutic approach in psychiatry, as it embraces practical preventive strategies which are firmly established in mainstream health care. Early intervention means better access and systematic early delivery of existing and incremental improvements in knowledge rather than necessarily requiring dramatic and elusive breakthroughs. A clinical staging model has proven useful and may have wider utility in psychiatry. The earliest clinical stages of psychotic disorder are non-specific and multidimensional and overlap phenotypically with the initial stages of other disorders. This implies that treatment",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-19293950",
-   "source": "lit",
-   "title": "Metabolic syndrome in people with schizophrenia: a review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19293950/",
-   "year": "2009",
-   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
-   "preview": "Metabolic syndrome and other cardiovascular risk factors are highly prevalent in people with schizophrenia. Patients are at risk for premature mortality and overall have limited access to physical health care. In part these cardio-metabolic risk factors are attributable to unhealthy lifestyle, including poor diet and sedentary behaviour. But over recent years it has become apparent that antipsychotic agents can have a negative impact on some of the modifiable risk factors. The psychiatrist needs to be aware of the potential metabolic side effects of antipsychotic medication and to include them in the risk/benefit assessment when choosing a specific antipsychotic. He should also be responsibl",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-19470987",
-   "source": "lit",
-   "title": "Optimized antidepressant therapy and pain self-management in primary care patients with depression and musculoskeletal pain: a randomized controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19470987/",
-   "year": "2009",
-   "journal": "JAMA",
-   "preview": "Context Pain and depression are the most common physical and psychological symptoms in primary care, respectively. Moreover, they co-occur 30% to 50% of the time and have adverse effects on quality of life, disability, and health care costs. Objective To determine if a combined pharmacological and behavioral intervention improves both depression and pain in primary care patients with musculoskeletal pain and comorbid depression. Design, setting, and patients Randomized controlled trial (Stepped Care for Affective Disorders and Musculoskeletal Pain [SCAMP]) conducted at 6 community-based clinics and 5 Veterans Affairs general medicine clinics in Indianapolis, Indiana. Recruitment occurred fro",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-19682863",
-   "source": "lit",
-   "title": "Cardiovascular disease and diabetes in people with severe mental illness position statement from the European Psychiatric Association (EPA), supported by the European Association for the Study of Diabetes (EASD) and the European Society of Cardiology (ESC).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19682863/",
-   "year": "2009",
-   "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
-   "preview": "People with severe mental illnesses, such as schizophrenia, depression or bipolar disorder, have worse physical health and reduced life expectancy compared to the general population. The excess cardiovascular mortality associated with schizophrenia and bipolar disorder is attributed in part to an increased risk of the modifiable coronary heart disease risk factors; obesity, smoking, diabetes, hypertension and dyslipidaemia. Antipsychotic medication and possibly other psychotropic medication like antidepressants can induce weight gain or worsen other metabolic cardiovascular risk factors. Patients may have limited access to general healthcare with less opportunity for cardiovascular risk scre",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-19861668",
-   "source": "lit",
-   "title": "Cardiometabolic risk of second-generation antipsychotic medications during first-time use in children and adolescents.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19861668/",
-   "year": "2009",
-   "journal": "JAMA",
-   "preview": "Context Cardiometabolic effects of second-generation antipsychotic medications are concerning but have not been sufficiently studied in pediatric and adolescent patients naive to antipsychotic medication. Objective To study the association of second-generation antipsychotic medications with body composition and metabolic parameters in patients without prior antipsychotic medication exposure. Design, setting, and patients Nonrandomized Second-Generation Antipsychotic Treatment Indications, Effectiveness and Tolerability in Youth (SATIETY) cohort study, conducted between December 2001 and September 2007 at semi-urban, tertiary care, academic inpatient and outpatient clinics in Queens, New York",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-19949195",
-   "source": "lit",
-   "title": "High-potency cannabis and the risk of psychosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19949195/",
-   "year": "2009",
-   "journal": "The British journal of psychiatry : the journal of mental science",
-   "preview": "Background People who use cannabis have an increased risk of psychosis, an effect attributed to the active ingredient Delta 9-tetrahydrocannabinol (Delta 9-THC). There has recently been concern over an increase in the concentration of Delta 9-THC in the cannabis available in many countries. Aims To investigate whether people with a first episode of psychosis were particularly likely to use high-potency cannabis. Method We collected information on cannabis use from 280 cases presenting with a first episode of psychosis to the South London & Maudsley National Health Service (NHS) Foundation Trust, and from 174 healthy controls recruited from the local population. Results There was no significa",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-20194824",
-   "source": "lit",
-   "title": "Prediction of psychosis in adolescents and young adults at high risk: results from the prospective European prediction of psychosis study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/20194824/",
-   "year": "2010",
-   "journal": "Archives of general psychiatry",
-   "preview": "Context Indicated prevention is currently regarded as the most promising strategy to attenuate, delay, or even avert psychosis. Existing criteria need improvement in terms of specificity and individual risk assessment to allow for better targeted and earlier interventions. Objective To develop a differential predictive clinical model of transition to first-episode psychosis. Design Prospective multicenter, naturalistic field study with a total follow-up time of 18 months. Setting Six early-detection outpatient centers in Germany, Finland, the Netherlands, and England. Participants Two hundred forty-five help-seeking patients in a putatively prodromal state of psychosis according to either ul",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-20923921",
-   "source": "lit",
-   "title": "Inequalities in healthcare provision for people with severe mental illness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/20923921/",
-   "year": "2010",
-   "journal": "Journal of psychopharmacology (Oxford, England)",
-   "preview": "There are many factors that contribute to the poor physical health of people with severe mental illness (SMI), including lifestyle factors and medication side effects. However, there is increasing evidence that disparities in healthcare provision contribute to poor physical health outcomes. These inequalities have been attributed to a combination of factors including systemic issues, such as the separation of mental health services from other medical services, healthcare provider issues including the pervasive stigma associated with mental illness, and consequences of mental illness and side effects of its treatment. A number of solutions have been proposed. To tackle systemic barriers to he",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-21037211",
-   "source": "lit",
-   "title": "Early intervention services, cognitive-behavioural therapy and family intervention in early psychosis: systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21037211/",
-   "year": "2010",
-   "journal": "The British journal of psychiatry : the journal of mental science",
-   "preview": "Background Early intervention services for psychosis aim to detect emergent symptoms, reduce the duration of untreated psychosis, and improve access to effective treatments. Aims To evaluate the effectiveness of early intervention services, cognitive-behavioural therapy (CBT) and family intervention in early psychosis. Method Systematic review and meta-analysis of randomised controlled trials of early intervention services, CBT and family intervention for people with early psychosis. Results Early intervention services reduced hospital admission, relapse rates and symptom severity, and improved access to and engagement with treatment. Used alone, family intervention reduced relapse and hospi",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-21159375",
-   "source": "lit",
-   "title": "Effectiveness of an intervention led by lay health counsellors for depressive and anxiety disorders in primary care in Goa, India (MANAS): a cluster randomised controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21159375/",
-   "year": "2010",
-   "journal": "Lancet (London, England)",
-   "preview": "Background Depression and anxiety disorders are common mental disorders worldwide. The MANAS trial aimed to test the effectiveness of an intervention led by lay health counsellors in primary care settings to improve outcomes of people with these disorders. Methods In this cluster randomised trial, primary care facilities in Goa, India, were assigned (1:1) by computer-generated randomised sequence to intervention or control (enhanced usual care) groups. All adults who screened positive for common mental disorders were eligible. The collaborative stepped-care intervention offered case management and psychosocial interventions, provided by a trained lay health counsellor, supplemented by antide",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-21167475",
-   "source": "lit",
-   "title": "Prediction of psychosis by mismatch negativity.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21167475/",
-   "year": "2011",
-   "journal": "Biological psychiatry",
-   "preview": "Background To develop risk-adapted prevention of psychosis, an accurate estimation of the individual risk of psychosis at a given time is needed. Inclusion of biological parameters into multilevel prediction models is thought to improve predictive accuracy of models on the basis of clinical variables. To this aim, mismatch negativity (MMN) was investigated in a sample clinically at high risk, comparing individuals with and without subsequent conversion to psychosis. Methods At baseline, an auditory oddball paradigm was used in 62 subjects meeting criteria of a late risk at-state who remained antipsychotic-naive throughout the study. Median follow-up period was 32 months (minimum of 24 months",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-21190455",
-   "source": "lit",
-   "title": "Collaborative care for patients with depression and chronic illnesses.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21190455/",
-   "year": "2010",
-   "journal": "The New England journal of medicine",
-   "preview": "Background Patients with depression and poorly controlled diabetes, coronary heart disease, or both have an increased risk of adverse outcomes and high health care costs. We conducted a study to determine whether coordinated care management of multiple conditions improves disease control in these patients. Methods We conducted a single-blind, randomized, controlled trial in 14 primary care clinics in an integrated health care system in Washington State, involving 214 participants with poorly controlled diabetes, coronary heart disease, or both and coexisting depression. Patients were randomly assigned to the usual-care group or to the intervention group, in which a medically supervised nurse",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-21672499",
-   "source": "lit",
-   "title": "Stress and inflammation reduce brain-derived neurotrophic factor expression in first-episode psychosis: a pathway to smaller hippocampal volume.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21672499/",
-   "year": "2011",
-   "journal": "The Journal of clinical psychiatry",
-   "preview": "Background Reduced brain-derived neurotrophic factor (BDNF) levels have been reported in the serum and plasma of patients with psychosis. The aim of this cross-sectional case-control study was to investigate potential causes and consequences of reduced BDNF expression in these patients by examining the association between BDNF levels and measures of stress, inflammation, and hippocampal volume in first-episode psychosis. Method Brain-derived neurotrophic factor, interleukin (IL)-6, and tumor necrosis factor (TNF)-α messenger RNA levels were measured in the leukocytes of 49 first-episode psychosis patients (DSM-IV criteria) and 30 healthy controls, all aged 18 to 65 years, recruited between J",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-21680251",
-   "source": "lit",
-   "title": "Reciprocal relationship between pain and depression: a 12-month longitudinal analysis in primary care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21680251/",
-   "year": "2011",
-   "journal": "The journal of pain",
-   "preview": "Unlabelled Pain and depression are the most prevalent physical and psychological symptom-based disorders, respectively, and co-occur 30 to 50% of the time. However, their reciprocal relationship and potentially causative effects on one another have been inadequately studied. Longitudinal data analysis involving 500 primary care patients with persistent back, hip, or knee pain were enrolled in the Stepped Care for Affective Disorders and Musculoskeletal Pain (SCAMP) study. Half of the participants had comorbid depression and were randomized to a stepped care intervention (n = 123) or treatment as usual (n = 127). Another 250 nondepressed patients with similar pain were followed in a parallel ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-22008420",
-   "source": "lit",
-   "title": "Human resources for mental health care: current situation and strategies for action.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22008420/",
-   "year": "2011",
-   "journal": "Lancet (London, England)",
-   "preview": "A challenge faced by many countries is to provide adequate human resources for delivery of essential mental health interventions. The overwhelming worldwide shortage of human resources for mental health, particularly in low-income and middle-income countries, is well established. Here, we review the current state of human resources for mental health, needs, and strategies for action. At present, human resources for mental health in countries of low and middle income show a serious shortfall that is likely to grow unless effective steps are taken. Evidence suggests that mental health care can be delivered effectively in primary health-care settings, through community-based programmes and task",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-22070642",
-   "source": "lit",
-   "title": "Lithium: still a major option in the management of bipolar disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22070642/",
-   "year": "2012",
-   "journal": "CNS neuroscience & therapeutics",
-   "preview": "Still after more than 50 years, lithium is a major treatment of bipolar disorder, even though it has not been promoted by the pharmaceutical industry over the last decades. In recent years the evidence base on lithium for bipolar disorder has substantially increased due to results from a number of trials. Therefore, a review of this evidence is timely. The efficacy of lithium as an acute treatment and as a maintenance treatment of bipolar disorder was evaluated through a review of the evidence, focusing on modern, randomized, parallel-group designed trials. Additionally, the evidence was sought translated into the proper use of lithium in clinical practice. Lithium's antimanic efficacy has b",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-22391277",
-   "source": "lit",
-   "title": "The science and practice of lithium therapy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22391277/",
-   "year": "2012",
-   "journal": "The Australian and New Zealand journal of psychiatry",
-   "preview": "Introduction Despite more that 60 years of clinical experience, the effective use of lithium for the treatment of mood disorder, in particular bipolarity, is in danger of becoming obsolete. In part, this is because of exaggerated fears surrounding lithium toxicity, acute and long-term tolerability and the encumbrance of life-long plasma monitoring. Recent research has once again positioned lithium centre stage and amplified the importance of understanding its science and how this translates to clinical practice. Objective The aim of this paper is to provide a sound knowledge base as regards the science and practice of lithium therapy. Method A comprehensive literature search using electronic",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-22516495",
-   "source": "lit",
-   "title": "Collaborative care to improve the management of depressive disorders: a community guide systematic review and meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22516495/",
-   "year": "2012",
-   "journal": "American journal of preventive medicine",
-   "preview": "Context To improve the quality of depression management, collaborative care models have been developed from the Chronic Care Model over the past 20 years. Collaborative care is a multicomponent, healthcare system-level intervention that uses case managers to link primary care providers, patients, and mental health specialists. In addition to case management support, primary care providers receive consultation and decision support from mental health specialists (i.e., psychiatrists and psychologists). This collaboration is designed to (1) improve routine screening and diagnosis of depressive disorders; (2) increase provider use of evidence-based protocols for the proactive management of diagn",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-23076925",
-   "source": "lit",
-   "title": "Collaborative care for depression and anxiety problems.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23076925/",
-   "year": "2012",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background Common mental health problems, such as depression and anxiety, are estimated to affect up to 15% of the UK population at any one time, and health care systems worldwide need to implement interventions to reduce the impact and burden of these conditions. Collaborative care is a complex intervention based on chronic disease management models that may be effective in the management of these common mental health problems. Objectives To assess the effectiveness of collaborative care for patients with depression or anxiety. Search methods We searched the following databases to February 2012: The Cochrane Collaboration Depression, Anxiety and Neurosis Group (CCDAN) trials registers (CCDA",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-23711019",
-   "source": "lit",
-   "title": "Diabetes Attitudes, Wishes and Needs second study (DAWN2™): cross-national benchmarking of diabetes-related psychosocial outcomes for people with diabetes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23711019/",
-   "year": "2013",
-   "journal": "Diabetic medicine : a journal of the British Diabetic Association",
-   "preview": "Aims The second Diabetes Attitudes, Wishes and Needs (DAWN2) study aimed to assess psychosocial outcomes in people with diabetes across countries for benchmarking. Methods Surveys included new and adapted questions from validated questionnaires that assess health-related quality of life, self-management, attitudes/beliefs, social support and priorities for improving diabetes care. Questionnaires were conducted online, by telephone or in person. Results Participants were 8596 adults with diabetes across 17 countries. There were significant between-country differences for all benchmarking indicators; no one country's outcomes were consistently better or worse than others. The proportion with l",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-23770934",
-   "source": "lit",
-   "title": "Meta-analysis of cognitive deficits in ultra-high risk to psychosis and first-episode psychosis: do the cognitive deficits progress over, or after, the onset of psychosis?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23770934/",
-   "year": "2014",
-   "journal": "Schizophrenia bulletin",
-   "preview": "Cognitive dysfunction is a well-established feature of schizophrenia, and there is evidence suggesting that cognitive deficits are secondary to abnormal neurodevelopment leading to problems in acquiring such abilities. However, it is not clear whether there is also a decline in cognitive performance over, or after, the onset of psychosis. Our objective was to quantitatively examine the longitudinal changes in cognitive function in patients who presented with first-episode psychosis (FEP), ultra-high risk (UHR) for psychosis, and controls. Electronic databases were searched for the studies published between January 1987 and February 2013. All studies reporting longitudinal cognitive data in F",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-24249541",
-   "source": "lit",
-   "title": "Non-specialist health worker interventions for the care of mental, neurological and substance-abuse disorders in low- and middle-income countries.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24249541/",
-   "year": "2013",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background Many people with mental, neurological and substance-use disorders (MNS) do not receive health care. Non-specialist health workers (NSHWs) and other professionals with health roles (OPHRs) are a key strategy for closing the treatment gap. Objectives To assess the effect of NSHWs and OPHRs delivering MNS interventions in primary and community health care in low- and middle-income countries. Search methods We searched the Cochrane Central Register of Controlled Trials (CENTRAL) (including the Cochrane Effective Practice and Organisation of Care (EPOC) Group Specialised Register) (searched 21 June 2012); MEDLINE, OvidSP; MEDLINE In Process & Other Non-Indexed Citations, OvidSP; EMBASE",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-25121789",
-   "source": "lit",
-   "title": "Task shifting for non-communicable disease management in low and middle income countries--a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25121789/",
-   "year": "2014",
-   "journal": "PloS one",
-   "preview": "Background One potential solution to limited healthcare access in low and middle income countries (LMIC) is task-shifting- the training of non-physician healthcare workers (NPHWs) to perform tasks traditionally undertaken by physicians. The aim of this paper is to conduct a systematic review of studies involving task-shifting for the management of non-communicable disease (NCD) in LMIC. Methods A search strategy with the following terms \"task-shifting\", \"non-physician healthcare workers\", \"community healthcare worker\", \"hypertension\", \"diabetes\", \"cardiovascular disease\", \"mental health\", \"depression\", \"chronic obstructive pulmonary disease\", \"respiratory disease\", \"cancer\" was conducted usi",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-25176970",
-   "source": "lit",
-   "title": "Depression and anxiety in patients with COPD.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25176970/",
-   "year": "2014",
-   "journal": "European respiratory review : an official journal of the European Respiratory Society",
-   "preview": "Under-recognised and untreated depression and anxiety symptoms have deleterious effects on physical functioning and social interaction increasing fatigue and healthcare utilisation in patients with chronic obstructive pulmonary disease (COPD). Depression and anxiety are challenging to identify and treat because their symptoms often overlap with those of COPD. The cause(s) of depression and anxiety symptoms are multifactorial and include behavioural, social and biological factors. Less than one-third of COPD patients with comorbid depression or anxiety symptoms are receiving appropriate treatment. Factors that contribute to the lack of provision of treatment are varied, they include patient p",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-25973769",
-   "source": "lit",
-   "title": "Electroconvulsive Therapy in Sweden 2013: Data From the National Quality Register for ECT.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25973769/",
-   "year": "2015",
-   "journal": "The journal of ECT",
-   "preview": "Objectives The use of electroconvulsive therapy (ECT) varies across countries. The aim of this study was to describe and explore the use of ECT in Sweden in 2013. Methods The Swedish mandatory patient register of the National Board of Health and Welfare includes information on diagnoses and treatments, including ECT. All 56 hospitals that provide ECT in Sweden also report to the nonmandatory national quality register for ECT, which contains information on patient and treatment characteristics. In this study, we combined data from both registers. In addition, all hospitals responded to a survey concerning equipment and organization of ECT. Results We identified 3972 unique patients who receiv",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-26003379",
-   "source": "lit",
-   "title": "Long-term effects of lithium on renal, thyroid, and parathyroid function: a retrospective analysis of laboratory data.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26003379/",
-   "year": "2015",
-   "journal": "Lancet (London, England)",
-   "preview": "Background Lithium is a widely used and highly effective treatment for mood disorders, but causes poorly characterised adverse effects in kidney and endocrine systems. We aimed to analyse laboratory information system data to determine the incidence of renal, thyroid, and parathyroid dysfunction associated with lithium use. Methods In a retrospective analysis of laboratory data from Oxford University Hospitals National Health Service Trust (Oxfordshire, UK), we investigated the incidence of renal, thyroid, and parathyroid dysfunction in patients (aged ≥18 years) who had at least two creatinine, thyrotropin, calcium, glycated haemoglobin, or lithium measurements between Oct 1, 1982, and March",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-26043321",
-   "source": "lit",
-   "title": "Effects of antipsychotics, antidepressants and mood stabilizers on risk for physical diseases in people with schizophrenia, depression and bipolar disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26043321/",
-   "year": "2015",
-   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
-   "preview": "People with severe mental illness have a considerably shorter lifespan than the general population. This excess mortality is mainly due to physical illness. Next to mental illness-related factors, unhealthy lifestyle, and disparities in health care access and utilization, psychotropic medications can contribute to the risk of physical morbidity and mortality. We systematically reviewed the effects of antipsychotics, antidepressants and mood stabilizers on physical health outcomes in people with schizophrenia, depression and bipolar disorder. Updating and expanding our prior systematic review published in this journal, we searched MEDLINE (November 2009 - November 2014), combining the MeSH te",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-26213985",
-   "source": "lit",
-   "title": "A Systematic Review and Meta-Analysis of Brief Versus Ultrabrief Right Unilateral Electroconvulsive Therapy for Depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26213985/",
-   "year": "2015",
-   "journal": "The Journal of clinical psychiatry",
-   "preview": "Objective Electroconvulsive therapy (ECT) is an effective depression treatment, but it has potential cognitive side effects. Ultrabrief pulse (UBP) right unilateral (RUL) ECT is an increasingly used treatment option that can potentially combine efficacy with lesser cognitive side effects. However, current trials are underpowered or have conflicting results. A systematic review and meta-analysis was conducted to evaluate the relative efficacy and cognitive effects of brief pulse (BP) and UBP RUL ECT. Data sources MEDLINE, EMBASE, PsycINFO, CENTRAL, DARE, and the International Clinical Trials Registry Platform were searched with the search terms ECT, electroconvulsive therapy, electroconvulsiv",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-26892939",
-   "source": "lit",
-   "title": "Bitemporal Versus High-Dose Unilateral Twice-Weekly Electroconvulsive Therapy for Depression (EFFECT-Dep): A Pragmatic, Randomized, Non-Inferiority Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26892939/",
-   "year": "2016",
-   "journal": "The American journal of psychiatry",
-   "preview": "Objective ECT is the most effective treatment for severe depression. Previous efficacy studies, using thrice-weekly brief-pulse ECT, reported that high-dose (6× seizure threshold) right unilateral ECT is similar to bitemporal ECT but may have fewer cognitive side effects. The authors aimed to assess the effectiveness and cognitive side effects of twice-weekly moderate-dose (1.5× seizure threshold) bitemporal ECT with high-dose unilateral ECT in real-world practice. Method This was a pragmatic, patient- and rater-blinded, noninferiority trial of patients with major depression (N=138; 63% female; age=56.7 years [SD=14.8]) in a national ECT service with a 6-month follow-up. Participants were in",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-27106681",
-   "source": "lit",
-   "title": "Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for the management of schizophrenia and related disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27106681/",
-   "year": "2016",
-   "journal": "The Australian and New Zealand journal of psychiatry",
-   "preview": "Objectives This guideline provides recommendations for the clinical management of schizophrenia and related disorders for health professionals working in Australia and New Zealand. It aims to encourage all clinicians to adopt best practice principles. The recommendations represent the consensus of a group of Australian and New Zealand experts in the management of schizophrenia and related disorders. This guideline includes the management of ultra-high risk syndromes, first-episode psychoses and prolonged psychoses, including psychoses associated with substance use. It takes a holistic approach, addressing all aspects of the care of people with schizophrenia and related disorders, not only co",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-27145449",
-   "source": "lit",
-   "title": "Prediction of Individual Response to Electroconvulsive Therapy via Machine Learning on Structural Magnetic Resonance Imaging Data.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27145449/",
-   "year": "2016",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance Electroconvulsive therapy (ECT) is one of the most effective treatments for severe depression. However, biomarkers that accurately predict a response to ECT remain unidentified. Objective To investigate whether certain factors identified by structural magnetic resonance imaging (MRI) techniques are able to predict ECT response. Design, setting, and participants In this nonrandomized prospective study, gray matter structure was assessed twice at approximately 6 weeks apart using 3-T MRI and voxel-based morphometry. Patients were recruited through the inpatient service of the Department of Psychiatry, University of Muenster, from March 11, 2010, to March 27, 2015. Two patient groups",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-27900734",
-   "source": "lit",
-   "title": "Lithium side effects and toxicity: prevalence and management strategies.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27900734/",
-   "year": "2016",
-   "journal": "International journal of bipolar disorders",
-   "preview": "Despite its virtually universal acceptance as the gold standard in treating bipolar disorder, prescription rates for lithium have been decreasing recently. Although this observation is multifactorial, one obvious potential contributor is the side effect and toxicity burden associated with lithium. Additionally, side effect concerns assuredly play some role in lithium nonadherence. This paper summarizes the knowledge base on side effects and toxicity and suggests optimal management of these problems. Thirst and excessive urination, nausea and diarrhea and tremor are rather common side effects that are typically no more than annoying even though they are rather prevalent. A simple set of manag",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-27988143",
-   "source": "lit",
-   "title": "The Healthy Activity Program (HAP), a lay counsellor-delivered brief psychological treatment for severe depression, in primary care in India: a randomised controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27988143/",
-   "year": "2017",
-   "journal": "Lancet (London, England)",
-   "preview": "Background Although structured psychological treatments are recommended as first-line interventions for depression, only a small fraction of people globally receive these treatments because of poor access in routine primary care. We assessed the effectiveness and cost-effectiveness of a brief psychological treatment (Healthy Activity Program [HAP]) for delivery by lay counsellors to patients with moderately severe to severe depression in primary health-care settings. Methods In this randomised controlled trial, we recruited participants aged 18-65 years scoring more than 14 on the Patient Health Questionnaire 9 (PHQ-9) indicating moderately severe to severe depression from ten primary health",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-28027368",
-   "source": "lit",
-   "title": "Effect of a Primary Care-Based Psychological Intervention on Symptoms of Common Mental Disorders in Zimbabwe: A Randomized Clinical Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28027368/",
-   "year": "2016",
-   "journal": "JAMA",
-   "preview": "Importance Depression and anxiety are common mental disorders globally but are rarely recognized or treated in low-income settings. Task-shifting of mental health care to lay health workers (LHWs) might decrease the treatment gap. Objective To evaluate the effectiveness of a culturally adapted psychological intervention for common mental disorders delivered by LHWs in primary care. Design, setting, and participants Cluster randomized clinical trial with 6 months' follow-up conducted from September 1, 2014, to May 25, 2015, in Harare, Zimbabwe. Twenty-four clinics were randomized 1:1 to the intervention or enhanced usual care (control). Participants were clinic attenders 18 years or older who",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-28084667",
-   "source": "lit",
-   "title": "Task-Sharing Approaches to Improve Mental Health Care in Rural and Other Low-Resource Settings: A Systematic Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28084667/",
-   "year": "2018",
-   "journal": "The Journal of rural health : official journal of the American Rural Health Association and the National Rural Health Care Association",
-   "preview": "Purpose Rural areas persistently face a shortage of mental health specialists. Task shifting, or task sharing, is an approach in global mental health that may help address unmet mental health needs in rural and other low-resource areas. This review focuses on task-shifting approaches and highlights future directions for research in this area. Methods Systematic review on task sharing of mental health care in rural areas of high-income countries included: (1) PubMed, (2) gray literature for innovations not yet published in peer-reviewed journals, and (3) outreach to experts for additional articles. We included English language articles published before August 31, 2013, on interventions sharin",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-28359862",
-   "source": "lit",
-   "title": "Ketamine augmentation of electroconvulsive therapy to improve neuropsychological and clinical outcomes in depression (Ketamine-ECT): a multicentre, double-blind, randomised, parallel-group, superiority trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28359862/",
-   "year": "2017",
-   "journal": "The lancet. Psychiatry",
-   "preview": "Background The use of electroconvulsive therapy (ECT) is limited by concerns about its cognitive adverse effects. Preliminary evidence suggests that administering the glutamate antagonist ketamine with ECT might alleviate cognitive adverse effects and accelerate symptomatic improvement; we tested this in a randomised trial of low-dose ketamine. Methods In this multicentre, randomised, parallel-group study in 11 ECT suites serving inpatient and outpatient care settings in seven National Health Service trusts in the North of England, we recruited severely depressed patients, who were diagnosed as having unipolar or bipolar depressive episodes defined as moderate or severe by DSM-IV criteria, a",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-28437764",
-   "source": "lit",
-   "title": "The use of lithium for the treatment of bipolar disorder: Recommendations from clinical practice guidelines.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28437764/",
-   "year": "2017",
-   "journal": "Journal of affective disorders",
-   "preview": "Background Lithium is an effective mood stabilizer that is used principally for the management of bipolar disorder (BD). Its administration is complex and often requires sophisticated management and assiduous monitoring. When considering the use of lithium therapy for bipolar disorder, clinicians are advised to refer to recommendations outlined in clinical practice guidelines (CPGs); but because of varying emphases placed by different international CPGs, recommendations addressing the practical use of lithium lack consistency. Method In order to inform clinicians of optimal lithium therapy for bipolar disorder, we compared and synthesized recommendations for the treatment of bipolar disorder",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-29121268",
-   "source": "lit",
-   "title": "Association of Polygenic Score for Schizophrenia and HLA Antigen and Inflammation Genes With Response to Lithium in Bipolar Affective Disorder: A Genome-Wide Association Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29121268/",
-   "year": "2018",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance Lithium is a first-line mood stabilizer for the treatment of bipolar affective disorder (BPAD). However, the efficacy of lithium varies widely, with a nonresponse rate of up to 30%. Biological response markers are lacking. Genetic factors are thought to mediate treatment response to lithium, and there is a previously reported genetic overlap between BPAD and schizophrenia (SCZ). Objectives To test whether a polygenic score for SCZ is associated with treatment response to lithium in BPAD and to explore the potential molecular underpinnings of this association. Design, setting, and participants A total of 2586 patients with BPAD who had undergone lithium treatment were genotyped and",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-29385954",
-   "source": "lit",
-   "title": "Identifying Recipients of Electroconvulsive Therapy: Data From Privately Insured Americans.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29385954/",
-   "year": "2018",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Despite the effectiveness of electroconvulsive therapy (ECT), limited epidemiologic research has been conducted to identify rates of ECT use and characteristics of patients who receive ECT. Sociodemographic and clinical characteristics associated with ECT use were examined among patients with mood disorders in the MarketScan commercial insurance claims database. Methods Among individuals with major depressive disorder or bipolar disorder, sociodemographic and clinical characteristics of those who received ECT and those who did not were compared by using bivariate effect size comparisons and multivariate logistic regression. Results Among unique individuals in the 2014 MarketScan da",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-29760227",
-   "source": "lit",
-   "title": "Socioeconomic Status and Cardiovascular Outcomes: Challenges and Interventions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29760227/",
-   "year": "2018",
-   "journal": "Circulation",
-   "preview": "Socioeconomic status (SES) has a measurable and significant effect on cardiovascular health. Biological, behavioral, and psychosocial risk factors prevalent in disadvantaged individuals accentuate the link between SES and cardiovascular disease (CVD). Four measures have been consistently associated with CVD in high-income countries: income level, educational attainment, employment status, and neighborhood socioeconomic factors. In addition, disparities based on sex have been shown in several studies. Interventions targeting patients with low SES have predominantly focused on modification of traditional CVD risk factors. Promising approaches are emerging that can be implemented on an individu",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-30631748",
-   "source": "lit",
-   "title": "Electroconvulsive therapy: 80 years old and still going strong.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30631748/",
-   "year": "2019",
-   "journal": "World journal of psychiatry",
-   "preview": "Electroconvulsive therapy (ECT), which is among the oldest and most controversial treatments in the field of psychiatry, has its 80 th birthday this year. In this brief historical overview, the discovery of the therapeutic effects of convulsive therapy by Laszló Meduna, and the circumstances that motivated Ugo Cerletti and Lucio Bini to use electricity as a means of seizure induction are described. Meduna's original theory about the antagonism between epilepsy and schizophrenia has been replaced by hypotheses on the mechanism of action of ECT. The position of ECT in modern psychiatry is also discussed with special attention to its most important clinical indications, including catatonia, and",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-31328245",
-   "source": "lit",
-   "title": "Clinical use of lithium salts: guide for users and prescribers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31328245/",
-   "year": "2019",
-   "journal": "International journal of bipolar disorders",
-   "preview": "Background Lithium has been used clinically for 70 years, mainly to treat bipolar disorder. Competing treatments and exaggerated impressions about complexity and risks of lithium treatment have led to its declining use in some countries, encouraging this update about its safe clinical use. We conducted a nonsystematic review of recent research reports and developed consensus among international experts on the use of lithium to treat major mood disorders, aiming for a simple but authoritative guide for patients and prescribers. Main text We summarized recommendations concerning safe clinical use of lithium salts to treat major mood disorders, including indications, dosing, clinical monitoring",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-31850801",
-   "source": "lit",
-   "title": "Air Pollution (Particulate Matter) Exposure and Associations with Depression, Anxiety, Bipolar, Psychosis and Suicide Risk: A Systematic Review and Meta-Analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31850801/",
-   "year": "2019",
-   "journal": "Environmental health perspectives",
-   "preview": "Background Particulate air pollution's physical health effects are well known, but associations between particulate matter (PM) exposure and mental illness have not yet been established. However, there is increasing interest in emerging evidence supporting a possible etiological link. Objectives This systematic review aims to provide a comprehensive overview and synthesis of the epidemiological literature to date by investigating quantitative associations between PM and multiple adverse mental health outcomes (depression, anxiety, bipolar disorder, psychosis, or suicide). Methods We undertook a systematic review and meta-analysis. We searched Medline, PsycINFO, and EMBASE from January 1974 t",
-   "harvested": "2026-12-12"
   },
   {
    "id": "lit-34287633",
-   "source": "lit",
    "title": "Electroconvulsive Therapy and the Risk of Suicide in Hospitalized Patients With Major Depressive Disorder.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34287633/",
-   "year": "2021",
-   "journal": "JAMA network open",
-   "preview": "Importance Electroconvulsive therapy (ECT) is indicated for severe depression, including depression with psychosis, catatonia, and/or an elevated suicide risk. However, the association of ECT with suicide risk is uncertain. Objective To determine the association between ECT and the risk of suicide in patients with unipolar major depressive disorder. Design, setting, and participants This registry-based cohort study used patient data from Swedish national registers. Patients with a record of inpatient care between January 1, 2012, and October 31, 2018, for moderate depression, severe depression, or severe depression with psychosis were included in the study. Propensity score matching (1:1) wa",
-   "harvested": "2026-12-12"
+   "date": "2026-12-13",
+   "reason": "Large Swedish registry with propensity matching; quantifies ECT suicide benefit by subgroup, informs who to prioritise for ECT on inpatient units",
+   "outcome": "accepted",
+   "cid": "LIT-34287633"
   },
+  {
+   "id": "lit-31850801",
+   "title": "Air Pollution (Particulate Matter) Exposure and Associations with Depression, Anxiety, Bipolar, Psychosis and Suicide Risk: A Systematic Review and Meta-Analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31850801/",
+   "date": "2026-12-13",
+   "reason": "Air pollution epidemiology; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31328245",
+   "title": "Clinical use of lithium salts: guide for users and prescribers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31328245/",
+   "date": "2026-12-13",
+   "reason": "Narrative lithium guide; no evaluated change, standard knowledge",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30631748",
+   "title": "Electroconvulsive therapy: 80 years old and still going strong.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30631748/",
+   "date": "2026-12-13",
+   "reason": "Historical ECT overview; no outcome or service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29760227",
+   "title": "Socioeconomic Status and Cardiovascular Outcomes: Challenges and Interventions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29760227/",
+   "date": "2026-12-13",
+   "reason": "Cardiovascular SES review; not mental health",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29385954",
+   "title": "Identifying Recipients of Electroconvulsive Therapy: Data From Privately Insured Americans.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29385954/",
+   "date": "2026-12-13",
+   "reason": "US ECT utilisation claims data; descriptive only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29121268",
+   "title": "Association of Polygenic Score for Schizophrenia and HLA Antigen and Inflammation Genes With Response to Lithium in Bipolar Affective Disorder: A Genome-Wide Association Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29121268/",
+   "date": "2026-12-13",
+   "reason": "Lithium response GWAS; research, not actionable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28437764",
+   "title": "The use of lithium for the treatment of bipolar disorder: Recommendations from clinical practice guidelines.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28437764/",
+   "date": "2026-12-13",
+   "reason": "Guideline synthesis of lithium use; restates standard practice, no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28359862",
+   "title": "Ketamine augmentation of electroconvulsive therapy to improve neuropsychological and clinical outcomes in depression (Ketamine-ECT): a multicentre, double-blind, randomised, parallel-group, superiority trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28359862/",
+   "date": "2026-12-13",
+   "reason": "Multicentre double-blind RCT; negative result is actionable for ECT anaesthesia practice",
+   "outcome": "accepted",
+   "cid": "LIT-28359862"
+  },
+  {
+   "id": "lit-28084667",
+   "title": "Task-Sharing Approaches to Improve Mental Health Care in Rural and Other Low-Resource Settings: A Systematic Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28084667/",
+   "date": "2026-12-13",
+   "reason": "Systematic review of rural task sharing without pooled outcomes or a specific copyable model",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28027368",
+   "title": "Effect of a Primary Care-Based Psychological Intervention on Symptoms of Common Mental Disorders in Zimbabwe: A Randomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28027368/",
+   "date": "2026-12-13",
+   "reason": "Cluster RCT of the Friendship Bench lay-worker model with large effect; relevant to remote and First Nations primary care workforce",
+   "outcome": "accepted",
+   "cid": "LIT-28027368"
+  },
+  {
+   "id": "lit-27988143",
+   "title": "The Healthy Activity Program (HAP), a lay counsellor-delivered brief psychological treatment for severe depression, in primary care in India: a randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27988143/",
+   "date": "2026-12-13",
+   "reason": "Strong RCT but same lay-counsellor lesson as Friendship Bench kept tonight; dropped to avoid a near-duplicate",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27900734",
+   "title": "Lithium side effects and toxicity: prevalence and management strategies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27900734/",
+   "date": "2026-12-13",
+   "reason": "Narrative review of lithium side effects; standard knowledge",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27145449",
+   "title": "Prediction of Individual Response to Electroconvulsive Therapy via Machine Learning on Structural Magnetic Resonance Imaging Data.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27145449/",
+   "date": "2026-12-13",
+   "reason": "MRI machine-learning ECT response prediction; research only, n=23",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27106681",
+   "title": "Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for the management of schizophrenia and related disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27106681/",
+   "date": "2026-12-13",
+   "reason": "RANZCP schizophrenia guideline abstract; already standard reference, no specific change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26892939",
+   "title": "Bitemporal Versus High-Dose Unilateral Twice-Weekly Electroconvulsive Therapy for Depression (EFFECT-Dep): A Pragmatic, Randomized, Non-Inferiority Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26892939/",
+   "date": "2026-12-13",
+   "reason": "Pragmatic national-service RCT directly informing ECT electrode placement and schedule",
+   "outcome": "accepted",
+   "cid": "LIT-26892939"
+  },
+  {
+   "id": "lit-26213985",
+   "title": "A Systematic Review and Meta-Analysis of Brief Versus Ultrabrief Right Unilateral Electroconvulsive Therapy for Depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26213985/",
+   "date": "2026-12-13",
+   "reason": "Meta-analysis of 6 RCTs (n=689) with a clear efficacy-cognition trade-off for a choice ECT services make daily",
+   "outcome": "accepted",
+   "cid": "LIT-26213985"
+  },
+  {
+   "id": "lit-26043321",
+   "title": "Effects of antipsychotics, antidepressants and mood stabilizers on risk for physical diseases in people with schizophrenia, depression and bipolar disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26043321/",
+   "date": "2026-12-13",
+   "reason": "Broad review of psychotropic physical risks; no specific service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26003379",
+   "title": "Long-term effects of lithium on renal, thyroid, and parathyroid function: a retrospective analysis of laboratory data.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26003379/",
+   "date": "2026-12-13",
+   "reason": "Lithium renal/thyroid/parathyroid risk supports monitoring already in standard guidance",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25973769",
+   "title": "Electroconvulsive Therapy in Sweden 2013: Data From the National Quality Register for ECT.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25973769/",
+   "date": "2026-12-13",
+   "reason": "Descriptive national ECT utilisation; no evaluated change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25176970",
+   "title": "Depression and anxiety in patients with COPD.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25176970/",
+   "date": "2026-12-13",
+   "reason": "Narrative review of depression in COPD",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25121789",
+   "title": "Task shifting for non-communicable disease management in low and middle income countries--a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25121789/",
+   "date": "2026-12-13",
+   "reason": "Task-shifting for non-communicable disease; not mental health specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24249541",
+   "title": "Non-specialist health worker interventions for the care of mental, neurological and substance-abuse disorders in low- and middle-income countries.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24249541/",
+   "date": "2026-12-13",
+   "reason": "Cochrane review, low-quality evidence; lay worker lesson already covered by Friendship Bench item tonight",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23770934",
+   "title": "Meta-analysis of cognitive deficits in ultra-high risk to psychosis and first-episode psychosis: do the cognitive deficits progress over, or after, the onset of psychosis?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23770934/",
+   "date": "2026-12-13",
+   "reason": "Cognitive trajectory meta-analysis; research, not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23711019",
+   "title": "Diabetes Attitudes, Wishes and Needs second study (DAWN2™): cross-national benchmarking of diabetes-related psychosocial outcomes for people with diabetes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23711019/",
+   "date": "2026-12-13",
+   "reason": "Diabetes psychosocial benchmarking survey; not a mental health service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23076925",
+   "title": "Collaborative care for depression and anxiety problems.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23076925/",
+   "date": "2026-12-13",
+   "reason": "Collaborative care efficacy is established and already referenced on the main site; no new specific action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22516495",
+   "title": "Collaborative care to improve the management of depressive disorders: a community guide systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22516495/",
+   "date": "2026-12-13",
+   "reason": "Second collaborative care meta-analysis; same established lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22391277",
+   "title": "The science and practice of lithium therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22391277/",
+   "date": "2026-12-13",
+   "reason": "Narrative lithium review; standard knowledge",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22070642",
+   "title": "Lithium: still a major option in the management of bipolar disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22070642/",
+   "date": "2026-12-13",
+   "reason": "Narrative lithium review; standard knowledge",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22008420",
+   "title": "Human resources for mental health care: current situation and strategies for action.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22008420/",
+   "date": "2026-12-13",
+   "reason": "Workforce review; task-shifting lesson already on main site (mhGAP item)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21680251",
+   "title": "Reciprocal relationship between pain and depression: a 12-month longitudinal analysis in primary care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21680251/",
+   "date": "2026-12-13",
+   "reason": "Pain-depression longitudinal analysis; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21672499",
+   "title": "Stress and inflammation reduce brain-derived neurotrophic factor expression in first-episode psychosis: a pathway to smaller hippocampal volume.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21672499/",
+   "date": "2026-12-13",
+   "reason": "BDNF biomarker study; research only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21190455",
+   "title": "Collaborative care for patients with depression and chronic illnesses.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21190455/",
+   "date": "2026-12-13",
+   "reason": "TEAMcare collaborative care; established model, primary care medical comorbidity rather than a mental health service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21167475",
+   "title": "Prediction of psychosis by mismatch negativity.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21167475/",
+   "date": "2026-12-13",
+   "reason": "MMN biomarker for psychosis prediction; research only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21159375",
+   "title": "Effectiveness of an intervention led by lay health counsellors for depressive and anxiety disorders in primary care in Goa, India (MANAS): a cluster randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21159375/",
+   "date": "2026-12-13",
+   "reason": "MANAS lay counsellor trial; same lesson as Friendship Bench kept tonight",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21037211",
+   "title": "Early intervention services, cognitive-behavioural therapy and family intervention in early psychosis: systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21037211/",
+   "date": "2026-12-13",
+   "reason": "Early intervention service benefits are established and Australian-originated; no new action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-20923921",
+   "title": "Inequalities in healthcare provision for people with severe mental illness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20923921/",
+   "date": "2026-12-13",
+   "reason": "Narrative review of SMI healthcare inequality; no evaluated change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-20194824",
+   "title": "Prediction of psychosis in adolescents and young adults at high risk: results from the prospective European prediction of psychosis study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20194824/",
+   "date": "2026-12-13",
+   "reason": "Psychosis prediction model; research tool, not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19949195",
+   "title": "High-potency cannabis and the risk of psychosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19949195/",
+   "date": "2026-12-13",
+   "reason": "High-potency cannabis risk is well established; no service action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19861668",
+   "title": "Cardiometabolic risk of second-generation antipsychotic medications during first-time use in children and adolescents.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19861668/",
+   "date": "2026-12-13",
+   "reason": "Antipsychotic-naive youth cohort with drug-specific weight gain; overturns the assumption that aripiprazole is weight-neutral in youth",
+   "outcome": "accepted",
+   "cid": "LIT-19861668"
+  },
+  {
+   "id": "lit-19682863",
+   "title": "Cardiovascular disease and diabetes in people with severe mental illness position statement from the European Psychiatric Association (EPA), supported by the European Association for the Study of Diabetes (EASD) and the European Society of Cardiology (ESC).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19682863/",
+   "date": "2026-12-13",
+   "reason": "Position statement without evaluated change; physical health screening already standard",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19470987",
+   "title": "Optimized antidepressant therapy and pain self-management in primary care patients with depression and musculoskeletal pain: a randomized controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19470987/",
+   "date": "2026-12-13",
+   "reason": "Primary care depression-pain stepped care; outside psychiatric service scope",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19293950",
+   "title": "Metabolic syndrome in people with schizophrenia: a review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19293950/",
+   "date": "2026-12-13",
+   "reason": "Narrative metabolic syndrome review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-18836582",
+   "title": "Early intervention in psychosis: concepts, evidence and future directions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18836582/",
+   "date": "2026-12-13",
+   "reason": "Conceptual early intervention review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-17535948",
+   "title": "Treatment adherence with lithium and anticonvulsant medications among patients with bipolar disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17535948/",
+   "date": "2026-12-13",
+   "reason": "Descriptive VA adherence data; no change tested",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-17404119",
+   "title": "Psychosocial treatments for bipolar depression: a 1-year randomized trial from the Systematic Treatment Enhancement Program.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17404119/",
+   "date": "2026-12-13",
+   "reason": "Multisite RCT showing dose matters for bipolar depression psychotherapy; supports funding structured therapy beyond brief psychoeducation",
+   "outcome": "accepted",
+   "cid": "LIT-17404119"
+  },
+  {
+   "id": "lit-17130383",
+   "title": "Collaborative care for depression: a cumulative meta-analysis and review of longer-term outcomes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17130383/",
+   "date": "2026-12-13",
+   "reason": "Collaborative care meta-analysis; established lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-16461856",
+   "title": "Hippocampal and amygdala volumes according to psychosis stage and diagnosis: a magnetic resonance imaging study of chronic schizophrenia, first-episode psychosis, and ultra-high-risk individuals.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16461856/",
+   "date": "2026-12-13",
+   "reason": "Neuroimaging across psychosis stages; research only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0253",
+   "title": "Prevention of Future Deaths report 2025-0253 (Manchester West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-bass-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Coroner's concerns address online poison retail regulation (Home Office); mental health lesson on online means already held in PFD-2025-0297",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0252",
+   "title": "Prevention of Future Deaths report 2025-0252 (Manchester West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/samuel-dickenson-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Same online poison retail concerns as pfd-2025-0253; regulatory, not a service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0250",
+   "title": "Prevention of Future Deaths report 2025-0250 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/julie-beasley-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Repeated crisis-line disclosures of unshared information never explored, brief SBAR substituted for full assessment, liaison missed the gap after overdose",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0250"
+  },
+  {
+   "id": "pfd-2025-0249",
+   "title": "Prevention of Future Deaths report 2025-0249 (Liverpool and the Wirral)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ceara-thacker-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Young adult away from home: clinicians encouraged her to tell family rather than asking consent to involve them; corroborates existing family item",
+   "outcome": "merged: same lesson as PFD-2025-0262",
+   "cid": "PFD-2025-0262"
+  },
+  {
+   "id": "pfd-2025-0248",
+   "title": "Prevention of Future Deaths report 2025-0248 (Teesside and Hartlepool)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-bradley-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Police did not call the crisis team because services habitually say wait until sober; actionable message for crisis lines and ED interfaces",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0248"
+  },
+  {
+   "id": "pfd-2025-0247",
+   "title": "Prevention of Future Deaths report 2025-0247 (London East)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/george-fraser-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Weeks without contact, friend's concern not acted on, missing person procedure not triggered, family misled; corroborates disengagement cluster",
+   "outcome": "merged: same lesson as PFD-2026-0210",
+   "cid": "PFD-2026-0210"
+  },
+  {
+   "id": "pfd-2025-0246",
+   "title": "Prevention of Future Deaths report 2025-0246 (County Durham and Darlington)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-cotton-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Police Right Care Right Person call handling; police-only and UK-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0244",
+   "title": "Prevention of Future Deaths report 2025-0244 (Yorkshire West Western)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-alexander-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Police and ambulance RCRP call transfer failure; police-only and UK-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0240",
+   "title": "Prevention of Future Deaths report 2025-0240 (South Wales Central)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-smith-prevention-of-future-deaths-report-2/",
+   "date": "2026-12-13",
+   "reason": "Family not told of extent of suicidal ideation after patient said he would tell his wife; unclear policy on gathering vs sharing; corroborates existing item",
+   "outcome": "merged: same lesson as PFD-2025-0571",
+   "cid": "PFD-2025-0571"
+  },
+  {
+   "id": "pfd-2025-0234",
+   "title": "Prevention of Future Deaths report 2025-0234 (Cheshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-powell-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Patient left to book own follow-up after antidepressant start; corroborates booked-follow-up item",
+   "outcome": "merged: same lesson as PFD-2025-0582",
+   "cid": "PFD-2025-0582"
+  },
+  {
+   "id": "pfd-2025-0227",
+   "title": "Prevention of Future Deaths report 2025-0227 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/margaret-reece-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Medication titration letter lost between MH team and GP; medication-handover ownership lessons have been excluded by the reviewer",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0225",
+   "title": "Prevention of Future Deaths report 2025-0225 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-reeves-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Supported accommodation staff during inpatient leave did not report deterioration and were assumed to supervise medication; common QLD arrangement",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0225"
+  },
+  {
+   "id": "pfd-2025-0219",
+   "title": "Prevention of Future Deaths report 2025-0219 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/janet-anderson-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Delayed discharge placement for a medically frail patient; inter-trust placement issue without a specific psychiatric lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0211",
+   "title": "Prevention of Future Deaths report 2025-0211 (Cheshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-boyle-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Prison ACCT process; prison-only",
+   "outcome": "screened out"
+  }
+ ],
+ "queue": [
   {
    "id": "lit-38279909",
    "source": "lit",
@@ -12373,146 +12900,6 @@
    "year": "2025",
    "journal": null,
    "preview": "a. Although not determined to be probably causative of the death, by the date of [name]’s death ASC had failed to respond substantively or at all to the Adult Safeguarding Referral dated [date]; the referral for a Carer’s Assessment for [name] herself, received by ASC on [date]; the concerns reiterated by [name]’s family when chasing the [date] referral on [date]. These failures were explained as ‘human error’.\n\nb. The oral evidence of the ASC Service Manager at the inquest (though not mentioned in her statement prepared for the purposes of the inquest), confirmed that the Team Manager responsible for downgrading the Priority 1 status of the carer’s assessment referral on [date]",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0211",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0211 (Cheshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-boyle-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "I am concerned that the ACCT process or system currently in place designed to keep women safe at HMP Styal is not working effectively, and that there is a risk of future deaths if the process is not reconsidered or amended to better suit the needs of this prison. The ACCT process allows for observations of a woman who is at risk of self harm or suicide to keep her safe, but these are not a therapeutic observation and are essentially a check to ensure that the woman is alive and not actively self harming. Mental health input, if a woman is not case loaded to the mental health team, can be minimal, limited to attendance at a case review at best, and this does not allow for an opportunity to im",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0219",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0219 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/janet-anderson-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. The inquest heard evidence that the prolonged hospital stay and lack of progress in finding a suitable place in the community significantly contributed to her decline.\nShe had been suitable for discharge from 20 May and there was no clear strategy to progress her discharge or for the two different trusts to work together to ensure a speedy and safe discharge.\nThe evidence before the inquest indicated a lack of joined up working between the two trusts that meant that despite the clinical concerns about the impact of her prolonged hospital stay she remained in an acute setting\n\n2. The GMMH documentation was of a poor quality and did not capture key discussions/decisions including in relatio",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0225",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0225 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-reeves-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. Maygrove Road, the supported accommodation, is not a care home and there is no expectation that staff at the accommodation will administer or supervise medication. Despite this, staff at the accommodation documented that they had collected Mr [name]’ medication ‘for daily supervision’. Staff were aware that it was an expectation, from the mental health unit, that the accommodation staff should supervise Mr [name]’ compliance with his medication. There is no suggestion that the accommodation provider contacted the mental health unit to advise that this was something that they were unable to facilitate.\n\nThe concerns here are twofold. First, there appeared to be a lack of awareness from sta",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0227",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0227 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/margaret-reece-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "In the absence of information being made available to the GP there is a risk that patients will not receive any medication or receive excessive amounts of medication due to the risk of duplicitous prescribing.",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0234",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0234 (Cheshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-powell-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1) That not all GPs book follow-up appointments for patients presenting with mental health difficulties such as depression, anxiety and post-traumatic stress disorder. Instead, they request that the patient book their own follow-up appointment with their GP. This can be difficult for patients who are suffering with mental health difficulties and can result in patients not receiving a follow-up appointment with their GP or any further medication.",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0240",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0240 (South Wales Central)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-smith-prevention-of-future-deaths-report-2/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. The guidance provided to clinicians and nursing staff within the mental health services as to when information sharing and information gathering was to be undertaken with, and from, family members and how such decisions are to be recorded on the standard forms lacked clarity, particularly as regards the distinction between information sharing and information gathering. Such guidance being of relevance when a patient has given consent for information sharing and gathering to take place and when, and in what circumstances, such steps would be taken.\n\n2. The information leaflet provided to patients lacked sufficient detail of the approach taken by mental health services on the issue of infor",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0244",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0244 (Yorkshire West Western)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-alexander-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "In the course of the evidence, it became apparent the police had introduced RCRP in [date]. RCRP is a police initiative arising out of a national agreement but to be implemented by individual police forces. Little or no consultation with other agencies had taken place prior to the implementation of RCRP in [date]. Whilst I heard evidence that meetings with other agencies now do take place, the specifics of [name]’s case and the broader issues it raises have not been discussed nor is there any understanding or agreement in place as to how such a situation would now be addressed. As much as the court was advised was that if a similar situation arose today, there may be a discussi",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0246",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0246 (County Durham and Darlington)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-cotton-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) During the 16:44 call, by following the “Right Care, Right Person” procedure there was a refusal to the request that the police attend, even when a family member was expressing the view that there was a real and immediate risk to life.\n(2) During the 16:44 call the “Right Care, Right Person” advice to contact mental health services appears to have disregarded the fact that the mental health crisis team do not have the power to enter locked premises and so would require police attendance to facilitate entry to the premises.\n(3) During the 16:57 call there was no decision for police to attend, even though this was the third caller (and second professional caller) that had expressed serious",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0247",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0247 (London East)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/george-fraser-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) There was no clear and documented care plan in place whilst Mr [name] was under the care of the Mental Health and Wellness Team. There was a lack of structure to the care provided to Mr [name] by the Mental Health and Wellness Team.\n(2) There was no robust risk assessment carried out by the Mental Health and Wellness Team.\n(3) The Mental Health and Wellness Team had been unable to reach Mr [name] from [date]. On [date] a friend contacted the mental health team to raise concern about his lack of contact with Mr [name]. No action was taken at this time to review the risk of harm to Mr [name] or to determine whether the Trust’s missing person procedure should be activated. There",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0248",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0248 (Teesside and Hartlepool)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-bradley-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1) Current resources for safeguarding those with mental health illnesses whilst intoxicated may be placing people at risk.\n\n2) I heard evidence that a person who was suicidal, suffering with mental health concerns and was intoxicated could not be adequately safeguarded until he was sufficiently sober to allow a mental health assessment.",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0249",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0249 (Liverpool and the Wirral)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ceara-thacker-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. Throughout [name]’s involvement with the medical professionals and therapists, whether by Mersey Care, Mental Health Advisory team at the University or the GPs there is no evidence of any discussion around involving [name]’s family in drawing up a plan or consideration of requesting consent from [name] to discuss her situation with parents/family. It is accepted that [name] was an adult and had full capacity, however, [name] was a young adult, first time away from home who had history of mental health issues. It would have been helpful to have had these discussions so that if [name] wanted that additional support from her family this could have been facilitated. That said it is unclear as to wh",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0250",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0250 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/julie-beasley-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) Mrs [name] was seen at home following a call to the mental health crisis team and required a full V4 mental health assessment that did not take place and instead an SBAR review was completed, and the nurse did not scrutinise the medications and medication changes that had been previously made and made errors about the doses. Mrs [name] was informed she was discharged back to her GP, but no actions were sent by the mental health Trust to the GP.\n\n(2) Following this Mrs [name] contacted crisis mental health explaining that she had vital information that she had not shared following a visit by a psychiatric nurse at her home. Mrs [name] was not asked what the information was. [name]",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0252",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0252 (Manchester West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/samuel-dickenson-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. [REDACTED] is a reportable poison as well as a reportable explosives precursor within the terms, meaning and effect of Part 4 of Schedule 1A of the Poisons Act 1972 with the consequence that:\na. The Poisons Act 1972 sets out the legal obligations in relation to the sale, purchase, and use of these chemicals for suppliers, professional users and members of the public.\nb. The published guidance (commenced in 2014 and updated in [date]) does not give specific guidance or suggested training to sellers, particularly sodium nitrate/nitrite acquired by members of the public, particularly over 'online marketplaces' in circumstances of the purchase on a 'one off' basis for the means of self-h",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0253",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0253 (Manchester West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-bass-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. [REDACTED] is a reportable poison as well as a reportable explosives precursor within the terms, meaning and effect of Part 4 of Schedule 1A of the Poisons Act 1972 with the consequence that:\na. The Poisons Act 1972 sets out the legal obligations in relation to the sale, purchase, and use of these chemicals for suppliers, professional users and members of the public.\nb. The published guidance (commenced in 2014 and updated in [date]) does not give specific guidance or suggested training to sellers, particularly [REDACTED] acquired by members of the public, particularly over 'online marketplaces' in circumstances of the purchase on a 'one off' basis for the means of self-harming.\nc. W",
    "harvested": "2026-12-12"
   }
  ]
