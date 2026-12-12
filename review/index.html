@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Overnight candidates · Global Psychiatry Compendium</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review · Global Psychiatry Compendium</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,151 +11,416 @@
 <link rel="stylesheet" href="../assets/style.css">
 <style>
   body { background: var(--bg); color: var(--ink); font-family: var(--sans); margin: 0; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 80px; }
-  header.rv h1 { font-family: var(--display); font-weight: 650; font-size: 2rem; margin: 0 0 4px; }
+  body.locked { overflow: hidden; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 22px 16px 120px; }
+  header.rv h1 { font-family: var(--display); font-weight: 650; font-size: 1.8rem; margin: 0 0 4px; }
   header.rv p { color: var(--muted); margin: 0; }
-  header.rv a { color: var(--accent); }
-  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 20px 0; }
-  .r-stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
-  .r-stat b { display: block; font-size: 1.5rem; font-family: var(--display); }
-  .r-stat span { color: var(--muted); font-size: .82rem; }
-  .r-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 18px; }
-  .r-bar input[type=search] { flex: 1 1 220px; padding: 9px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; }
-  .r-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--surface); }
-  .r-seg button { border: 0; background: transparent; padding: 8px 13px; font: inherit; font-size: .88rem; color: var(--muted); cursor: pointer; }
-  .r-seg button.on { background: var(--accent); color: var(--accent-ink); }
-  select { padding: 8px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: .88rem; }
-  .r-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; margin: 0 0 14px; border-left: 5px solid var(--line); }
+  a { color: var(--accent); }
+  .how { background: var(--cp-soft); border-radius: var(--radius); padding: 10px 14px; font-size: .9rem; margin-top: 12px; }
+  .how summary { color: var(--ink); font-weight: 600; cursor: pointer; }
+  .how ol { margin: 8px 0 2px; padding-left: 20px; line-height: 1.5; }
+
+  .rv-tabs { display: flex; gap: 6px; overflow-x: auto; margin: 18px -16px 8px; padding: 0 16px 4px; scrollbar-width: none; }
+  .rv-tabs::-webkit-scrollbar { display: none; }
+  .rv-tabs button { flex: none; border: 1px solid var(--line); background: var(--surface); color: var(--muted); border-radius: 999px; padding: 9px 14px; font: inherit; font-size: .9rem; cursor: pointer; }
+  .rv-tabs button.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .rv-tabs button b { font-weight: 600; margin-left: 4px; }
+  .rv-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
+  .rv-filters input[type=search] { flex: 1 1 100%; padding: 10px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 16px; }
+  .rv-filters select { flex: 1 1 120px; min-width: 0; padding: 9px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: .88rem; }
+  @media (min-width: 700px) { .rv-filters input[type=search] { flex: 2 1 220px; } }
+
+  .r-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); margin: 0 0 12px; border-left: 5px solid var(--line); overflow: hidden; }
   .r-card.pitfall { border-left-color: var(--pf); } .r-card.pearl { border-left-color: var(--cp); } .r-card.practice-point { border-left-color: var(--pp); }
-  .r-meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: .78rem; color: var(--muted); margin-bottom: 8px; align-items: center; }
+  .r-open { display: block; width: 100%; text-align: left; background: none; border: 0; color: inherit; font: inherit; padding: 14px 16px 6px; cursor: pointer; }
+  .r-meta { display: flex; flex-wrap: wrap; gap: 5px; font-size: .76rem; color: var(--muted); margin-bottom: 6px; align-items: center; }
   .r-chip { padding: 2px 8px; border-radius: 999px; background: var(--surface-2); }
   .r-chip.t-pitfall { background: var(--pf-soft); color: var(--pf); } .r-chip.t-pearl { background: var(--cp-soft); color: var(--cp); } .r-chip.t-practice-point { background: var(--pp-soft); color: var(--pp); }
   .r-chip.seen { background: var(--pp-soft); color: var(--pp); font-weight: 600; }
   .r-chip.new { background: var(--mark); color: #3b2f00; font-weight: 600; }
-  .r-card h2 { font-family: var(--display); font-weight: 600; font-size: 1.25rem; margin: 2px 0 8px; line-height: 1.3; }
-  .r-lesson { font-family: var(--serif); font-size: 1.05rem; line-height: 1.55; margin: 0 0 10px; }
-  details { margin-top: 8px; } summary { cursor: pointer; color: var(--accent); font-size: .9rem; }
-  .r-pt { margin: 10px 0; } .r-pt b { font-weight: 600; }
-  blockquote { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); background: var(--surface-2); border-radius: 6px; font-family: var(--serif); font-style: italic; }
-  .r-qld { font-size: .92rem; margin-top: 10px; } .r-qld b { color: var(--accent); }
-  .r-scores { display: flex; gap: 10px; font-size: .78rem; color: var(--muted); margin-top: 10px; flex-wrap: wrap; }
-  .r-dots { letter-spacing: 1px; color: var(--accent); }
-  .r-src { font-size: .85rem; margin-top: 10px; } .r-src a { color: var(--accent); }
-  .r-row { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
-  .r-row .r-why { color: var(--muted); }
+  .r-card h2 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin: 2px 0 6px; line-height: 1.3; }
+  .r-lesson { font-family: var(--serif); font-size: 1rem; line-height: 1.5; margin: 0; color: var(--ink); }
+  .r-card .r-lesson { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .r-more { display: block; font-size: .82rem; color: var(--accent); margin-top: 6px; }
+  .r-act { display: flex; gap: 8px; align-items: center; padding: 8px 16px 12px; flex-wrap: wrap; }
+  .rv-btn { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 9px 16px; font: inherit; font-size: .9rem; font-weight: 500; cursor: pointer; min-height: 40px; }
+  .rv-btn.inc.on { background: var(--pp); border-color: var(--pp); color: #fff; }
+  .rv-btn.exc.on { background: var(--pf); border-color: var(--pf); color: #fff; }
+  .rv-btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); text-decoration: none; display: inline-flex; align-items: center; }
+  .rv-btn.ghost { border-color: transparent; color: var(--muted); padding: 9px 8px; }
+  .status { font-size: .78rem; color: var(--muted); margin-left: auto; }
+  .status.local { color: var(--cp); } .status.sent { color: var(--accent); }
+  .r-note { font-size: .85rem; color: var(--muted); padding: 0 16px 12px; font-style: italic; }
+
+  .r-row { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+  .r-why { color: var(--muted); }
   .r-empty { text-align: center; color: var(--muted); padding: 40px 0; }
-  .r-banner { background: var(--cp-soft); color: var(--ink); border-radius: var(--radius); padding: 10px 14px; font-size: .88rem; margin-top: 14px; }
+
+  /* submit bar */
+  .rv-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--surface); border-top: 1px solid var(--line); box-shadow: var(--shadow-lg); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: none; }
+  .rv-bar.show { display: block; }
+  .rv-bar-in { max-width: 860px; margin: 0 auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .rv-bar-txt { flex: 1 1 180px; font-size: .88rem; }
+  .rv-bar-txt small { display: block; color: var(--muted); font-size: .78rem; }
+
+  /* detail sheet */
+  .rv-sheet { position: fixed; inset: 0; z-index: 30; display: none; background: rgba(0,0,0,.45); }
+  .rv-sheet.show { display: flex; justify-content: center; align-items: flex-end; }
+  @media (min-width: 760px) { .rv-sheet.show { align-items: center; } }
+  .panel { background: var(--bg); width: 100%; max-width: 760px; height: 100%; display: flex; flex-direction: column; }
+  @media (min-width: 760px) { .panel { height: 92vh; border-radius: 16px; overflow: hidden; } }
+  .p-head { display: flex; align-items: center; gap: 6px; padding: 8px 10px; padding-top: calc(8px + env(safe-area-inset-top)); border-bottom: 1px solid var(--line); background: var(--surface); }
+  .p-head .pos { flex: 1; text-align: center; font-size: .85rem; color: var(--muted); }
+  .p-body { flex: 1; overflow-y: auto; padding: 16px 18px 24px; -webkit-overflow-scrolling: touch; }
+  .p-body h2 { font-family: var(--display); font-weight: 650; font-size: 1.4rem; line-height: 1.25; margin: 6px 0 10px; }
+  .p-body h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 22px 0 8px; font-weight: 600; }
+  .p-body .r-lesson { font-size: 1.08rem; }
+  .q { margin: 0 0 12px; } .q b { font-weight: 600; display: block; margin-bottom: 4px; }
+  blockquote { margin: 0; padding: 8px 12px; border-left: 3px solid var(--line); background: var(--surface-2); border-radius: 6px; font-family: var(--serif); font-style: italic; line-height: 1.5; }
+  dl.kv { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; font-size: .9rem; }
+  dl.kv dt { color: var(--muted); } dl.kv dd { margin: 0; }
+  .dots { letter-spacing: 1px; color: var(--accent); }
+  .src a { word-break: break-word; }
+  .p-foot { border-top: 1px solid var(--line); background: var(--surface); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); }
+  .p-foot textarea { width: 100%; box-sizing: border-box; min-height: 44px; max-height: 120px; resize: vertical; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; font-size: 16px; }
+  .p-foot .row { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
+  .p-foot .row .rv-btn.inc, .p-foot .row .rv-btn.exc { flex: 1; }
+  .rv-toast { position: fixed; left: 50%; bottom: 130px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 9px 14px; border-radius: 999px; font-size: .85rem; z-index: 40; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .rv-toast.show { opacity: .92; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="rv">
-    <h1>Overnight candidates</h1>
-    <p>Machine-harvested, Claude-curated, not yet reviewed. <a href="../">Back to the compendium</a></p>
-    <div class="r-banner">Every quote below was checked word for word against its source, but the summaries and QLD notes are unverified. Nothing here is on the main site until it is promoted.</div>
+    <h1>Review overnight candidates</h1>
+    <p>Machine-harvested, Claude-curated, waiting for you. <a href="../">Back to the compendium</a></p>
+    <details class="how" id="how">
+      <summary>How this page works</summary>
+      <ol>
+        <li>Tap a card to read it in full: every quote, the QLD note, all sources and scores.</li>
+        <li>Mark it <b>Include</b> or <b>Exclude</b>, with a note if you like. Decisions are saved on this device straight away.</li>
+        <li>Tap <b>Submit</b> in the bar at the bottom. It opens a pre-filled GitHub issue; press <b>Submit new issue</b> there.</li>
+        <li>A free GitHub job then adds included items to the main compendium (marked <i>candidate</i>), files excluded ones so they are not shown again, and closes the issue. Takes 2 to 3 minutes.</li>
+      </ol>
+      Every quote was checked word for word against its source. The summaries and QLD notes are machine-written judgement.
+    </details>
   </header>
-  <div class="stats" id="stats"></div>
-  <div class="r-bar">
-    <div class="r-seg" id="view">
-      <button data-v="curated" class="on">Curated</button>
-      <button data-v="queue">Waiting</button>
-      <button data-v="log">Decisions</button>
-    </div>
-    <div class="r-seg" id="type">
-      <button data-t="" class="on">All</button>
-      <button data-t="pearl">Pearls</button>
-      <button data-t="pitfall">Pitfalls</button>
-      <button data-t="practice-point">Practice</button>
-    </div>
-    <select id="when"><option value="last">Latest night</option><option value="all">All nights</option></select>
+
+  <div class="rv-tabs" id="rv-tabs">
+    <button data-v="todo" class="on">To review<b id="n-todo"></b></button>
+    <button data-v="include">Included<b id="n-include"></b></button>
+    <button data-v="exclude">Excluded<b id="n-exclude"></b></button>
+    <button data-v="queue">Not curated yet<b id="n-queue"></b></button>
+    <button data-v="log">Curation log</button>
+  </div>
+  <div class="rv-filters" id="rv-filters">
+    <input type="search" id="q" placeholder="Search titles, lessons, quotes">
+    <select id="type"><option value="">All types</option><option value="pearl">Pearls</option><option value="pitfall">Pitfalls</option><option value="practice-point">Practice points</option></select>
+    <select id="when"><option value="all">All nights</option><option value="last">Latest night</option></select>
     <select id="cluster"><option value="">All clusters</option></select>
     <select id="sort"><option value="score">Best first</option><option value="date">Newest first</option><option value="surprising">Most surprising</option><option value="seen">Most corroborated</option></select>
-    <input type="search" id="q" placeholder="Search titles, lessons, quotes">
   </div>
   <div id="list"><p class="r-empty">Loading…</p></div>
 </div>
+
+<div class="rv-bar" id="rv-bar"><div class="rv-bar-in">
+  <div class="rv-bar-txt" id="rv-bar-txt"></div>
+  <button class="rv-btn ghost" id="copy">Copy</button>
+  <a class="rv-btn primary" id="submit" target="_blank" rel="noopener">Submit</a>
+</div></div>
+
+<div class="rv-sheet" id="rv-sheet" role="dialog" aria-modal="true" aria-label="Item details">
+  <div class="panel">
+    <div class="p-head">
+      <button class="rv-btn ghost" id="close" aria-label="Close">✕ Close</button>
+      <span class="pos" id="pos"></span>
+      <button class="rv-btn ghost" id="prev" aria-label="Previous">‹ Prev</button>
+      <button class="rv-btn ghost" id="next" aria-label="Next">Next ›</button>
+    </div>
+    <div class="p-body" id="pbody"></div>
+    <div class="p-foot">
+      <textarea id="note" rows="1" placeholder="Note (optional): why, or what to fix"></textarea>
+      <div class="row">
+        <button class="rv-btn inc" id="p-inc">✓ Include</button>
+        <button class="rv-btn exc" id="p-exc">✕ Exclude</button>
+        <button class="rv-btn ghost" id="p-undo">Undo</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="rv-toast" id="rv-toast"></div>
+
 <script>
+const REPO = "https://github.com/Themoojuice/international_psych";
+const KEY = "review-decisions-v1";
+const MAX_URL = 7000;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const st = { view: "curated", type: "", when: "last", sort: "score", q: "", cluster: "" };
-let D = null, lastDate = null;
 const TYPE = { pitfall: "Pitfall", pearl: "Pearl", "practice-point": "Practice point" };
 const dots = n => "●".repeat(n) + "○".repeat(5 - n);
+const st = { view: "todo", type: "", when: "all", sort: "score", q: "", cluster: "" };
+let D = null, lastDate = null, byCid = {}, current = [], openCid = null, pushed = false;
 
-function seg(id, key, attr) {
-  $(id).addEventListener("click", e => {
-    const b = e.target.closest("button"); if (!b) return;
-    $(id).querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
-    st[key] = b.dataset[attr]; render();
-  });
+// ---------- decisions: local (this device) over server (applied) ----------
+let local = {};
+try { local = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { local = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(local)); } catch (e) {} };
+const decision = it => local[it.cid] ? local[it.cid].d : (it.decision || "");
+const noteOf = it => local[it.cid] ? (local[it.cid].note || "") : (it.decision_note || "");
+function setDecision(cid, d, note) {
+  const it = byCid[cid];
+  if (!d) { delete local[cid]; }
+  else if (it && it.decision === d && (it.decision_note || "") === (note || "")) { delete local[cid]; }
+  else { local[cid] = { d, note: note || "", t: Date.now(), sent: false }; }
+  save();
 }
-seg("#view", "view", "v"); seg("#type", "type", "t");
-$("#when").onchange = e => { st.when = e.target.value; render(); };
-$("#cluster").onchange = e => { st.cluster = e.target.value; render(); };
-$("#sort").onchange = e => { st.sort = e.target.value; render(); };
-$("#q").oninput = e => { st.q = e.target.value.toLowerCase(); render(); };
+function statusOf(it) {
+  const l = local[it.cid];
+  if (l) return l.sent ? ["sent", "sent, being applied"] : ["local", "saved on this device"];
+  if (it.decision) return ["", it.decision === "include" ? "on the main site" : "excluded"];
+  return ["", ""];
+}
 
+// ---------- list ----------
+function filtered() {
+  const q = st.q;
+  let xs = D.curated.filter(x => decision(x) === (st.view === "todo" ? "" : st.view));
+  xs = xs.filter(x => (!st.type || x.type === st.type) && (st.when === "all" || x.date === lastDate) && (!st.cluster || x.cluster === st.cluster));
+  if (q) xs = xs.filter(x => JSON.stringify([x.title, x.lesson, x.points, x.setting, x.themes, x.cluster, x.cid, noteOf(x)]).toLowerCase().includes(q));
+  const k = st.sort;
+  xs.sort((a, b) => k === "date" ? b.date.localeCompare(a.date) || b.score - a.score
+    : k === "seen" ? (b.seen_in || 1) - (a.seen_in || 1) || b.score - a.score
+    : k === "surprising" ? b.scores.surprising - a.scores.surprising || b.score - a.score
+    : b.score - a.score);
+  return xs;
+}
+function chips(it) {
+  const where = [it.setting, it.country_text && !(it.setting || "").includes(it.country_text) ? it.country_text : ""].filter(Boolean).join(" · ");
+  return `<div class="r-meta"><span class="r-chip t-${esc(it.type)}">${TYPE[it.type] || esc(it.type)}</span>
+    ${it.date === lastDate ? '<span class="r-chip new">New</span>' : ""}
+    ${(it.seen_in || 1) > 1 ? `<span class="r-chip seen">Seen in ${it.seen_in} sources</span>` : ""}
+    ${it.cluster ? `<span class="r-chip">${esc(it.cluster)}</span>` : ""}
+    <span>${esc(where)}</span></div>`;
+}
+function actButtons(it) {
+  const d = decision(it), [cls, txt] = statusOf(it);
+  return `<button class="rv-btn inc ${d === "include" ? "on" : ""}" data-act="include" data-cid="${esc(it.cid)}">✓ Include</button>
+    <button class="rv-btn exc ${d === "exclude" ? "on" : ""}" data-act="exclude" data-cid="${esc(it.cid)}">✕ Exclude</button>
+    <span class="status ${cls}">${esc(txt)}</span>`;
+}
 function card(it) {
-  const pts = it.points.map(p => `<div class="r-pt"><b>${esc(p.point)}</b><blockquote>${esc(p.quote)}</blockquote></div>`).join("");
-  const s = it.scores;
-  const where = [it.setting, it.country_text && !it.setting.includes(it.country_text) ? it.country_text : ""].filter(Boolean).join(" · ");
-  const src = it.source === "lit"
-    ? `${esc(it.source_title)} <i>${esc(it.journal || "")}</i> ${esc(it.year || "")}. <a href="${esc(it.url)}" target="_blank" rel="noopener">PubMed</a>${it.doi ? ` · <a href="https://doi.org/${esc(it.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}`
-    : `UK coroner's Prevention of Future Deaths report, ${esc(it.year)}. <a href="${esc(it.url)}" target="_blank" rel="noopener">Source report</a> (names the deceased)`;
-  return `<article class="r-card ${esc(it.type)}">
-    <div class="r-meta"><span class="r-chip t-${esc(it.type)}">${TYPE[it.type] || it.type}</span>
-      ${it.date === lastDate ? '<span class="r-chip new">New tonight</span>' : ""}
-      ${(it.seen_in || 1) > 1 ? `<span class="r-chip seen">Seen in ${it.seen_in} sources</span>` : ""}
-      ${it.cluster ? `<span class="r-chip">${esc(it.cluster)}</span>` : ""}
-      <span class="r-chip">${esc(it.cid)}</span>${it.themes.map(t => `<span class="r-chip">${esc(t)}</span>`).join("")}
-      <span>${esc(where)}</span></div>
-    <h2>${esc(it.title)}</h2>
-    <p class="r-lesson">${esc(it.lesson)}</p>
-    <details><summary>${it.points.length} supporting quote${it.points.length > 1 ? "s" : ""} and QLD note</summary>${pts}
-      <div class="r-qld"><b>QLD transferability (judgement):</b> ${esc(it.qld)}</div>
-      ${(it.corroborating || []).length ? `<div class="r-pt"><b>Also seen in:</b>${it.corroborating.map(c => `<blockquote>${esc(c.quote)} <a href="${esc(c.url)}" target="_blank" rel="noopener">source</a></blockquote>`).join("")}</div>` : ""}</details>
-    <div class="r-scores"><span>Actionable <span class="r-dots">${dots(s.actionable)}</span></span><span>Evidence <span class="r-dots">${dots(s.evidence)}</span></span>
-      <span>Surprising <span class="r-dots">${dots(s.surprising)}</span></span><span>Transferable <span class="r-dots">${dots(s.transferable)}</span></span></div>
-    <div class="r-src">${src}</div></article>`;
+  const n = noteOf(it);
+  return `<article class="r-card ${esc(it.type)}" id="c-${esc(it.cid)}">
+    <button class="r-open" data-open="${esc(it.cid)}">${chips(it)}
+      <h2>${esc(it.title)}</h2>
+      <p class="r-lesson">${esc(it.lesson)}</p>
+      <span class="r-more">Read in full: ${it.points.length} quote${it.points.length > 1 ? "s" : ""}, QLD note, sources →</span>
+    </button>
+    ${n ? `<div class="r-note">Note: ${esc(n)}</div>` : ""}
+    <div class="r-act">${actButtons(it)}</div></article>`;
 }
-
+function counts() {
+  const c = { "": 0, include: 0, exclude: 0 };
+  D.curated.forEach(x => c[decision(x)]++);
+  $("#n-todo").textContent = c[""]; $("#n-include").textContent = c.include; $("#n-exclude").textContent = c.exclude;
+  $("#n-queue").textContent = D.queue.length;
+}
 function render() {
   if (!D) return;
+  counts(); bar();
   const L = $("#list"), q = st.q;
-  $("#type").style.display = st.view === "curated" ? "" : "none";
-  if (st.view === "curated") {
-    let xs = D.curated.filter(x => (!st.type || x.type === st.type) && (st.when === "all" || x.date === lastDate) && (!st.cluster || x.cluster === st.cluster));
-    if (q) xs = xs.filter(x => JSON.stringify([x.title, x.lesson, x.points, x.setting, x.themes]).toLowerCase().includes(q));
-    const k = st.sort;
-    xs.sort((a, b) => k === "date" ? b.date.localeCompare(a.date) || b.score - a.score : k === "seen" ? (b.seen_in || 1) - (a.seen_in || 1) || b.score - a.score : k === "surprising" ? b.scores.surprising - a.scores.surprising || b.score - a.score : b.score - a.score);
-    L.innerHTML = xs.length ? xs.map(card).join("") : `<p class="r-empty">Nothing curated ${st.when === "last" ? "for the latest night" : "yet"}${q ? " matching that search" : ""}.</p>`;
-  } else if (st.view === "queue") {
+  $("#rv-filters").style.display = st.view === "queue" || st.view === "log" ? "none" : "";
+  if (st.view === "queue") {
     let xs = D.queue; if (q) xs = xs.filter(x => (x.title + x.preview).toLowerCase().includes(q));
-    L.innerHTML = xs.length ? `<p class="r-why">Harvested but not curated yet. Raw previews, not checked.</p>` + xs.map(x => `<div class="r-row"><b>${esc(x.title)}</b> <span class="r-why">${esc(x.journal || "")} ${esc(x.year || "")}</span><br><span class="r-why">${esc((x.preview || "").slice(0, 280))}…</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">source</a></div>`).join("") : `<p class="r-empty">Queue is empty.</p>`;
-  } else {
-    let xs = D.log.slice().reverse(); if (q) xs = xs.filter(x => (x.title + x.reason + x.outcome).toLowerCase().includes(q));
-    L.innerHTML = xs.length ? xs.map(x => `<div class="r-row"><b>${esc(x.outcome)}</b> · ${esc(x.date)} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><br><span class="r-why">${esc(x.reason)}</span></div>`).join("") : `<p class="r-empty">No decisions yet.</p>`;
+    L.innerHTML = `<p class="r-why">Harvested but not read by the overnight curator yet. Nothing to decide here: the good ones move to <b>To review</b> after a night's curation.</p>` +
+      (xs.length ? xs.map(x => `<div class="r-row"><b>${esc(x.title)}</b> <span class="r-why">${esc(x.journal || "")} ${esc(x.year || "")}</span><br><span class="r-why">${esc((x.preview || "").slice(0, 280))}…</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">source</a></div>`).join("") : `<p class="r-empty">Queue is empty.</p>`);
+    return;
   }
+  if (st.view === "log") {
+    let xs = D.log.slice().reverse(); if (q) xs = xs.filter(x => (x.title + x.reason + x.outcome).toLowerCase().includes(q));
+    L.innerHTML = `<p class="r-why">What the overnight curator decided about each harvested record, newest first. Only "accepted" ones reach you.</p>` +
+      (xs.length ? xs.map(x => `<div class="r-row"><b>${esc(x.outcome)}</b> · ${esc(x.date)} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><br><span class="r-why">${esc(x.reason)}</span></div>`).join("") : `<p class="r-empty">No decisions yet.</p>`);
+    return;
+  }
+  current = filtered();
+  const empty = { todo: "Nothing left to review" + (st.when === "last" ? " from the latest night" : ""), include: "Nothing included yet", exclude: "Nothing excluded yet" }[st.view];
+  L.innerHTML = current.length ? current.map(card).join("") : `<p class="r-empty">${empty}${q ? " matching that search" : ""}.</p>`;
+}
+function refreshCard(cid) {
+  const el = document.getElementById("c-" + cid), it = byCid[cid];
+  if (el && it) el.outerHTML = card(it);
+  counts(); bar();
 }
 
+// ---------- submit ----------
+function bodyFor(entries) {
+  const inc = entries.filter(([, v]) => v.d === "include").length;
+  const obj = Object.fromEntries(entries.map(([cid, v]) => [cid, v.note ? [v.d[0], v.note] : v.d[0]]));
+  const lines = entries.map(([cid, v]) => `- ${v.d === "include" ? "✓" : "✕"} ${cid}: ${(byCid[cid] || {}).title || ""}`.slice(0, 110));
+  return `<!-- review-decisions v1 -->\nInclude ${inc}, exclude ${entries.length - inc}. Submitting this issue applies them automatically.\n\n\`\`\`json\n${JSON.stringify(obj)}\n\`\`\`\n\n<details><summary>Items</summary>\n\n${lines.join("\n")}\n</details>\n`;
+}
+const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Brisbane" });
+function batch(onlyUnsent) {
+  let entries = Object.entries(local).filter(([, v]) => !onlyUnsent || !v.sent).sort((a, b) => a[1].t - b[1].t);
+  let url = "", take = entries.length;
+  while (take > 0) {
+    const part = entries.slice(0, take);
+    url = `${REPO}/issues/new?title=${encodeURIComponent(`Review decisions ${today()} (${part.length})`)}&body=${encodeURIComponent(bodyFor(part))}`;
+    if (url.length <= MAX_URL) return { url, part, rest: entries.length - take };
+    take = Math.max(1, Math.floor(take * 0.7));
+  }
+  return { url: "", part: [], rest: 0 };
+}
+function bar() {
+  const all = Object.values(local), unsent = all.filter(v => !v.sent).length, sent = all.length - unsent;
+  $("#rv-bar").classList.toggle("show", all.length > 0);
+  if (!all.length) return;
+  const b = batch(unsent > 0);
+  $("#submit").href = b.url || "#";
+  $("#submit").textContent = unsent ? `Submit ${b.part.length}` : "Resend";
+  $("#rv-bar-txt").innerHTML = unsent
+    ? `<b>${unsent} decision${unsent > 1 ? "s" : ""}</b> saved on this device<small>${b.rest ? `Sends ${b.part.length} now, ${b.rest} in a second batch.` : "Opens GitHub: press Submit new issue there."}${sent ? ` ${sent} already sent.` : ""}</small>`
+    : `<b>${sent} sent</b>, waiting to be applied<small>Clears itself once the site redeploys. Didn't press Submit on GitHub? Resend.</small>`;
+}
+$("#submit").addEventListener("click", e => {
+  const unsent = Object.values(local).some(v => !v.sent);
+  const b = batch(unsent);
+  if (!b.url) { e.preventDefault(); return; }
+  e.currentTarget.href = b.url;
+  b.part.forEach(([cid]) => { local[cid].sent = true; });
+  save(); setTimeout(() => { render(); }, 300);
+});
+$("#copy").addEventListener("click", async () => {
+  const entries = Object.entries(local);
+  const text = `Title: Review decisions ${today()}\n\n` + bodyFor(entries);
+  try { await navigator.clipboard.writeText(text); toast("Copied. Paste into a new issue titled \"Review decisions\"."); }
+  catch (e) { prompt("Copy this into a new GitHub issue:", text); }
+});
+function toast(msg) { const t = $("#rv-toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2600); }
+
+// ---------- detail sheet ----------
+function detail(it) {
+  const s = it.scores;
+  const src = it.source === "lit"
+    ? `${esc(it.source_title)} <i>${esc(it.journal || "")}</i> ${esc(it.year || "")}.<br><a href="${esc(it.url)}" target="_blank" rel="noopener">PubMed</a>${it.doi ? ` · <a href="https://doi.org/${esc(it.doi)}" target="_blank" rel="noopener">Full text (DOI)</a>` : ""}`
+    : `UK coroner's Prevention of Future Deaths report, ${esc(it.year)}.<br><a href="${esc(it.url)}" target="_blank" rel="noopener">Source report</a> (names the deceased)`;
+  const corr = it.corroborating || [];
+  return `${chips(it)}<h2>${esc(it.title)}</h2>
+    <p class="r-lesson">${esc(it.lesson)}</p>
+    <h3>Supporting quotes, checked verbatim</h3>
+    ${it.points.map(p => `<div class="q"><b>${esc(p.point)}</b><blockquote>${esc(p.quote)}</blockquote></div>`).join("")}
+    <h3>QLD transferability (judgement)</h3><p>${esc(it.qld || "–")}</p>
+    <h3>Source</h3><div class="src">${src}</div>
+    ${corr.length ? `<h3>Also seen in ${corr.length} other source${corr.length > 1 ? "s" : ""}</h3>${corr.map(c => `<div class="q"><b>${esc(c.title || c.id)}</b><blockquote>${esc(c.quote)}</blockquote><a href="${esc(c.url)}" target="_blank" rel="noopener">source</a></div>`).join("")}` : ""}
+    <h3>Scores (${it.score}/20)</h3>
+    <dl class="kv"><dt>Actionable</dt><dd class="dots">${dots(s.actionable)}</dd><dt>Evidence</dt><dd class="dots">${dots(s.evidence)}</dd>
+      <dt>Surprising</dt><dd class="dots">${dots(s.surprising)}</dd><dt>Transferable</dt><dd class="dots">${dots(s.transferable)}</dd></dl>
+    <h3>Details</h3>
+    <dl class="kv"><dt>ID</dt><dd>${esc(it.cid)}</dd><dt>Setting</dt><dd>${esc(it.setting || "–")}</dd>
+      <dt>Themes</dt><dd>${esc(it.themes.join(", "))}</dd><dt>Evidence</dt><dd>${esc(it.evidence)}</dd>
+      <dt>Cluster</dt><dd>${esc(it.cluster || "–")}</dd><dt>Curated</dt><dd>${esc(it.date)}</dd>
+      ${it.decided ? `<dt>Decided</dt><dd>${esc(it.decision)} on ${esc(it.decided)}</dd>` : ""}</dl>`;
+}
+function fillSheet() {
+  const it = byCid[openCid]; if (!it) return closeSheet();
+  const i = current.findIndex(x => x.cid === openCid);
+  $("#pos").textContent = i >= 0 ? `${i + 1} of ${current.length}` : it.cid;
+  $("#prev").disabled = i <= 0; $("#next").disabled = i < 0 || i >= current.length - 1;
+  $("#pbody").innerHTML = detail(it); $("#pbody").scrollTop = 0;
+  $("#note").value = noteOf(it);
+  const d = decision(it);
+  $("#p-inc").classList.toggle("on", d === "include"); $("#p-exc").classList.toggle("on", d === "exclude");
+  $("#p-undo").style.display = local[it.cid] ? "" : "none";
+}
+function openSheet(cid, push = true) {
+  openCid = cid; fillSheet();
+  $("#rv-sheet").classList.add("show"); document.body.classList.add("locked");
+  if (push) { history.pushState({ cid }, "", "#" + cid); pushed = true; }
+}
+function closeSheet(fromPop) {
+  if (!$("#rv-sheet").classList.contains("show")) return;
+  $("#rv-sheet").classList.remove("show"); document.body.classList.remove("locked");
+  const cid = openCid; openCid = null; render();
+  const el = cid && document.getElementById("c-" + cid); if (el) el.scrollIntoView({ block: "center" });
+  if (!fromPop) { if (pushed) { pushed = false; history.back(); } else history.replaceState(null, "", location.pathname); }
+}
+function step(dir) {
+  const i = current.findIndex(x => x.cid === openCid), n = current[i + dir];
+  if (n) { openCid = n.cid; history.replaceState({ cid: n.cid }, "", "#" + n.cid); fillSheet(); }
+}
+function decideInSheet(d) {
+  const it = byCid[openCid], before = current.slice(), i = before.findIndex(x => x.cid === openCid);
+  setDecision(openCid, d, $("#note").value.trim());
+  toast(d === "include" ? "Included. Saved on this device." : "Excluded. Saved on this device.");
+  // advance to the next item in the list as it was when opened
+  const nxt = before[i + 1] || null;
+  current = filtered();
+  if (nxt && st.view === "todo") { openCid = nxt.cid; history.replaceState({ cid: nxt.cid }, "", "#" + nxt.cid); }
+  else if (!nxt && st.view === "todo") { return closeSheet(); }
+  fillSheet(); counts(); bar();
+}
+$("#p-inc").onclick = () => decideInSheet("include");
+$("#p-exc").onclick = () => decideInSheet("exclude");
+$("#p-undo").onclick = () => { setDecision(openCid, "", ""); current = filtered(); fillSheet(); counts(); bar(); };
+$("#note").addEventListener("change", () => {
+  const it = byCid[openCid], d = it && decision(it);
+  if (d) setDecision(openCid, d, $("#note").value.trim()), bar();
+});
+$("#close").onclick = () => closeSheet();
+$("#prev").onclick = () => step(-1);
+$("#next").onclick = () => step(1);
+$("#rv-sheet").addEventListener("click", e => { if (e.target.id === "rv-sheet") closeSheet(); });
+document.addEventListener("keydown", e => {
+  if (!openCid || e.target.tagName === "TEXTAREA") return;
+  if (e.key === "Escape") closeSheet(); else if (e.key === "ArrowRight" || e.key === "j") step(1); else if (e.key === "ArrowLeft" || e.key === "k") step(-1);
+  else if (e.key === "i") decideInSheet("include"); else if (e.key === "x") decideInSheet("exclude");
+});
+window.addEventListener("popstate", () => {
+  const cid = location.hash.slice(1);
+  if (cid && byCid[cid]) { pushed = false; openSheet(cid, false); } else { pushed = false; closeSheet(true); }
+});
+
+// ---------- list events ----------
+$("#list").addEventListener("click", e => {
+  const a = e.target.closest("[data-act]");
+  if (a) {
+    const it = byCid[a.dataset.cid], cur = decision(it), want = a.dataset.act;
+    setDecision(it.cid, cur === want && local[it.cid] ? "" : want, noteOf(it));
+    // keep the card visible until the next re-render so a mis-tap can be undone in place
+    refreshCard(it.cid);
+    return;
+  }
+  const o = e.target.closest("[data-open]");
+  if (o) openSheet(o.dataset.open);
+});
+$("#rv-tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  $("#rv-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+  st.view = b.dataset.v; render(); window.scrollTo(0, 0);
+});
+["type", "when", "cluster", "sort"].forEach(k => $("#" + k).onchange = e => { st[k] = e.target.value; render(); });
+$("#q").oninput = e => { st.q = e.target.value.toLowerCase(); render(); };
+
+// ---------- load ----------
 fetch("data.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
   D = d;
+  d.curated.forEach(x => { byCid[x.cid] = x; });
+  // drop local decisions that the server has now applied
+  let changed = false;
+  for (const [cid, v] of Object.entries(local)) {
+    const it = byCid[cid];
+    if (!it || (it.decision === v.d && (it.decision_note || "") === (v.note || ""))) { delete local[cid]; changed = true; }
+  }
+  if (changed) save();
   const cl = {}; d.curated.forEach(x => { if (x.cluster) cl[x.cluster] = (cl[x.cluster] || 0) + 1; });
   $("#cluster").insertAdjacentHTML("beforeend", Object.entries(cl).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<option value="${esc(k)}">${esc(k)} (${n})</option>`).join(""));
   lastDate = d.curated.map(x => x.date).sort().pop() || null;
-  const last = d.runs[d.runs.length - 1] || {};
-  const tonight = d.curated.filter(x => x.date === lastDate).length;
-  const pearls = d.curated.filter(x => x.type !== "pitfall").length;
-  $("#stats").innerHTML = [
-    [tonight, `new ${lastDate ? "on " + lastDate : "tonight"}`],
-    [d.curated.length, `curated in total (${pearls} pearls/practice, ${d.curated.length - pearls} pitfalls)`],
-    [d.queue.length, "waiting to be read"],
-    [(d.harvested.pfd || 0) + (d.harvested.lit || 0), `harvested (${d.harvested.pfd || 0} coroner, ${d.harvested.lit || 0} papers)`],
-    [last.quotes ? `${last.quotes - last.quotes_failed}/${last.quotes}` : "–", "quotes verified, last run"],
-  ].map(([b, s]) => `<div class="r-stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
-  $("#stats").insertAdjacentHTML("afterend", "");
-  document.title = `${tonight} new · Overnight candidates`;
+  if (!Object.keys(local).length && !d.curated.some(x => x.decision)) $("#how").open = true;
+  const todo = d.curated.filter(x => !decision(x)).length;
+  document.title = `${todo} to review · Global Psychiatry Compendium`;
   render();
+  const h = location.hash.slice(1);
+  if (h && byCid[h]) { current = filtered(); openSheet(h, false); }
 }).catch(e => { $("#list").innerHTML = `<p class="r-empty">No overnight data yet (${esc(e)}). It appears after the first nightly run.</p>`; });
 </script>
 </body>

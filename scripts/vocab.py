@@ -117,4 +117,5 @@ VERIFICATION = {
     "partial": "Some claims checked",
     "verified": "Checked against primary source(s)",
     "disputed": "Primary source does not support a claim",
+    "candidate": "Overnight pipeline item: quotes checked word for word against the source, included on review; summary not independently verified",
 }

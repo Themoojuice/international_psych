@@ -13,9 +13,17 @@ No paid API. Two halves:
 `stage.py` is the gate: quotes must appear verbatim in the source or the point is dropped; items
 with no verified quote are dropped; PFD text is de-identified; vocab is enforced. It writes
 `review/data.json` (shown at `/review/` on the Pages site) and `candidates/*.md` in the
-content/items format with `verification: candidate`. Promotion to `content/items/` stays manual.
+content/items format with `verification: candidate`.
+
+**Review and promotion.** On `/review/` the reader marks each curated item Include or Exclude
+(saved in the browser), then Submit opens a pre-filled issue titled "Review decisions ...". When
+the repo owner opens it, `.github/workflows/apply-decisions.yml` runs `decide.py`: decisions go
+into `pipeline-data:decisions.json`, included candidates are copied to `content/items/<cid>.md`
+on main, pipeline items later excluded are removed, Pages redeploys, and the issue is closed.
+Excluded items stay in the curated set so new sources of the same lesson merge into them
+instead of coming back. To re-run one: dispatch the workflow with the issue number.
 
 `pipeline-data` layout: `queue/<src>/` pending, `done/<src>/` decided, `state/` harvested ids,
-`extractions/` decisions per session, `review/data.json`, `candidates/`.
+`extractions/` decisions per session, `decisions.json` reviewer include/exclude, `review/data.json`, `candidates/`.
 
 Local test without network: `harvest.py --pipe /tmp/pipe --pfd-csv all_reports.csv --lit 0`.

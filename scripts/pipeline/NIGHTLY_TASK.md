@@ -24,6 +24,12 @@ cluster. Read it first. If any items show "(no cluster)", give each one a short 
 "clozapine physical health") by writing `pipe/clusters.json` as `{"PFD-2026-0041": "unescorted leave decisions", ...}`.
 Reuse labels; aim for clusters that a psychiatrist would recognise as one recurring lesson.
 
+Items marked `[EXCLUDED by reviewer]` are lessons Dr Brendan has rejected; treat their clusters as
+low value and do not keep near-duplicates of them as new items (set `same_as` or drop). Items
+marked `[INCLUDED on main site]` show what he values; corroborating them with `same_as` is useful.
+`pipe/decisions.json` (written by the apply-decisions workflow) holds the notes he left; leave it
+alone, and never edit `content/items/` from this task.
+
 ## Loop
 
 Work through the queue up to **100 records** or until it is empty. `show.py` serves topic-library
@@ -99,6 +105,10 @@ python3 scripts/pipeline/stage.py --pipe pipe/
 cd pipe && git add -A && git commit -m "Curate $(date +%F): <n> decisions" && git push origin pipeline-data && cd ..
 gh api -X POST repos/themoojuice/international_psych/actions/workflows/pages.yml/dispatches -f ref=main
 ```
+
+If the push is rejected (the review-decisions workflow also writes this branch), run
+`git pull --rebase origin pipeline-data`; on a conflict in `review/` or `candidates/`, take
+either side, re-run `stage.py`, amend and push again. Never drop `decisions.json` changes.
 
 Push only to `pipeline-data`. Never push to `main` or open a PR from this task.
 End with a four-line summary: records decided, items accepted, items merged as corroboration,
