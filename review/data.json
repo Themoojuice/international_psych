@@ -80,12 +80,12 @@
   {
    "file": "2026-12-13-0237.json",
    "date": "2026-12-13",
-   "decided": 80,
-   "kept": 24,
-   "accepted": 16,
+   "decided": 100,
+   "kept": 25,
+   "accepted": 17,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 43,
+   "quotes": 45,
    "quotes_failed": 0,
    "corroborated": 8
   }
@@ -220,6 +220,52 @@
    "corroborating": [],
    "cluster": "ward emergency response",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-mcdonald-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-13",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0144",
+   "id": "pfd-2025-0144",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Re-check a discharge on the day if the family plan falls through, and surface nursing disclosures first",
+   "lesson": "A man detained after a suicide attempt by fire had his detention rescinded and was discharged to his mother's home, which he had said might make him feel worse; he died within 18 hours. The consultant and discharging psychiatrist both said a disclosure he had made to his nurse beforehand would have stopped the discharge had they known. On the day, his mother said she could not collect him or be home, and no one reconsidered; no care coordinator had been allocated. Discharge checklists should require a nursing handover of recent disclosures to the decision-maker and a fresh safety check when day-of arrangements change.",
+   "setting": "Acute psychiatric inpatient unit, east of England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "coercion",
+    "family"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Undisclosed nursing information would have changed the decision",
+     "quote": "Evidence from his responsible consultant psychiatrist and the discharging psychiatrist confirmed that, had they been aware of a disclosure made by [name] to his key worker/nurse prior to discharge, the Section 2 detention would not have been rescinded, he would not have been discharged on 17 October and, accordingly, it is likely that he would not have taken his own life the following day."
+    },
+    {
+     "point": "No reconsideration when the family plan collapsed",
+     "quote": "Failures in discharge planning and execution: specifically, in addition to the features above, a failure to actively reconsider the safety of the discharge on the afternoon of 17 October in light of the disclosure from [name]'s mother that she would not, as had been previously indicated, be able to either collect [name] from the ward or be at her home when he was discharged."
+    }
+   ],
+   "qld": "Directly applicable to revoking treatment authorities and discharge from QLD authorised mental health services; fits a discharge-day huddle with the nurse and family contact.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "rescinding detention",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-turner-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
@@ -12245,6 +12291,167 @@
    "reason": "Private ADHD provider kept prescribing after NHS overdose admission advised stopping; corroborates private-prescriber item",
    "outcome": "merged: same lesson as PFD-2026-0153",
    "cid": "PFD-2026-0153"
+  },
+  {
+   "id": "pfd-2025-0144",
+   "title": "Prevention of Future Deaths report 2025-0144 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-turner-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Neglect finding: detention rescinded without a key disclosure reaching the psychiatrists, and discharge went ahead after the family plan collapsed that day",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0144"
+  },
+  {
+   "id": "pfd-2025-0140",
+   "title": "Prevention of Future Deaths report 2025-0140 (London West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-keen-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Supported accommodation physical observations training; provider-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0139",
+   "title": "Prevention of Future Deaths report 2025-0139 (Swansea and Neath Port Talbot)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rhiannon-williams-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Online suicide forum regulation directed at Ofcom; online means lesson already held",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0137",
+   "title": "Prevention of Future Deaths report 2025-0137 (Dorset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/marta-vento-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Prison release, court information and police offender management; prison and police focused",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0136",
+   "title": "Prevention of Future Deaths report 2025-0136 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-barnes-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Probation information sharing and sentencing loophole; probation-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0133",
+   "title": "Prevention of Future Deaths report 2025-0133 (Kent and Medway)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sean-higgins-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Prison ACCT review practice; prison-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0131",
+   "title": "Prevention of Future Deaths report 2025-0131 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-mcloughlin-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Aviation industry peer support adequacy; occupational, not a mental health service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0130",
+   "title": "Prevention of Future Deaths report 2025-0130 (Yorkshire West Western)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrea-mann-prevention-of-future-deaths-report/",
+   "date": "2026-12-13",
+   "reason": "Under-provision of CMHT appointments; concerns vague and capacity-driven",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43165056",
+   "title": "The 'Missing Ingredient': A Reflection on a Pilot Program Integrating Mental Health Lived-Living Experience Peer Workers Into a Busy Tertiary Emergency Department.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43165056/",
+   "date": "2026-12-13",
+   "reason": "Gold Coast ED peer worker reflection; no outcome reported (worth watching for a later evaluation)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43153381",
+   "title": "Acute kidney injury risk increases before and remains elevated after dementia diagnosis: a nationwide cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153381/",
+   "date": "2026-12-13",
+   "reason": "AKI risk in dementia registry; renal epidemiology, no psychiatric service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43131784",
+   "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
+   "date": "2026-12-13",
+   "reason": "Ketamine TMS-EEG mechanism study; research only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43128783",
+   "title": "Acute Effects of Single Dose Second-generation Antipsychotic Medication on Saccades and Smooth Pursuit Eye Movements in Drug-free Schizophrenia Spectrum Disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128783/",
+   "date": "2026-12-13",
+   "reason": "Eye-tracking after single olanzapine dose; exploratory research",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43110253",
+   "title": "Quality Indicators in Delirium Care: A Systematic Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43110253/",
+   "date": "2026-12-13",
+   "reason": "Systematic review of delirium quality indicators; no evaluated change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43102491",
+   "title": "Construction and Effectiveness of Dementia Prevention Education Programs for Older Adults.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43102491/",
+   "date": "2026-12-13",
+   "reason": "Dementia prevention education measuring attitudes; education-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43098115",
+   "title": "Bipolar intraoperative nerve stimulation shows distinct response patterns compared with monopolar stimulation after median nerve stretch injury in rats.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098115/",
+   "date": "2026-12-13",
+   "reason": "Rat peripheral nerve study; not mental health",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43084905",
+   "title": "The Dutch compulsory care act: Long-term compulsory care before and after mental health law reform.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43084905/",
+   "date": "2026-12-13",
+   "reason": "Dutch compulsory care law reform: seclusion fell sharply and outpatient compulsory medication rose, but observational and not actionable by a QLD service (honest score below bar)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43077022",
+   "title": "The Impact on Relapse Rates of Switching from Oral Therapy to Long-Acting Injectable Antipsychotics in the Treatment of Psychosis: A Real-World Retrospective Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43077022/",
+   "date": "2026-12-13",
+   "reason": "Small selected mirror-image LAI study (n=50); established lesson, strong selection bias",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43074387",
+   "title": "Baseline Depressive Symptoms and Clinical Outcomes of Immune Checkpoint Inhibitor-Based Therapy in Hepatocellular Carcinoma: A Prospective Cohort Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43074387/",
+   "date": "2026-12-13",
+   "reason": "Depression and HCC immunotherapy outcomes; association only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43071948",
+   "title": "Technology Acceptance and Usability of the GuardIO mHealth App Among Persons Living With Dementia or Mild Cognitive Impairment and Their Care Partners: Multimethods Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43071948/",
+   "date": "2026-12-13",
+   "reason": "Dementia location app usability pilot; no service outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43067551",
+   "title": "Foster Care or In-Home Support: Differences in Mental Health Treatment, Education and Crime.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43067551/",
+   "date": "2026-12-13",
+   "reason": "Foster care economics; no service change",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -12976,206 +13183,6 @@
    "year": "2026",
    "journal": "The Gerontologist",
    "preview": "Background and objectives Growing evidence supports the use of arts to improve older adults' psychosocial and spiritual well-being. This study evaluated the effects of an expressive arts-based intervention (EABI) under the train-the-trainer program on depressive symptoms, spiritual well-being, and quality of life of older adults in Hong Kong. Research design and methods In a mixed-methods design, 84 healthcare workers in Hong Kong completed the train-the-trainer program as ambassadors and delivered the 8-week EABI to 915 older adults with mild to moderate depressive symptoms. Older adults completed validated measures of depression, spirituality, and quality of life (QoL) before and after EAB",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43067551",
-   "source": "lit",
-   "title": "Foster Care or In-Home Support: Differences in Mental Health Treatment, Education and Crime.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43067551/",
-   "year": "2026",
-   "journal": "Health economics",
-   "preview": "This study traces the trajectories of children before and after their first involvement with Child Welfare Services (CWS), comparing outcomes for those placed in foster care with those who received home-based services. Leveraging administrative data covering more than 2 decades, we follow these children from infancy through childhood and into adulthood, tracking outcomes in health, education, crime, welfare dependence, and labor market participation. We follow children around the time of their initial CWS contact. We show that children placed in foster care are substantially more likely to receive mental health treatment in the years following the first intervention, with the increase substa",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43071948",
-   "source": "lit",
-   "title": "Technology Acceptance and Usability of the GuardIO mHealth App Among Persons Living With Dementia or Mild Cognitive Impairment and Their Care Partners: Multimethods Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43071948/",
-   "year": "2026",
-   "journal": "JMIR human factors",
-   "preview": "Background Mobile health (mHealth) apps offer a promising approach to support the safety and community mobility of persons living with dementia or mild cognitive impairment (MCI). However, many digital health technologies fail to achieve sustained adoption because acceptance and usability challenges emerge during real-world use. Objective This pilot study evaluated the technology acceptance and usability of the GuardIO mobile app, a smartphone-based location-monitoring system for persons living with dementia or MCI and their care partners. Methods We conducted a multimethod pilot usability evaluation with 12 persons living with dementia or MCI and their 12 care partners (N=24), who used the ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43074387",
-   "source": "lit",
-   "title": "Baseline Depressive Symptoms and Clinical Outcomes of Immune Checkpoint Inhibitor-Based Therapy in Hepatocellular Carcinoma: A Prospective Cohort Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43074387/",
-   "year": "2026",
-   "journal": "Cancer medicine",
-   "preview": "Background The impact of depressive symptoms on treatment efficacy among patients with hepatocellular carcinoma (HCC) who are receiving first-line immunotherapy remains uncertain. Methods This prospective cohort analysis enrolled patients diagnosed with HCC at BCLC Stage B or C, who initiated first-line immune checkpoint inhibitor (ICI)-based therapy at a single center in China between January 1, 2023, and August 31, 2024. Depressive symptoms at baseline were evaluated using the Patient Health Questionnaire-9, with depressive symptoms defined as PHQ-9 ≥ 5, reflecting at least mild depressive symptoms. The primary endpoint of the study was progression-free survival (PFS). Secondary endpoints ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43077022",
-   "source": "lit",
-   "title": "The Impact on Relapse Rates of Switching from Oral Therapy to Long-Acting Injectable Antipsychotics in the Treatment of Psychosis: A Real-World Retrospective Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43077022/",
-   "year": "2026",
-   "journal": "Neurology and therapy",
-   "preview": "Introduction Randomized control trials (RCTs) have shown modest reductions in relapse rates when individuals were switched from oral to long-acting injectable antipsychotics (LAIAs). In a community mental health setting, we studied real-world relapse rates in patients with a history of psychosis before/after switching from oral antipsychotics to LAIAs. Methods Individuals with a past history of psychosis/variable medication concordance who were switched from oral antipsychotics to LAIAs were included. We recorded all relapses before and after switching to LAIAs. Relapse was defined as any psychiatric hospital admission. A multivariable Poisson regression model including drug formulation, age",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43084905",
-   "source": "lit",
-   "title": "The Dutch compulsory care act: Long-term compulsory care before and after mental health law reform.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43084905/",
-   "year": "2026",
-   "journal": "International journal of law and psychiatry",
-   "preview": "Purpose To assess whether the Dutch Compulsory Care Act (Wvggz, 2020) altered long-term compulsory care pathways compared to the former Special Admissions Act (BOPZ,1994). Methods We compared routinely registered long-term authorization cases pre-reform (2015-2018) with care authorization cases post-reform (2021-2024), excluding the transition years 2019 and 2020. Outcomes included prevalence and duration, inpatient and outpatient exposure, seclusion events and hours, and compulsory medication (inpatient and outpatient). Results Involuntary treatment authorisations and patient numbers decreased (2646 to 1833; 831 to 661), while median duration increased (117 to 145 days). Seclusion declined ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43098115",
-   "source": "lit",
-   "title": "Bipolar intraoperative nerve stimulation shows distinct response patterns compared with monopolar stimulation after median nerve stretch injury in rats.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43098115/",
-   "year": "2026",
-   "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
-   "preview": "Background Intraoperative electrical nerve stimulation may help assess the severity and recovery potential of incontinuity peripheral nerve injuries. Although monopolar stimulation has shown prognostic value after nerve stretch injury, the utility of bipolar stimulation remains unclear. This study compared handheld monopolar and bipolar nerve stimulators for acute assessment of recoverable and nonrecoverable stretch injuries in rats. Methods Twenty-two male Sprague-Dawley rats underwent bilateral median nerve exposure. Nerves were assigned to sham control, epineuroclasis, or endoneuroclasis injury. Epineuroclasis represents the first mechanical failure event during stretching and is associat",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43102491",
-   "source": "lit",
-   "title": "Construction and Effectiveness of Dementia Prevention Education Programs for Older Adults.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43102491/",
-   "year": "2026",
-   "journal": "The journal of nursing research : JNR",
-   "preview": "Background As global populations age, dementia among older adults has emerged as a significant public health challenge. The health beliefs and attitudes of older adults play a pivotal role in shaping their preventive health behaviors. Purpose The aim of this study was to develop a Health Belief Model (HBM)-based dementia prevention education program applicable to nursing practice and health promotion. Methods Qualitative interviews and a quasi-experimental design were used in this mixed-methods study. The participants were all community-dwelling older adults over 55 years old. The study was conducted in three phases. In phase 1, the dementia prevention-related perspectives and educational ne",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43110253",
-   "source": "lit",
-   "title": "Quality Indicators in Delirium Care: A Systematic Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43110253/",
-   "year": "2026",
-   "journal": "Journal of the Academy of Consultation-Liaison Psychiatry",
-   "preview": "Background Delirium is associated with substantial morbidity and mortality as well as increased healthcare costs. Rising healthcare expenditures have become a global concern, highlighting the need for quality indicators for medical staff, hospital administrators, and governments to ensure high-quality, efficient delirium care through quality management. Objective The aim of this systematic review was to identify and synthesize quality indicators for delirium care to support quality management at clinical, institutional, and policy levels. Methods This systematic review was conducted in accordance with PRISMA guidelines. Multiple electronic databases were searched to identify studies reportin",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43128783",
-   "source": "lit",
-   "title": "Acute Effects of Single Dose Second-generation Antipsychotic Medication on Saccades and Smooth Pursuit Eye Movements in Drug-free Schizophrenia Spectrum Disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43128783/",
-   "year": "2026",
-   "journal": "Indian journal of psychological medicine",
-   "preview": "Background Eye movement dysfunctions (EMDs) are among the commonly observed features in schizophrenia. However, little is known about how a single dose of antipsychotic medication changes these eye movement patterns in the short term. This study aimed to examine the impact of a single dose of second-generation antipsychotic medication on eye movement parameters. Methods This experimental nonrandomized study employing a pre-post design included 23 individuals with schizophrenia spectrum disorders. Before and after 2 h of receiving a 5 mg dose of olanzapine, participants completed eye-tracking tasks. Cognitive measures (Trail Making Test Part B [TMT-B] and Go/NoGo [GNG] task) and clinical scal",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43131784",
-   "source": "lit",
-   "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
-   "year": "2026",
-   "journal": "Psychiatry research",
-   "preview": "Aim This study investigated whether repeated ketamine treatment alters paired associative stimulation (PAS)-related changes in transcranial magnetic stimulation (TMS)-evoked oscillatory activity in the left dorsolateral prefrontal cortex (DLPFC) of patients with treatment-resistant depression (TRD). Methods We conducted a secondary analysis of a double-blind, randomized, placebo-controlled trial (ketamine, n = 13; placebo, n = 16). Single-pulse TMS combined with electroencephalography (TMS-EEG) was recorded over the left DLPFC before and at 0, 15, and 30 min after PAS, before and after treatment. The primary outcome was the PAS-related change in event-related spectral perturbation (ERSP), ca",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43153381",
-   "source": "lit",
-   "title": "Acute kidney injury risk increases before and remains elevated after dementia diagnosis: a nationwide cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43153381/",
-   "year": "2026",
-   "journal": "Age and ageing",
-   "preview": "Aim To examine temporal patterns of acute kidney injury (AKI) risk before and after dementia diagnosis and across dementia subtypes. Methods In this nationwide population-based matched cohort study, we linked Swedish healthcare registers between 2000 and 2017. Individuals with dementia were matched with controls without dementia by birth year, sex and region of residence. Dementia diagnoses and AKI events were identified using ICD - 10 codes. Flexible parametric survival models were used to estimate time-varying AKI risk from 7 years before to 10 years after dementia diagnosis. Results The study included 846 610 individuals, comprising 219 278 with dementia (mean age at diagnosis 79.9 years;",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43165056",
-   "source": "lit",
-   "title": "The 'Missing Ingredient': A Reflection on a Pilot Program Integrating Mental Health Lived-Living Experience Peer Workers Into a Busy Tertiary Emergency Department.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43165056/",
-   "year": "2026",
-   "journal": "Community mental health journal",
-   "preview": "Lived-living experience peer workers are now well-established across inpatient and community mental health services, but their integration into general emergency departments (EDs) remains largely undescribed. This paper reports on the introduction of a peer worker role into a busy tertiary ED, drawing on first-person reflection from the peer worker alongside feedback from consumers, families, and clinicians. The peer worker's account details the day-to-day practice of the role, including engagement with consumers and families in crisis, a hospitality-informed approach to care, and the management of professional boundaries to protect wellbeing and prevent vicarious trauma. The paper highlight",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0130",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0130 (Yorkshire West Western)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrea-mann-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "The findings made by myself at the inquest include the following;\n1) That during the period of her involvement with the Community Mental Health Trust between the period [date] and [date] the care given to the deceased was limited to 2 appointments only within which she was referred back to her GP for medication adjustment which had been seen to be ineffective, and referral to psychological therapy sessions which had a waiting period of 6 months despite an earlier private consultation having been proved ineffective,\nThat the frequent requests of the deceased and her family for a psychiatric appointment had not been provided to her, with the result that the deceased had to seek a priva",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0131",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0131 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-mcloughlin-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "[name] was an experienced pilot. He was on a training course run by Quadrant which he found stressful and with which he struggled. On the course, mental health issues were discussed. The support offered was through peer support who allow pilots to talk to another pilot who is a trained mental health first aider, but they are not medically trained. Although HM Coroner is of the view that there is great merit in talking through difficulties with those in the same industry, I have concerns that peer support is not adequate support for those who are suffering severe mental health difficulties and suicidal thoughts. It appears that there is not enough support in the industry as a whole for pilots w",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0133",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0133 (Kent and Medway)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sean-higgins-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) Although HMP Rochester had addressed many of the concerns raised by the PPO in advance of the inquest, evidence was given at the inquest that some officers chairing reviews did not read relevant documentation beyond the last ACCT review prior to the review taking place. Although they additionally looked at the last CSIP review where the processes were running in tandem, they did not read the ongoing record or Nomis case notes and were unable to conduct an accurate assessment of risk as a result.\n\n(2) Some of the officers chairing reviews did not understand how to complete the support plan paperwork such that the ACCT was closed when some of the support plans had not started or had not be",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0136",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0136 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-barnes-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "a. Probation staff are not always aware of or have access to relevant and/or specialist medical reports prepared for Liaison and Diversion Service and other bodies including mental health providers.\n\nFurther evidence obtained from HMPPS indicates that reports prepared for Liaison and Diversion Service or mental health service providers by specialist medical practitioners (including learning disability practitioners) may not always be notified to the probation service and that the sharing of such information relies to an extent on ad hoc arrangements. The coroner has been told that this issue has been identified previously in a Serious Further Offences Review.\n\nb. Whether there is sufficient ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0137",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0137 (Dorset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/marta-vento-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) The perpetrator of [name]’s death was a remand prisoner at HMP Winchester between [date] and [date]. He was released on [date] unexpectedly after a video link hearing before the Magistrates Court at which he was sentenced and immediately released.\n\nDuring the period of his remand, the perpetrator was diagnosed with serious mental health illness for which he received medication. This treated his psychotic symptoms, one of which was that he undertook violent acts when unmedicated. During the period of remand he assaulted four individuals, including two prison officers, whilst unmedicated. The evidence revealed that this behaviour would increase a person's risk of harm",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0139",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0139 (Swansea and Neath Port Talbot)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rhiannon-williams-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "[name] accessed an online ‘suicide forum’ where she was able to access information on how to take her own life and where she obtained advice/information on misleading professionals and her family as to her thoughts and intentions. [name] also accessed a social media platform to obtain information about the method [name] used to take her own life. A similar concern was raised by Patricia Harding Senior Coroner for Central and South East Kent in a Prevent Future Death report of 2019 raising a similar concern in respect of ‘suicide forums’. The response from the Department for Digital, Culture, Media & Sport of [date] referred to The Online Harms White Paper. I am aware of The On",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0140",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0140 (London West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-keen-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) During the inquest the court was advised that the untrained support workers at the supported accommodation would conduct physical health checks including taking a temperature, oxygen saturation readings and pulse. The evidence was unclear as to whether blood pressure readings were taken. It was apparent that there was considerable confusion regarding what readings were being obtained, whether or not the readings were within normal limits, and what (if anything) the staff did with the results. The court was advised the thermometer at the home was broken.\n\n(2) There seemed to be a real risk that the observations could give either falsely reassuring information and miss evolving ill-health ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "pfd-2025-0144",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0144 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-turner-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(a) Failures in care planning: specifically, a failure to appropriately update and document matters relating to [name]’s care plan consistent with Trust policy. The last update to his care plan was 12 days prior to discharge.\n\n(b) Failures in documentation: in a number of acknowledged respects the electronic records were inadequate - and inconsistent with EPUT policy - with evidence of the ‘cutting and pasting’ of entries including [name]’s initial 72-hour care plan containing details of another patient entirely.\n\n(c) Failures in risk assessments: specifically, failures to appropriately update and document matters relating to [name]’s risk assessment consistent with Trust policy. Relevant pa",
    "harvested": "2026-12-12"
   }
  ]

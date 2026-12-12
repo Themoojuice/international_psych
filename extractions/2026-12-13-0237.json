@@ -1132,5 +1132,137 @@
    "surprising": 3,
    "transferable": 5
   }
+ },
+ {
+  "id": "pfd-2025-0144",
+  "keep": true,
+  "reason": "Neglect finding: detention rescinded without a key disclosure reaching the psychiatrists, and discharge went ahead after the family plan collapsed that day",
+  "type": "pitfall",
+  "title": "Re-check a discharge on the day if the family plan falls through, and surface nursing disclosures first",
+  "lesson": "A man detained after a suicide attempt by fire had his detention rescinded and was discharged to his mother's home, which he had said might make him feel worse; he died within 18 hours. The consultant and discharging psychiatrist both said a disclosure he had made to his nurse beforehand would have stopped the discharge had they known. On the day, his mother said she could not collect him or be home, and no one reconsidered; no care coordinator had been allocated. Discharge checklists should require a nursing handover of recent disclosures to the decision-maker and a fresh safety check when day-of arrangements change.",
+  "setting": "Acute psychiatric inpatient unit, east of England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "coercion",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Undisclosed nursing information would have changed the decision",
+    "quote": "Evidence from his responsible consultant psychiatrist and the discharging psychiatrist confirmed that, had they been aware of a disclosure made by Darren to his key worker/nurse prior to discharge, the Section 2 detention would not have been rescinded, he would not have been discharged on 17 October and, accordingly, it is likely that he would not have taken his own life the following day."
+   },
+   {
+    "point": "No reconsideration when the family plan collapsed",
+    "quote": "Failures in discharge planning and execution: specifically, in addition to the features above, a failure to actively reconsider the safety of the discharge on the afternoon of 17 October in light of the disclosure from Darren's mother that she would not, as had been previously indicated, be able to either collect Darren from the ward or be at her home when he was discharged."
+   }
+  ],
+  "qld_transferability": "Directly applicable to revoking treatment authorities and discharge from QLD authorised mental health services; fits a discharge-day huddle with the nurse and family contact.",
+  "cluster": "rescinding detention",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0140",
+  "keep": false,
+  "reason": "Supported accommodation physical observations training; provider-specific"
+ },
+ {
+  "id": "pfd-2025-0139",
+  "keep": false,
+  "reason": "Online suicide forum regulation directed at Ofcom; online means lesson already held"
+ },
+ {
+  "id": "pfd-2025-0137",
+  "keep": false,
+  "reason": "Prison release, court information and police offender management; prison and police focused"
+ },
+ {
+  "id": "pfd-2025-0136",
+  "keep": false,
+  "reason": "Probation information sharing and sentencing loophole; probation-only"
+ },
+ {
+  "id": "pfd-2025-0133",
+  "keep": false,
+  "reason": "Prison ACCT review practice; prison-only"
+ },
+ {
+  "id": "pfd-2025-0131",
+  "keep": false,
+  "reason": "Aviation industry peer support adequacy; occupational, not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2025-0130",
+  "keep": false,
+  "reason": "Under-provision of CMHT appointments; concerns vague and capacity-driven"
+ },
+ {
+  "id": "lit-43165056",
+  "keep": false,
+  "reason": "Gold Coast ED peer worker reflection; no outcome reported (worth watching for a later evaluation)"
+ },
+ {
+  "id": "lit-43153381",
+  "keep": false,
+  "reason": "AKI risk in dementia registry; renal epidemiology, no psychiatric service change"
+ },
+ {
+  "id": "lit-43131784",
+  "keep": false,
+  "reason": "Ketamine TMS-EEG mechanism study; research only"
+ },
+ {
+  "id": "lit-43128783",
+  "keep": false,
+  "reason": "Eye-tracking after single olanzapine dose; exploratory research"
+ },
+ {
+  "id": "lit-43110253",
+  "keep": false,
+  "reason": "Systematic review of delirium quality indicators; no evaluated change"
+ },
+ {
+  "id": "lit-43102491",
+  "keep": false,
+  "reason": "Dementia prevention education measuring attitudes; education-only"
+ },
+ {
+  "id": "lit-43098115",
+  "keep": false,
+  "reason": "Rat peripheral nerve study; not mental health"
+ },
+ {
+  "id": "lit-43084905",
+  "keep": false,
+  "reason": "Dutch compulsory care law reform: seclusion fell sharply and outpatient compulsory medication rose, but observational and not actionable by a QLD service (honest score below bar)"
+ },
+ {
+  "id": "lit-43077022",
+  "keep": false,
+  "reason": "Small selected mirror-image LAI study (n=50); established lesson, strong selection bias"
+ },
+ {
+  "id": "lit-43074387",
+  "keep": false,
+  "reason": "Depression and HCC immunotherapy outcomes; association only"
+ },
+ {
+  "id": "lit-43071948",
+  "keep": false,
+  "reason": "Dementia location app usability pilot; no service outcome"
+ },
+ {
+  "id": "lit-43067551",
+  "keep": false,
+  "reason": "Foster care economics; no service change"
  }
 ]
