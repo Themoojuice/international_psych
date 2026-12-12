@@ -2,9 +2,9 @@
  "meta": {
   "title": "Global Psychiatry Compendium",
   "counts": {
-   "practice-point": 81,
-   "pearl": 57,
-   "pitfall": 82
+   "practice-point": 84,
+   "pearl": 61,
+   "pitfall": 103
   }
  },
  "vocab": {
@@ -369,9 +369,9 @@
     "PP10",
     "CP34",
     "CP51",
-    "PF22",
-    "PF52",
-    "PFD-2025-0278"
+    "LIT-42648300",
+    "LIT-42837971",
+    "PF22"
    ]
   },
   {
@@ -499,10 +499,10 @@
    "related": [
     "CP34",
     "CP6",
+    "LIT-42648300",
     "PF22",
     "PF50",
-    "PF52",
-    "PF57"
+    "PF52"
    ]
   },
   {
@@ -664,10 +664,10 @@
    "related": [
     "PF44",
     "PFD-2026-0260",
+    "LIT-42648300",
     "PFD-2025-0314",
-    "PFD-2025-0424",
-    "PFD-2025-0615",
-    "PFD-2026-0070"
+    "PFD-2025-0317",
+    "PFD-2025-0424"
    ]
   },
   {
@@ -699,6 +699,7 @@
    "body": "Individuals of African, Middle Eastern, and West Indian descent with the Duffy-null genotype (Fy(a-/b-)) carry baseline ANCs < 1.5 × 10<sup>9</sup>/L with zero added infection risk. While the US FDA revised clozapine rules in 2015 to drop total WBC checks and lower BEN cessation to < 500/μL, a UK audit (n = 2,020) found 42% of Black patients permanently barred on the Central Non-Rechallenge Database actually had unrecognized BEN.",
    "related": [
     "PFD-2025-0424",
+    "PFD-2025-0470",
     "PFD-2026-0216",
     "PP1"
    ]
@@ -1109,6 +1110,7 @@
     "CP16",
     "CP53",
     "PF35",
+    "PFD-2025-0556",
     "PP34"
    ]
   },
@@ -1187,7 +1189,10 @@
    "sources": [],
    "added": "2026-11-28",
    "body": "Across PICUs from Tokyo to London to Cairns, the vast majority of preventable physical restraints begin with staff crowding, competing verbal commands, and avoidable ego battles `(recalled)`.",
-   "related": []
+   "related": [
+    "PFD-2025-0399",
+    "PFD-2026-0241"
+   ]
   },
   {
    "id": "PP31",
@@ -1220,9 +1225,9 @@
     "PF25",
     "PF24",
     "CP7",
+    "LIT-42238971",
     "PF16",
-    "PF31",
-    "PF59"
+    "PF31"
    ]
   },
   {
@@ -1253,10 +1258,12 @@
    "top10": 2,
    "top10Rationale": "The single biggest overdue correction in everyday psychopharmacology. Linear tapering mistakes a predictable 58% SERT-occupancy cliff for \"proof of chronic relapsing illness,\" trapping millions of people on lifelong maintenance drugs they no longer need.",
    "related": [
+    "PFD-2025-0542",
+    "PFD-2025-0549",
+    "PFD-2025-0556",
     "PFD-2026-0013",
-    "PFD-2026-0153",
-    "PFD-2026-0156",
-    "PFD-2026-0216"
+    "PFD-2026-0127",
+    "PFD-2026-0153"
    ]
   },
   {
@@ -1314,6 +1321,7 @@
     "CP16",
     "CP53",
     "PF35",
+    "PFD-2025-0556",
     "PP27"
    ]
   },
@@ -1561,10 +1569,10 @@
    "related": [
     "PF46",
     "PP44",
+    "LIT-42238971",
     "PF37",
     "PF45",
-    "PF47",
-    "PP46"
+    "PF47"
    ]
   },
   {
@@ -1698,9 +1706,9 @@
     "PF37",
     "PF45",
     "CP41",
+    "LIT-42238971",
     "PF46",
-    "PF47",
-    "PP42"
+    "PF47"
    ]
   },
   {
@@ -2005,8 +2013,8 @@
     "PP56",
     "PF22",
     "PF52",
-    "PP3",
-    "PP43"
+    "PFD-2026-0288",
+    "PP3"
    ]
   },
   {
@@ -2038,9 +2046,9 @@
     "CP34",
     "PP55",
     "CP6",
+    "LIT-42648300",
     "PF50",
-    "PP58",
-    "PP59"
+    "PP58"
    ]
   },
   {
@@ -2071,11 +2079,11 @@
    "body": "Championed across DACH units (Wirz-Justice, Cajochen), combining therapeutic sleep deprivation (*Wachtherapie*) with sleep phase advance and morning bright light acts as a rapid, benign, medication-compatible circadian reset for severe unipolar and bipolar depression.",
    "related": [
     "PF47",
+    "LIT-42238971",
     "PF37",
     "PF45",
     "PF46",
-    "PP42",
-    "PP46"
+    "PP42"
    ]
   },
   {
@@ -2107,9 +2115,9 @@
     "PF50",
     "CP32",
     "CP6",
+    "LIT-42648300",
     "PP56",
-    "PP59",
-    "PP62"
+    "PP59"
    ]
   },
   {
@@ -2140,11 +2148,11 @@
    "body": "Brazilian Psychosocial Care Centers run 24/7 territorial crisis stabilization (up to 14-day stays) embedded inside local neighborhoods; downtown São Paulo evaluations resolved 86.6% of acute substance/psychiatric crises without hospital transfer while sharply lowering 30-day crack, alcohol, and cannabis use (p < 0.001).",
    "related": [
     "CP6",
+    "LIT-42648300",
     "PF50",
+    "PFD-2025-0455",
     "PP56",
-    "PP58",
-    "PP62",
-    "PP69"
+    "PP58"
    ]
   },
   {
@@ -2243,10 +2251,10 @@
    "related": [
     "PP6",
     "CP6",
+    "LIT-42648300",
     "PF48",
     "PF50",
-    "PP56",
-    "PP58"
+    "PP56"
    ]
   },
   {
@@ -2349,8 +2357,8 @@
     "PF49",
     "PP80",
     "CP52",
-    "PF44",
-    "PF59"
+    "LIT-42837971",
+    "PF44"
    ]
   },
   {
@@ -2441,12 +2449,12 @@
    "added": "2026-11-28",
    "body": "Scotland's national DBI program trains frontline ED, police, ambulance, and NHS 24 staff to deliver a compassionate Level 1 response and refer non-emergent emotional pain to third-sector Level 2 workers who make contact within 24 hours for up to 14 consecutive days of practical problem-solving and future distress planning (averaging ≈ 1,500 referrals/month with significant pre–post CORE-OM distress drops).",
    "related": [
+    "PFD-2025-0317",
+    "PFD-2025-0455",
     "PFD-2025-0615",
-    "PFD-2026-0268",
-    "PFD-2026-0387",
-    "PF14",
-    "PF44",
-    "PFD-2025-0255"
+    "PFD-2026-0023",
+    "PFD-2026-0193",
+    "PFD-2026-0268"
    ]
   },
   {
@@ -2639,9 +2647,9 @@
     "PF5",
     "PF63",
     "CP6",
+    "LIT-42648300",
     "PF50",
-    "PP56",
-    "PP58"
+    "PP56"
    ]
   },
   {
@@ -2846,6 +2854,73 @@
    ]
   },
   {
+   "id": "LIT-23010488",
+   "type": "practice-point",
+   "title": "Titrate clozapine slowly and avoid starting valproate during the first month",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "AU"
+   ],
+   "regions": [
+    "oceania"
+   ],
+   "themes": [
+    "clozapine",
+    "physical"
+   ],
+   "evidence": "registry",
+   "programs": [],
+   "provenance": "pipeline-lit",
+   "verification": "candidate",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/23010488/",
+    "https://doi.org/10.1016/j.schres.2012.08.018"
+   ],
+   "added": "2026-12-11",
+   "body": "An Australian case-control study of 105 clozapine myocarditis cases and 296 controls found risk rose 26% for each extra 250 mg given in the first nine days, more than doubled with concomitant sodium valproate (OR 2.59), and rose 31% per decade of age. Onset fell between days 10 and 33, supporting monitoring to day 28.\n\n**Supporting quotes from the source:**\n\n- Faster titration and valproate both raised risk\n  > In multivariate analysis, the risk of myocarditis increased by 26% for each additional 250mg of clozapine administered in the first nine days of clozapine titration (odds ratio 1.26; 95% confidence interval 1.02-1.55; p=0.03) and concomitant sodium valproate more than doubled the risk (2.59; 1.51-4.42; 0.001).\n- Practical recommendation\n  > Clozapine should be initiated by slow dose titration and sodium valproate is best avoided, if clinically feasible, during this period.\n\n**Transferability to QLD (judgement):** Australian data, Australian monitoring regime; fully applicable. Worth building into inpatient titration charts, where pressure to reach target dose quickly is greatest.",
+   "related": [
+    "LIT-42238971",
+    "PFD-2025-0470"
+   ]
+  },
+  {
+   "id": "LIT-42238971",
+   "type": "practice-point",
+   "title": "Do not screen for depression without a plan to act on the result",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "AU"
+   ],
+   "regions": [
+    "oceania"
+   ],
+   "themes": [
+    "mood",
+    "physical",
+    "clinical-skills"
+   ],
+   "evidence": "evaluation",
+   "programs": [],
+   "provenance": "pipeline-lit",
+   "verification": "candidate",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42238971/",
+    "https://doi.org/10.1097/pr9.0000000000001453"
+   ],
+   "added": "2026-12-11",
+   "body": "In 1779 patients at an Australian persistent pain service, quasi-randomly allocated to complete the PHQ-9 or a pain-knowledge questionnaire, mood improved in both groups at six months but less in the PHQ-9 group (mean difference 0.7 on a 0-10 scale). The difference persisted after blocking the effects of referral to, or engagement with, psychological care. The effect is small and the outcome a single-item rating, but it argues against screening as a ritual detached from a clinical response.\n\n**Supporting quotes from the source:**\n\n- The PHQ-9 group improved less at six months\n  > At 6-month follow-up, mood numerical rating scale scores improved in both groups (PHQ-9 group [n = 886] = -1.3 points [SD = 1.3]; pain-knowledge questionnaire group [n = 893] = -2.0 points [SD = 1.8]); the PHQ-9 group reported less improvement (mean difference = 0.7/10 points, 95% CI = 0.5-0.8).\n- The effect was not explained by referral or engagement with psychological care\n  > Exposure to screening had smaller reduction in depressive symptoms 6 months later than those who completed a pain-knowledge questionnaire, regardless of referral for, or engagement with, psychological care.\n\n**Transferability to QLD (judgement):** Relevant to QLD persistent pain services and CL psychiatry advising on screening. Allocation was quasi-random and the effect small, so treat it as a caution rather than proof of harm; the practical point is to frame and discuss screening results rather than collect them.",
+   "related": [
+    "CP52",
+    "LIT-23010488",
+    "PF25",
+    "PP31",
+    "CP11",
+    "PF37"
+   ]
+  },
+  {
    "id": "LIT-42662472",
    "type": "practice-point",
    "title": "Prepare community teams for heatwaves in clients on antipsychotics",
@@ -2879,6 +2954,42 @@
     "CP4",
     "CP55",
     "PF31"
+   ]
+  },
+  {
+   "id": "LIT-42837971",
+   "type": "practice-point",
+   "title": "Name delirium explicitly in notes and handover, and prepare families, with audit and feedback",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "AU"
+   ],
+   "regions": [
+    "oceania"
+   ],
+   "themes": [
+    "organic",
+    "family",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "programs": [],
+   "provenance": "pipeline-lit",
+   "verification": "candidate",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42837971/",
+    "https://doi.org/10.1016/j.aucc.2026.101704"
+   ],
+   "added": "2026-12-12",
+   "body": "In a 48-bed Australian quaternary ICU, chart review found probable delirium in 65% of sampled admissions but the word 'delirium' documented in only 23%. A nurse-led, consumer co-designed program (champions, bedside prompts, standard terminology, a family admission pack and 'This is Me' tool, audit and feedback) raised shifts meeting all CAM-ICU documentation requirements from 26.5% to 65.9%. Outcomes are process measures only.\n\n**Supporting quotes from the source:**\n\n- Delirium present but rarely named\n  > In our 48-bed intensive care unit (ICU), baseline chart review identified probable delirium in 65% of sampled admissions, yet the term \"delirium\" was documented in only 23% of medical records.\n- Screening documentation reliability more than doubled\n  > Confusion Assessment Method for the ICU screening documentation reliability improved significantly: shifts meeting all documentation requirements increased from 26.5% to 65.9%\n\n**Transferability to QLD (judgement):** Same health system structure and same national delirium clinical care standard (ACSQHC), so it transfers directly; C-L teams can borrow the explicit-naming and family-preparation components for medical wards. No patient-outcome data.",
+   "related": [
+    "PF39",
+    "PF44",
+    "PF64",
+    "PP65",
+    "LIT-42648300",
+    "PFD-2025-0615"
    ]
   },
   {
@@ -3050,12 +3161,12 @@
    "added": "2026-11-28",
    "body": "WHO Mental Health Atlas 2024 data confirm that globally, **more than one in five** psychiatric hospital admissions still last longer than a full year.",
    "related": [
+    "LIT-42648300",
     "PF50",
     "PP56",
     "PP58",
     "PP59",
-    "PP62",
-    "PP69"
+    "PP62"
    ]
   },
   {
@@ -3200,7 +3311,9 @@
    "sources": [],
    "added": "2026-11-28",
    "body": "Whether staring down bipolar mania, psychotic decompensation, or severe depression, restoring circadian sleep architecture frequently halts escalation faster than chasing cognitive or delusional content `(recalled)`.",
-   "related": []
+   "related": [
+    "LIT-42238971"
+   ]
   },
   {
    "id": "CP12",
@@ -3327,6 +3440,7 @@
    "related": [
     "CP53",
     "PF35",
+    "PFD-2025-0556",
     "PP27",
     "PP34"
    ]
@@ -3845,8 +3959,8 @@
     "PP56",
     "PF22",
     "PF52",
-    "PP3",
-    "PP43"
+    "PFD-2026-0288",
+    "PP3"
    ]
   },
   {
@@ -4430,6 +4544,7 @@
    "body": "For Aboriginal patients, establishing reciprocal human relatedness first (*Social Yarn*, Lin, Green & Bessarab) directly governs whether the subsequent *Diagnostic* and *Management Yarns* yield truthful clinical history and adherence.",
    "related": [
     "CP43",
+    "LIT-42238971",
     "PF49",
     "PP65",
     "PP80"
@@ -4533,6 +4648,101 @@
    ]
   },
   {
+   "id": "LIT-23771480",
+   "type": "pearl",
+   "title": "Six Core Strategies halved seclusion in high-security wards without raising violence",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "FI"
+   ],
+   "regions": [
+    "nordic"
+   ],
+   "themes": [
+    "coercion"
+   ],
+   "evidence": "rct",
+   "programs": [],
+   "provenance": "pipeline-lit",
+   "verification": "candidate",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/23771480/",
+    "https://doi.org/10.1176/appi.ps.201200393",
+    "https://pubmed.ncbi.nlm.nih.gov/21272110/"
+   ],
+   "added": "2026-12-11",
+   "body": "In a Finnish national secure hospital, four high-security wards for men with psychosis were randomised; intervention wards trained staff, patients and doctors in the Six Core Strategies for six months, then ran six months of supervised implementation. Patient-days with seclusion, restraint or room observation fell from 30% to 15%, with no rise in violence. It answers the usual objection that coercion reduction is unsafe in the most violent populations.\n\n**Supporting quotes from the source:**\n\n- Six months training then six months supervised implementation\n  > In the intervention wards, staff, patients, and doctors were trained for six months in applying six core strategies to prevent seclusion-restraint; six months of supervised intervention followed.\n- No increase in violence\n  > Seclusion and restraint were prevented without an increase of violence in wards for men with schizophrenia and violent behavior.\n\n**Also seen in 1 other source(s):**\n\n- https://pubmed.ncbi.nlm.nih.gov/21272110/\n\n**Transferability to QLD (judgement):** Relevant to QLD high secure and forensic units, where seclusion rates are highest and the safety objection is strongest. Small trial (four wards), so treat as proof of feasibility rather than an effect size.",
+   "related": []
+  },
+  {
+   "id": "LIT-26166187",
+   "type": "pearl",
+   "title": "Implement the ten Safewards interventions to cut ward conflict and containment",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "coercion"
+   ],
+   "evidence": "rct",
+   "programs": [],
+   "provenance": "pipeline-lit",
+   "verification": "candidate",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/26166187/",
+    "https://doi.org/10.1016/j.ijnurstu.2015.05.001"
+   ],
+   "added": "2026-12-11",
+   "body": "A pragmatic cluster RCT across 31 acute wards in 15 English hospitals tested the ten Safewards interventions, which target staff-patient relationships. On shifts with incidents, conflict events fell by 15% and containment events (including restraint, seclusion and PRN) by 23.2% relative to a control intervention.\n\n**Supporting quotes from the source:**\n\n- Containment fell by about a quarter and conflict by 15%\n  > The rate of containment events for the experimental intervention was reduced by 23.2% (95% CI 9.9-35.5%).\n- The mechanism is relational and low cost\n  > Simple interventions aiming to improve staff relationships with patients can reduce the frequency of conflict and containment.\n\n**Transferability to QLD (judgement):** Directly transferable; Safewards has been rolled out in Victoria and parts of QLD, and fits the MHA 2016 Chief Psychiatrist policy on reducing seclusion and restraint. The useful question for a QLD unit is fidelity: which of the ten are actually running.",
+   "related": [
+    "PFD-2025-0255",
+    "PFD-2025-0278",
+    "PFD-2025-0297",
+    "PFD-2025-0399",
+    "PFD-2026-0138",
+    "PFD-2026-0241"
+   ]
+  },
+  {
+   "id": "LIT-30102174",
+   "type": "pearl",
+   "title": "Offer peer-led recovery workbook sessions on discharge from home treatment",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "task-shifting",
+    "community"
+   ],
+   "evidence": "rct",
+   "programs": [],
+   "provenance": "pipeline-lit",
+   "verification": "candidate",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/30102174/",
+    "https://doi.org/10.1016/s0140-6736(18)31470-3"
+   ],
+   "added": "2026-12-11",
+   "body": "In an RCT across six English crisis resolution teams (n=441), up to ten sessions with a peer support worker completing a personal recovery workbook, including recovery goals and a crisis plan, reduced readmission to acute care within a year from 38% to 29% compared with the workbook posted alone. Confidence intervals were wide but the intervention is cheap and uses an existing workforce.\n\n**Supporting quotes from the source:**\n\n- Up to ten peer sessions working through a recovery workbook and crisis plan\n  > Participants in the intervention group were offered up to ten sessions with a peer support worker who supported them in completing a personal recovery workbook, including formulation of personal recovery goals and crisis plans.\n- Readmission within one year fell from 38% to 29%\n  > 64 (29%) of 218 participants in the intervention versus 83 (38%) of 216 in the control group were readmitted to acute care within 1 year (odds ratio 0·66, 95% CI 0·43-0·99; p=0·0438).\n\n**Transferability to QLD (judgement):** Maps directly onto QLD acute care teams and peer workforce. The control arm (workbook by post) shows the active ingredient is the peer contact, not the document.",
+   "related": [
+    "LIT-42648300",
+    "PFD-2025-0278",
+    "PFD-2025-0549",
+    "PFD-2026-0185"
+   ]
+  },
+  {
    "id": "LIT-35662314",
    "type": "pearl",
    "title": "Use peer workers to help patients complete and share psychiatric advance directives",
@@ -4559,6 +4769,43 @@
    "added": "2026-12-11",
    "body": "In a 7-site French RCT of 394 adults with schizophrenia, bipolar I or schizoaffective disorder and a compulsory admission in the past year, a trained peer worker helped complete a psychiatric advance directive and share it with relatives and psychiatrists. Compulsory admission at 12 months fell from 39.9% to 27.0%, with no change in overall admissions, and gains in empowerment and recovery scores.\n\n**Supporting quotes from the source:**\n\n- Peer worker assists completion and sharing of the directive\n  > The PW-PAD group was invited to fill out a PAD form and meet a peer worker who was trained to assist in completing and sharing the form with relatives and psychiatrists.\n- Compulsory admission fell by 13 percentage points\n  > In the PW-PAD group, 27.0% had compulsory admissions compared with 39.9% in the control group (risk difference, -0.13; 95% CI, -0.22 to -0.04; P = .007).\n\n**Transferability to QLD (judgement):** Strong fit: the Mental Health Act 2016 requires advance health directives to be considered before and during treatment authorities, and QLD services already employ peer workers. The gap is usually that directives are never written or never reach the treating team; a peer-facilitated pathway after an involuntary admission is cheap to pilot.",
    "related": []
+  },
+  {
+   "id": "LIT-42648300",
+   "type": "pearl",
+   "title": "Open Dialogue did not delay relapse but cut admissions in a cluster RCT",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "service",
+    "family",
+    "community"
+   ],
+   "evidence": "rct",
+   "programs": [],
+   "provenance": "pipeline-lit",
+   "verification": "candidate",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42648300/",
+    "https://doi.org/10.1016/s2215-0366(26)00229-4",
+    "https://pubmed.ncbi.nlm.nih.gov/30253321/"
+   ],
+   "added": "2026-12-09",
+   "body": "In ODDESSI, 494 adults presenting in crisis across five NHS trusts were cluster-randomised to Open Dialogue (network meetings with family and two continuous practitioners) or usual functional team care. Time to relapse did not differ (HR 0.95, 95% CI 0.67-1.32), but Open Dialogue was associated with lower probability of inpatient admission and re-referral, better self-rated recovery, quality of life and satisfaction, and no safety concerns. Positive findings are secondary outcomes.\n\n**Supporting quotes from the source:**\n\n- Primary outcome null\n  > Of these, 174 (78%) in the treatment as usual group and 225 (83%) in the Open Dialogue group recovered and had data enabling relapse determination; there was no significant difference between groups on the primary outcome of time to relapse following initial recovery (marginal hazard ratio 0·95 [95% CI 0·67-1·32]).\n- Secondary benefits\n  > For secondary outcomes, Open Dialogue was associated with significantly lower probabilities of psychiatric inpatient admission and re-referral to crisis care or secondary mental health services, and with improvements in self-rated recovery, health-related quality of life, and satisfaction with services.\n\n**Also seen in 1 other source(s):**\n\n- https://pubmed.ncbi.nlm.nih.gov/30253321/\n\n**Transferability to QLD (judgement):** The first large trial of Open Dialogue; relevant to QLD acute care team and family-inclusive practice. Bed-use reduction is worth piloting, but the primary null and whole-service retraining cost mean a staged pilot rather than system adoption.",
+   "related": [
+    "PFD-2025-0278",
+    "PFD-2025-0615",
+    "PFD-2026-0260",
+    "PFD-2026-0268",
+    "LIT-30102174",
+    "PF44"
+   ]
   },
   {
    "id": "LIT-43061337",
@@ -5014,10 +5261,10 @@
    "related": [
     "PF31",
     "PFD-2025-0255",
+    "PFD-2025-0262",
     "PFD-2025-0297",
-    "PFD-2025-0615",
-    "PFD-2026-0052",
-    "PFD-2026-0156"
+    "PFD-2025-0317",
+    "PFD-2025-0322"
    ]
   },
   {
@@ -5237,10 +5484,10 @@
    "related": [
     "PF52",
     "CP34",
+    "PFD-2026-0288",
     "PP3",
     "PP43",
-    "PP55",
-    "PP7"
+    "PP55"
    ]
   },
   {
@@ -5335,9 +5582,9 @@
     "PP31",
     "PF24",
     "CP7",
+    "LIT-42238971",
     "PF16",
-    "PF31",
-    "PF59"
+    "PF31"
    ]
   },
   {
@@ -5562,6 +5809,8 @@
    "body": "Active IV stimulant chaos needs containment first, but registry cohorts consistently demonstrate that treating underlying ADHD (especially with long-acting prodrugs like lisdexamfetamine or OROS-methylphenidate) *lowers* substance relapse, accidents, and criminality compared to leaving executive dysfunction untreated `(recalled)`.",
    "related": [
     "PF59",
+    "PFD-2025-0542",
+    "PFD-2026-0127",
     "PFD-2026-0156",
     "PP40"
    ]
@@ -5620,6 +5869,7 @@
    "related": [
     "CP16",
     "CP53",
+    "PFD-2025-0556",
     "PP27",
     "PP34"
    ]
@@ -5687,9 +5937,9 @@
     "PF45",
     "PP46",
     "CP41",
+    "LIT-42238971",
     "PF46",
-    "PF47",
-    "PP42"
+    "PF47"
    ]
   },
   {
@@ -5754,6 +6004,7 @@
    "added": "2026-11-28",
    "body": "Originally developed in Russia and sold online as a GABA<sub>B</sub> agonist \"nootropic\" (Schedule 9 prohibited in Australia since 2018 `(recalled)`, so rarely volunteered), abrupt cessation—usually within 24 hours, even after 1 g/day for 10 days, though severe cases average 12.4 g/day—triggers a 2–4 week syndrome of hallucinations, disorganization, severe agitation, **inducible clonus**, and seizures.",
    "related": [
+    "LIT-42837971",
     "PF59",
     "PP40",
     "CP37",
@@ -5926,9 +6177,9 @@
     "PP47",
     "CP41",
     "PP12",
-    "PFD-2025-0314",
-    "PFD-2025-0615",
-    "PFD-2026-0153"
+    "LIT-42648300",
+    "LIT-42837971",
+    "PFD-2025-0314"
    ]
   },
   {
@@ -5960,9 +6211,9 @@
     "PF37",
     "PP46",
     "CP41",
+    "LIT-42238971",
     "PF46",
-    "PF47",
-    "PP42"
+    "PF47"
    ]
   },
   {
@@ -5992,11 +6243,11 @@
    "body": "Dark therapy is an active neurobiological lever, not a placebo; two patients in Henriksen's small RCT flipped into acute (rapidly reversible) depressive symptoms on 1800–0800 orange lenses.",
    "related": [
     "PP42",
+    "LIT-42238971",
     "PF37",
     "PF45",
     "PF47",
-    "PP46",
-    "PP57"
+    "PP46"
    ]
   },
   {
@@ -6026,11 +6277,11 @@
    "body": "Total sleep deprivation delivers dramatic 24-hour antidepressant lift, but relapse after the first recovery sleep is routine `(recalled)` unless stabilized inside full **Triple Chronotherapy** (sleep phase advance + morning bright light + pharmacotherapy).",
    "related": [
     "PP57",
+    "LIT-42238971",
     "PF37",
     "PF45",
     "PF46",
-    "PP42",
-    "PP46"
+    "PP42"
    ]
   },
   {
@@ -6202,7 +6453,7 @@
     "PF22",
     "PF36",
     "CP34",
-    "PP3"
+    "PFD-2026-0288"
    ]
   },
   {
@@ -6597,7 +6848,7 @@
     "PF59",
     "PF49",
     "CP43",
-    "PP64"
+    "LIT-42837971"
    ]
   },
   {
@@ -6656,11 +6907,45 @@
    "body": "A voluntary inpatient with high self-harm risk who had already self-poisoned with an internet-sourced chemical acquired more on the ward and took some; staff knew she still held it but managed this conservatively because she was informal and had capacity, and she died from a hidden supply. Informal status does not prevent a search, removal or reconsidering legal status; an MDT reading of overdoses as 'communication' should not displace means removal when the agent is rapidly lethal.\n\n**Supporting quotes from the source:**\n\n- Further supply obtained and taken on the ward\n  > In [date], the deceased had acquired a further quantity of [REDACTED] whilst on ward and self-ingested a small quantity by reason of an act of self-harm, informing healthcare staff of her actions resulting in medical intervention.\n- Known possession managed conservatively because of voluntary status\n  > Healthcare staff were aware of the deceased’s ongoing possession of [REDACTED] and the high risk of self-harm with significant risk of deliberate or inadvertent overdose and her presumed or known possession of [REDACTED] was managed conservatively by reason of the deceased’s status as a voluntary inpatient who had been continually assessed to have capacity.\n\n**Transferability to QLD (judgement):** Directly relevant: QLD units hold many voluntary patients and the Mental Health Act 2016 permits searches of involuntary patients, while voluntary patients can be asked to surrender items or reassessed; the lesson is not to let legal status stand in for a means-removal plan.",
    "related": [
     "PFD-2025-0297",
+    "PFD-2026-0288",
+    "LIT-26166187",
     "PF14",
-    "PFD-2025-0278",
+    "PFD-2025-0262",
+    "PFD-2025-0278"
+   ]
+  },
+  {
+   "id": "PFD-2025-0262",
+   "type": "pitfall",
+   "title": "Explore, don't just accept, a refusal to tell family about discharge after a crisis",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "family",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/callum-hargreaves-4-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-12",
+   "body": "After police removed a man from a cliff edge, a Mental Health Act assessment did not detain him and he declined to have his mother told of his discharge; clinicians accepted this without exploring it, while she had been told he would be kept safe. He died the next day. When the assessing team has few levers, ask why the patient refuses, encourage consent, warn of the risk, and record the reasoning for both the non-admission and the confidentiality decision.\n\n**Supporting quotes from the source:**\n\n- Refusal accepted without enquiry\n  > There was no evidence that this decision by [name] was explored or tested by the clinicians – instead it simply appeared to have been accepted by the clinicians without further enquiry.\n- Professional guidance supports exploring refusal\n  > If an adult patient who has capacity to make the decision refuses to consent to information being disclosed that you consider necessary for their protection, you should explore their reasons for this.\n\n**Transferability to QLD (judgement):** The Mental Health Act 2016 and Hospital and Health Boards Act permit disclosure to family to lessen a serious risk; the lesson is the habit of exploring refusal and documenting it, which transfers directly to QLD acute assessments.",
+   "related": [
+    "PFD-2025-0571",
     "PFD-2025-0615",
     "PFD-2026-0052",
-    "PFD-2026-0156"
+    "PFD-2026-0268",
+    "LIT-42648300",
+    "PF14"
    ]
   },
   {
@@ -6690,12 +6975,12 @@
    "added": "2026-12-12",
    "body": "A tribunal ended detention of a paranoid, substance-using patient directly from PICU; the discharge policy did not anticipate this, so family and probation, both key risk mitigations, were not engaged, and a later home-treatment instruction to supervise medication was not followed or escalated. Services should have a same-day protocol for tribunal-directed discharge that convenes carers and justice agencies, and should track that post-discharge instructions are actually delivered.\n\n**Supporting quotes from the source:**\n\n- Policy did not anticipate tribunal discharge from PICU\n  > My principal concern was that the Trust’s Discharge Policy did not seem to specifically envisage discharge to the community by a Tribunal directly from the PICU.\n- Family and probation excluded from planning\n  > The Probation Service was not informed of the discharge meeting and should have been invited and participated; and Mr [name]’s family were unable to contribute effectively to the discharge process.\n- Supervised medication instruction not delivered\n  > By [date], a decision had been made that Mr [name] should be supervised when taking his medication, but this direction was not adhered to in the following days.\n\n**Transferability to QLD (judgement):** QLD's Mental Health Review Tribunal can revoke a treatment authority with immediate effect, so the same unplanned discharge occurs here; a written rapid-discharge checklist (family, community team, probation or forensic liaison) is easily adopted.",
    "related": [
+    "LIT-42648300",
+    "LIT-26166187",
+    "LIT-30102174",
     "PFD-2025-0255",
-    "PFD-2025-0297",
-    "PFD-2025-0615",
-    "PFD-2026-0052",
-    "PFD-2026-0260",
-    "PFD-2026-0268"
+    "PFD-2025-0262",
+    "PFD-2025-0297"
    ]
   },
   {
@@ -6725,11 +7010,11 @@
    "body": "A detained inpatient with a phone and internet access ordered toxic plant material to her home, researched methods online, and brought it back hidden after leave despite person and room searches. Wi-fi blocking is easily bypassed by mobile data, so services should routinely and curiously ask about online activity, treat online purchases and method research as a risk item in formulation, and tighten post-leave searches for high-risk patients.\n\n**Supporting quotes from the source:**\n\n- Means obtained online while detained\n  > She was able to order legally available, but toxic, plant material (including [REDACTED]) online and have them delivered to her home address.\n- Smuggled back after leave despite searches\n  > On return from limited leave on [date] she managed to bring some of the needles bought online back in to Meadowfield, hidden in her socks; despite personal and room searches these were not found.\n- Technical blocks are bypassed by mobile data\n  > However, the blocks can be easily circumvented by using 4G or 5G, and – as I know you will be aware – malign sites and searches often use euphemisms or seemingly innocent language and descriptions to avoid detection.\n\n**Transferability to QLD (judgement):** QLD units allow phone access under least-restrictive principles of the Mental Health Act 2016, so the lesson is about clinical enquiry and post-leave search, not blanket bans.",
    "related": [
     "PFD-2025-0255",
+    "PFD-2026-0288",
+    "LIT-26166187",
     "PF14",
-    "PFD-2025-0278",
-    "PFD-2025-0615",
-    "PFD-2026-0052",
-    "PFD-2026-0156"
+    "PFD-2025-0262",
+    "PFD-2025-0278"
    ]
   },
   {
@@ -6758,12 +7043,115 @@
    "added": "2026-12-12",
    "body": "An adolescent with autism and escalating food restriction was referred urgently by a physician, but CAMHS discharged her after the parent cancelled, without ever speaking to her. Dietetic reviews were all by telephone using self-reported weights, and a calculated BMI below 13 (red on MEED) triggered no escalation; she died after admission in advanced starvation. Eating disorder pathways need a face-to-face weight and observations rule, and non-attendance should prompt exploration, not closure.\n\n**Supporting quotes from the source:**\n\n- Discharged without direct contact\n  > (a) I am concerned the deceased was discharged from CAMHS on [date] without being seen face to face or spoken to directly.\n- Telephone-only assessment with no recorded weight\n  > I am concerned that whilst telephone assessments expedited contact there was no in person face to face assessment to record weight or to take and record clinical observations.\n- Red-zone BMI not escalated\n  > I am concerned that there was no escalation of care or onward referral, and I am concerned about staff’s understanding of the Medical Emergencies in Eating Disorders (MEED) guidelines.\n\n**Transferability to QLD (judgement):** Directly relevant to QLD CYMHS and eating disorder pathways, which use MEED-equivalent medical risk thresholds; telehealth-heavy rural services are especially exposed to self-reported weights.",
    "related": [
+    "LIT-42648300",
     "PF44",
-    "PFD-2025-0552",
+    "PFD-2025-0317",
+    "PFD-2025-0322",
+    "PFD-2025-0399",
+    "PFD-2025-0455"
+   ]
+  },
+  {
+   "id": "PFD-2025-0317",
+   "type": "pitfall",
+   "title": "Carry PICU-identified warning signs and needs into the acute ward step-down plan",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/louise-crane-1-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-12",
+   "body": "A detained patient with chronic suicide risk was stepped down from PICU to an acute ward; PICU staff had identified withdrawal as her key warning sign and listed needs for the transition, but most were not implemented and acute ward staff did not recognise her withdrawal. Treat step-down as a transition with a written relapse signature that the receiving ward actively monitors, and audit that observations actually sight the patient.\n\n**Supporting quotes from the source:**\n\n- Step-down needs identified but not delivered\n  > Numerous risks and needs were identified for the step down / discharge process, but most of these (which significantly impacted Ms [name]’s risk to self) were not facilitated.\n- PICU's key warning sign not recognised on the acute ward\n  > The fact of Ms [name] becoming withdrawn had been identified by staff in PICU as a significant risk factor for Ms [name].\n\n**Transferability to QLD (judgement):** Transfers directly to QLD PICU-to-acute ward moves within the same facility, which are often treated as internal bed moves rather than transitions of care.",
+   "related": [
+    "PFD-2025-0455",
     "PFD-2025-0615",
-    "PFD-2026-0013",
-    "PFD-2026-0153",
-    "PFD-2026-0260"
+    "PFD-2026-0023",
+    "PFD-2026-0193",
+    "PFD-2026-0268",
+    "PFD-2026-0288"
+   ]
+  },
+  {
+   "id": "PFD-2025-0322",
+   "type": "pitfall",
+   "title": "After an overdose admission, hand over cardiac monitoring and remove the patient's own medicines",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "physical",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/susan-young-prevention-of-future-deaths-report-2/"
+   ],
+   "added": "2026-12-12",
+   "body": "A patient admitted after repeated overdoses of a QT-prolonging drug was transferred from ED to a ward with an instruction for cardiac monitoring that never reached the ward, and was found unresponsive unmonitored. Further unused medication was found among her belongings. Liaison teams should confirm that monitoring orders travel with the patient, and that the patient's own medicines are removed on any self-poisoning admission.\n\n**Supporting quotes from the source:**\n\n- Monitoring instruction lost at ED-to-ward transfer\n  > When nursing staff took her to the ward, they did not give any handover and certainly no instructions about cardiac monitoring.\n- Own medication left with the patient\n  > Patient's own medication found in her belongings which had been with her after her death, allowing her the opportunity to take another overdose.\n\n**Transferability to QLD (judgement):** Directly transferable to QLD hospitals where C-L psychiatry reviews overdose patients on medical wards; fits existing medication-safety and property search policies.",
+   "related": [
+    "PF14",
+    "PFD-2025-0255",
+    "PFD-2025-0262",
+    "PFD-2025-0297",
+    "PFD-2025-0314",
+    "PFD-2025-0317"
+   ]
+  },
+  {
+   "id": "PFD-2025-0399",
+   "type": "pitfall",
+   "title": "Intervene when police restrain an overdose patient prone in ED, and never defer assessment to custody",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "coercion",
+    "physical",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/brian-ringrose-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "A man arrested after an overdose was held prone by police in ED for over 20 minutes while senior clinicians watched without intervening, then removed to custody on a form police read as a discharge notice, though he was not medically fit. The liaison team found him too unresponsive to assess, did not escalate or plan to return, and suggested reassessment in police custody. The ED doctor did not intervene when he was taken.\n\n**Supporting quotes from the source:**\n\n- Clinicians watched and did not intervene\n  > There were a number of senior clinicians and nursing staff present and seen to be watching the restraint of [name]. None of those senior individuals asserted their authority and made enquiry or intervened.\n- Liaison could not assess and did not escalate\n  > When the mental health team did attend, they felt unable to assess [name] due to his unresponsiveness but did not escalate their concerns or communicate effectively with medical staff or police.\n- Reassessment in custody recommended despite instability\n  > The mental health team suggested reassessment in police custody, despite [name]’s ongoing medical instability.\n\n**Transferability to QLD (judgement):** Applies to QLD EDs where QPS bring people under emergency examination authorities or arrest. Clinical staff retain a duty of care during police restraint on hospital premises; liaison staff who cannot assess should document why, tell the ED doctor, and set a time to return. Judgement: 'reassess in the watch house' should never be the plan for an unresolved overdose.",
+   "related": [
+    "PFD-2026-0241",
+    "LIT-26166187",
+    "PFD-2025-0255",
+    "PFD-2025-0278",
+    "PFD-2025-0297",
+    "PFD-2025-0314"
    ]
   },
   {
@@ -6792,11 +7180,187 @@
    "added": "2026-12-11",
    "body": "A community team relied on five-minute clozapine clinic visits (bloods, vital signs, a chat) to monitor a patient's mental state. A markedly subtherapeutic clozapine level went unactioned despite her claiming adherence, and her statements that clozapine was not working, that she wanted to stop it and did not accept the diagnosis were not escalated to the psychiatrist; she was told to wait for her appointment. She fell from height days later.\n\n**Supporting quotes from the source:**\n\n- Clinic was not designed for mental state monitoring\n  > EPUT mental health team were relying on the clozapine clinic staff to monitor Ms [name]’s mental health, but this was not the purpose of the clinic.\n- Subtherapeutic level not acted on\n  > This subtherapeutic level was not acted upon and was contrary to:\n- Wish to stop treatment not escalated\n  > These matters were not escalated to the psychiatrist and Ms [name] was informed to continue her clozapine and wait for her appointment on 1 July and there was no consideration of the risk of relapse of psychosis.\n\n**Transferability to QLD (judgement):** Directly applicable to QLD clozapine clinics run as monitoring services. Two controls: a level well below the expected range (relative to dose and smoking) is a same-week psychiatrist review trigger, and statements of wanting to stop clozapine are escalated, not deferred.",
    "related": [
+    "PFD-2025-0470",
+    "PFD-2025-0549",
     "PFD-2026-0070",
     "PFD-2026-0216",
     "PFD-2026-0260",
-    "PP12",
-    "PP13"
+    "PP12"
+   ]
+  },
+  {
+   "id": "PFD-2025-0455",
+   "type": "pitfall",
+   "title": "Do not screen out trauma-driven self-harm with binge drinking as no secondary role",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "substance",
+    "service"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/victoria-taylor-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "Over three assessments in three months, a woman with escalating self-harm, a river-entry attempt and binge drinking linked her acts to unresolved childhood trauma, yet crisis and liaison teams saw no role for secondary care. Safety plans added nothing beyond the addiction service she already had, the only option offered was to self-refer to a named private therapist, and no multi-agency meeting was called despite several agencies being involved.\n\n**Supporting quotes from the source:**\n\n- No role seen for secondary services\n  > Despite that, secondary mental health services considered there was no role for them in offering support or a treatment pathway to her.\n- Safety plans offered nothing new\n  > The safety plans agreed following these assessments were therefore limited and offered Ms [name] no additional support beyond that which she was already accessing through the Horizons service.\n- No multi-agency meeting\n  > Mental health services were aware at the time of the second and third assessments that a number of agencies were involved with Ms [name], but no multi-agency meeting or approach was suggested or called by them to consider the most appropriate support for Ms [name].\n\n**Transferability to QLD (judgement):** Very familiar in QLD, where repeated presentations with self-harm, alcohol and trauma are often bounced between AOD and mental health. Practical triggers: a third crisis assessment in a quarter prompts a case conference with AOD and other agencies, and a safety plan must name at least one new support.",
+   "related": [
+    "PFD-2025-0317",
+    "PFD-2025-0542",
+    "PFD-2025-0615",
+    "PFD-2026-0023",
+    "PFD-2026-0156",
+    "PFD-2026-0193"
+   ]
+  },
+  {
+   "id": "PFD-2025-0470",
+   "type": "pitfall",
+   "title": "Treat vomiting and abdominal pain on clozapine as possible obstruction needing CT",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "clozapine",
+    "physical"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/luke-chatterton-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "A detained patient with known clozapine constipation developed vomiting and severe pain; ED reviewed a plain X-ray without escalation or CT and sent him back, though it showed impending obstruction. He collapsed on the ward, where there was no IV access and 25 minutes of asystole passed before adrenaline. The coroner questioned whether standalone mental health sites can deliver advanced life support and called for red-flag guidance on antipsychotic-induced obstruction.\n\n**Supporting quotes from the source:**\n\n- ED discharged without escalation despite X-ray signs\n  > In A&E an X-ray was conducted and reviewed (at less resolution than in the radiology department) but no escalation for professional advice nor CT scan were sought and he was discharged, arriving back round 2pm.\n- Prolonged asystole before adrenaline on a mental health site\n  > Initially no IV line could be found, then none could be inserted. 25 minutes of asystole elapsed before Adrenaline was administered.\n- Need for guidance on clozapine pseudo-obstruction\n  > Outstanding is the development with the mental health Trust of an educational package and guidelines for managing suspected acute obstruction, including pseudo-obstruction (a complication of Clozapine) and recognising the rare but potentially fatal risks of anti-psychotics.\n\n**Transferability to QLD (judgement):** Directly applicable: QLD has standalone psychiatric sites (e.g. secure and rehabilitation units away from acute hospitals). Two actions: a referral letter that names clozapine hypomotility and requests CT/surgical review when ED is asked to assess, and a realistic ALS plan for sites without co-located acute care.",
+   "related": [
+    "PFD-2025-0314",
+    "PFD-2025-0322",
+    "PFD-2025-0399",
+    "PFD-2025-0424",
+    "PFD-2025-0552",
+    "PFD-2026-0013"
+   ]
+  },
+  {
+   "id": "PFD-2025-0516",
+   "type": "pitfall",
+   "title": "Reconcile the triage note's stated suicide plan before any liaison discharge",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/tony-duncan-prevention-of-future-deaths-report/",
+    "https://www.judiciary.uk/prevention-of-future-death-reports/sidi-bojang-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "A known patient sent by his GP for possible admission had a specific jumping plan recorded at ED triage, but the liaison nurse attributed the presentation to social stressors, recorded no plan or intent, did not escalate to a doctor or involve home treatment, and completed no risk documentation. When he repeated the threat to another worker and then left agitated, no one reassessed or alerted the crisis team, GP or family, and the service's own review found no fault.\n\n**Supporting quotes from the source:**\n\n- Triage recorded the plan; the liaison assessment did not\n  > When the Deceased attended the hospital, the Accident and Emergency team’s triage notes included express reference to his specific suicide plan and attached the GP’s letter of referral.\n- No escalation, medication review or crisis team referral\n  > The nurse did not take any steps to review the Deceased’s medication or consider admission, or escalate these matters to a doctor, nor did she involve the Crisis or Home Treatment teams for follow up / immediate safeguarding.\n\n**Also seen in 1 other source(s):**\n\n- https://www.judiciary.uk/prevention-of-future-death-reports/sidi-bojang-prevention-of-future-deaths-report/\n\n**Transferability to QLD (judgement):** Directly applicable to QLD ED mental health liaison. Two concrete controls: any discrepancy between triage/referrer risk information and the assessment must be resolved in the note, and nurse-led discharges where a GP requested admission go past a psychiatrist.",
+   "related": [
+    "PFD-2025-0556",
+    "PFD-2026-0052",
+    "PFD-2026-0165",
+    "PFD-2026-0270",
+    "PFD-2026-0372",
+    "PF14"
+   ]
+  },
+  {
+   "id": "PFD-2025-0542",
+   "type": "pitfall",
+   "title": "Review and shorten dispensing intervals after any disclosed prescription overdose",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "psychopharm",
+    "substance",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/danielle-jones-prevention-of-future-deaths-report/",
+    "https://www.judiciary.uk/prevention-of-future-death-reports/mark-smith-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "A young woman with substance use and repeated overuse of prescribed sedatives told her GP twice that she had overdosed on her prescription medicines, and her drug and alcohol service also emailed the practice about a deliberate overdose. Repeat prescriptions for amitriptyline, diazepam, mirtazapine, pregabalin, zopiclone and lamotrigine continued at 28-day intervals with no review. She died of amitriptyline and zopiclone toxicity.\n\n**Supporting quotes from the source:**\n\n- Large 28-day repeat prescriptions continued after a disclosed overdose\n  > Although Miss [name] was signposted to Mental Health Services by her GP, her prescription medications do not appear to have been reviewed and the GP surgery continued to prescribe repeat medications in large amounts at 28 day frequency without any further review subsequent to her appointment on [date].\n- No rationale was recorded for not reducing supply\n  > There is no clinical rationale recorded for the continued prescribing of Miss [name]’s repeat medications in terms of managing Miss [name]’s risk of overdose given her recent disclosure e.g. reducing the frequency to 7 days rather than 28 days.\n\n**Also seen in 1 other source(s):**\n\n- https://www.judiciary.uk/prevention-of-future-death-reports/mark-smith-prevention-of-future-deaths-report/\n\n**Transferability to QLD (judgement):** Transferable. In QLD, QScript shows monitored medicines (benzodiazepines, zopiclone, pregabalin) but not amitriptyline, the most lethal drug here. When a mental health or AOD service learns of an overdose it should write explicitly asking the GP to rationalise TCAs and arrange staged supply, rather than assuming the GP will act.",
+   "related": [
+    "PFD-2026-0156",
+    "PFD-2025-0455",
+    "PFD-2025-0556",
+    "PFD-2026-0127",
+    "PFD-2026-0185",
+    "PFD-2026-0221"
+   ]
+  },
+  {
+   "id": "PFD-2025-0549",
+   "type": "pitfall",
+   "title": "Do not step down contact frequency at the same time as an antipsychotic switch",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "psychopharm",
+    "early-psychosis",
+    "community"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/evan-dandou-dambelle-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "A man with psychosis had his community contact stepped down from weekly to fortnightly at the same MDT where olanzapine was stopped and risperidone started with gradual titration. The medication change was not weighed in the contact decision, and he died during a psychotic episode with command hallucinations. The coroner accepted it might not have changed the outcome but held that a significant medication change should automatically count when setting contact levels.\n\n**Supporting quotes from the source:**\n\n- Contact was reduced at the same meeting as a major antipsychotic switch\n  > When Mr [name] was discussed at an ELFT multi disciplinary meeting on [date], his level of contact was changed from red (weekly) to amber (fortnightly).\n- A significant medication change should automatically inform contact level\n  > However, in deciding level of contact from the mental health services, it does seem worthy of automatic consideration that the patient’s medication has been altered significantly.\n\n**Transferability to QLD (judgement):** Directly transferable to QLD case review and acuity rating systems: add 'medication change in the last four weeks' as a mandatory field when stepping down contact. A cross-titration window, with partial cover from both drugs, is a known relapse risk period.",
+   "related": [
+    "LIT-30102174",
+    "LIT-42648300",
+    "PFD-2025-0278",
+    "PFD-2025-0424",
+    "PFD-2025-0542",
+    "PFD-2025-0556"
    ]
   },
   {
@@ -6825,7 +7389,79 @@
    "body": "A detained young woman with repeated foreign-body insertion into an old leg wound was transferred between trusts against her wishes and self-harmed daily. A foreign body was left in her leg after orthopaedics advised against removal, the wound became infected and she became less mobile. Chest pain and leg swelling were met with an ECG but no examination, and she died of a pulmonary embolus; the trust admitted that VTE prophylaxis would probably have saved her.\n\n**Supporting quotes from the source:**\n\n- Chest pain and leg swelling were assessed without a physical examination\n  > On [date], [name] began to complain of chest pain and swelling to her left leg. An ECG was carried out and reviewed by a doctor, though no physical examination was carried out.\n- Failure to consider VTE prophylaxis was causative\n  > The failure to consider VTE prophylaxis was also causative, and had [name] been prescribed enoxaparin or similar on or around [date], she probably would have survived.\n- No mechanism prompted a joint psychiatry and surgical decision on the foreign body\n  > There is no embedded mechanism for arranging MDT meetings, or indeed for any liaison or contact between these teams, in such cases.\n\n**Transferability to QLD (judgement):** Fully transferable. QLD mental health wards often lack routine VTE reassessment; risk rises with leg wounds, infection, immobility, antipsychotics and restraint. Unilateral leg swelling plus chest pain on a ward needs a Wells score and examination, not just an ECG. Foreign-body self-harm benefits from a scheduled CL-surgical case conference.",
    "related": [
     "PFD-2025-0314",
+    "PFD-2025-0322",
+    "PFD-2025-0399",
+    "PFD-2025-0470",
     "PFD-2026-0013"
+   ]
+  },
+  {
+   "id": "PFD-2025-0556",
+   "type": "pitfall",
+   "title": "Never stop long-term benzodiazepines abruptly on admission without a risk review",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "psychopharm",
+    "suicide",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-neville-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "An older man with treatment-resistant depression and repeated suicide attempts was admitted directly for ECT, bypassing gatekeeping. The admitting doctor did not know he had taken daily lorazepam for 14 months and stopped it abruptly without reading the records, telling him or his family, or alerting nurses to the raised risk. Support workers did intermittent observations as fixed 15-minute location checks with no engagement, ward audits claimed 100%, and he died in an unlocked shower room with a cord he had been allowed to keep.\n\n**Supporting quotes from the source:**\n\n- The admitting doctor did not know about 14 months of daily lorazepam\n  > She was unaware that Steve had been prescribed daily Lorazepam in the community for some 14 months (alongside antidepressant medication).\n- Medication changes were not passed to nurses, who therefore did not raise observation\n  > The reviewing doctor failed to ensure that the nursing (and therefore support worker) staff were made aware of the abrupt medication changes and the potential impact on Steve’s risk and, consequently, their heightened role in risk management through (ongoing) therapeutic observation and engagement;\n- Intermittent observations were done on a fixed clock with no engagement, and audits missed it\n  > Members of support staff demonstrably misunderstood (and appear to still misunderstand) the nature and purpose of Level 2 ‘intermittent’ (4 to 5 times) hourly observations, apparently routinely conducting such observations every 15 minutes on the hour, the quarter past and so on.\n\n**Transferability to QLD (judgement):** Fully transferable. Admission medication reconciliation in QLD should include the Viewer or QScript dispensing history, and stopping a dependent benzodiazepine before ECT needs a taper, a conversation with the patient, and a nursing alert. Predictable fixed-interval observations are a common local finding too.",
+   "related": [
+    "PFD-2025-0516",
+    "PFD-2025-0542",
+    "PFD-2026-0052",
+    "PFD-2026-0156",
+    "PFD-2026-0165",
+    "PFD-2026-0185"
+   ]
+  },
+  {
+   "id": "PFD-2025-0571",
+   "type": "pitfall",
+   "title": "Tell family they can give information even when consent to share is withdrawn",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "family"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/joanna-chamberlain-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "The day after an aborted cliff-top attempt, recent overdose and makeshift ligatures, a woman was rated moderate risk on her presentation alone and sent home with daily crisis team visits, the plan resting on her husband and son as protective factors. Her husband had never been consulted, and had never been told he could give information even after she withdrew consent. He left early for work the next morning, removing the key protective factor, and she died before the team arrived.\n\n**Supporting quotes from the source:**\n\n- The risk rating relied on presentation alone, without GP or family input\n  > The assessment was made largely on [name]’s immediate presentation, with reference to care notes but no other 3rd party (e.g. GP) or family input.\n- The husband was never told he could give information regardless of confidentiality\n  > Moreover, at no time had he been informed that, outside and separate to the confidentiality of [name]’s care, he could have voluntarily provided information and input to the teams involved.\n- The safety plan depended on family who were never asked\n  > There is a potential need for clearer national guidance on, direction to and protocols for clinicians to proactively seek and include the views and input of family members, or others (e.g. GP), reinforcing the triangle of care, and especially where the delivery or assurance of a care and safety plan depends on them.\n\n**Transferability to QLD (judgement):** Fully transferable. Under the QLD MHA 2016 and Hospital and Health Boards Act, receiving information from family never needs consent. If a safety plan depends on a family member being present, ask them directly whether they can be, and for what hours.",
+   "related": [
+    "PFD-2025-0262",
+    "PFD-2025-0615",
+    "PFD-2026-0052",
+    "PFD-2026-0268",
+    "LIT-42648300",
+    "PF14"
    ]
   },
   {
@@ -6856,11 +7492,11 @@
    "body": "A woman with postnatal depression, past eating disorder and a mother who died by suicide was urgently referred by her GP; perinatal services triaged it routine without asking why. Over the following weeks she contacted health visitors and a GP repeatedly about her baby's development, and each concern was handled at face value and recorded in the baby's record. Nobody saw that the rising frequency of contact was the signal, and she died by suicide.\n\n**Supporting quotes from the source:**\n\n- The urgent GP referral was downgraded to routine without liaison\n  > The referral was triaged by the perinatal mental health services, and it was treated as routine. There had been no further liaison with the GP regarding her reasons to have considered the referral urgent.\n- The pattern of increasing contact, not the content, was the risk signal\n  > The evidence revealed that it was not the individual concerns raised that were relevant to [name]’s mental health but the fact that she was making more frequent contact which suggested she was struggling.\n- Information about the mother sat only in the baby's records\n  > Within both Sett Valley and health visitor records there was potentially important information relevant to [name]’s mental health recorded only within her baby’s records.\n\n**Transferability to QLD (judgement):** Fully transferable to QLD perinatal and infant mental health services, child health nurses and GPs. Two cheap fixes: call the referrer before downgrading an urgent perinatal referral, and cross-record maternal concerns raised at infant contacts in the mother's record.",
    "related": [
     "PFD-2026-0268",
-    "PFD-2026-0052",
-    "PFD-2026-0260",
-    "PFD-2026-0387",
-    "PP68",
-    "PF14"
+    "LIT-42648300",
+    "PFD-2025-0262",
+    "PFD-2025-0317",
+    "PFD-2025-0455",
+    "PFD-2025-0571"
    ]
   },
   {
@@ -6890,11 +7526,45 @@
    "body": "An informal inpatient with emotionally unstable personality disorder returned from leave having taken a relative's pregabalin, gabapentin, diazepam, codeine and propranolol. She declined transfer to hospital, so the default became ward observation overnight, done visually through a door flap without entering or examining her; she was found dead at the third check. Admitting staff also could not access her records from partner mental health services.\n\n**Supporting quotes from the source:**\n\n- Overnight post-ingestion checks were visual only, through the door\n  > Observations were conducted at 01:00 and 02:00 hours visually through a flap in the door of [name]'s bedroom with neither entry into the room or physical examination being carried out. In all the circumstances, this was an inadequate means of assessing [name].\n- Refusal of hospital transfer defaulted to ward observation\n  > Out of an abundance of caution, paramedics advised that she should go to hospital to be checked, but [name] refused and the default position was that staff of the Avondale Unit would observe her overnight.\n- Records from partner mental health services were not accessible on admission\n  > Following [name]’s admission to Avondale Unit on [date], clinical staff were unable to access important records pertaining to [name]’s mental health from partner NHS mental health institutions and this compromised her assessment and subsequent management.\n\n**Transferability to QLD (judgement):** Relevant to every QLD acute unit: a suspected polysubstance ingestion with delayed-onset CNS and respiratory depression (gabapentinoids plus opioid plus benzodiazepine) needs a medical plan with physical observations, not engagement observations. If the patient refuses ED transfer, capacity and a documented medical review are needed rather than a default to nursing checks.",
    "related": [
     "PFD-2025-0314",
-    "PFD-2025-0552",
-    "PFD-2026-0153",
-    "PFD-2026-0156",
-    "PFD-2026-0216",
-    "PP32"
+    "PFD-2025-0322",
+    "PFD-2025-0399",
+    "PFD-2025-0470",
+    "PFD-2025-0542",
+    "PFD-2025-0549"
+   ]
+  },
+  {
+   "id": "PFD-2026-0023",
+   "type": "pitfall",
+   "title": "Treat a high-risk patient's request for discharge from crisis care as a risk signal",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/mark-vidler-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-11",
+   "body": "A man with atypical, masked depression made a near-lethal hanging attempt, was escalated to home treatment, and was discharged days later at his own request. The discharge had been agreed at an MDT before the nurse's visit, without the receiving community team. The next day, after another attempt, an urgent out-of-hours referral was declined by a script-based triage with no clear senior clinical decision-maker, and he died overnight.\n\n**Supporting quotes from the source:**\n\n- The patient's request to leave crisis care was itself a risk factor and was not weighed\n  > This request to be discharged was a significant risk factor that was not fully appreciated by clinicians in the HTT when they agreed to discharge [name] on [date].\n- Discharge was decided at MDT before the clinical review visit took place\n  > I heard evidence that the decision to discharge [name] from the HTT was made at a multi-disciplinary team (MDT) meeting prior to the HTT nurse visiting [name] on [date]. This raises the concern that the decision was pre-determined.\n- Crisis referral triage ran on call-handler scripts without clear senior clinical ownership\n  > The process in place for triaging and considering referrals to the Rapid Response Team is reliant, for the most part, on call handlers working through a script and there is a total lack of clarity regarding clinical decision making in this regard.\n\n**Transferability to QLD (judgement):** Directly applicable to QLD acute care teams and 1300 MH CALL triage. Worth checking locally: who owns the decision to decline an urgent referral, whether the receiving team attends discharge-from-ACT decisions, and whether a discharge decision can be made before the final review.",
+   "related": [
+    "PFD-2025-0317",
+    "PFD-2025-0455",
+    "PFD-2025-0615",
+    "PFD-2026-0193",
+    "PFD-2026-0268",
+    "PFD-2026-0288"
    ]
   },
   {
@@ -6924,12 +7594,12 @@
    "added": "2026-12-10",
    "body": "A man found on the roof of his home with new paranoia and apparent suicidal intent was brought to ED by ambulance; the paramedics documented his wife's concerns, inconsistencies in his account and signs he was not being open, along with her phone number. The liaison assessment relied on a brief triage note and his own denial, he said he had no contact details for his wife, she was not called or told of his discharge, and he died by a fall from height that day. Several experienced mental health nurses testified that none knew of or thought to look for the electronic ambulance record, although it was accessible to them.\n\n**Supporting quotes from the source:**\n\n- The assessment used a brief triage note and the patient's own account, not the ambulance record\n  > The mental health assessment was conducted without reference to the information set out in the EPCR, and relied on the triage referral note and the evidence provided by Mr [name].\n- Nobody on the team knew to look for the ambulance record\n  > The evidence was that across several experienced mental health nurses present – who had worked across many roles and mental health trusts – none knew of, or thought to look for the EPCR for further collateral or to seek next of kin details through this or other means.\n- Triage coding flattened planning and intent to 'suicidal ideation'\n  > Furthermore, the Manchester Triage System only provided the option of “suicidal ideation” or “self-harm” whereas there was evidence in the EPCR of planning and intent.\n\n**Transferability to QLD (judgement):** Directly transferable: QAS electronic ambulance records (eARF) are viewable in most QLD EDs through the Viewer or ieMR, and the same Telephone-game loss happens at triage. Make reading the ambulance record and phoning the caller mandatory steps in ED mental health assessments, especially when the patient denies intent.",
    "related": [
+    "PFD-2025-0262",
+    "PFD-2025-0516",
+    "PFD-2025-0556",
+    "PFD-2025-0571",
     "PFD-2025-0615",
-    "PFD-2026-0268",
-    "PF14",
-    "PFD-2025-0255",
-    "PFD-2025-0278",
-    "PFD-2025-0297"
+    "PFD-2026-0165"
    ]
   },
   {
@@ -6960,11 +7630,79 @@
    "body": "An adolescent girl developed visual hallucinations, command voices, extreme mood lability and aggression after an upper respiratory infection. MRI and bloods were normal, but the EEG was abandoned when she could not engage, lumbar puncture was never attempted, serum NMDA receptor antibodies were negative, and autoimmune encephalitis was judged low probability; she was detained, transferred to an adolescent unit, and died by ligature weeks later. Post-mortem showed brain lymphocytic infiltrates and her blood tested positive for NMDA receptor antibodies.\n\n**Supporting quotes from the source:**\n\n- Prodromal viral illness before the psychiatric presentation\n  > On [date] [name] attended her GP with symptoms of a viral infection. Her throat was seen to be red, and she was diagnosed with an upper respiratory tract infection.\n- Planned EEG and LP were never completed\n  > On [date] all physical investigations were reported as being within a normal range of results despite a remaining plan to conduct a neurology examination and an EEG. A lumbar puncture was not attempted.\n- Post-mortem confirmed autoimmune encephalitis\n  > That sample tested positive for the NMDA Receptor Antibody and Autoimmune Encephalitis was diagnosed.\n\n**Transferability to QLD (judgement):** Fully transferable. A negative serum NMDAR antibody does not exclude the disease (CSF is more sensitive, recalled), and an EEG that fails because the patient cannot engage should be repeated, under sedation if needed, rather than dropped. Worth a local early psychosis or CYMHS pathway that makes CSF antibodies the default when red flags are present: viral prodrome, rapid onset, prominent visual hallucinations, catatonia or movement features.",
    "related": [
     "PFD-2025-0424",
+    "PFD-2025-0549",
     "PFD-2026-0221",
     "PFD-2026-0260",
     "PP12",
-    "CP26",
-    "CP27"
+    "CP26"
+   ]
+  },
+  {
+   "id": "PFD-2026-0127",
+   "type": "pitfall",
+   "title": "Notify the opioid treatment prescriber after any overdose admission",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "substance",
+    "psychopharm"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/anna-burns-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-10",
+   "body": "A woman on methadone with prior overdoses and suicidal ideation was admitted for an opioid overdose and treated with naloxone; the discharge summary went to her previous GP but not to the drug service prescribing her methadone. She later died of mixed drug toxicity including methadone, having taken more than prescribed. The prescriber testified that had they known about the overdose they would likely have moved to lower, single daily or supervised dosing.\n\n**Supporting quotes from the source:**\n\n- The methadone prescriber never learned of the overdose admission\n  > Whilst a discharge summary for the opioid overdose was sent to the deceased (previous) GP, no such notification was sent to CGL, who were the prescribing authority for opiate replacement therapy.\n- Knowing would likely have changed the dispensing regimen\n  > Evidence was heard at the inquest that had the prescribing authority known of the opioid overdose in 11/2023, they would have reviewed her case and likely would have put in place restrictive prescribing practices (such as lower or single daily doses, possibly supervised).\n\n**Transferability to QLD (judgement):** Directly transferable: QLD ED and inpatient discharge summaries default to the GP, while OTP prescribing often sits with ATODS or a separate private prescriber. Add the OTP prescriber and dosing pharmacy as mandatory recipients after any overdose presentation, and check QScript to identify them.",
+   "related": [
+    "PFD-2025-0542",
+    "PFD-2026-0156",
+    "PFD-2025-0455",
+    "PFD-2025-0549",
+    "PFD-2025-0556",
+    "PFD-2026-0013"
+   ]
+  },
+  {
+   "id": "PFD-2026-0138",
+   "type": "pitfall",
+   "title": "Hand over recent drug use before every unescorted leave decision",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "substance",
+    "coercion"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/ruairi-stewart-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-10",
+   "body": "A detained patient with schizoaffective disorder and ongoing cocaine use died of cocaine toxicity after unescorted leave from a rehabilitation hospital. Recent drug use and his stated intention to keep using never reached the staff who made the final leave decision, planned drug tests were assigned to 'staff' rather than a named person and never done, and leave was reinstated by a covering doctor outside the formal leave framework. The named nurse could not attend MDTs because of shift timing, and her written reports painted a falsely reassuring picture of compliance.\n\n**Supporting quotes from the source:**\n\n- Drug tests planned by the MDT were assigned to nobody and not done\n  > The MDT made plans for a patient to have drug tests. These were not allocated to an individual to be accountable and were instead allocated to \"staff\". These tests were not carried out as planned.\n- Recent cocaine use on leave did not inform the decision to grant further unescorted leave\n  > Decisions were made to grant unescorted leave to a patient with a known and recent history of cocaine use whilst on unescorted leave, without a full appreciation of their recent substance misuse history\n- The patient's stated intent to keep using never reached the decision-makers\n  > Information from the patient that he intended to carry on taking cocaine was not handed over to the staff who made the final decisions about leave and checked the patient on return\n- Shift patterns kept the named nurse out of every MDT\n  > The timing of the shifts of the named nurse for the patient meant that she was not able to attend any MDT for the patient over many months and her input was therefore only in writing\n\n**Transferability to QLD (judgement):** Maps directly onto limited community treatment (leave) under the QLD MHA 2016 in AMHUs, CCUs and secure rehab units. Practical fixes: a named owner for every MDT action, recent substance use as a mandatory field in the leave checklist and handover, and documented authorised doctor reasoning when leave is reinstated by a covering psychiatrist.",
+   "related": [
+    "PFD-2026-0241",
+    "LIT-26166187",
+    "PFD-2025-0255",
+    "PFD-2025-0278",
+    "PFD-2025-0297",
+    "PFD-2025-0399"
    ]
   },
   {
@@ -6994,12 +7732,12 @@
    "added": "2026-12-09",
    "body": "A woman under both an NHS community team and a private psychiatrist died by suicide. The incident investigation found no protocol for patients open to both, confusion when medication changes were not communicated between consultants, and disagreement among managers on whether dual care was acceptable. The NHS consultant may not know about the private care, and GP awareness does not trigger notification to the public service.\n\n**Supporting quotes from the source:**\n\n- Uncommunicated medication changes between two consultants\n  > It can cause confusion and detriment to the patient if medication changes are not communicated between parties and represents a risk to patient safety.\n- Public consultant may be unaware of private care\n  > It also emerged at inquest that a NHS consultant may not be aware that the patient is also receiving private psychiatry.\n- No automatic notification route\n  > Where the GP is notified of private psychiatry, it does not trigger a notification to NHS mental health services.\n\n**Also seen in 1 other source(s):**\n\n- https://www.judiciary.uk/prevention-of-future-death-reports/wendy-eyles-prevention-of-future-death-report/\n\n**Transferability to QLD (judgement):** Highly relevant given QLD's large private psychiatry sector. Add a 'private psychiatrist or other prescriber' field to intake and review templates, check the Real Time Prescription Monitoring (QScript) where relevant, and agree one lead prescriber in writing.",
    "related": [
+    "LIT-42648300",
     "PF44",
     "PFD-2025-0314",
-    "PFD-2025-0615",
-    "PFD-2026-0013",
-    "PFD-2026-0156",
-    "PFD-2026-0216"
+    "PFD-2025-0317",
+    "PFD-2025-0455",
+    "PFD-2025-0542"
    ]
   },
   {
@@ -7029,12 +7767,116 @@
    "added": "2026-12-09",
    "body": "A man gambling heavily overnight took propranolol of unclear origin, called for help, and died despite ambulance attendance within about half an hour. Propranolol is absorbed within 30-60 minutes, is toxic at relatively small doses and has no specific antidote, so once a large amount is taken the outcome may be fixed. The coroner also urged GPs to ask about gambling as routinely as smoking and alcohol.\n\n**Supporting quotes from the source:**\n\n- Rapid absorption\n  > Propranolol is absorbed quickly (the court heard within 30-60 minutes of ingestion) and dose related.\n- No antidote, only supportive hospital care\n  > There is no specific antidote to a propranolol overdose, the only form of treatment is supportive and therefore hospital based.\n- Screen for gambling routinely\n  > GPs should be reminded to ask individuals about their gambling habits in the same way that they ask about smoking and alcohol.\n\n**Transferability to QLD (judgement):** Directly relevant: propranolol is widely prescribed for anxiety in QLD. In patients with suicidal ideation, prefer alternatives or limit supply, and ask about gambling as a suicide risk factor.",
    "related": [
-    "PFD-2026-0221",
+    "PFD-2025-0542",
+    "PFD-2025-0455",
+    "PFD-2025-0556",
+    "PFD-2026-0127",
+    "PFD-2026-0185",
+    "PFD-2026-0221"
+   ]
+  },
+  {
+   "id": "PFD-2026-0165",
+   "type": "pitfall",
+   "title": "Require a documented mental state check before each episode of unescorted leave",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/delwyn-preece-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-09",
+   "body": "A voluntary inpatient with depression and suicidal ideation, who had made three ligatures from clothing during admission, improved and was given unescorted leave. Leave was granted 13 times in 6 days with no documented mental state examination or risk assessment beforehand, and on one leave he hanged himself in the hospital grounds. Notes were also entered up to two days late without being marked as retrospective, which the incident review failed to detect.\n\n**Supporting quotes from the source:**\n\n- Prior ligature attempts during the admission\n  > During his admission, there were three recorded incidents where items of clothing were used to fashion ligatures.\n- Leave granted repeatedly without a pre-leave assessment\n  > There were consistent and repeated incidents (13 incidents in 6 days) where leave from the ward was granted without any documented mental state examination or risk assessment being undertaken prior to the patient being permitted to leave the ward.\n- Unmarked retrospective entries undermined the record and the investigation\n  > There was poor documentation throughout the medical records with entries lacking detail, being added retrospectively (up to two days later) without any explanation or referencing the retrospective nature of the entry.\n\n**Transferability to QLD (judgement):** Applies equally to voluntary and involuntary patients in QLD units. A brief pre-leave check (mental state, intent, plan for leave, return time) documented each time is standard policy in most HHSs; this is an audit target.",
+   "related": [
+    "PFD-2025-0516",
+    "PFD-2025-0556",
+    "PFD-2026-0052",
+    "PFD-2026-0270",
+    "PFD-2026-0372",
+    "PF14"
+   ]
+  },
+  {
+   "id": "PFD-2026-0185",
+   "type": "pitfall",
+   "title": "Close the loop on secondary consultation advice relayed to GPs",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "task-shifting",
+    "suicide",
+    "psychopharm"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/melanie-pinnell-prevention-of-future-deaths-report/",
+    "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-bird-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-09",
+   "body": "A woman with depression told her GP and then a primary care mental health worker about suicidal thoughts. The worker obtained consultant psychiatrist advice to start sertraline and tasked the GP to tell her, but this was never done and no follow-up was booked; she died by suicide about ten weeks later. Advice that passes through an intermediary needs a named owner and a check that it reached the patient.\n\n**Supporting quotes from the source:**\n\n- Psychiatric advice was routed through a task to the GP\n  > The PCN worker spoke to a Consultant Psychiatrist on [date] who recommended starting Sertraline 50mg once a day.\n- No follow-up despite disclosed suicidal ideation\n  > No follow-up was offered to [name] by the GP practice after [date] despite [name] describing suicidal ideation and suicidal thoughts\n\n**Also seen in 1 other source(s):**\n\n- https://www.judiciary.uk/prevention-of-future-death-reports/christopher-bird-prevention-of-future-deaths-report/\n\n**Transferability to QLD (judgement):** Applies to QLD GP liaison, Head to Health and secondary consultation lines. When advice is given about a patient with suicidal ideation, the service should either contact the patient directly or confirm with the GP that the plan was enacted.",
+   "related": [
+    "PFD-2025-0542",
+    "PFD-2025-0556",
+    "PFD-2026-0156",
+    "LIT-30102174",
     "PF14",
-    "PFD-2025-0255",
-    "PFD-2025-0297",
+    "PFD-2025-0255"
+   ]
+  },
+  {
+   "id": "PFD-2026-0193",
+   "type": "pitfall",
+   "title": "Stay on the line with a caller who is actively attempting suicide",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/hollie-loraine-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-09",
+   "body": "A woman with recurrent suicide attempts called a health telephone line saying she had a noose around her neck and was about to jump. The call handler arranged an ambulance and then ended the call; clinician callbacks minutes later went unanswered, and she was dead when the crew arrived about 45 minutes after the call. The national triage system gave no guidance on maintaining contact with a caller expressing active suicidal intent.\n\n**Supporting quotes from the source:**\n\n- Call ended once help was arranged\n  > The call handler then said, “I can let you go now that I’ve got that help in place, is that alright?”\n- No guidance on keeping contact with an actively suicidal caller\n  > I am concerned that the evidence revealed that the national NHS pathways telephone triage system provides no guidance to health advisers dealing with such calls about whether to maintain telephone contact with a patient who is clearly expressing suicidal intent and, if maintaining contact, how to do so to ameliorate a risk of that patient ending their own life.\n\n**Transferability to QLD (judgement):** Check that 1300 MH CALL and acute care team phone scripts say explicitly to keep the caller on the line during an attempt in progress, with a second staff member arranging QAS or QPS. NHS Pathways itself is UK-specific.",
+   "related": [
+    "PFD-2025-0317",
+    "PFD-2025-0455",
     "PFD-2025-0615",
-    "PFD-2026-0013"
+    "PFD-2026-0023",
+    "PFD-2026-0268",
+    "PFD-2026-0288"
    ]
   },
   {
@@ -7064,11 +7906,11 @@
    "body": "A long-stay detained patient on clozapine, with marked weight gain and sleep apnoea, was found dead in bed; staff on hourly night observations believed they had seen him breathing at the last two checks. There was no care plan addressing his apnoea or positional risk, and observation comments went unrecorded because handheld devices lost wi-fi. Cause of death was recorded as sudden unexplained death in schizophrenia.\n\n**Supporting quotes from the source:**\n\n- Known metabolic and apnoea risk had no care plan\n  > These often include considerable weight gain, and in Mr [name]’ case sleep apnoea and the associated risk of position asphyxia.\n- Night checks did not reliably confirm breathing\n  > Staff carried out hourly observations throughout the night and staff thought they had seen him breathing in bed when the observations were taken at 07:00 and 08:00.\n- Device connectivity prevented real-time observation recording\n  > Staff had not been completing the comments section during therapeutic observations as the electronic device they used would drop Wi-Fi signal making it impossible to record the observations until they were back in the ward office.\n\n**Transferability to QLD (judgement):** Transferable to QLD extended inpatient and CCU settings. Practical steps: screen clozapine patients with high BMI for OSA (STOP-BANG, sleep study), write a physical health care plan including CPAP adherence and sleeping position, and define what a night check must confirm.",
    "related": [
     "PFD-2025-0424",
-    "PFD-2026-0013",
-    "PFD-2026-0153",
-    "PFD-2026-0156",
-    "PP13",
-    "PP32"
+    "PFD-2025-0470",
+    "PFD-2025-0542",
+    "PFD-2025-0549",
+    "PFD-2025-0556",
+    "PFD-2026-0013"
    ]
   },
   {
@@ -7098,12 +7940,48 @@
    "added": "2026-12-09",
    "body": "A man admitted to a general hospital in alcohol withdrawal after threatening self-harm stayed as a voluntary patient once detention lapsed. He was discharged while still withdrawing and without psychiatric liaison review; a healthcare assistant raised concern when he gestured hanging on the way out, but the discharge went ahead and he hanged himself nearby. The flow coordinator arranging his travel did not know of his repeated threats, including on the railway, and considered sending him home by train.\n\n**Supporting quotes from the source:**\n\n- Discharge was premature and skipped liaison reassessment\n  > This was premature: [name] was still suffering from the symptoms of alcohol withdrawal, had not been reassessed by the Psychiatric Liaison Team, and required ongoing treatment.\n- A frontline concern did not halt the discharge\n  > Despite a Health Care Assistant raising concerns, the discharge continued.\n- Logistics staff not told of vulnerability\n  > I consider that not giving Flow Coordinators information about patient vulnerability risks them making unsuitable arrangements.\n\n**Transferability to QLD (judgement):** Fully transferable to CL psychiatry in QLD hospitals: patients seen by CL with recent suicidality should have a 'CL review before discharge' flag, and any staff concern at the door should stop the discharge pending review.",
    "related": [
+    "PFD-2025-0455",
+    "PFD-2025-0542",
     "PFD-2026-0156",
     "PF14",
     "PFD-2025-0255",
-    "PFD-2025-0297",
-    "PFD-2025-0615",
-    "PFD-2026-0052"
+    "PFD-2025-0262"
+   ]
+  },
+  {
+   "id": "PFD-2026-0241",
+   "type": "pitfall",
+   "title": "Make leave conditions visible to whoever grants leave, and drill ward resuscitation",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "substance",
+    "coercion",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/kristian-allen-prevention-of-future-deaths-report/",
+    "https://www.judiciary.uk/prevention-of-future-death-reports/gareth-jackson-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-09",
+   "body": "A detained patient with known substance use was given escorted leave by a nurse in charge who did not know the consultant's conditions (negative urine drug screen, settled mental state, adherence); he absconded and used heroin, cocaine and alcohol. After return he stayed on intermittent observations, and the response to his arrest was disorganised: no one led, CPR was substandard, calls to 999 and the on-call doctor were delayed and staff had no naloxone training. The same coroner had seen the same failures on the same ward nine months earlier.\n\n**Supporting quotes from the source:**\n\n- Leave authorised by staff unaware of the RC's conditions, described as a frequent problem\n  > I am concerned that s17 leave is being authorised by staff in ignorance of the leave conditions.\n- Observation level not raised after admitted substance intake\n  > Intake of heroin, alcohol and cocaine warranted an increased level of observations from intermittent to eyesight, but only intermittent observations were carried out as part of the care plan determined by the on call doctor and consultant which was then conveyed to ward staff.\n- Arrest response failures, including no naloxone training\n  > Nobody appeared to be in charge, staff were unable to do CPR properly, the 999 call was of a poor standard, there were considerable delays in contacting 999 and the on call doctor and the staff did not have Naloxone training.\n\n**Also seen in 1 other source(s):**\n\n- https://www.judiciary.uk/prevention-of-future-death-reports/gareth-jackson-prevention-of-future-deaths-report/\n\n**Transferability to QLD (judgement):** Maps directly to limited community treatment authorised under a QLD treatment authority: conditions set by the psychiatrist must be visible on the shift handover sheet, not only in the progress notes. Naloxone on every ward with a mock code drill is cheap and checkable.",
+   "related": [
+    "PFD-2025-0399",
+    "PFD-2026-0138",
+    "LIT-26166187",
+    "PFD-2025-0255",
+    "PFD-2025-0278",
+    "PFD-2025-0297"
    ]
   },
   {
@@ -7133,12 +8011,12 @@
    "added": "2026-12-08",
    "body": "A man with schizoaffective disorder, known for years to stop medication, relapse and threaten or assault family, killed his grandmother at home. Despite risk assessments listing threats to kill family and a knife conviction, there was no relapse prevention plan, no family safety plan, no domestic abuse risk assessment, no safeguarding referral, no forensic advice and no response to police attempts at safety planning. The coroner could not find these would have prevented death but called it a missed opportunity.\n\n**Supporting quotes from the source:**\n\n- Known risk to family without a plan to protect them.\n  > Despite this there was no relapse prevention plan and/or safety plan in place to safeguard members of his family living in the home address.\n- No forensic advice despite prior conviction and assault on a parent.\n  > No advice was sought from the forensic psychiatric team in light of the previous conviction; nature of risk and assault on his mother in 10/2020\n- No practical home safety advice to family.\n  > There was no risk assessment within the home environment with practical advice to the family on how to keep safe in the event of another violent relapse\n\n**Transferability to QLD (judgement):** Highly transferable; QLD has Community Forensic Mental Health Services for advice and DFV safety frameworks. Family violence by patients toward co-resident relatives is under-planned in QLD as elsewhere.",
    "related": [
+    "LIT-42648300",
     "PFD-2025-0615",
     "PFD-2026-0268",
     "PP12",
     "PF44",
-    "PFD-2025-0278",
-    "PFD-2025-0314"
+    "PFD-2025-0262"
    ]
   },
   {
@@ -7169,11 +8047,116 @@
    "body": "A young person waited nine months for CAMHS psychosocial intervention. When the allocated psychologist could not reach the mother by phone or post, she was discharged after a check that she was attending school; neither school, family-support worker nor family were told, though the family support worker knew the mother's phone was not working. Meanwhile escalating self-harm and suicidal ideation reported to school and early help were never passed to CAMHS. She died months later.\n\n**Supporting quotes from the source:**\n\n- Discharged from the waitlist after failed contact, without telling school or early help.\n  > Neither [name]’s school nor early help were notified of this discharge and remained unaware that [name] was closed to mental health services.\n- The other agency could have given the information needed to make contact.\n  > Had early help have been made aware then they would have been able to inform CAMHS that [name]’s mother was having problems with her telephone and of other issues that may have meant that contact could have been made.\n\n**Transferability to QLD (judgement):** Transferable to QLD CYMHS waitlists, which are long. A rule that discharge-for-non-contact requires contacting the referrer and any known co-involved agency is cheap and auditable.",
    "related": [
     "PFD-2025-0615",
+    "LIT-42648300",
+    "PFD-2025-0262",
+    "PFD-2025-0317",
+    "PFD-2025-0455",
+    "PFD-2025-0571"
+   ]
+  },
+  {
+   "id": "PFD-2026-0270",
+   "type": "pitfall",
+   "title": "The assessor, not the referrer, owns gathering collateral for a risk assessment",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "clinical-skills",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-evans-prevention-of-future-deaths-report/",
+    "https://www.judiciary.uk/prevention-of-future-death-reports/samantha-young-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-08",
+   "body": "A man whose family, police, ambulance and GP were all worried was assessed by a community nurse who relied on what he said, did not review records, and did not explore readily available background; with it, a crisis team referral would have been appropriate. He died three days later. After changes, assessors still believed it was the referrer's job to supply information. The coroner asked for a shift so that assessors actively seek records and collateral.\n\n**Supporting quotes from the source:**\n\n- Over-reliance on self-report and no record review.\n  > In this case, I found that there was an over reliance on what [name] told the nurse, a failure to review medical records and a lack of investigation or scrutiny into an abundance of background information that was available.\n- Persisting attitude that collateral is the referrer's job.\n  > Notwithstanding the fact that I have been told that changes have been made by the Health Board to ensure that those undertaking assessments now look to obtain as much information as possible I also received evidence which indicates that assessors still harbour an attitude that it is the referrer's job to provide all the relevant information and then those performing the risk assessment will simply assess the information.\n\n**Also seen in 1 other source(s):**\n\n- https://www.judiciary.uk/prevention-of-future-death-reports/samantha-young-prevention-of-future-deaths-report/\n\n**Transferability to QLD (judgement):** Fully transferable to QLD acute care and triage teams. A simple standard: CIMHA, ieMR, and at least one collateral call before any non-admission decision after a multi-agency concern.",
+   "related": [
+    "PFD-2025-0516",
+    "PFD-2025-0556",
     "PFD-2026-0052",
-    "PFD-2026-0260",
-    "PFD-2026-0387",
-    "PP68",
+    "PFD-2026-0165",
+    "PFD-2026-0372",
     "PF14"
+   ]
+  },
+  {
+   "id": "PFD-2026-0288",
+   "type": "pitfall",
+   "title": "Do not use security guards for enhanced observation of patients awaiting MH assessment",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "coercion",
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/abbigail-smith-3-prevention-of-future-deaths-report/"
+   ],
+   "added": "2026-12-08",
+   "body": "A woman with autism and learning disability, actively attempting suicide while awaiting a Mental Health Act assessment in an acute hospital, was at times observed by male security staff without training. She tied ligatures from socks, clothing cords and bathroom pull cords on multiple days, was left unsupervised while staff attended others, and was nursed in an unsuitable area with no communication adjustments. The general hospital needs a defined observation and environment standard for patients awaiting MH assessment.\n\n**Supporting quotes from the source:**\n\n- Untrained security staff were used for observation.\n  > For a period of time Abbi was left under the observation of staff that were security personnel and were not appropriate or trained to undertake this work.\n- Repeated access to ligature material across several days with no care plan.\n  > There were no appropriate care plan and risk assessments to mitigate a significant known risk.\n\n**Transferability to QLD (judgement):** Transferable to QLD EDs and medical wards holding patients on emergency examination authorities or awaiting assessment. QLD hospitals commonly use security 'specials'; this is a direct warning.",
+   "related": [
+    "PFD-2025-0255",
+    "PFD-2025-0297",
+    "PFD-2025-0317",
+    "PFD-2025-0455",
+    "PFD-2025-0615",
+    "PFD-2026-0023"
+   ]
+  },
+  {
+   "id": "PFD-2026-0372",
+   "type": "pitfall",
+   "title": "Do home visits at home, think before discharging for non-attendance, and read the trajectory",
+   "lens": null,
+   "section": null,
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "westeurope"
+   ],
+   "themes": [
+    "suicide",
+    "clinical-skills",
+    "service"
+   ],
+   "evidence": "practice",
+   "programs": [],
+   "provenance": "pipeline-pfd",
+   "verification": "candidate",
+   "sources": [
+    "https://www.judiciary.uk/prevention-of-future-death-reports/robert-day-prevention-of-future-deaths-report-2/"
+   ],
+   "added": "2026-12-08",
+   "body": "In the weeks before a fatal overdose, community clinicians held 'home visits' in public places, applied the did-not-attend policy mechanically, responded to a family concern with a plan later judged unreasonable rather than a crisis referral, and assessed each contact cross-sectionally. Advice given to paramedics by the trust's professional line was never recorded. Each is a familiar shortcut under load; together they made the deterioration invisible.\n\n**Supporting quotes from the source:**\n\n- Home visits conducted in public places prevented holistic assessment.\n  > Conducting what should have been 'home visits' in public places, which denied the clinician(s) the opportunity to fully and holistically assess [name] and his needs;\n- DNA policy applied without asking why appointments were missed.\n  > Overly strict adherence to the Trust's Did Not Attend (DNA) policy, which lacked any meaningful thought being given as to the reason(s) why an appointment might not have been attended.\n- Advice given to emergency crews by the trust's line was not recorded in the notes.\n  > There was no record of the call or the advice given within [name]'s electronic notes.\n\n**Transferability to QLD (judgement):** Fully transferable to QLD CMHTs and acute care teams. Audit DNA/discharge-for-non-engagement decisions and ensure advice given by 1300 MH CALL or acute care team phone consults to QAS/QPS is documented in CIMHA.",
+   "related": [
+    "PFD-2025-0317",
+    "PFD-2025-0455",
+    "PFD-2025-0516",
+    "PFD-2025-0556",
+    "PFD-2025-0615",
+    "PFD-2026-0023"
    ]
   },
   {
@@ -7202,12 +8185,12 @@
    "added": "2026-12-08",
    "body": "A patient admitted medically after an overdose was assessed by the psychiatric team, judged moderate risk when intoxicated, and discharged home with no contact plan. The national standard for contact within 48 hours of discharge for those at suicide risk was held not to apply because the discharging hospital was not a mental health setting. Post-discharge contact standards should follow the patient's risk, not the type of ward they leave from.\n\n**Supporting quotes from the source:**\n\n- Discharged from the acute hospital with no follow-up contact arranged.\n  > There was no arrangement for [name] to be contacted by support services or any health services following discharge.\n- The 48-hour contact standard was treated as not applying outside mental health settings.\n  > The court heard that the NICE guidance did not apply in [name]’s case because RCHT was not a mental health setting.\n\n**Transferability to QLD (judgement):** Directly relevant: QLD liaison teams discharge self-harm presentations from EDs and medical wards daily. Check that the local follow-up pathway (e.g. aftercare referral, 7-day contact) is triggered by the liaison assessment regardless of which ward discharges.",
    "related": [
+    "PFD-2025-0317",
+    "PFD-2025-0455",
     "PFD-2025-0615",
-    "PFD-2026-0268",
-    "PP68",
-    "PF14",
-    "PF44",
-    "PFD-2025-0255"
+    "PFD-2026-0023",
+    "PFD-2026-0193",
+    "PFD-2026-0268"
    ]
   }
  ],
