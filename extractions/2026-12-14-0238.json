@@ -746,5 +746,345 @@
   "id": "pfd-2025-0079",
   "keep": false,
   "reason": "Prison staffing and information systems; prison-only"
+ },
+ {
+  "id": "pfd-2025-0076",
+  "keep": false,
+  "reason": "Concerns directed at driver licensing administration; no mental health service lesson"
+ },
+ {
+  "id": "pfd-2025-0070",
+  "keep": true,
+  "reason": "After 19 days on 2:1 in ED awaiting a bed, patient ligatured within hours of ward admission on intermittent observations",
+  "type": "pitfall",
+  "title": "Carry the ED observation level onto the ward on admission, then step down deliberately",
+  "lesson": "A detained young person with EUPD and autism who repeatedly self-ligatured was nursed on 2:1 observations in ED for 19 days awaiting a bed. Within hours of reaching the ward she ligatured while on intermittent observations and died. The coroner also flagged that ED is a harmful holding environment for autistic patients.",
+  "setting": "Emergency department boarding and acute inpatient admission, south-east England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Ligature within hours on intermittent observations",
+    "quote": "Within hours of being admitted to Langley Green Hospital she self tied a ligature whilst being nursed on intermittent observations."
+   },
+   {
+    "point": "ED environment harmful for autistic patients",
+    "quote": "The evidence was that the environment in A&E as a holding place is not conducive for those suffering with autism and/or who are neurodiverse."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD EDs with long mental health boarding times: the admitting ward should start at the ED observation level and reduce it only after its own review.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0069",
+  "keep": true,
+  "reason": "Sudden cardiac death on clozapine, fluoxetine and amphetamine; structured red-flag questioning only at clozapine clinics, not GP phlebotomy",
+  "type": "practice-point",
+  "title": "Ask a structured clozapine red-flag checklist at every monthly blood test, wherever it is taken",
+  "lesson": "After a man on clozapine and fluoxetine who also used amphetamine died of arrhythmia on a background of left ventricular hypertrophy, the service built monthly clozapine clinics that ask a fixed list of side-effect and cardiac questions. About 40% of patients still had bloods at GP surgeries with untrained staff who asked nothing.",
+  "setting": "Community clozapine monitoring, south-west England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "clozapine",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Fixed side-effect questions at monthly bloods",
+    "quote": "At these appointments healthcare professionals will specifically ask patients about their smoking habit, caffeine intake, bowel movements, hypersalivation, sedation, nausea, incontinence, heartburn, infection, and medication changes, in addition to open questions about any other side effects a patient might be experiencing."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD clozapine clinics and shared-care GP arrangements: the same checklist (adding palpitations, chest pain, breathlessness, stimulant use) should travel with the patient to wherever bloods are taken.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0060",
+  "keep": false,
+  "reason": "Petrol station dispensing regulation; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2025-0058",
+  "keep": true,
+  "reason": "No documented post-leave assessment for a patient with known pica condition on leave; corroborates leave mental state check item",
+  "type": "pitfall",
+  "title": "Document a defined assessment after every episode of unescorted leave",
+  "lesson": "A detained patient with a known habit of eating vegetation had unescorted grounds leave conditional on not doing so, and died of yew poisoning. Policy expected an assessment after each leave episode, but none were documented and staff were unclear what the assessment should include.",
+  "setting": "Independent-sector mental health hospital, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "coercion",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No documented post-leave assessment",
+    "quote": "There was no documentary evidence in the clinical records that Huw had been so assessed after a period of unescorted leave."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD leave under the MHA 2016: the post-leave check should be specified against the patient's own leave conditions and documented.",
+  "cluster": "unescorted leave decisions",
+  "same_as": "PFD-2026-0165",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0057",
+  "keep": false,
+  "reason": "Military discharge and veteran services; not transferable to QLD public mental health practice"
+ },
+ {
+  "id": "pfd-2025-0055",
+  "keep": false,
+  "reason": "Online pharmacy regulation; directed at national prescribing systems rather than mental health services"
+ },
+ {
+  "id": "pfd-2025-0054",
+  "keep": true,
+  "reason": "Urgent care team declined a concerning referral with explicit suicide threat; nobody knows who declined it and no note was made",
+  "type": "pitfall",
+  "title": "Record who declined a referral, why, and what the referrer was told",
+  "lesson": "A primary care practitioner referred a man with recent overdose and an explicit suicide threat tied to a custody hearing to the urgent assessment team; the referral was declined and he died by suicide on the hearing date. Nobody could identify who declined it and no note existed.",
+  "setting": "Urgent care and assessment team, English Midlands",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Declined with no record",
+    "quote": "Of grave concern is that the identity of the person at the Urgent Care and Assessment Team who declined the referral is not known and no notes were made of the referral."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD acute care team and intake triage: every declined referral needs a named decision-maker, rationale and a documented reply to the referrer.",
+  "cluster": "referral triage and access",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0052",
+  "keep": true,
+  "reason": "Inter-team transfer for a student delayed for months by a mistaken GP-registration requirement; discharge planned without the receiving team",
+  "type": "pitfall",
+  "title": "Transfer care between community teams directly; do not wait for GP registration",
+  "lesson": "A university student with EUPD discharged after detention waited months for transfer between community teams because staff wrongly believed he had to register with a local GP first. After a second admission he was discharged to an appointment with a team that had no part in planning it, the appointment was postponed, and he died two days later.",
+  "setting": "Community mental health teams and liaison psychiatry, south-west England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Mistaken GP-registration barrier",
+    "quote": "The transferring CMHT were unaware that it was possible to arrange a direct transfer to the receiving CMHT without the need for Alec to be first registered with a GP surgery in his university town."
+   }
+  ],
+  "qld_transferability": "Transferable to inter-HHS transfers in QLD, common for students and FIFO workers: transfer should be clinician-to-clinician with the receiving team involved in discharge planning, not gated on administrative steps.",
+  "cluster": "interagency handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0038",
+  "keep": false,
+  "reason": "Probation approved premises barricade policy; not a mental health service"
+ },
+ {
+  "id": "pfd-2025-0034",
+  "keep": false,
+  "reason": "General concern about crisis line visibility and funding; vague"
+ },
+ {
+  "id": "pfd-2025-0027",
+  "keep": true,
+  "reason": "Primary care mental health service discharged on an angry email request without contacting the patient, while the GP separately held a self-harm threat; corroborates discharge-request-as-risk item",
+  "type": "pitfall",
+  "title": "Contact the patient before acting on an angry request to be discharged",
+  "lesson": "A woman with severe OCD and medication dependence emailed asking to be discharged from a GP-integrated mental health service, blaming her GPs for 'what happens next'; she was discharged the next day without contact. The same day the pharmacy told the GP she had threatened self-harm, but neither service could see the other's records. She died days later.",
+  "setting": "GP-integrated mental health service and general practice, south-east England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Discharged without contact",
+    "quote": "GPimhs did not contact Ms Milward about her message and she was discharged from their service the next day."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD community teams and primary-care-embedded mental health programmes; a discharge request containing threat or blame should trigger a call and a check with the GP.",
+  "cluster": "crisis team discharge risk",
+  "same_as": "PFD-2026-0023",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0026",
+  "keep": false,
+  "reason": "Broad concern about physical healthcare access barriers in autism; no specific psychiatric service action"
+ },
+ {
+  "id": "pfd-2025-0024",
+  "keep": false,
+  "reason": "Police occupational health provision; outside mental health services"
+ },
+ {
+  "id": "pfd-2025-0018",
+  "keep": false,
+  "reason": "Non-causal documentation concern about recording risk assessments; generic"
+ },
+ {
+  "id": "pfd-2025-0017",
+  "keep": true,
+  "reason": "Parent helpline reports about waitlisted autistic children never reached the weekly prioritisation meeting",
+  "type": "pitfall",
+  "title": "Feed parents' calls about waitlisted children into the waitlist prioritisation meeting",
+  "lesson": "An autistic child awaiting therapy and an autism service died by suicide after a risk assessment and a decision to expedite therapy that capacity did not allow. The trust's parent telephone helpline received updates about children on the waitlist, but these were not passed to the weekly meeting that set clinical priorities, so deterioration could go unseen.",
+  "setting": "Child and adolescent mental health service, Yorkshire, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Helpline information not routed to prioritisation",
+    "quote": "evidence was heard that information provided by parents of autistic children via a telephone helpline operated by the Trust is not fed back to the weekly audit meeting convened by the Trust."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD CYMHS and neurodevelopmental waitlists: any family contact about a waitlisted child should land in the waitlist risk review, not only in a call log.",
+  "cluster": "referral triage and access",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0015",
+  "keep": true,
+  "reason": "Suicidal man brought by police left ED before triage; police, partner and GP never told; no missing-person report",
+  "type": "pitfall",
+  "title": "When a suicidal patient leaves ED before triage, report them missing and tell those who brought them",
+  "lesson": "A man who told police he wanted to die was brought to ED and left before triage; liaison was told only that he had suicidal thoughts, not that police brought him. Staff tried his mobile but did not report him missing or tell police, his former partner or GP, and he was found dead two days later.",
+  "setting": "Emergency department and mental health liaison, south-east England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Police not informed of the walkout",
+    "quote": "Mr Summersettt was not notified to police as a missing person and nor were police informed he had left the ED, despite them simultaneously raising a safeguarding risk via a Vulnerable Adult Single Combined Assessment of Risk Form."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD EDs: patients brought by QPS or QAS for suicidality who leave before assessment should trigger a missing-person call and next-of-kin contact under the HHS absconding procedure.",
+  "cluster": "police and ed interface",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0010",
+  "keep": true,
+  "reason": "Discharged to crisis team as an admission alternative with no prescriber access for days over a bank holiday; unexplained low GCS not investigated",
+  "type": "pitfall",
+  "title": "Do not discharge to crisis care as an admission alternative without prescriber access",
+  "lesson": "After an unexplained presentation with GCS 3 (no CT head or neurological observations), a woman with active suicidal ideation was cleared medically and discharged by liaison psychiatry to the crisis team. Patients are discharged on the understanding that crisis care is equivalent to admission, yet there may be no psychiatrist or prescriber for days, especially over public holidays; she died four days later.",
+  "setting": "Acute hospital, liaison psychiatry and crisis team, south-east England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No prescriber access after discharge",
+    "quote": "I am concerned that patients are discharged from acute hospital settings on the understanding that they will receive psychiatric input equivalent to hospital admission, only for it to later become apparent that there is no access to a psychiatrist or prescriber for several days, particularly over bank holiday periods."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD acute care and mobile intensive treatment teams: confirm medical cover over weekends and public holidays before calling home treatment an alternative to admission.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
  }
 ]
