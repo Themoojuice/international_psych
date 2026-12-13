@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:41+00:00",
+ "generated": "2026-12-13T16:42+00:00",
  "harvested": {
   "pfd": 320,
   "lit": 584
@@ -92,12 +92,12 @@
   {
    "file": "2026-12-14-0238.json",
    "date": "2026-12-14",
-   "decided": 81,
-   "kept": 24,
-   "accepted": 16,
+   "decided": 100,
+   "kept": 26,
+   "accepted": 18,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 31,
+   "quotes": 33,
    "quotes_failed": 0,
    "corroborated": 8
   }
@@ -310,6 +310,89 @@
    "corroborating": [],
    "cluster": "waiting for a bed",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sapphire-bernard-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-14",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0006",
+   "id": "pfd-2025-0006",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Staged supply does not work for insulin: plan supervised dosing instead",
+   "lesson": "A woman with type 1 diabetes and three prior insulin overdoses was discharged with all other medicines on 2-3 day supply, but insulin could only be supplied as pre-filled pens holding about ten days' dose. Switching to junior pens did not help because they hold the same 300 units. She died of insulin overdose three days after discharge.",
+   "setting": "Home treatment team and general practice, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "physical",
+    "psychopharm"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Minimum supply enables a large overdose",
+     "quote": "The minimum amount of insulin available to be prescribed at the time of Alex’s death was 300 units, amounting to around 10 days of medication for Alex, enabling her to take a large overdose."
+    }
+   ],
+   "qld": "Same pen formats are used in QLD; for insulin overdose risk, means restriction needs community nursing-administered or supervised dosing, or admission, rather than reduced dispensing intervals.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "means restriction in prescribing",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexandra-roberts-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-14",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0005",
+   "id": "pfd-2025-0005",
+   "source": "pfd",
+   "type": "practice-point",
+   "title": "Supply take-home naloxone directly from mental health services to patients who use opioids",
+   "lesson": "A man with schizophrenia who used heroin and declined drug services died of nitazene-adulterated heroin. His mental health team had warned him of the risk but neither it nor his supported accommodation was permitted to give him a naloxone kit, which was only available from the drug service he would not attend.",
+   "setting": "Community mental health team and supported accommodation, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "substance",
+    "physical"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Mental health services barred from supplying naloxone",
+     "quote": "The evidence revealed that neither the supported accommodation provider nor the mental health NHS Trust that was treating [name] Black were permitted to give naloxone kits to their residents/patients who were known drug users."
+    }
+   ],
+   "qld": "QLD's Take Home Naloxone programme allows free supply without prescription; community mental health teams can stock and hand out kits or route patients to a participating pharmacy at the same visit. Worth checking local HHS policy allows it.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "naloxone in mental health services",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-forbes-black-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
@@ -13878,6 +13961,160 @@
    "reason": "Discharged to crisis team as an admission alternative with no prescriber access for days over a bank holiday; unexplained low GCS not investigated",
    "outcome": "accepted",
    "cid": "PFD-2025-0010"
+  },
+  {
+   "id": "pfd-2025-0008",
+   "title": "Prevention of Future Deaths report 2025-0008 (Cumbria)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-brierley-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Police bail and investigation timescales; police-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0007",
+   "title": "Prevention of Future Deaths report 2025-0007 (Gloucestershire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/thomas-kingston-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "General question about SSRI risk communication directed at national bodies; no specific service action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0006",
+   "title": "Prevention of Future Deaths report 2025-0006 (Cheshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexandra-roberts-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Insulin overdose risk could not be reduced by staged supply because pens hold 300 units minimum; all other medicines were dispensed every 2-3 days",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0006"
+  },
+  {
+   "id": "pfd-2025-0005",
+   "title": "Prevention of Future Deaths report 2025-0005 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-forbes-black-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Mental health trust and supported accommodation could not give naloxone kits to known opioid users who would not engage with drug services; nitazene death",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0005"
+  },
+  {
+   "id": "pfd-2025-0004",
+   "title": "Prevention of Future Deaths report 2025-0004 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/morgan-betchley-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Generic concern about fixtures and fittings risk policy; already covered by ward environmental safety items",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0710",
+   "title": "Prevention of Future Deaths report 2024-0710 (Other)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-taylor-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Police voluntary-interview welfare referrals; police-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0702",
+   "title": "Prevention of Future Deaths report 2024-0702 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/haydar-jefferies-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Prison and parole system failures; prison-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43156067",
+   "title": "[Effect of comprehensive physical therapy on mental health and jaw function of patients with temporomandibular disorder].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156067/",
+   "date": "2026-12-14",
+   "reason": "Physiotherapy for TMD with secondary mood scores; not a mental health service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43083065",
+   "title": "Post-TAVI Hypotension as a Diagnostic and Therapeutic Challenge: A Case Report of Delayed-Onset Suicide Left Ventricle.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43083065/",
+   "date": "2026-12-14",
+   "reason": "Cardiology case report (suicide left ventricle); not psychiatric",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43062970",
+   "title": "Elevated Pain Medication Use and Pain Diagnoses in Newly Diagnosed People with Schizophrenia: A National Cohort Study of 49 826 Individuals.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43062970/",
+   "date": "2026-12-14",
+   "reason": "Cohort of pain medication trajectories in schizophrenia; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43055010",
+   "title": "Mental health comorbidities, care engagement, and depression screening in transgender and gender diverse individuals with inflammatory bowel disease: a multicenter study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43055010/",
+   "date": "2026-12-14",
+   "reason": "Descriptive IBD cohort; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42995061",
+   "title": "Psychiatric symptoms and eating behaviors before and after metabolic and bariatric surgery: role of procedure type and associations with weight loss.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42995061/",
+   "date": "2026-12-14",
+   "reason": "Observational bariatric surgery psychiatric symptom study; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42981091",
+   "title": "External Validation of a Machine Learning Model for Delirium Risk.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42981091/",
+   "date": "2026-12-14",
+   "reason": "External validation of a site-specific ML delirium model with high false positive rate; not copyable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42976098",
+   "title": "Response to Uncertainty and Social Threat: Impact on Mental Health (RUSH) Study Protocol.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42976098/",
+   "date": "2026-12-14",
+   "reason": "Research protocol with feasibility data only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42968869",
+   "title": "Evaluation of an Individual Learning Opportunity Utilizing an Asian American Studies-Themed Mental Health Workbook.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42968869/",
+   "date": "2026-12-14",
+   "reason": "Medical education elective; education-only outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42958749",
+   "title": "Changing Attitudes Towards Suicidality, Depression and Help-Seeking Through a Suicide Preventive Media Campaign.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42958749/",
+   "date": "2026-12-14",
+   "reason": "Population attitude survey around a media campaign; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42957174",
+   "title": "The Effects of Virtual Reality Group Reminiscence Therapy on Agitation, Cognition, Depression and Social Function in Patients With Alzheimer's Disease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42957174/",
+   "date": "2026-12-14",
+   "reason": "Small single-site VR reminiscence RCT; not a service model a QLD service could readily adopt",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42953914",
+   "title": "Lithium Concentrations After Initiation or Discontinuation of SGLT2 Inhibitors in Psychiatric Inpatients: A Case Series.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42953914/",
+   "date": "2026-12-14",
+   "reason": "Six-case series on lithium with SGLT2 inhibitors; too thin to act on",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42953890",
+   "title": "Closing the Gap Between Risk and Recognition: Improving Delirium Screening in the Pediatric Intensive Care Unit.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42953890/",
+   "date": "2026-12-14",
+   "reason": "Paediatric ICU delirium screening compliance QI; process measure only, outside psychiatric services",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -14722,76 +14959,6 @@
    "harvested": "2026-12-13"
   },
   {
-   "id": "lit-42953890",
-   "source": "lit",
-   "title": "Closing the Gap Between Risk and Recognition: Improving Delirium Screening in the Pediatric Intensive Care Unit.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42953890/",
-   "year": "2026",
-   "journal": "Pediatric quality & safety",
-   "preview": "Introduction Delirium occurs in 20%-40% of pediatric intensive care unit (PICU) patients and is associated with increased morbidity, mortality, healthcare expenditure, and long-term psychological consequences. Despite the implementation of delirium screening in the Children's Hospital Colorado PICU in 2019 using the Cornell Assessment of Pediatric Delirium (CAPD) screening tool, screening compliance remained Methods This quality improvement initiative was conducted in a 48-bed quaternary PICU and included 4,195 patients admitted from April 2024 to April 2025. We developed key driver diagrams and process maps using nursing surveys and workflow insights. Interventions included electronic healt",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42953914",
-   "source": "lit",
-   "title": "Lithium Concentrations After Initiation or Discontinuation of SGLT2 Inhibitors in Psychiatric Inpatients: A Case Series.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42953914/",
-   "year": "2026",
-   "journal": "Journal of clinical psychopharmacology",
-   "preview": "Background Sodium-glucose cotransporter 2 inhibitors (SGLT2i) reduce cardiovascular and renal risk, but coprescription with lithium raises concern because lithium elimination is linked to renal sodium handling. Prescribing information recommends lithium monitoring after SGLT2i initiation or dose changes, although clinical evidence remains limited, particularly after discontinuation. We describe lithium concentrations and clinical evolution after SGLT2i initiation or discontinuation in lithium-treated psychiatric inpatients. Methods We conducted a retrospective case series at a psychiatric hospital. Pharmacy records identified patients who received lithium and an SGLT2i between January 1, 201",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42957174",
-   "source": "lit",
-   "title": "The Effects of Virtual Reality Group Reminiscence Therapy on Agitation, Cognition, Depression and Social Function in Patients With Alzheimer's Disease.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42957174/",
-   "year": "2026",
-   "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
-   "preview": "Objective This study examined the impact of multisensory virtual reality (VR) group reminiscence therapy on behavioural, cognitive and psychosocial outcomes in Alzheimer's disease (AD) patients, while evaluating intervention feasibility and safety. Methods An assessor-blinded randomised controlled trial was employed. Sixty participants with AD were randomly allocated to either the intervention group (n = 30) or the control group (n = 30). The intervention group underwent VR-based reminiscence sessions twice weekly, each lasting 40 min, for 8 weeks. The control group received routine care. Outcomes were measured before and after the intervention using the NPI-agitation subscale, Mini-Mental S",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42958749",
-   "source": "lit",
-   "title": "Changing Attitudes Towards Suicidality, Depression and Help-Seeking Through a Suicide Preventive Media Campaign.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42958749/",
-   "year": "2026",
-   "journal": "Archives of suicide research : official journal of the International Academy for Suicide Research",
-   "preview": "Objective Negative attitudes toward mental health problems and stigma associated with being a consumer of mental health care are important barriers for help-seeking, particularly for men. This study aimed to examine the levels of negative attitudes in a general adult population from before to after a suicide preventive media campaign was implemented, and to assess whether there may be an association between the intervention and reduced negative attitudes. Methods A suicide preventive media campaign was launched to increase awareness of suicidal thoughts and to promote help-seeking and willingness to help individuals at risk. Online surveys with 15 items measuring attitudes toward suicidality",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42968869",
-   "source": "lit",
-   "title": "Evaluation of an Individual Learning Opportunity Utilizing an Asian American Studies-Themed Mental Health Workbook.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42968869/",
-   "year": "2026",
-   "journal": "Medical science educator",
-   "preview": "Introduction Humanities-based interventions are increasingly used to promote medical trainees' clinical skills and wellness. Yet, quantitative evaluations of these tools remain limited. This study explores a novel application of Asian American studies (AAS) to medical education. Around 2020, AAS scholars and artists created a wellness workbook incorporating AAS-themed exercises for UConn undergraduate students. This study's authors introduced the workbook to UConn medical and dental students to validate its quantitative benefits for wisdom and wellness among medical trainees, relevant to improving health professionals' cultural sensitivity and burnout reduction. Methods The workbook was refo",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42976098",
-   "source": "lit",
-   "title": "Response to Uncertainty and Social Threat: Impact on Mental Health (RUSH) Study Protocol.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42976098/",
-   "year": "2026",
-   "journal": "Biopsychosocial science and medicine",
-   "preview": "Background Depression is frequently treatment-resistant, and its etiological underpinnings remain poorly understood. Chronic systemic inflammation may drive difficult-to-treat cases, yet prospective naturalistic studies among non-depressed individuals are needed to inform etiology and prevention. This protocol describes the Response to Uncertainty and Social Threat: Impact on Mental Health (RUSH) Study, a multi-week naturalistic stress paradigm comparing current sorority members (controls) to recruits experiencing social-evaluative threat-representing the first naturalistic test of the Social Signal Transduction Theory of Depression. Wave 1 (n=30) is complete; here we present feasibility dat",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42981091",
-   "source": "lit",
-   "title": "External Validation of a Machine Learning Model for Delirium Risk.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42981091/",
-   "year": "2026",
-   "journal": "JAMA network open",
-   "preview": "Importance Although external validation of machine learning (ML)-based delirium risk models is a key stage in the model development pipeline, few published reports exist. Moreover, ML-based delirium risk models commonly degrade in performance during external validation. Objective To examine the performance of a fusion multimodal with natural language processing (NLP) delirium risk stratification model in live clinical practice with cross-hospital external validation. Design, setting, and participants This quality improvement study evaluated live clinical deployment of the model among patients 60 years or older who were admitted to non-intensive care units at Mount Sinai Hospital (MSH), with ",
-   "harvested": "2026-12-13"
-  },
-  {
    "id": "lit-42985745",
    "source": "lit",
    "title": "Treating Depression in Multiple Sclerosis with Transcranial Magnetic Stimulation: A Pilot Study.",
@@ -14810,16 +14977,6 @@
    "journal": "Social psychiatry and psychiatric epidemiology",
    "preview": "Purpose Maternal mental health is central to the well-being of women, infants, and families. However, data on postpartum mental health among the diverse, multinational population of mothers in the United Arab Emirates (UAE) remains limited. Methods The study data was from the Maternal and Infant Health Monitoring System (2023-2024; N = 1,751). Postpartum depressive symptoms (PDS) and postpartum anxiety symptoms (PAS) were assessed using adapted versions of the Patient Health Questionnaire-2 (PHQ-2) and the Generalized Anxiety Disorder-2 (GAD-2), respectively. Multivariable ordinal logistic regression models were applied to examine the effects of demographic characteristics, financial stresso",
    "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42995061",
-   "source": "lit",
-   "title": "Psychiatric symptoms and eating behaviors before and after metabolic and bariatric surgery: role of procedure type and associations with weight loss.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42995061/",
-   "year": "2026",
-   "journal": "Surgery for obesity and related diseases : official journal of the American Society for Bariatric Surgery",
-   "preview": "Background Although metabolic and bariatric surgery (MBS) is the most effective treatment for severe obesity, weight loss outcomes can vary. Objectives To examine psychiatric symptoms and disordered eating behaviors before and after sleeve gastrectomy (SG) or Roux-en-Y gastric bypass (RYGB) and to determine associations with weight loss. Setting Single healthcare system. Methods Patients between 1 and 4 years post-MBS completed measures on psychiatric symptoms and disordered eating behaviors. Data from preoperative psychosocial evaluations were obtained from participants' electronic medical records. Percent total weight loss (%TWL) was calculated from preoperative weight to the postoperative",
-   "harvested": "2026-12-13"
   },
   {
    "id": "lit-43001564",
@@ -14942,16 +15099,6 @@
    "harvested": "2026-12-12"
   },
   {
-   "id": "lit-43055010",
-   "source": "lit",
-   "title": "Mental health comorbidities, care engagement, and depression screening in transgender and gender diverse individuals with inflammatory bowel disease: a multicenter study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43055010/",
-   "year": "2026",
-   "journal": "Crohn's & colitis 360",
-   "preview": "Background Mental health comorbidities and care engagement among transgender and gender diverse individuals with IBD remain incompletely characterized. We described documented mental health diagnoses, psychiatric medication use, and mental-health-care engagement in a multicenter cohort and explored within-person depression screening trajectories surrounding gender-affirming hormone (GAH) initiation. Methods This IRB-approved retrospective study included 115 transgender and gender diverse individuals with physician-confirmed IBD across 5 tertiary care centers. Mental health diagnoses documented at any point in the available medical record, psychiatric medication use, and mental-health-provide",
-   "harvested": "2026-12-13"
-  },
-  {
    "id": "lit-43055118",
    "source": "lit",
    "title": "Prestroke and Poststroke Physical Activity and Depression, Anxiety, and Fatigue After Ischemic Stroke: A Cohort Study.",
@@ -14972,16 +15119,6 @@
    "harvested": "2026-12-12"
   },
   {
-   "id": "lit-43062970",
-   "source": "lit",
-   "title": "Elevated Pain Medication Use and Pain Diagnoses in Newly Diagnosed People with Schizophrenia: A National Cohort Study of 49 826 Individuals.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43062970/",
-   "year": "2026",
-   "journal": "Schizophrenia bulletin",
-   "preview": "Background and hypothesis Schizophrenia is associated with a 10-20-year reduction in life expectancy, largely due to physical comorbidities. Differences in pain recognition or healthcare engagement may contribute to delayed management of conditions like cardiovascular disease and cancer. However, no large-scale studies have examined the longitudinal trajectory of pain management around the time of schizophrenia diagnosis. This study investigates changes in pain medication use and pain-related diagnoses before and after a first-time schizophrenia diagnosis. Study design We analyzed 49 826 individuals with incident schizophrenia (2011-2020) using Taiwan's National Health Insurance Research Dat",
-   "harvested": "2026-12-13"
-  },
-  {
    "id": "lit-43064684",
    "source": "lit",
    "title": "From Depression to Expression: A Community Expressive Arts Program for Alleviating Depressive Symptoms in Community-Dwelling Older Adults.",
@@ -14990,96 +15127,6 @@
    "journal": "The Gerontologist",
    "preview": "Background and objectives Growing evidence supports the use of arts to improve older adults' psychosocial and spiritual well-being. This study evaluated the effects of an expressive arts-based intervention (EABI) under the train-the-trainer program on depressive symptoms, spiritual well-being, and quality of life of older adults in Hong Kong. Research design and methods In a mixed-methods design, 84 healthcare workers in Hong Kong completed the train-the-trainer program as ambassadors and delivered the 8-week EABI to 915 older adults with mild to moderate depressive symptoms. Older adults completed validated measures of depression, spirituality, and quality of life (QoL) before and after EAB",
    "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43083065",
-   "source": "lit",
-   "title": "Post-TAVI Hypotension as a Diagnostic and Therapeutic Challenge: A Case Report of Delayed-Onset Suicide Left Ventricle.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43083065/",
-   "year": "2026",
-   "journal": "Journal of cardiovascular development and disease",
-   "preview": "Background Transcatheter aortic valve implantation (TAVI) for severe aortic stenosis leads to haemodynamic improvement. Patients with a small, hypertrophic left ventricle are predisposed to dynamic left ventricular outflow tract obstruction (LVOTO). Abrupt afterload reduction may trigger \"suicide left ventricle\", characterised by hypercontractility, near-complete cavity obliteration, systolic anterior motion (SAM)-related LVOTO, and hypotension. Early recognition is crucial because treatments may aggravate the obstruction. Case presentation A 78-year-old man with hypertension, dyslipidaemia, severe calcific tricuspid aortic stenosis, LV hypertrophy, small LV cavity, and bifascicular block un",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-43156067",
-   "source": "lit",
-   "title": "[Effect of comprehensive physical therapy on mental health and jaw function of patients with temporomandibular disorder].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43156067/",
-   "year": "2026",
-   "journal": "Shanghai kou qiang yi xue = Shanghai journal of stomatology",
-   "preview": "Purpose To explore the effect of comprehensive physical therapy on improving mental health and mandibular function in patients with temporomandibular disorders (TMD). Methods A total of 57 TMD patients were recruited from the Department of Rehabilitation Medicine, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine from November 2021 to February 2022. All patients received comprehensive physical therapy, including ultrasonic therapy, low-intensity laser therapy, low-frequency pulsed electrical therapy, and manual therapy. Before and after treatment, the pain levels at rest, at the end of mouth opening, and during chewing, as well as the maximum active mouth ope",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2024-0702",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0702 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/haydar-jefferies-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Evidence was provided by HMP Coldingley and Central North West London NHS Foundation Trust (“CNWL”) in relation to the matters found by the jury. The organisations have taken the matters that led to [name]’s death seriously.\n\nCNWL are putting in place protocols and training to ensure that staff are better informed before assessing and reviewing prisoners on CSU.\n\nHMP Coldingley are in the process of amending their safer custody policy but to date this has not been produced.\n\nI therefore remain concerned as follows:\n\nIn relation to HMP Coldingley:\n\n1. There is no system in place to ensure that information provided in telephone calls in relation to a prisoner’s welfare is recorded.\n2. Matters ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2024-0710",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0710 (Other)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-taylor-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "When a suspect is arrested for offences requiring a referral to a mental health nurse, commonly referred to in Nottinghamshire as “Liaison and Diversion” the custody sergeant makes that referral automatically, which allows the opportunity for a suspect to obtain assistance from a healthcare professional, if they desire. In addition, there are welfare assessments conducted by the officer in charge of the investigation. In cases where a suspect is interviewed on a voluntary basis for relevant offences, the suspect is not dealt with at a custody suite and a referral to a mental health nurse is not automatic. In this latter scenario, only welfare assessments are completed by the officer in charg",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0004",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0004 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/morgan-betchley-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "There is no policy or guidance to staff for the assessment of risk posed by fixtures and fittings supplied by the Trust (in this particular case it was the Sussex Partnership Foundation Trust).\n\nThere is therefore the risk that fixtures and fittings supplied and/or not removed by the Trust from patients, who are suffering from acute mental health, are at risk of utilising these items to take their own life.",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0005",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0005 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-forbes-black-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "For context, on [date], the Office for Health Improvement & Disparities issued a ‘National Patient Safety Alert’ (Ref no.: NatPSA/2023/009/OHID) (‘the Alert’). The Alert was entitled ‘Potent synthetic opioids implicated in heroin overdoses and deaths’ and it referred to known nationwide incidents of so-called ‘nitazenes’ having been found in batches of heroin. The Alert required certain healthcare providers to raise awareness of the heightened risks to anyone who may use drugs.\n\nThere was clear evidence that the risks raised by the Alert were communicated to [name] Black within the timeframes required. They were communicated by a mental health nurse, who was treating [name] Black",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0006",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0006 (Cheshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexandra-roberts-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. The minimum amount of insulin available to be prescribed at the time of Alex’s death was 300 units, amounting to around 10 days of medication for Alex, enabling her to take a large overdose. The court heard evidence that had it been possible to prescribe a smaller amount, the smaller amount would have been prescribed so as to reduce the risk of overdose.",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0007",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0007 (Gloucestershire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/thomas-kingston-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. Whether there is adequate communication of the risks of suicide associated with the selective serotonin reuptake inhibitor (SSRI) medications, and\n\n2. Whether the current guidance to persist with SSRI medication or switch to an alternative SSRI medication is appropriate when no benefit has been achieved and/or especially when any adverse side effects are being experienced.",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0008",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0008 (Cumbria)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-brierley-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) It is recognised that men in [name]'s circumstances are at a markedly elevated risk of suicide. Several papers refer to this - I found Kothari et al (Journal of Forensic and Legal Medicine, [date]) particularly informative. They quote 3.2% of those arrested in operation Notarise committing suicide and explore reasons why this group is particularly vulnerable.\n\n(2) I was told that when released on bail [name] was informed that examination of devices and a decision in his case might take up to 18 months. Being suspended from work and unable to live at home removed normality and stability from [name] and likely impaired his ability to cope with his situation. The length of time taken ",
-   "harvested": "2026-12-13"
   }
  ]
 }

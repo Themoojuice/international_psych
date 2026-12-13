@@ -1086,5 +1086,155 @@
    "surprising": 3,
    "transferable": 4
   }
+ },
+ {
+  "id": "pfd-2025-0008",
+  "keep": false,
+  "reason": "Police bail and investigation timescales; police-only"
+ },
+ {
+  "id": "pfd-2025-0007",
+  "keep": false,
+  "reason": "General question about SSRI risk communication directed at national bodies; no specific service action"
+ },
+ {
+  "id": "pfd-2025-0006",
+  "keep": true,
+  "reason": "Insulin overdose risk could not be reduced by staged supply because pens hold 300 units minimum; all other medicines were dispensed every 2-3 days",
+  "type": "pitfall",
+  "title": "Staged supply does not work for insulin: plan supervised dosing instead",
+  "lesson": "A woman with type 1 diabetes and three prior insulin overdoses was discharged with all other medicines on 2-3 day supply, but insulin could only be supplied as pre-filled pens holding about ten days' dose. Switching to junior pens did not help because they hold the same 300 units. She died of insulin overdose three days after discharge.",
+  "setting": "Home treatment team and general practice, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "physical",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Minimum supply enables a large overdose",
+    "quote": "The minimum amount of insulin available to be prescribed at the time of Alex’s death was 300 units, amounting to around 10 days of medication for Alex, enabling her to take a large overdose."
+   }
+  ],
+  "qld_transferability": "Same pen formats are used in QLD; for insulin overdose risk, means restriction needs community nursing-administered or supervised dosing, or admission, rather than reduced dispensing intervals.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0005",
+  "keep": true,
+  "reason": "Mental health trust and supported accommodation could not give naloxone kits to known opioid users who would not engage with drug services; nitazene death",
+  "type": "practice-point",
+  "title": "Supply take-home naloxone directly from mental health services to patients who use opioids",
+  "lesson": "A man with schizophrenia who used heroin and declined drug services died of nitazene-adulterated heroin. His mental health team had warned him of the risk but neither it nor his supported accommodation was permitted to give him a naloxone kit, which was only available from the drug service he would not attend.",
+  "setting": "Community mental health team and supported accommodation, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "substance",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Mental health services barred from supplying naloxone",
+    "quote": "The evidence revealed that neither the supported accommodation provider nor the mental health NHS Trust that was treating Mr Forbes Black were permitted to give naloxone kits to their residents/patients who were known drug users."
+   }
+  ],
+  "qld_transferability": "QLD's Take Home Naloxone programme allows free supply without prescription; community mental health teams can stock and hand out kits or route patients to a participating pharmacy at the same visit. Worth checking local HHS policy allows it.",
+  "cluster": "naloxone in mental health services",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0004",
+  "keep": false,
+  "reason": "Generic concern about fixtures and fittings risk policy; already covered by ward environmental safety items"
+ },
+ {
+  "id": "pfd-2024-0710",
+  "keep": false,
+  "reason": "Police voluntary-interview welfare referrals; police-only"
+ },
+ {
+  "id": "pfd-2024-0702",
+  "keep": false,
+  "reason": "Prison and parole system failures; prison-only"
+ },
+ {
+  "id": "lit-43156067",
+  "keep": false,
+  "reason": "Physiotherapy for TMD with secondary mood scores; not a mental health service change"
+ },
+ {
+  "id": "lit-43083065",
+  "keep": false,
+  "reason": "Cardiology case report (suicide left ventricle); not psychiatric"
+ },
+ {
+  "id": "lit-43062970",
+  "keep": false,
+  "reason": "Cohort of pain medication trajectories in schizophrenia; no intervention"
+ },
+ {
+  "id": "lit-43055010",
+  "keep": false,
+  "reason": "Descriptive IBD cohort; no service change"
+ },
+ {
+  "id": "lit-42995061",
+  "keep": false,
+  "reason": "Observational bariatric surgery psychiatric symptom study; no service change"
+ },
+ {
+  "id": "lit-42981091",
+  "keep": false,
+  "reason": "External validation of a site-specific ML delirium model with high false positive rate; not copyable"
+ },
+ {
+  "id": "lit-42976098",
+  "keep": false,
+  "reason": "Research protocol with feasibility data only"
+ },
+ {
+  "id": "lit-42968869",
+  "keep": false,
+  "reason": "Medical education elective; education-only outcome"
+ },
+ {
+  "id": "lit-42958749",
+  "keep": false,
+  "reason": "Population attitude survey around a media campaign; no service change"
+ },
+ {
+  "id": "lit-42957174",
+  "keep": false,
+  "reason": "Small single-site VR reminiscence RCT; not a service model a QLD service could readily adopt"
+ },
+ {
+  "id": "lit-42953914",
+  "keep": false,
+  "reason": "Six-case series on lithium with SGLT2 inhibitors; too thin to act on"
+ },
+ {
+  "id": "lit-42953890",
+  "keep": false,
+  "reason": "Paediatric ICU delirium screening compliance QI; process measure only, outside psychiatric services"
  }
 ]
