@@ -1,0 +1,750 @@
+[
+ {
+  "id": "lit-35195664",
+  "keep": true,
+  "reason": "Large US case-crossover: extreme heat days raise MH ED visits 8%; corroborates heatwave preparedness item",
+  "type": "practice-point",
+  "title": "Plan for a rise in mental health ED demand on extreme heat days",
+  "lesson": "Across 3.5 million US ED visits, days at or above the local 95th-percentile warm-season temperature carried an 8% higher rate of mental health ED visits, with rises across substance use, mood, psychotic and self-harm presentations. Services can treat heatwave forecasts as a demand signal for ED liaison and crisis staffing.",
+  "setting": "Emergency departments, contiguous United States (insurance claims)",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "service",
+   "physical"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Extreme heat raised MH ED visits",
+    "quote": "Days of extreme heat were associated with an IRR of 1.08 (95% CI, 1.07-1.09) for ED visits for any mental health condition."
+   },
+   {
+    "point": "Authors' service implication",
+    "quote": "This finding may be informative for clinicians providing mental health services during periods of extreme heat to prepare for increases in health service needs when times of extreme heat are anticipated."
+   }
+  ],
+  "qld_transferability": "QLD summers make this directly relevant; insured US population and temperate regions showed the biggest effect, so the QLD magnitude is uncertain.",
+  "cluster": "physical health in community care",
+  "same_as": "LIT-42662472",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-35103364",
+  "keep": false,
+  "reason": "Rapid review of low-quality crisis response studies; no specific copyable change with outcome"
+ },
+ {
+  "id": "lit-32931106",
+  "keep": false,
+  "reason": "Narrative review of perinatal mental health; no service change with outcome"
+ },
+ {
+  "id": "lit-31706930",
+  "keep": false,
+  "reason": "Epidemiological cohort of suicide after self-harm; no service intervention"
+ },
+ {
+  "id": "lit-31649257",
+  "keep": false,
+  "reason": "Primer review on suicide; no actionable service change"
+ },
+ {
+  "id": "lit-31566651",
+  "keep": false,
+  "reason": "US Medicare dementia navigator RCT with small effects; weak fit to QLD psychiatry services"
+ },
+ {
+  "id": "lit-31441939",
+  "keep": false,
+  "reason": "Cost and utilisation cohort; no intervention"
+ },
+ {
+  "id": "lit-30846354",
+  "keep": false,
+  "reason": "Meta-analysis of ethnic disparities in detention; no service change"
+ },
+ {
+  "id": "lit-30111302",
+  "keep": false,
+  "reason": "Systematic review of street triage with no RCTs and mostly uncontrolled findings; no specific change with outcome"
+ },
+ {
+  "id": "lit-29998307",
+  "keep": true,
+  "reason": "Multisite VA ED cohort: safety planning plus at least two follow-up calls halved odds of suicidal behaviour at 6 months",
+  "type": "pearl",
+  "title": "Pair ED safety planning with at least two follow-up phone calls",
+  "lesson": "At five Veterans Health Administration EDs, suicidal patients discharged without admission received the Safety Planning Intervention plus at least two follow-up calls to review risk, revise the plan and support engagement. Over six months, suicidal behaviour was 3.0% versus 5.3% at four usual-care EDs (OR 0.56), and outpatient engagement was higher.",
+  "setting": "Emergency departments, Veterans Health Administration, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Follow-up calls revisit the safety plan",
+    "quote": "In telephone follow-up, patients were contacted at least 2 times to monitor suicide risk, review and revise the SPI, and support treatment engagement."
+   },
+   {
+    "point": "Suicidal behaviour roughly halved",
+    "quote": "The SPI+ was associated with 45% fewer suicidal behaviors, approximately halving the odds of suicidal behavior over 6 months (odds ratio, 0.56; 95% CI, 0.33-0.95, P = .03)."
+   }
+  ],
+  "qld_transferability": "Directly copyable by QLD ED mental health and acute care teams; the call component is the part most often missing locally. Non-randomised cohort in a mostly male veteran population.",
+  "cluster": "safety planning quality",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-29527178",
+  "keep": false,
+  "reason": "Narrative description of Zero Suicide/AIM-SP framework; no outcome"
+ },
+ {
+  "id": "lit-29137869",
+  "keep": false,
+  "reason": "Inclusion health morbidity meta-analysis; no service change"
+ },
+ {
+  "id": "lit-28531848",
+  "keep": false,
+  "reason": "Prevalence meta-regression of perinatal depression"
+ },
+ {
+  "id": "lit-28503107",
+  "keep": false,
+  "reason": "Uncontrolled ECT cohort in bipolar disorder; scores below threshold and no service change"
+ },
+ {
+  "id": "lit-28472923",
+  "keep": false,
+  "reason": "Risk-factor survival analysis; programme outcome not reported in abstract"
+ },
+ {
+  "id": "lit-27650773",
+  "keep": false,
+  "reason": "Epidemiological review of maternal depression in LMICs"
+ },
+ {
+  "id": "lit-27269026",
+  "keep": false,
+  "reason": "Policy commentary on Zero Suicide; no outcome data"
+ },
+ {
+  "id": "lit-27255726",
+  "keep": false,
+  "reason": "Narrative review of catatonia"
+ },
+ {
+  "id": "lit-27249180",
+  "keep": true,
+  "reason": "Meta-analysis of 13 RCTs: advance statements cut compulsory admission 23%; CTOs, compliance enhancement and integrated treatment did not",
+  "type": "practice-point",
+  "title": "Invest in advance statements, not community orders, to cut compulsory admissions",
+  "lesson": "Across 13 RCTs (2970 outpatients), advance statements were the only intervention class that reduced compulsory admission (RR 0.77). Community treatment orders showed no reduction (RR 0.95), nor did compliance enhancement or integrated treatment.",
+  "setting": "Adult outpatient mental health services, international RCTs",
+  "countries": [],
+  "country_text": "International (meta-analysis)",
+  "themes": [
+   "coercion",
+   "policy"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Advance statements reduced compulsory admissions",
+    "quote": "The meta-analysis of the RCTs on advance statements showed a significant 23% (RR, 0.77; 95% CI, 0.60-0.98; I2 = 2.2%) (n = 1102) risk reduction in compulsory admissions."
+   }
+  ],
+  "qld_transferability": "Highly relevant: QLD MHA 2016 recognises advance health directives and favours less restrictive options, yet treatment authorities in the community are used heavily. Supports resourcing AHD completion as a coercion-reduction strategy.",
+  "cluster": "advance directives and supported decision-making",
+  "scores": {
+   "actionable": 4,
+   "evidence": 5,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-26940105",
+  "keep": false,
+  "reason": "Observational association of cannabis with FEP admission; no service change"
+ },
+ {
+  "id": "lit-26634618",
+  "keep": false,
+  "reason": "Descriptive overview of telepsychiatry models; no outcome"
+ },
+ {
+  "id": "lit-26110120",
+  "keep": false,
+  "reason": "Review of ECT in catatonia; standard practice, no service change"
+ },
+ {
+  "id": "lit-25874613",
+  "keep": false,
+  "reason": "Cochrane review of exercise in dementia; outside service-change scope"
+ },
+ {
+  "id": "lit-24459188",
+  "keep": false,
+  "reason": "Literature review of dementia in general hospitals; no outcome"
+ },
+ {
+  "id": "lit-24382643",
+  "keep": false,
+  "reason": "Police-only CIT training outcomes; limited action for mental health services"
+ },
+ {
+  "id": "lit-24382628",
+  "keep": false,
+  "reason": "Police training knowledge and attitude outcomes only"
+ },
+ {
+  "id": "lit-23806583",
+  "keep": false,
+  "reason": "Nosology commentary on catatonia in DSM-5"
+ },
+ {
+  "id": "lit-23689838",
+  "keep": false,
+  "reason": "Cross-sectional study of stigma after involuntary admission; no intervention"
+ },
+ {
+  "id": "lit-23656857",
+  "keep": false,
+  "reason": "Meta-analysis of perinatal outcomes of depression; no service change"
+ },
+ {
+  "id": "lit-23438697",
+  "keep": false,
+  "reason": "Prevalence and correlates of restraint; no intervention tested"
+ },
+ {
+  "id": "lit-23215963",
+  "keep": false,
+  "reason": "Historical review of catatonia"
+ },
+ {
+  "id": "lit-23027429",
+  "keep": false,
+  "reason": "Screening instrument development study; well known tool, no service change"
+ },
+ {
+  "id": "lit-22262028",
+  "keep": false,
+  "reason": "Brief narrative review of perinatal stress"
+ },
+ {
+  "id": "lit-21532071",
+  "keep": false,
+  "reason": "Cross-sectional association of perceived coercion and therapeutic relationship; no intervention"
+ },
+ {
+  "id": "lit-21296560",
+  "keep": false,
+  "reason": "Register study of variation in coercion; no intervention"
+ },
+ {
+  "id": "lit-20627975",
+  "keep": true,
+  "reason": "Swedish national cohort: after a hanging attempt over half later died by suicide, mostly within a year; strong, surprising aftercare signal",
+  "type": "practice-point",
+  "title": "Treat a survived hanging or strangulation attempt as the highest-risk aftercare group",
+  "lesson": "In 48,649 people admitted after attempted suicide and followed for 21-31 years, those whose index attempt was hanging, strangulation or suffocation had six times the suicide risk of those who poisoned (HR 6.2); over half later died by suicide and most of those deaths came within a year. Other violent methods (drowning, jumping, firearms, gassing) also raised risk 1.8 to 4-fold.",
+  "setting": "National hospital admissions after attempted suicide, Sweden",
+  "countries": [
+   "SE"
+  ],
+  "country_text": "Sweden",
+  "themes": [
+   "suicide"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Over half died by suicide, most within a year",
+    "quote": "In this group, 258 (54%) men and 125 (57%) women later successfully committed suicide (hazard ratio 6.2, 95% confidence interval 5.5 to 6.9, after adjustment for age, sex, education, immigrant status, and co-occurring psychiatric morbidity), and 333 (87%) did so with a year after the index attempt."
+   },
+   {
+    "point": "Authors' aftercare recommendation",
+    "quote": "Intensified aftercare is warranted after suicide attempts involving hanging, drowning, firearms or explosives, jumping from a height, or gassing."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD liaison and acute care discharge planning: method of attempt should drive follow-up intensity and admission thresholds. 1970s-80s cohort, so absolute figures may overstate current risk.",
+  "cluster": "violent-method attempt aftercare",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-19776208",
+  "keep": false,
+  "reason": "Conceptual review of catatonia"
+ },
+ {
+  "id": "lit-19705277",
+  "keep": false,
+  "reason": "Police-only CIT outcomes"
+ },
+ {
+  "id": "lit-19443182",
+  "keep": false,
+  "reason": "Small adolescent catatonia follow-up cohort; no service change"
+ },
+ {
+  "id": "lit-19018040",
+  "keep": false,
+  "reason": "Diagnosis-specific suicide risk after attempt; overlaps general aftercare lesson without a service change"
+ },
+ {
+  "id": "lit-18790313",
+  "keep": true,
+  "reason": "Cluster RCT: CBT-based programme delivered by community health workers in routine home visits more than halved postnatal major depression",
+  "type": "pearl",
+  "title": "Train existing home-visiting health workers to deliver a CBT-based perinatal depression programme",
+  "lesson": "In rural Pakistan, Lady Health Workers were trained to fold a CBT-based programme (Thinking Healthy) into their routine home visits to depressed pregnant women; controls got the same number of visits from untrained workers. At 6 months postpartum, 23% versus 53% still had major depression (adjusted OR 0.22).",
+  "setting": "Community primary health workers, rural Pakistan",
+  "countries": [],
+  "country_text": "Pakistan",
+  "themes": [
+   "task-shifting",
+   "mood",
+   "psychotherapy"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Same visits, trained versus untrained workers",
+    "quote": "In the intervention group, primary health workers were trained to deliver the psychological intervention, whereas in the control group untrained health workers made an equal number of visits to the depressed mothers."
+   },
+   {
+    "point": "Depression more than halved",
+    "quote": "At 6 months, 97 (23%) of 418 and 211 (53%) of 400 mothers in the intervention and control groups, respectively, met the criteria for major depression (adjusted odds ratio (OR) 0.22, 95% CI 0.14 to 0.36,"
+   }
+  ],
+  "qld_transferability": "The model maps onto QLD child health nurses and Aboriginal and Torres Strait Islander health workers who already make perinatal home visits; effect size in a low-resource setting may not transfer intact.",
+  "cluster": "lay worker psychological therapy",
+  "scores": {
+   "actionable": 3,
+   "evidence": 5,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-18507877",
+  "keep": true,
+  "reason": "National case-control: 43% of post-discharge suicides in first month, nearly half before first follow-up; self-discharge and missed last appointment are risk markers",
+  "type": "practice-point",
+  "title": "Follow up within the first week of discharge, sooner after self-discharge",
+  "lesson": "In a national case-control study of suicides within three months of psychiatric discharge, 43% occurred in the first month and nearly half of those before the first follow-up appointment, with the first day and week the peak. Cases were more likely to have self-discharged or missed their last appointment; enhanced aftercare was protective.",
+  "setting": "Psychiatric inpatient discharge, England and Wales (national inquiry)",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England and Wales",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Deaths come before the first appointment",
+    "quote": "Forty-three per cent of suicides occurred within a month of discharge, 47% of whom died before their first follow-up appointment."
+   },
+   {
+    "point": "Self-discharge needs its own procedure",
+    "quote": "Assessment of risk should include established risk factors as well as current mental state and there should be clear follow-up procedures for those who have self-discharged."
+   }
+  ],
+  "qld_transferability": "Supports the QLD 7-day post-discharge follow-up KPI and argues for contact within 1-3 days for high-risk discharges; self-discharge against advice should trigger the same or faster follow-up.",
+  "cluster": "post-discharge follow-up",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-18412979",
+  "keep": false,
+  "reason": "Risk-factor survey for perinatal depression; no intervention"
+ },
+ {
+  "id": "lit-18040771",
+  "keep": false,
+  "reason": "Police training attitude outcomes only"
+ },
+ {
+  "id": "lit-16870973",
+  "keep": false,
+  "reason": "Police training attitude outcomes only"
+ },
+ {
+  "id": "lit-16452701",
+  "keep": false,
+  "reason": "Police dispatch before/after CIT; police-side change with modest relevance to MH services"
+ },
+ {
+  "id": "lit-15792287",
+  "keep": false,
+  "reason": "Commentary on service user involvement"
+ },
+ {
+  "id": "lit-15714008",
+  "keep": false,
+  "reason": "Diagnostic frequency study of catatonia; no service change"
+ },
+ {
+  "id": "pfd-2025-0127",
+  "keep": true,
+  "reason": "Inpatient consultant discharged twice without consulting the care coordinator who said the patient could not be kept safe; internal review missed it",
+  "type": "pitfall",
+  "title": "Consult the community care coordinator before discharge, especially when they object",
+  "lesson": "A woman was discharged twice from an acute ward by the consultant without any MDT discussion with her community team, despite her care coordinator warning they could not keep her safe and expected her to hang herself; she died that way soon after. The coroner heard care coordinators were rarely if ever consulted before inpatient discharge, and the service's own review had called communication effective.",
+  "setting": "Acute inpatient unit and community mental health team, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "service",
+   "suicide",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Care coordinators rarely consulted before discharge",
+    "quote": "I am particularly concerned by the evidence I heard from Jean’s care co-ordinator that care co-ordinators are rarely if ever consulted by consultant psychiatrists in Ward F of Neath Port Talbot Hospital before a decision is made to discharge a patient/person under secondary mental health care."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD acute units: a documented pre-discharge conversation with the case manager, and escalation when the community team objects, should be a discharge checklist item.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0124",
+  "keep": true,
+  "reason": "Known door-top ligature risk in PICU bedrooms still unmitigated 42 months later despite SI recommending door-top alarms",
+  "type": "pitfall",
+  "title": "Fit door-top alarms on lockable bedroom doors instead of waiting for estates programmes",
+  "lesson": "A detained PICU patient on 15-minute observations was found nearly three hours after his last observation, ligatured from the top of his bedroom door. Door-top alarms had been named as the fix in a serious incident report, yet 42 months after the death none had been fitted on the ward.",
+  "setting": "Psychiatric intensive care unit, English Midlands",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Door tops are a known high-risk anchor",
+    "quote": "It is known (and has been known for some years by the Coventry and Warwickshire Partnership NHS Trust) that the top of a door is a “high risk area” for ligatures in particular patients' bedrooms which have doors that may be locked by patients from the inside and thereby an unobserved patient area."
+   }
+  ],
+  "qld_transferability": "Transferable: QLD units with patient-lockable bedroom doors should confirm door-top alarm coverage and track overdue ligature remediation as a risk item.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0123",
+  "keep": true,
+  "reason": "Fatal clozapine ileus missed by multiple clinicians despite persistent vomiting; corroborates existing clozapine obstruction item",
+  "type": "pitfall",
+  "title": "Recognise persistent vomiting on clozapine as possible ileus, across every team",
+  "lesson": "A man with schizophrenia discharged on clozapine developed persistent vomiting, stopped eating and became dehydrated; community, GP, ambulance and later ICU staff did not recognise clozapine-induced ileus, and clozapine was continued. He died of complications including oesophageal rupture. The coroner also questioned use of a community order when the residential provider wanted recall-friendly leave arrangements.",
+  "setting": "Community mental health team and acute hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "clozapine",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Staff unaware of fatal clozapine side effects",
+    "quote": "The lack of awareness by a series of clinical staff of the potential fatal side effects of Clozapine"
+   }
+  ],
+  "qld_transferability": "Directly transferable; QLD clozapine clinics and EDs should flag GI hypomotility for anyone on clozapine. The CTO versus leave point is MHA 1983-specific.",
+  "cluster": "clozapine physical health",
+  "same_as": "PFD-2025-0470",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0119",
+  "keep": true,
+  "reason": "Supported accommodation landlord unaware resident was under CMHT or of his relapse signature; corroborates accommodation-staff item",
+  "type": "pitfall",
+  "title": "Share relapse signs with supported accommodation providers, and keep the address current",
+  "lesson": "A man with treatment-resistant schizophrenia stopped medication and disengaged; a visit may have gone to an outdated address, and his landlord did not know he was under the community team or that smashing his room signalled relapse. He killed a fellow resident the day after being evicted.",
+  "setting": "Community mental health team and supported housing, English Midlands",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Landlords lack key information",
+    "quote": "The inquest heard evidence that landlords have to rely on the information given to them by the residents and do not have access to other key information held by other agencies."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD community teams working with supported accommodation and boarding houses; consent-based relapse-signature sharing fits Recovery planning.",
+  "cluster": "unescorted leave decisions",
+  "same_as": "PFD-2025-0225",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0117",
+  "keep": false,
+  "reason": "Concerns directed at a private care agency's recording and training; limited transferable psychiatric lesson"
+ },
+ {
+  "id": "pfd-2025-0108",
+  "keep": false,
+  "reason": "Generic multiagency safeguarding for self-neglect; not mental health specific"
+ },
+ {
+  "id": "pfd-2025-0105",
+  "keep": true,
+  "reason": "Patients with addiction told to address it before accessing mental health care; discharged after overdose without follow-up; corroborates gatekeeping item",
+  "type": "pitfall",
+  "title": "Do not make addiction treatment a precondition for mental health care",
+  "lesson": "A woman with alcohol dependence, depression and EUPD was discharged by liaison psychiatry after an overdose with no mental health follow-up and died by suicide three weeks later. The coroner heard the usual approach was to tell such patients to address their addiction before accessing mental health services, with no guidance on working alongside third-sector addiction providers.",
+  "setting": "Liaison psychiatry and community mental health services, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "substance",
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Addiction-first gatekeeping",
+    "quote": "I am concerned about the evidence I heard in this inquest that when an individual is suffering from alcohol or drug addiction alongside a mental health diagnosis, which in this case was EUPD and depression, that the focus of SUBHB is normally to advise that individual to address their addiction before they can access mental health services."
+   }
+  ],
+  "qld_transferability": "Directly relevant: QLD MHAOD services are nominally integrated but sequential care still happens; dual-diagnosis exclusion should be named as a red flag in intake triage.",
+  "cluster": "gatekeeping and exclusion",
+  "same_as": "PFD-2025-0455",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0104",
+  "keep": true,
+  "reason": "High-risk overdose patient in ED needed 1:1 but never got it; assessor assumed someone else would arrange it; repeated absconding without reassessment",
+  "type": "pitfall",
+  "title": "When you recommend 1:1 in ED, name who provides it before you leave",
+  "lesson": "A man brought to ED after a paracetamol overdose was judged at the highest suicide risk by the home treatment nurse, who did not document it or direct anyone to provide the 1:1 he assumed would follow. He absconded four times without risk reassessment or a Mental Health Act assessment and died after the last. Separate ED and mental health records compounded the gap.",
+  "setting": "Emergency department with mental health liaison, London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "1:1 needed but never provided",
+    "quote": "He was at high risk of suicide and required continuous 1:1 observations, but never had them."
+   },
+   {
+    "point": "Assessor assumed someone else would arrange it",
+    "quote": "He assumed the patient would get 1:1 monitoring, but did not direct anyone to the need."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD EDs: the MH clinician recommending 1:1 should confirm the named staff member with the ED nurse in charge and document it in the ED record, and any abscond should trigger reassessment.",
+  "cluster": "supervision while awaiting assessment",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0102",
+  "keep": false,
+  "reason": "Concerns about private psychotherapist note-keeping and professional body training; UK regulatory, not a service lesson"
+ },
+ {
+  "id": "pfd-2025-0099",
+  "keep": false,
+  "reason": "London magistrates court warrant scheduling delays; jurisdiction-specific legal process"
+ },
+ {
+  "id": "pfd-2025-0098",
+  "keep": true,
+  "reason": "Ward relied on community team persuading a detained patient on leave to return voluntarily instead of using recall powers; she died during the delay. Corroborates decisive-recall item",
+  "type": "pitfall",
+  "title": "Use the legal return power promptly when a detained patient on leave deteriorates",
+  "lesson": "A detained woman on home leave threatened to kill her children and to jump from her balcony and asked to come back to hospital, then refused; the ward asked the community team to persuade her to return rather than seek a warrant, and she died eight days later. Slow warrant processes had bred a habit of trying voluntary return first.",
+  "setting": "Acute inpatient unit on home leave, London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "coercion",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Persuasion substituted for recall",
+    "quote": "The court heard that the process and timescale for issuing and executing warrants had led to the hospital team adopting a practice of asking the community team to encourage a patient to return to hospital voluntarily before making an application for a warrant."
+   }
+  ],
+  "qld_transferability": "QLD's return-of-absent-patient power under the MHA 2016 does not need a court warrant, so the delay is shorter; the cultural pitfall of persuading first while risk climbs still applies.",
+  "cluster": "absconding and awol",
+  "same_as": "PFD-2026-0072",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2025-0097",
+  "keep": true,
+  "reason": "Crisis house refused a high-risk patient; consultant left the junior to retry in three days rather than challenge; patient discharged home and died next day",
+  "type": "pitfall",
+  "title": "When a step-down placement refuses a high-risk patient, the consultant challenges it",
+  "lesson": "A woman with schizophrenia, substance use and suspected cuckooing was assessed by her team as at definite risk of suicide, but the crisis house declined her because she had housing and was no longer actively suicidal. The consultant told the intern to wait three days and reapply rather than challenging the decision; she was then discharged home and died by suicide that night.",
+  "setting": "Acute inpatient unit and crisis house, London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No guidance to the junior on challenging refusal",
+    "quote": "The consultant psychiatrist in charge of Ms Beavington’s care did not give the FY1 any instruction as to how to challenge the decision that the consultant believed was wrong."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD step-up/step-down (SUSD) and Safe Haven referrals: refusals of high-risk patients should be escalated consultant-to-manager the same day, and discharge home should not be the default fallback.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0089",
+  "keep": true,
+  "reason": "Liaison nurse asked the ED nurse to do the mental health risk assessment; crisis team required a companion before assessing; corroborates risk-ownership item",
+  "type": "pitfall",
+  "title": "Liaison mental health clinicians do the risk assessment themselves, not the ED nurse",
+  "lesson": "A man with prior drug-induced psychosis asking for antipsychotic medication was turned away by the crisis line unless someone stayed with him, not escalated by a primary care mental health nurse, and in ED was never seen by mental health: the liaison nurse asked the ED nurse to do the risk assessment. He died by hanging a week later.",
+  "setting": "Crisis line, primary care mental health and ED liaison, Essex, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Liaison delegated its core task",
+    "quote": "The mental health liaison nurse asked the acute trust nurse to undertake the risk assessment for Mr Bennett’s mental health."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD ED mental health liaison and 1300 MH CALL: phone advice to ED nurses must not replace a face-to-face MH assessment when a patient asks for psychiatric help.",
+  "cluster": "risk assessment ownership",
+  "same_as": "PFD-2026-0222",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2025-0081",
+  "keep": false,
+  "reason": "Requests national guidance on cross-titration and electronic monitoring; no specific transferable action"
+ },
+ {
+  "id": "pfd-2025-0079",
+  "keep": false,
+  "reason": "Prison staffing and information systems; prison-only"
+ }
+]

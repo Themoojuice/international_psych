@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:39+00:00",
+ "generated": "2026-12-13T16:40+00:00",
  "harvested": {
   "pfd": 320,
   "lit": 584
@@ -88,9 +88,407 @@
    "quotes": 45,
    "quotes_failed": 0,
    "corroborated": 8
+  },
+  {
+   "file": "2026-12-14-0238.json",
+   "date": "2026-12-14",
+   "decided": 63,
+   "kept": 15,
+   "accepted": 9,
+   "dropped_quotes": 0,
+   "dropped_other": 0,
+   "quotes": 21,
+   "quotes_failed": 0,
+   "corroborated": 6
   }
  ],
  "curated": [
+  {
+   "cid": "LIT-27249180",
+   "id": "lit-27249180",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Invest in advance statements, not community orders, to cut compulsory admissions",
+   "lesson": "Across 13 RCTs (2970 outpatients), advance statements were the only intervention class that reduced compulsory admission (RR 0.77). Community treatment orders showed no reduction (RR 0.95), nor did compliance enhancement or integrated treatment.",
+   "setting": "Adult outpatient mental health services, international RCTs",
+   "countries": [],
+   "country_text": "International (meta-analysis)",
+   "themes": [
+    "coercion",
+    "policy"
+   ],
+   "evidence": "meta",
+   "points": [
+    {
+     "point": "Advance statements reduced compulsory admissions",
+     "quote": "The meta-analysis of the RCTs on advance statements showed a significant 23% (RR, 0.77; 95% CI, 0.60-0.98; I2 = 2.2%) (n = 1102) risk reduction in compulsory admissions."
+    }
+   ],
+   "qld": "Highly relevant: QLD MHA 2016 recognises advance health directives and favours less restrictive options, yet treatment authorities in the community are used heavily. Supports resourcing AHD completion as a coercion-reduction strategy.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 5,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "advance directives and supported decision-making",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27249180/",
+   "doi": "10.1001/jamapsychiatry.2016.0501",
+   "source_title": "Interventions to Reduce Compulsory Psychiatric Admissions: A Systematic Review and Meta-analysis.",
+   "journal": "JAMA psychiatry",
+   "year": "2016",
+   "date": "2026-12-14",
+   "score": 17,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-20627975",
+   "id": "lit-20627975",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Treat a survived hanging or strangulation attempt as the highest-risk aftercare group",
+   "lesson": "In 48,649 people admitted after attempted suicide and followed for 21-31 years, those whose index attempt was hanging, strangulation or suffocation had six times the suicide risk of those who poisoned (HR 6.2); over half later died by suicide and most of those deaths came within a year. Other violent methods (drowning, jumping, firearms, gassing) also raised risk 1.8 to 4-fold.",
+   "setting": "National hospital admissions after attempted suicide, Sweden",
+   "countries": [
+    "SE"
+   ],
+   "country_text": "Sweden",
+   "themes": [
+    "suicide"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Over half died by suicide, most within a year",
+     "quote": "In this group, 258 (54%) men and 125 (57%) women later successfully committed suicide (hazard ratio 6.2, 95% confidence interval 5.5 to 6.9, after adjustment for age, sex, education, immigrant status, and co-occurring psychiatric morbidity), and 333 (87%) did so with a year after the index attempt."
+    },
+    {
+     "point": "Authors' aftercare recommendation",
+     "quote": "Intensified aftercare is warranted after suicide attempts involving hanging, drowning, firearms or explosives, jumping from a height, or gassing."
+    }
+   ],
+   "qld": "Directly applicable to QLD liaison and acute care discharge planning: method of attempt should drive follow-up intensity and admission thresholds. 1970s-80s cohort, so absolute figures may overstate current risk.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 4,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "violent-method attempt aftercare",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20627975/",
+   "doi": "10.1136/bmj.c3222",
+   "source_title": "Method of attempted suicide as predictor of subsequent successful suicide: national long term cohort study.",
+   "journal": "BMJ (Clinical research ed.)",
+   "year": "2010",
+   "date": "2026-12-14",
+   "score": 17,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0127",
+   "id": "pfd-2025-0127",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Consult the community care coordinator before discharge, especially when they object",
+   "lesson": "A woman was discharged twice from an acute ward by the consultant without any MDT discussion with her community team, despite her care coordinator warning they could not keep her safe and expected her to hang herself; she died that way soon after. The coroner heard care coordinators were rarely if ever consulted before inpatient discharge, and the service's own review had called communication effective.",
+   "setting": "Acute inpatient unit and community mental health team, Wales",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "Wales",
+   "themes": [
+    "service",
+    "suicide",
+    "community"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Care coordinators rarely consulted before discharge",
+     "quote": "I am particularly concerned by the evidence I heard from [name]’s care co-ordinator that care co-ordinators are rarely if ever consulted by consultant psychiatrists in Ward F of Neath Port Talbot Hospital before a decision is made to discharge a patient/person under secondary mental health care."
+    }
+   ],
+   "qld": "Directly transferable to QLD acute units: a documented pre-discharge conversation with the case manager, and escalation when the community team objects, should be a discharge checklist item.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "discharge risk handover",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jean-pike-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-14",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0104",
+   "id": "pfd-2025-0104",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "When you recommend 1:1 in ED, name who provides it before you leave",
+   "lesson": "A man brought to ED after a paracetamol overdose was judged at the highest suicide risk by the home treatment nurse, who did not document it or direct anyone to provide the 1:1 he assumed would follow. He absconded four times without risk reassessment or a Mental Health Act assessment and died after the last. Separate ED and mental health records compounded the gap.",
+   "setting": "Emergency department with mental health liaison, London, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "1:1 needed but never provided",
+     "quote": "He was at high risk of suicide and required continuous 1:1 observations, but never had them."
+    },
+    {
+     "point": "Assessor assumed someone else would arrange it",
+     "quote": "He assumed the patient would get 1:1 monitoring, but did not direct anyone to the need."
+    }
+   ],
+   "qld": "Directly transferable to QLD EDs: the MH clinician recommending 1:1 should confirm the named staff member with the ED nurse in charge and document it in the ED record, and any abscond should trigger reassessment.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "supervision while awaiting assessment",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-dunne-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-14",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-29998307",
+   "id": "lit-29998307",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Pair ED safety planning with at least two follow-up phone calls",
+   "lesson": "At five Veterans Health Administration EDs, suicidal patients discharged without admission received the Safety Planning Intervention plus at least two follow-up calls to review risk, revise the plan and support engagement. Over six months, suicidal behaviour was 3.0% versus 5.3% at four usual-care EDs (OR 0.56), and outpatient engagement was higher.",
+   "setting": "Emergency departments, Veterans Health Administration, United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Follow-up calls revisit the safety plan",
+     "quote": "In telephone follow-up, patients were contacted at least 2 times to monitor suicide risk, review and revise the SPI, and support treatment engagement."
+    },
+    {
+     "point": "Suicidal behaviour roughly halved",
+     "quote": "The SPI+ was associated with 45% fewer suicidal behaviors, approximately halving the odds of suicidal behavior over 6 months (odds ratio, 0.56; 95% CI, 0.33-0.95, P = .03)."
+    }
+   ],
+   "qld": "Directly copyable by QLD ED mental health and acute care teams; the call component is the part most often missing locally. Non-randomised cohort in a mostly male veteran population.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "safety planning quality",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29998307/",
+   "doi": "10.1001/jamapsychiatry.2018.1776",
+   "source_title": "Comparison of the Safety Planning Intervention With Follow-up vs Usual Care of Suicidal Patients Treated in the Emergency Department.",
+   "journal": "JAMA psychiatry",
+   "year": "2018",
+   "date": "2026-12-14",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-18507877",
+   "id": "lit-18507877",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Follow up within the first week of discharge, sooner after self-discharge",
+   "lesson": "In a national case-control study of suicides within three months of psychiatric discharge, 43% occurred in the first month and nearly half of those before the first follow-up appointment, with the first day and week the peak. Cases were more likely to have self-discharged or missed their last appointment; enhanced aftercare was protective.",
+   "setting": "Psychiatric inpatient discharge, England and Wales (national inquiry)",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England and Wales",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Deaths come before the first appointment",
+     "quote": "Forty-three per cent of suicides occurred within a month of discharge, 47% of whom died before their first follow-up appointment."
+    },
+    {
+     "point": "Self-discharge needs its own procedure",
+     "quote": "Assessment of risk should include established risk factors as well as current mental state and there should be clear follow-up procedures for those who have self-discharged."
+    }
+   ],
+   "qld": "Supports the QLD 7-day post-discharge follow-up KPI and argues for contact within 1-3 days for high-risk discharges; self-discharge against advice should trigger the same or faster follow-up.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 4,
+    "surprising": 2,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "post-discharge follow-up",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18507877/",
+   "doi": "10.1017/s0033291708003644",
+   "source_title": "Suicide in recently discharged psychiatric patients: a case-control study.",
+   "journal": "Psychological medicine",
+   "year": "2009",
+   "date": "2026-12-14",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0097",
+   "id": "pfd-2025-0097",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "When a step-down placement refuses a high-risk patient, the consultant challenges it",
+   "lesson": "A woman with schizophrenia, substance use and suspected cuckooing was assessed by her team as at definite risk of suicide, but the crisis house declined her because she had housing and was no longer actively suicidal. The consultant told the intern to wait three days and reapply rather than challenging the decision; she was then discharged home and died by suicide that night.",
+   "setting": "Acute inpatient unit and crisis house, London, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "service",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "No guidance to the junior on challenging refusal",
+     "quote": "The consultant psychiatrist in charge of Ms [name]’s care did not give the FY1 any instruction as to how to challenge the decision that the consultant believed was wrong."
+    }
+   ],
+   "qld": "Transferable to QLD step-up/step-down (SUSD) and Safe Haven referrals: refusals of high-risk patients should be escalated consultant-to-manager the same day, and discharge home should not be the default fallback.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "discharge risk handover",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hayley-beavington-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-14",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-18790313",
+   "id": "lit-18790313",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Train existing home-visiting health workers to deliver a CBT-based perinatal depression programme",
+   "lesson": "In rural Pakistan, Lady Health Workers were trained to fold a CBT-based programme (Thinking Healthy) into their routine home visits to depressed pregnant women; controls got the same number of visits from untrained workers. At 6 months postpartum, 23% versus 53% still had major depression (adjusted OR 0.22).",
+   "setting": "Community primary health workers, rural Pakistan",
+   "countries": [],
+   "country_text": "Pakistan",
+   "themes": [
+    "task-shifting",
+    "mood",
+    "psychotherapy"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Same visits, trained versus untrained workers",
+     "quote": "In the intervention group, primary health workers were trained to deliver the psychological intervention, whereas in the control group untrained health workers made an equal number of visits to the depressed mothers."
+    },
+    {
+     "point": "Depression more than halved",
+     "quote": "At 6 months, 97 (23%) of 418 and 211 (53%) of 400 mothers in the intervention and control groups, respectively, met the criteria for major depression (adjusted odds ratio (OR) 0.22, 95% CI 0.14 to 0.36,"
+    }
+   ],
+   "qld": "The model maps onto QLD child health nurses and Aboriginal and Torres Strait Islander health workers who already make perinatal home visits; effect size in a low-resource setting may not transfer intact.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 5,
+    "surprising": 3,
+    "transferable": 3
+   },
+   "corroborating": [],
+   "cluster": "lay worker psychological therapy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18790313/",
+   "doi": "10.1016/s0140-6736(08)61400-2",
+   "source_title": "Cognitive behaviour therapy-based intervention by community health workers for mothers with depression and their infants in rural Pakistan: a cluster-randomised controlled trial.",
+   "journal": "Lancet (London, England)",
+   "year": "2008",
+   "date": "2026-12-14",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2025-0124",
+   "id": "pfd-2025-0124",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Fit door-top alarms on lockable bedroom doors instead of waiting for estates programmes",
+   "lesson": "A detained PICU patient on 15-minute observations was found nearly three hours after his last observation, ligatured from the top of his bedroom door. Door-top alarms had been named as the fix in a serious incident report, yet 42 months after the death none had been fitted on the ward.",
+   "setting": "Psychiatric intensive care unit, English Midlands",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "coercion"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Door tops are a known high-risk anchor",
+     "quote": "It is known (and has been known for some years by the Coventry and Warwickshire Partnership NHS Trust) that the top of a door is a “high risk area” for ligatures in particular patients' bedrooms which have doors that may be locked by patients from the inside and thereby an unobserved patient area."
+    }
+   ],
+   "qld": "Transferable: QLD units with patient-lockable bedroom doors should confirm door-top alarm coverage and track overdue ligature remediation as a risk item.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 2,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "ward environmental safety",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/henok-gebrsslasie-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2025",
+   "date": "2026-12-14",
+   "score": 13,
+   "seen_in": 1
+  },
   {
    "cid": "LIT-26213985",
    "id": "lit-26213985",
@@ -764,7 +1162,15 @@
     "surprising": 3,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-lynch-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0119",
+     "title": "Prevention of Future Deaths report 2025-0119 (Birmingham and Solihull)",
+     "date": "2026-12-14",
+     "quote": "The inquest heard evidence that landlords have to rely on the information given to them by the residents and do not have access to other key information held by other agencies."
+    }
+   ],
    "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-reeves-prevention-of-future-deaths-report/",
    "doi": null,
@@ -773,7 +1179,7 @@
    "year": "2025",
    "date": "2026-12-13",
    "score": 14,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0156",
@@ -2121,7 +2527,15 @@
     "surprising": 3,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-worrell-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0123",
+     "title": "Prevention of Future Deaths report 2025-0123 (London South)",
+     "date": "2026-12-14",
+     "quote": "The lack of awareness by a series of clinical staff of the potential fatal side effects of Clozapine"
+    }
+   ],
    "cluster": "clozapine physical health",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-chatterton-prevention-of-future-deaths-report/",
    "doi": null,
@@ -2133,7 +2547,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0455",
@@ -2174,7 +2588,15 @@
     "surprising": 3,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-padley-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0105",
+     "title": "Prevention of Future Deaths report 2025-0105 (Swansea and Neath Port Talbot)",
+     "date": "2026-12-14",
+     "quote": "I am concerned about the evidence I heard in this inquest that when an individual is suffering from alcohol or drug addiction alongside a mental health diagnosis, which in this case was EUPD and depression, that the focus of SUBHB is normally to advise that individual to address their addiction before they can access mental health services."
+    }
+   ],
    "cluster": "gatekeeping and exclusion",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/victoria-taylor-prevention-of-future-deaths-report/",
    "doi": null,
@@ -2186,7 +2608,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0399",
@@ -4139,7 +4561,15 @@
     "surprising": 2,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/zahra-mohamed-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0098",
+     "title": "Prevention of Future Deaths report 2025-0098 (London Inner North)",
+     "date": "2026-12-14",
+     "quote": "The court heard that the process and timescale for issuing and executing warrants had led to the hospital team adopting a practice of asking the community team to encourage a patient to return to hospital voluntarily before making an application for a warrant."
+    }
+   ],
    "cluster": "absconding and awol",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mansoor-zaman-prevention-of-future-deaths-report/",
    "doi": null,
@@ -4148,7 +4578,7 @@
    "year": "2026",
    "date": "2026-12-10",
    "score": 13,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2026-0064",
@@ -4809,7 +5239,15 @@
     "surprising": 4,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35195664/",
+     "id": "lit-35195664",
+     "title": "Association Between Ambient Heat and Risk of Emergency Department Visits for Mental Health Among US Adults, 2010 to 2019.",
+     "date": "2026-12-14",
+     "quote": "Days of extreme heat were associated with an IRR of 1.08 (95% CI, 1.07-1.09) for ED visits for any mental health condition."
+    }
+   ],
    "cluster": "physical health in community care",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42662472/",
    "doi": "10.1016/j.joclim.2026.100726",
@@ -4821,7 +5259,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2026-0241",
@@ -5337,7 +5775,15 @@
     "surprising": 2,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-bennett-prevention-of-future-deaths-report/",
+     "id": "pfd-2025-0089",
+     "title": "Prevention of Future Deaths report 2025-0089 (Essex and Thurrock)",
+     "date": "2026-12-14",
+     "quote": "The mental health liaison nurse asked the acute trust nurse to undertake the risk assessment for [name]’s mental health."
+    }
+   ],
    "cluster": "risk assessment ownership",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-roomes-prevention-of-future-deaths-report/",
    "doi": null,
@@ -5346,7 +5792,7 @@
    "year": "2026",
    "date": "2026-12-09",
    "score": 13,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2026-0173",
@@ -12452,489 +12898,528 @@
    "date": "2026-12-13",
    "reason": "Foster care economics; no service change",
    "outcome": "screened out"
-  }
- ],
- "queue": [
-  {
-   "id": "lit-15714008",
-   "source": "lit",
-   "title": "Catatonia: disappeared or under-diagnosed?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15714008/",
-   "year": "2005",
-   "journal": "Psychopathology",
-   "preview": "Background Over the last century, especially during the latter half, the prevalence of the diagnosis of catatonic schizophrenia decreased considerably. Several explanations for this phenomenon have been put forward. Sampling and methods The present study investigated the frequency of the diagnosis of catatonic schizophrenia in a large sample of admitted psychiatric patients (n = 19,309). In addition, the presence of catatonic symptoms was studied in a sample of patients with schizophrenia (n = 701) and in a group of consecutively admitted psychotic patients (n = 139). In these two groups the effect of the diagnostic procedures on the recognition of catatonia was examined. Results The diagnos",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-15792287",
-   "source": "lit",
-   "title": "Growing recognition of the importance of service user involvement in mental health service planning and evaluation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15792287/",
-   "year": "2005",
-   "journal": "Epidemiologia e psichiatria sociale",
-   "preview": "Service user involvement in the planning and provision of mental health services has been growing over the last two decades, especially in countries and areas where institutional service provision has been changed to a community-orientated model of care. However, the material involvement of service users in mental health research is still in its infancy. The aim of this paper is to attempt to place these developments in a conceptual context, to summarise the ethics-based and evidence-based reasons why it has to be considered as necessary, and to illustrate some of the emerging evidence which shows the advantages to be gained from it. In particular the results of recent studies are briefly re",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-16452701",
-   "source": "lit",
-   "title": "Crisis intervention team training for police officers responding to mental disturbance calls.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16452701/",
-   "year": "2006",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objectives In recognition of the fact that police are often the first responders for individuals who are experiencing a mental illness crisis, police departments nationally are incorporating specialized training for officers in collaboration with local mental health systems. This study examined police dispatch data before and after implementation of a crisis intervention team (CIT) program to assess the effect of the training on officers' disposition of calls. Methods The authors analyzed police dispatch logs for two years before and four years after implementation of the CIT program in Akron, Ohio, to determine monthly average rates of mental disturbance calls compared with the overall rate",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-16870973",
-   "source": "lit",
-   "title": "Brief reports: crisis intervention team training: changes in knowledge, attitudes, and stigma related to schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16870973/",
-   "year": "2006",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Crisis intervention team (CIT) training provides police officers with knowledge and skills to improve their responses to individuals with mental illnesses. This study determined changes in knowledge, attitudes, and social distance related to schizophrenia among police officers after CIT training. Methods A survey was administered to 159 officers immediately before and after a 40-hour CIT training program in Georgia. Pre- and posttest data were gathered from surveys taken between December 2004 and July 2005. Results After the training, officers reported improved attitudes regarding aggressiveness among individuals with schizophrenia, became more supportive of treatment programs for ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-18040771",
-   "source": "lit",
-   "title": "Preliminary evidence of effects of crisis intervention team training on self-efficacy and social distance.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18040771/",
-   "year": "2008",
-   "journal": "Administration and policy in mental health",
-   "preview": "Objective The Crisis Intervention Team (CIT) program is a collaborative model involving mental health professionals and law enforcement officers that is being implemented in a multitude of localities across the country. This study had two main objectives: (1) To assess perceptions of self-efficacy and desired social distance of control officers and officers entering CIT training with regard to individuals with psychiatric syndromes (depression and schizophrenia) and individuals with substance dependence (alcohol and cocaine), and (2) To examine the effects, if any, of CIT training on self-efficacy and social distance. Methods Between March and July 2006, a survey was administered to 34 contr",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-18412979",
-   "source": "lit",
-   "title": "Risk factors for antenatal depression, postnatal depression and parenting stress.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18412979/",
-   "year": "2008",
-   "journal": "BMC psychiatry",
-   "preview": "Background Given that the prevalence of antenatal and postnatal depression is high, with estimates around 13%, and the consequences serious, efforts have been made to identify risk factors to assist in prevention, identification and treatment. Most risk factors associated with postnatal depression have been well researched, whereas predictors of antenatal depression have been less researched. Risk factors associated with early parenting stress have not been widely researched, despite the strong link with depression. The aim of this study was to further elucidate which of some previously identified risk factors are most predictive of three outcome measures: antenatal depression, postnatal dep",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-18507877",
-   "source": "lit",
-   "title": "Suicide in recently discharged psychiatric patients: a case-control study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18507877/",
-   "year": "2009",
-   "journal": "Psychological medicine",
-   "preview": "Background Few controlled studies have specifically investigated aspects of mental health care in relation to suicide risk among recently discharged psychiatric patients. We aimed to identify risk factors, including variation in healthcare received, for suicide within 3 months of discharge. Method We conducted a national population-based case-control study of 238 psychiatric patients dying by suicide within 3 months of hospital discharge, matched on date of discharge to 238 living controls. Results Forty-three per cent of suicides occurred within a month of discharge, 47% of whom died before their first follow-up appointment. The first week and the first day after discharge were particular h",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-18790313",
-   "source": "lit",
-   "title": "Cognitive behaviour therapy-based intervention by community health workers for mothers with depression and their infants in rural Pakistan: a cluster-randomised controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18790313/",
-   "year": "2008",
-   "journal": "Lancet (London, England)",
-   "preview": "Background The treatment of perinatal depression is a public-health priority because of its high prevalence and association with disability and poor infant development. We integrated a cognitive behaviour therapy-based intervention into the routine work of community-based primary health workers in rural Pakistan and assessed the effect of this intervention on maternal depression and infant outcomes. Methods We randomly assigned 40 Union Council clusters in rural Rawalpindi, Pakistan, in equal numbers to intervention or control. Married women (aged 16-45 years) in their third trimester of pregnancy with perinatal depression were eligible to participate. In the intervention group, primary heal",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-19018040",
-   "source": "lit",
-   "title": "Risk of suicide after suicide attempt according to coexisting psychiatric disorder: Swedish cohort study with long term follow-up.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19018040/",
-   "year": "2008",
-   "journal": "BMJ (Clinical research ed.)",
-   "preview": "Objective To investigate the impact of coexistent psychiatric morbidity on risk of suicide after a suicide attempt. Design Cohort study with follow-up for 21-31 years. Setting Swedish national register based study. Participants 39 685 people (53% women) admitted to hospital for attempted suicide during 1973-82. Main outcome measure Completed suicide during 1973-2003. Results A high proportion of suicides in all diagnostic categories took place within the first year of follow-up (14-64% in men, 14-54% in women); the highest short term risk was associated with bipolar and unipolar disorder (64% in men, 42% in women) and schizophrenia (56% in men, 54% in women). The strongest psychiatric predic",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-19443182",
-   "source": "lit",
-   "title": "Association of adolescent catatonia with increased mortality and morbidity: evidence from a prospective follow-up study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19443182/",
-   "year": "2009",
-   "journal": "Schizophrenia research",
-   "preview": "This paper examined outcomes among youth with catatonic syndrome and determined whether the characteristics suggesting the relevance of chronic catatonic schizophrenia (CCS) at index episode remained stable at follow-up. From 1993 to 2004, 35 individuals aged 12 to 18 years were prospectively admitted for management of catatonic syndrome and followed up after discharge. Mean duration from discharge to follow-up was 3.9 years (range 1-10). Four patients were lost to follow-up. Among the remaining 31 subjects (mean age=19.5 years, range 15-26), life-time diagnosis using the Diagnostic Interview for Genetic Studies was unchanged in 28 patients, and included schizophrenia (all subtypes; N=20), m",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-19705277",
-   "source": "lit",
-   "title": "Outcomes of police contacts with persons with mental illness: the impact of CIT.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19705277/",
-   "year": "2010",
-   "journal": "Administration and policy in mental health",
-   "preview": "The Crisis intervention team model (CIT) is possibly the most well known and widely adopted model to improve police response to persons with mental illness. A primary goal of CIT programs is to divert individuals with mental illness from the criminal justice system to mental health services. In this paper we examine the effectiveness of fielding CIT trained and supported officers for influencing call outcomes using data from patrol officers (n = 112) in four Chicago Police districts. Results from regression analysis indicate that CIT certified officers directed a greater proportion of persons with mental illness to mental health services than their Non-CIT certified peers. CIT did not have a",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-19776208",
-   "source": "lit",
-   "title": "The catatonia conundrum: evidence of psychomotor phenomena as a symptom dimension in psychotic disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19776208/",
-   "year": "2010",
-   "journal": "Schizophrenia bulletin",
-   "preview": "To provide a rational basis for reconceptualizing catatonia in Diagnostic and Statistical Manual of Mental Disorders (Fifth Edition), we briefly review historical sources, the psychopathology of catatonia, and the relevance of catatonic schizophrenia in contemporary practice and research. In contrast to Kahlbaum, Kraepelin and others (Jaspers, Kleist, and Schneider) recognized the prevalence of motor symptoms in diverse psychiatric disorders but concluded that the unique pattern and persistence of certain psychomotor phenomena defined a \"catatonic\" subtype of schizophrenia, based on intensive long-term studies. The enduring controversy and confusion that ensued underscores the fact that the ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-20627975",
-   "source": "lit",
-   "title": "Method of attempted suicide as predictor of subsequent successful suicide: national long term cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/20627975/",
-   "year": "2010",
-   "journal": "BMJ (Clinical research ed.)",
-   "preview": "Objective To study the association between method of attempted suicide and risk of subsequent successful suicide. Design Cohort study with follow-up for 21-31 years. Setting Swedish national register linkage study. Participants 48,649 individuals admitted to hospital in 1973-82 after attempted suicide. Main outcome measure Completed suicide, 1973-2003. Multiple Cox regression modelling was conducted for each method at the index (first) attempt, with poisoning as the reference category. Relative risks were expressed as hazard ratios with 95% confidence intervals. Results 5740 individuals (12%) committed suicide during follow-up. The risk of successful suicide varied substantially according to",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-21296560",
-   "source": "lit",
-   "title": "Variation in use of coercive measures in psychiatric hospitals.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21296560/",
-   "year": "2011",
-   "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
-   "preview": "Purpose The use of coercive measures in psychiatry is still poorly understood. Most empirical research has been limited to compulsory admission and to risk factors on an individual patient level. This study addresses three coercive measures and the role of predictive factors at both patient and institutional levels. Methods Using the central psychiatric register that covers all psychiatric hospitals in Canton Zurich (1.3 million people), Switzerland, we traced all inpatients in 2007 aged 18-70 (n = 9698). We used GEE models to analyse variation in rates between psychiatric hospitals. Results Overall, we found quotas of 24.8% involuntary admissions, 6.4% seclusion/restraint and 4.2% coerced m",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-21532071",
-   "source": "lit",
-   "title": "Perceived coercion and the therapeutic relationship: a neglected association?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21532071/",
-   "year": "2011",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Increasing patient autonomy and decreasing coercion are frequently cited goals in mental health care. Research suggests that the therapeutic relationship and patients' experiences of coercion may be associated. This study investigated the association between the therapeutic relationship and perceived coercion in psychiatric admissions. Methods Associations between perceived coercion and the therapeutic relationship and sociodemographic and clinical variables were examined by using data from structured interviews with 164 patients consecutively admitted to two psychiatric hospitals in Oxford, England. Results High levels of coercion were experienced by 48% of voluntarily and 89% of ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-22262028",
-   "source": "lit",
-   "title": "Anxiety, depression and stress in pregnancy: implications for mothers, children, research, and practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22262028/",
-   "year": "2012",
-   "journal": "Current opinion in psychiatry",
-   "preview": "Purpose of review To briefly review results of the latest research on the contributions of depression, anxiety, and stress exposures in pregnancy to adverse maternal and child outcomes, and to direct attention to new findings on pregnancy anxiety, a potent maternal risk factor. Recent findings Anxiety, depression, and stress in pregnancy are risk factors for adverse outcomes for mothers and children. Anxiety in pregnancy is associated with shorter gestation and has adverse implications for fetal neurodevelopment and child outcomes. Anxiety about a particular pregnancy is especially potent. Chronic strain, exposure to racism, and depressive symptoms in mothers during pregnancy are associated ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-23027429",
-   "source": "lit",
-   "title": "Ask Suicide-Screening Questions (ASQ): a brief instrument for the pediatric emergency department.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23027429/",
-   "year": "2012",
-   "journal": "Archives of pediatrics & adolescent medicine",
-   "preview": "Objective To develop a brief screening instrument to assess the risk for suicide in pediatric emergency department patients. Design A prospective, cross-sectional instrument-development study evaluated 17 candidate screening questions assessing suicide risk in young patients. The Suicidal Ideation Questionnaire served as the criterion standard. Setting Three urban, pediatric emergency departments associated with tertiary care teaching hospitals. Participants A convenience sample of 524 patients aged 10 to 21 years who presented with either medical/surgical or psychiatric chief concerns to the emergency department between September 10, 2008, and January 5, 2011. Main exposures Participants an",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-23215963",
-   "source": "lit",
-   "title": "Rediscovering catatonia: the biography of a treatable syndrome.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23215963/",
-   "year": "2013",
-   "journal": "Acta psychiatrica Scandinavica. Supplementum",
-   "preview": "Objective Catatonia, a disorder of movement and mood, was described and named in 1874. Other observers quickly made the same recognition. By the turn of the century, however, catatonia was incorporated as a type within a conjured syndrome of schizophrenia. There, catatonia has lain in the psychiatric classification for more than a century. Method We review the history of catatonia and its present status. In the 1970s, the tie was questioned when catatonia was recognized among those with mood disorders. The recognition of catatonia within the neuroleptic malignant syndrome offered effective treatments of high doses of benzodiazepines and electroconvulsive therapy (ECT), again questioning the ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-23438697",
-   "source": "lit",
-   "title": "Prevalence and risk factors for the use of restraint in psychiatry: a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23438697/",
-   "year": "2013",
-   "journal": "Rivista di psichiatria",
-   "preview": "Aim Despite the poor evidence supporting the use of coercive procedures in psychiatry wards and their \"psychological damage\" on patients, the practice of restraint is still frequent (6-17%) and varies 10-20 times among centers. Methods We searched the PubMed, Embase, and PsychInfo databases for papers published between January 1 1990 and March 31 2010 using the key words \"restraint\", \"constraint\", \"in-patient\" and \"psychiatry wards\" and the inclusion criteria of adult samples (studies of selected samples such as a specific psychiatric diagnosis other than psychosis, adolescence or the elderly, men/women only, personality disorders and mental retardation were excluded), the English, French, I",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-23656857",
-   "source": "lit",
-   "title": "The impact of maternal depression during pregnancy on perinatal outcomes: a systematic review and meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23656857/",
-   "year": "2013",
-   "journal": "The Journal of clinical psychiatry",
-   "preview": "Objective Depression often remains undertreated during pregnancy and there is growing evidence that untoward perinatal outcomes can result. Our systematic review and meta-analysis was conducted to determine whether maternal depression during pregnancy is associated with adverse perinatal and infant outcomes. Data sources MEDLINE, EMBASE, CINAHL, and PsycINFO were searched from their start dates to June 2010. Keywords utilized included depressive/mood disorder, postpartum/postnatal, pregnancy/pregnancy trimesters, prenatal or antenatal, infant/neonatal outcomes, premature delivery, gestational age, birth weight, NICU, preeclampsia, breastfeeding, and Apgar. Study selection English language st",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-23689838",
-   "source": "lit",
-   "title": "Emotional reactions to involuntary psychiatric hospitalization and stigma-related stress among people with mental illness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23689838/",
-   "year": "2014",
-   "journal": "European archives of psychiatry and clinical neuroscience",
-   "preview": "Compulsory admission to psychiatric inpatient treatment can be experienced as disempowering and stigmatizing by people with serious mental illness. However, quantitative studies of stigma-related emotional and cognitive reactions to involuntary hospitalization and their impact on people with mental illness are scarce. Among 186 individuals with serious mental illness and a history of recent involuntary hospitalization, shame and self-contempt as emotional reactions to involuntary hospitalization, the cognitive appraisal of stigma as a stressor, self-stigma, empowerment as well as quality of life and self-esteem were assessed by self-report. Psychiatric symptoms were rated by the Brief Psychi",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-23806583",
-   "source": "lit",
-   "title": "Catatonia in DSM-5.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23806583/",
-   "year": "2013",
-   "journal": "Schizophrenia research",
-   "preview": "Although catatonia has historically been associated with schizophrenia and is listed as a subtype of the disorder, it can occur in patients with a primary mood disorder and in association with neurological diseases and other general medical conditions. Consequently, catatonia secondary to a general medical condition was included as a new condition and catatonia was added as an episode specifier of major mood disorders in DSM-IV. Different sets of criteria are utilized to diagnose catatonia in schizophrenia and primary mood disorders versus neurological/medical conditions in DSM-IV, however, and catatonia is a codable subtype of schizophrenia but a specifier for major mood disorders without c",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-24382628",
-   "source": "lit",
-   "title": "The police-based crisis intervention team (CIT) model: I. Effects on officers' knowledge, attitudes, and skills.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24382628/",
-   "year": "2014",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Individuals with serious mental illnesses are very likely to interact with police officers. The crisis intervention team (CIT) model is being widely implemented by police departments across the United States to improve officers' responses. However, little research exists on officer-level outcomes. The authors compared officers with or without CIT training on six key constructs related to the CIT model: knowledge about mental illnesses, attitudes about serious mental illnesses and treatments, self-efficacy for deescalating crisis situations and making referrals to mental health services, stigmatizing attitudes, deescalation skills, and referral decisions. Methods The sample included",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-24382643",
-   "source": "lit",
-   "title": "The police-based crisis intervention team (CIT) model: II. Effects on level of force and resolution, referral, and arrest.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24382643/",
-   "year": "2014",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective The crisis intervention team (CIT) model is a widely implemented police-based program to improve officers' responses to individuals with behavioral disorders. The authors examined levels of force used by officers with or without CIT training and disposition decisions in a large sample of encounters with individuals whom they suspected of having a serious mental illness, a drug or an alcohol problem, or a developmental disability. Methods A total of 180 officers (91 with CIT training and 89 without) in six departments reported on 1,063 encounters, including level of force and disposition (resolution at the scene, referral or transport to services, or arrest). Results CIT training st",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-24459188",
-   "source": "lit",
-   "title": "What is the current state of care for older people with dementia in general hospitals? A literature review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24459188/",
-   "year": "2016",
-   "journal": "Dementia (London, England)",
-   "preview": "This paper summarises a literature review focusing on the literature directly pertaining to the acute care of older people with dementia in general hospitals from 2007 onwards. Following thematic analysis, one overarching theme emerged: the consequences of being in hospital with seven related subthemes. Significantly, this review highlights that overall there remains mostly negative consequences and outcomes for people with dementia when they go into general hospitals. Although not admitted to hospital directly due to dementia, there are usually negative effects on the dementia condition from hospitalisation. The review suggests this is primarily because there is a tension between prioritisa",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-25874613",
-   "source": "lit",
-   "title": "Exercise programs for people with dementia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25874613/",
-   "year": "2015",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background This is an update of our previous 2013 review. Several recent trials and systematic reviews of the impact of exercise on people with dementia are reporting promising findings. Objectives Primary objectiveDo exercise programs for older people with dementia improve their cognition, activities of daily living (ADLs), neuropsychiatric symptoms, depression, and mortality? Secondary objectivesDo exercise programs for older people with dementia have an indirect impact on family caregivers' burden, quality of life, and mortality?Do exercise programs for older people with dementia reduce the use of healthcare services (e.g. visits to the emergency department) by participants and their fami",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-26110120",
-   "source": "lit",
-   "title": "Electroconvulsive therapy in catatonic patients: Efficacy and predictors of response.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26110120/",
-   "year": "2015",
-   "journal": "World journal of psychiatry",
-   "preview": "Recent evidence favors the view of catatonia as an autonomous syndrome, frequently associated with mood disorders, but also observed in neurological, neurodevelopmental, physical and toxic conditions. From our systematic literature review, electroconvulsive therapy (ECT) results effective in all forms of catatonia, even after pharmacotherapy with benzodiazepines has failed. Response rate ranges from 80% to 100% and results superior to those of any other therapy in psychiatry. ECT should be considered first-line treatment in patients with malignant catatonia, neuroleptic malignant syndrome, delirious mania or severe catatonic excitement, and in general in all catatonic patients that are refra",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-26634618",
-   "source": "lit",
-   "title": "Telepsychiatry integration of mental health services into rural primary care settings.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26634618/",
-   "year": "2015",
-   "journal": "International review of psychiatry (Abingdon, England)",
-   "preview": "From a population health perspective, the mental health care system in the USA faces two fundamental challenges: (1) a lack of capacity and (2) an inequitable geographic distribution of services. Telepsychiatry can help address the equity problem, and if applied thoughtfully, can also help address the capacity problem. In this paper we describe how telepsychiatry can be used to address the capacity and equity challenges related to the delivery of mental health services in rural areas. Five models of telepsychiatry are described, including (1) the traditional telepsychiatry referral model, (2) The telepsychiatry collaborative care model, (3) the telepsychiatry behavioural health consultant mo",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-26940105",
-   "source": "lit",
-   "title": "Association of cannabis use with hospital admission and antipsychotic treatment failure in first episode psychosis: an observational study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26940105/",
-   "year": "2016",
-   "journal": "BMJ open",
-   "preview": "Objective To investigate whether cannabis use is associated with increased risk of relapse, as indexed by number of hospital admissions, and whether antipsychotic treatment failure, as indexed by number of unique antipsychotics prescribed, may mediate this effect in a large data set of patients with first episode psychosis (FEP). Design Observational study with exploratory mediation analysis. Setting Anonymised electronic mental health record data from the South London and Maudsley NHS Foundation Trust. Participants 2026 people presenting to early intervention services with FEP. Exposure Cannabis use at presentation, identified using natural language processing. Main outcome measures admissi",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-27249180",
-   "source": "lit",
-   "title": "Interventions to Reduce Compulsory Psychiatric Admissions: A Systematic Review and Meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27249180/",
-   "year": "2016",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance Compulsory admissions, defined as admissions against the will of the patient (according to local judicial procedures), have a strong effect on psychiatric patients. In several Western countries, the rate of such admissions is tending to rise. Its reduction is urgently needed. Objective To establish which interventions effectively reduce compulsory admissions in adult psychiatric patients in outpatient settings. Data sources A systematic computerized literature search was performed using EMBASE, MEDLINE, Web of Science, PsycINFO, CINAHL, PubMed (not yet indexed for MEDLINE), Cochrane Central, and Google Scholar. Every database was searched from its inception until April 30, 2015. S",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-27255726",
-   "source": "lit",
-   "title": "Catatonia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27255726/",
-   "year": "2016",
-   "journal": "CNS spectrums",
-   "preview": "One of the most exciting psychiatric conditions is the bizarre psychomotor syndrome called catatonia, which may present with a large number of different motor signs and even vegetative instability. Catatonia is potentially life threatening. The use of benzodiazepines and electroconvulsive therapy (ECT) has been efficient in the majority of patients. The rich clinical literature of the past has attempted to capture the nature of catatonia. But the lack of diagnostic clarity and operationalization has hampered research on catatonia for a long time. Within the last decades, it became clear that catatonia had to be separated from schizophrenia, which was finally accomplished in the Diagnostic an",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-27269026",
-   "source": "lit",
-   "title": "Suicide Prevention: An Emerging Priority For Health Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27269026/",
-   "year": "2016",
-   "journal": "Health affairs (Project Hope)",
-   "preview": "Suicide is a significant public health problem. It is the tenth leading cause of death in the United States, and the rate has risen in recent years. Many suicide deaths are among people recently seen or currently under care in clinical settings, but suicide prevention has not been a core priority in health care. In recent years, new treatment and management strategies have been developed, tested, and implemented in some organizations, but they are not yet widely used. This article examines the feasibility of improving suicide prevention in health care settings. In particular, we consider Zero Suicide, a model for better identification and treatment of patients at risk for suicide. The approa",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-27650773",
-   "source": "lit",
-   "title": "Epidemiology of maternal depression, risk factors, and child outcomes in low-income and middle-income countries.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27650773/",
-   "year": "2016",
-   "journal": "The lancet. Psychiatry",
-   "preview": "Maternal depression, a non-psychotic depressive episode of mild to major severity, is one of the major contributors of pregnancy-related morbidity and mortality. Maternal depression (antepartum or post partum) has been linked to negative health-related behaviours and adverse outcomes, including psychological and developmental disturbances in infants, children, and adolescents. Despite its enormous burden, maternal depression in low-income and middle-income countries remains under-recognised and undertreated. In this Series paper, we systematically review studies that focus on the epidemiology of perinatal depression (ie, during antepartum and post-partum periods) among women residing in low-",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-28472923",
-   "source": "lit",
-   "title": "Risk of re-attempts and suicide death after a suicide attempt: A survival analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28472923/",
-   "year": "2017",
-   "journal": "BMC psychiatry",
-   "preview": "Background Suicide is the primary cause of unnatural death in Spain, and suicide re-attempts a major economic burden worldwide. The risk factors for re-attempt and suicide after an index suicide attempt are different. This study aims to investigate risk factors for re-attempt and suicide after an index suicide attempt. Methods This observational study is part of a one-year telephone management program. We included all first-time suicide attempters evaluated in the emergency department at Parc Taulí-University Hospital (n = 1241) recruited over a five-year period (January 2008 to December 2012). Suicide attempters were evaluated at baseline using standardized instruments. Bivariate logistic r",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-28503107",
-   "source": "lit",
-   "title": "The Role of Electroconvulsive Therapy (ECT) in Bipolar Disorder: Effectiveness in 522 Patients with Bipolar Depression, Mixed-state, Mania and Catatonic Features.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28503107/",
-   "year": "2017",
-   "journal": "Current neuropharmacology",
-   "preview": "Objective We evaluated the effectiveness of Electroconvulsive Therapy (ECT) in the treatment of Bipolar Disorder (BD) in a large sample of bipolar patients with drug resistant depression, mania, mixed state and catatonic features. Method 522 consecutive patients with DSM-IV-TR BD were evaluated prior to and after the ECT course. Responders and nonresponders were compared in subsamples of depressed and mixed patients. Descriptive analyses were reported for patients with mania and with catatonic features. Results Of the original sample only 22 patients were excluded for the occurrence of side effects or consent withdrawal. After the ECT course, 344 (68.8%) patients were considered responders (",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-28531848",
-   "source": "lit",
-   "title": "A systematic review and meta-regression of the prevalence and incidence of perinatal depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28531848/",
-   "year": "2017",
-   "journal": "Journal of affective disorders",
-   "preview": "Background Major Depressive Disorder (MDD) is a leading cause of the disease burden for women of childbearing age, but the burden of MDD attributable to perinatal depression is not yet known. There has been little effort to date to systematically review available literature and produce global estimates of prevalence and incidence of perinatal depression. Enhanced understanding will help to guide resource allocation for screening and treatment. Methods A systematic literature review using the databases PsycINFO and PubMed returned 140 usable prevalence estimates from 96 studies. A random-effects meta-regression was performed to determine sources of heterogeneity in prevalence estimates betwee",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-29137869",
-   "source": "lit",
-   "title": "Morbidity and mortality in homeless individuals, prisoners, sex workers, and individuals with substance use disorders in high-income countries: a systematic review and meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29137869/",
-   "year": "2018",
-   "journal": "Lancet (London, England)",
-   "preview": "Background Inclusion health focuses on people in extremely poor health due to poverty, marginalisation, and multimorbidity. We aimed to review morbidity and mortality data on four overlapping populations who experience considerable social exclusion: homeless populations, individuals with substance use disorders, sex workers, and imprisoned individuals. Methods For this systematic review and meta-analysis, we searched MEDLINE, Embase, and the Cochrane Library for studies published between Jan 1, 2005, and Oct 1, 2015. We included only systematic reviews, meta-analyses, interventional studies, and observational studies that had morbidity and mortality outcomes, were published in English, from ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-29527178",
-   "source": "lit",
-   "title": "The Zero Suicide Model: Applying Evidence-Based Suicide Prevention Practices to Clinical Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29527178/",
-   "year": "2018",
-   "journal": "Frontiers in psychiatry",
-   "preview": "Suicide is reaching epidemic proportions, with over 44,000 deaths by suicide in the US, and 800,000 worldwide in 2015. This, despite research and development of evidence-based interventions that target suicidal behavior directly. Suicide prevention efforts need a comprehensive approach, and research must lead to effective implementation across public and mental health systems. A 10-year systematic review of evidence-based findings in suicide prevention summarized the areas necessary for translating research into practice. These include risk assessment, means restriction, evidence-based treatments, population screening combined with chain of care, monitoring, and follow-up. In this article, w",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-29998307",
-   "source": "lit",
-   "title": "Comparison of the Safety Planning Intervention With Follow-up vs Usual Care of Suicidal Patients Treated in the Emergency Department.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29998307/",
-   "year": "2018",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance Suicidal behavior is a major public health problem in the United States. The suicide rate has steadily increased over the past 2 decades; middle-aged men and military veterans are at particularly high risk. There is a dearth of empirically supported brief intervention strategies to address this problem in health care settings generally and particularly in emergency departments (EDs), where many suicidal patients present for care. Objective To determine whether the Safety Planning Intervention (SPI), administered in EDs with follow-up contact for suicidal patients, was associated with reduced suicidal behavior and improved outpatient treatment engagement in the 6 months following d",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-30111302",
-   "source": "lit",
-   "title": "A systematic review of co-responder models of police mental health 'street' triage.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30111302/",
-   "year": "2018",
-   "journal": "BMC psychiatry",
-   "preview": "Background Police mental health street triage is an increasingly common intervention when dealing with police incidents in which there is a suspected mental health component. We conducted a systematic review of street triage interventions with three aims. First, to identify papers reporting on models of co-response police mental health street triage. Second, to identify the characteristics of service users who come in to contact with these triage services. Third, to evaluate the effectiveness of co-response triage services. Methods We conducted a systematic review. We searched the following databases: Ovid MEDLINE, Embase, PsycINFO, EBSCO CINAHL, Scopus, Thompson Reuters Web of Science Core ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-30846354",
-   "source": "lit",
-   "title": "Ethnic variations in compulsory detention under the Mental Health Act: a systematic review and meta-analysis of international data.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30846354/",
-   "year": "2019",
-   "journal": "The lancet. Psychiatry",
-   "preview": "Background Evidence suggests that black, Asian and minority ethnic (BAME) groups have an increased risk of involuntary psychiatric care. However, to our knowledge, there is no published meta-analysis that brings together both international and UK literature and allows for comparison of the two. This study examined compulsory detention in BAME and migrant groups in the UK and internationally, and aimed to expand upon existing systematic reviews and meta-analyses of the rates of detention for BAME populations. Methods For this systematic review and meta-analysis, we searched five databases (PsychINFO, MEDLINE, Cochrane Controlled Register of Trials, Embase, and CINAHL) for quantitative studies",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-31441939",
-   "source": "lit",
-   "title": "Association of Mental Health Disorders With Health Care Utilization and Costs Among Adults With Chronic Disease.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31441939/",
-   "year": "2019",
-   "journal": "JAMA network open",
-   "preview": "Importance A population-based study using validated algorithms to estimate the costs of treating people with chronic disease with and without mental health disorders is needed. Objective To determine the association of mental health disorders with health care costs among people with chronic diseases. Design, setting, and participants This population-based cohort study in the Canadian province of Alberta collected data from April 1, 2012, to March 31, 2015, among 991 445 adults 18 years and older with a chronic disease (ie, asthma, congestive heart failure, myocardial infarction, diabetes, epilepsy, hypertension, chronic pulmonary disease, or chronic kidney disease). Data analysis was conduct",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-31566651",
-   "source": "lit",
-   "title": "Effect of Collaborative Dementia Care via Telephone and Internet on Quality of Life, Caregiver Well-being, and Health Care Use: The Care Ecosystem Randomized Clinical Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31566651/",
-   "year": "2019",
-   "journal": "JAMA internal medicine",
-   "preview": "Importance Few health systems have adopted effective dementia care management programs. The Care Ecosystem is a model for delivering care from centralized hubs across broad geographic areas to caregivers and persons with dementia (PWDs) independently of their health system affiliations. Objective To determine whether the Care Ecosystem is effective in improving outcomes important to PWDs, their caregivers, and payers beyond those achieved with usual care. Design, setting, and participants A single-blind, randomized clinical trial with a pragmatic design was conducted among PWDs and their caregivers. Each PWD-caregiver dyad was enrolled for 12 months between March 20, 2015, and February 28, 2",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-31649257",
-   "source": "lit",
-   "title": "Suicide and suicide risk.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31649257/",
-   "year": "2019",
-   "journal": "Nature reviews. Disease primers",
-   "preview": "Although recent years have seen large decreases in the overall global rate of suicide fatalities, this trend is not reflected everywhere. Suicide and suicidal behaviour continue to present key challenges for public policy and health services, with increasing suicide deaths in some countries such as the USA. The development of suicide risk is complex, involving contributions from biological (including genetics), psychological (such as certain personality traits), clinical (such as comorbid psychiatric illness), social and environmental factors. The involvement of multiple risk factors in conveying risk of suicide means that determining an individual's risk of suicide is challenging. Improving",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-31706930",
-   "source": "lit",
-   "title": "Suicide following presentation to hospital for non-fatal self-harm in the Multicentre Study of Self-harm: a long-term follow-up study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31706930/",
-   "year": "2019",
-   "journal": "The lancet. Psychiatry",
-   "preview": "Background Self-harm is the strongest risk factor for subsequent suicide, but risk may vary. We compared the risk of suicide following hospital presentation for self-harm according to patient characteristics, method of self-harm, and variations in area-level socioeconomic deprivation, and estimated the incidence of suicide by time after hospital attendance. Methods In this ongoing Multicentre Study of Self-harm in England, the study population consists of individuals aged at least 15 years who had attended the emergency department of five general hospitals in Oxford, Manchester, and Derby after non-fatal self-harm between Jan 1, 2000, and Dec 31, 2013. Information on method of self-harm was ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-32931106",
-   "source": "lit",
-   "title": "Perinatal mental health: a review of progress and challenges.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32931106/",
-   "year": "2020",
-   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
-   "preview": "Perinatal mental health has become a significant focus of interest in recent years, with investment in new specialist mental health services in some high-income countries, and inpatient psychiatric mother and baby units in diverse settings. In this paper, we summarize and critically examine the epidemiology and impact of perinatal mental disorders, including emerging evidence of an increase of their prevalence in young pregnant women. Perinatal mental disorders are among the commonest morbidities of pregnancy, and make an important contribution to maternal mortality, as well as to adverse neonatal, infant and child outcomes. We then review the current evidence base on interventions, includin",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-35103364",
-   "source": "lit",
-   "title": "Re-examining mental health crisis intervention: A rapid review comparing outcomes across police, co-responder and non-police models.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/35103364/",
-   "year": "2022",
-   "journal": "Health & social care in the community",
-   "preview": "Police are the default first responders in most mental health crisis intervention models worldwide, resulting in a heavy burden on police, perceived criminalization of individuals with complex mental health needs, and escalation of aggression that resort to violence. Models, such as crisis intervention teams (CIT), and co-response programmes aim to improve service user experiences and outcomes by providing mental health training to police, or pairing law enforcement officers with mental health clinicians, respectively. Despite these efforts, mental health-related calls continue to result in negative outcomes, and activists and policymakers are advocating for non-police models of crisis inter",
-   "harvested": "2026-12-13"
   },
   {
    "id": "lit-35195664",
-   "source": "lit",
    "title": "Association Between Ambient Heat and Risk of Emergency Department Visits for Mental Health Among US Adults, 2010 to 2019.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/35195664/",
-   "year": "2022",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance The implications of extreme heat for physical health outcomes have been well documented. However, the association between elevated ambient temperature and specific mental health conditions remains poorly understood. Objective To investigate the association between ambient heat and mental health-related emergency department (ED) visits in the contiguous US among adults overall and among potentially sensitive subgroups. Design, setting, and participants This case-crossover study used medical claims data obtained from OptumLabs Data Warehouse (OLDW) to identify claims for ED visits with a primary or secondary discharge psychiatric diagnosis during warm-season months (May to September",
-   "harvested": "2026-12-13"
+   "date": "2026-12-14",
+   "reason": "Large US case-crossover: extreme heat days raise MH ED visits 8%; corroborates heatwave preparedness item",
+   "outcome": "merged: same lesson as LIT-42662472",
+   "cid": "LIT-42662472"
   },
+  {
+   "id": "lit-35103364",
+   "title": "Re-examining mental health crisis intervention: A rapid review comparing outcomes across police, co-responder and non-police models.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35103364/",
+   "date": "2026-12-14",
+   "reason": "Rapid review of low-quality crisis response studies; no specific copyable change with outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32931106",
+   "title": "Perinatal mental health: a review of progress and challenges.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32931106/",
+   "date": "2026-12-14",
+   "reason": "Narrative review of perinatal mental health; no service change with outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31706930",
+   "title": "Suicide following presentation to hospital for non-fatal self-harm in the Multicentre Study of Self-harm: a long-term follow-up study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31706930/",
+   "date": "2026-12-14",
+   "reason": "Epidemiological cohort of suicide after self-harm; no service intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31649257",
+   "title": "Suicide and suicide risk.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31649257/",
+   "date": "2026-12-14",
+   "reason": "Primer review on suicide; no actionable service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31566651",
+   "title": "Effect of Collaborative Dementia Care via Telephone and Internet on Quality of Life, Caregiver Well-being, and Health Care Use: The Care Ecosystem Randomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31566651/",
+   "date": "2026-12-14",
+   "reason": "US Medicare dementia navigator RCT with small effects; weak fit to QLD psychiatry services",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31441939",
+   "title": "Association of Mental Health Disorders With Health Care Utilization and Costs Among Adults With Chronic Disease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31441939/",
+   "date": "2026-12-14",
+   "reason": "Cost and utilisation cohort; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30846354",
+   "title": "Ethnic variations in compulsory detention under the Mental Health Act: a systematic review and meta-analysis of international data.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30846354/",
+   "date": "2026-12-14",
+   "reason": "Meta-analysis of ethnic disparities in detention; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30111302",
+   "title": "A systematic review of co-responder models of police mental health 'street' triage.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30111302/",
+   "date": "2026-12-14",
+   "reason": "Systematic review of street triage with no RCTs and mostly uncontrolled findings; no specific change with outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29998307",
+   "title": "Comparison of the Safety Planning Intervention With Follow-up vs Usual Care of Suicidal Patients Treated in the Emergency Department.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29998307/",
+   "date": "2026-12-14",
+   "reason": "Multisite VA ED cohort: safety planning plus at least two follow-up calls halved odds of suicidal behaviour at 6 months",
+   "outcome": "accepted",
+   "cid": "LIT-29998307"
+  },
+  {
+   "id": "lit-29527178",
+   "title": "The Zero Suicide Model: Applying Evidence-Based Suicide Prevention Practices to Clinical Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29527178/",
+   "date": "2026-12-14",
+   "reason": "Narrative description of Zero Suicide/AIM-SP framework; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29137869",
+   "title": "Morbidity and mortality in homeless individuals, prisoners, sex workers, and individuals with substance use disorders in high-income countries: a systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29137869/",
+   "date": "2026-12-14",
+   "reason": "Inclusion health morbidity meta-analysis; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28531848",
+   "title": "A systematic review and meta-regression of the prevalence and incidence of perinatal depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28531848/",
+   "date": "2026-12-14",
+   "reason": "Prevalence meta-regression of perinatal depression",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28503107",
+   "title": "The Role of Electroconvulsive Therapy (ECT) in Bipolar Disorder: Effectiveness in 522 Patients with Bipolar Depression, Mixed-state, Mania and Catatonic Features.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28503107/",
+   "date": "2026-12-14",
+   "reason": "Uncontrolled ECT cohort in bipolar disorder; scores below threshold and no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28472923",
+   "title": "Risk of re-attempts and suicide death after a suicide attempt: A survival analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28472923/",
+   "date": "2026-12-14",
+   "reason": "Risk-factor survival analysis; programme outcome not reported in abstract",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27650773",
+   "title": "Epidemiology of maternal depression, risk factors, and child outcomes in low-income and middle-income countries.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27650773/",
+   "date": "2026-12-14",
+   "reason": "Epidemiological review of maternal depression in LMICs",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27269026",
+   "title": "Suicide Prevention: An Emerging Priority For Health Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27269026/",
+   "date": "2026-12-14",
+   "reason": "Policy commentary on Zero Suicide; no outcome data",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27255726",
+   "title": "Catatonia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27255726/",
+   "date": "2026-12-14",
+   "reason": "Narrative review of catatonia",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27249180",
+   "title": "Interventions to Reduce Compulsory Psychiatric Admissions: A Systematic Review and Meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27249180/",
+   "date": "2026-12-14",
+   "reason": "Meta-analysis of 13 RCTs: advance statements cut compulsory admission 23%; CTOs, compliance enhancement and integrated treatment did not",
+   "outcome": "accepted",
+   "cid": "LIT-27249180"
+  },
+  {
+   "id": "lit-26940105",
+   "title": "Association of cannabis use with hospital admission and antipsychotic treatment failure in first episode psychosis: an observational study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26940105/",
+   "date": "2026-12-14",
+   "reason": "Observational association of cannabis with FEP admission; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26634618",
+   "title": "Telepsychiatry integration of mental health services into rural primary care settings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26634618/",
+   "date": "2026-12-14",
+   "reason": "Descriptive overview of telepsychiatry models; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26110120",
+   "title": "Electroconvulsive therapy in catatonic patients: Efficacy and predictors of response.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26110120/",
+   "date": "2026-12-14",
+   "reason": "Review of ECT in catatonia; standard practice, no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25874613",
+   "title": "Exercise programs for people with dementia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25874613/",
+   "date": "2026-12-14",
+   "reason": "Cochrane review of exercise in dementia; outside service-change scope",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24459188",
+   "title": "What is the current state of care for older people with dementia in general hospitals? A literature review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24459188/",
+   "date": "2026-12-14",
+   "reason": "Literature review of dementia in general hospitals; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24382643",
+   "title": "The police-based crisis intervention team (CIT) model: II. Effects on level of force and resolution, referral, and arrest.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24382643/",
+   "date": "2026-12-14",
+   "reason": "Police-only CIT training outcomes; limited action for mental health services",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24382628",
+   "title": "The police-based crisis intervention team (CIT) model: I. Effects on officers' knowledge, attitudes, and skills.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24382628/",
+   "date": "2026-12-14",
+   "reason": "Police training knowledge and attitude outcomes only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23806583",
+   "title": "Catatonia in DSM-5.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23806583/",
+   "date": "2026-12-14",
+   "reason": "Nosology commentary on catatonia in DSM-5",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23689838",
+   "title": "Emotional reactions to involuntary psychiatric hospitalization and stigma-related stress among people with mental illness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23689838/",
+   "date": "2026-12-14",
+   "reason": "Cross-sectional study of stigma after involuntary admission; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23656857",
+   "title": "The impact of maternal depression during pregnancy on perinatal outcomes: a systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23656857/",
+   "date": "2026-12-14",
+   "reason": "Meta-analysis of perinatal outcomes of depression; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23438697",
+   "title": "Prevalence and risk factors for the use of restraint in psychiatry: a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23438697/",
+   "date": "2026-12-14",
+   "reason": "Prevalence and correlates of restraint; no intervention tested",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23215963",
+   "title": "Rediscovering catatonia: the biography of a treatable syndrome.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23215963/",
+   "date": "2026-12-14",
+   "reason": "Historical review of catatonia",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23027429",
+   "title": "Ask Suicide-Screening Questions (ASQ): a brief instrument for the pediatric emergency department.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23027429/",
+   "date": "2026-12-14",
+   "reason": "Screening instrument development study; well known tool, no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22262028",
+   "title": "Anxiety, depression and stress in pregnancy: implications for mothers, children, research, and practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22262028/",
+   "date": "2026-12-14",
+   "reason": "Brief narrative review of perinatal stress",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21532071",
+   "title": "Perceived coercion and the therapeutic relationship: a neglected association?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21532071/",
+   "date": "2026-12-14",
+   "reason": "Cross-sectional association of perceived coercion and therapeutic relationship; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21296560",
+   "title": "Variation in use of coercive measures in psychiatric hospitals.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21296560/",
+   "date": "2026-12-14",
+   "reason": "Register study of variation in coercion; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-20627975",
+   "title": "Method of attempted suicide as predictor of subsequent successful suicide: national long term cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20627975/",
+   "date": "2026-12-14",
+   "reason": "Swedish national cohort: after a hanging attempt over half later died by suicide, mostly within a year; strong, surprising aftercare signal",
+   "outcome": "accepted",
+   "cid": "LIT-20627975"
+  },
+  {
+   "id": "lit-19776208",
+   "title": "The catatonia conundrum: evidence of psychomotor phenomena as a symptom dimension in psychotic disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19776208/",
+   "date": "2026-12-14",
+   "reason": "Conceptual review of catatonia",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19705277",
+   "title": "Outcomes of police contacts with persons with mental illness: the impact of CIT.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19705277/",
+   "date": "2026-12-14",
+   "reason": "Police-only CIT outcomes",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19443182",
+   "title": "Association of adolescent catatonia with increased mortality and morbidity: evidence from a prospective follow-up study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19443182/",
+   "date": "2026-12-14",
+   "reason": "Small adolescent catatonia follow-up cohort; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19018040",
+   "title": "Risk of suicide after suicide attempt according to coexisting psychiatric disorder: Swedish cohort study with long term follow-up.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19018040/",
+   "date": "2026-12-14",
+   "reason": "Diagnosis-specific suicide risk after attempt; overlaps general aftercare lesson without a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-18790313",
+   "title": "Cognitive behaviour therapy-based intervention by community health workers for mothers with depression and their infants in rural Pakistan: a cluster-randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18790313/",
+   "date": "2026-12-14",
+   "reason": "Cluster RCT: CBT-based programme delivered by community health workers in routine home visits more than halved postnatal major depression",
+   "outcome": "accepted",
+   "cid": "LIT-18790313"
+  },
+  {
+   "id": "lit-18507877",
+   "title": "Suicide in recently discharged psychiatric patients: a case-control study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18507877/",
+   "date": "2026-12-14",
+   "reason": "National case-control: 43% of post-discharge suicides in first month, nearly half before first follow-up; self-discharge and missed last appointment are risk markers",
+   "outcome": "accepted",
+   "cid": "LIT-18507877"
+  },
+  {
+   "id": "lit-18412979",
+   "title": "Risk factors for antenatal depression, postnatal depression and parenting stress.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18412979/",
+   "date": "2026-12-14",
+   "reason": "Risk-factor survey for perinatal depression; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-18040771",
+   "title": "Preliminary evidence of effects of crisis intervention team training on self-efficacy and social distance.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18040771/",
+   "date": "2026-12-14",
+   "reason": "Police training attitude outcomes only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-16870973",
+   "title": "Brief reports: crisis intervention team training: changes in knowledge, attitudes, and stigma related to schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16870973/",
+   "date": "2026-12-14",
+   "reason": "Police training attitude outcomes only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-16452701",
+   "title": "Crisis intervention team training for police officers responding to mental disturbance calls.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16452701/",
+   "date": "2026-12-14",
+   "reason": "Police dispatch before/after CIT; police-side change with modest relevance to MH services",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-15792287",
+   "title": "Growing recognition of the importance of service user involvement in mental health service planning and evaluation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15792287/",
+   "date": "2026-12-14",
+   "reason": "Commentary on service user involvement",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-15714008",
+   "title": "Catatonia: disappeared or under-diagnosed?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15714008/",
+   "date": "2026-12-14",
+   "reason": "Diagnostic frequency study of catatonia; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0127",
+   "title": "Prevention of Future Deaths report 2025-0127 (Swansea and Neath Port Talbot)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jean-pike-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Inpatient consultant discharged twice without consulting the care coordinator who said the patient could not be kept safe; internal review missed it",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0127"
+  },
+  {
+   "id": "pfd-2025-0124",
+   "title": "Prevention of Future Deaths report 2025-0124 (Coventry)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/henok-gebrsslasie-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Known door-top ligature risk in PICU bedrooms still unmitigated 42 months later despite SI recommending door-top alarms",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0124"
+  },
+  {
+   "id": "pfd-2025-0123",
+   "title": "Prevention of Future Deaths report 2025-0123 (London South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-worrell-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Fatal clozapine ileus missed by multiple clinicians despite persistent vomiting; corroborates existing clozapine obstruction item",
+   "outcome": "merged: same lesson as PFD-2025-0470",
+   "cid": "PFD-2025-0470"
+  },
+  {
+   "id": "pfd-2025-0119",
+   "title": "Prevention of Future Deaths report 2025-0119 (Birmingham and Solihull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-lynch-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Supported accommodation landlord unaware resident was under CMHT or of his relapse signature; corroborates accommodation-staff item",
+   "outcome": "merged: same lesson as PFD-2025-0225",
+   "cid": "PFD-2025-0225"
+  },
+  {
+   "id": "pfd-2025-0117",
+   "title": "Prevention of Future Deaths report 2025-0117 (Birmingham and Solihull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/javed-iqbal-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Concerns directed at a private care agency's recording and training; limited transferable psychiatric lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0108",
+   "title": "Prevention of Future Deaths report 2025-0108 (Cumbria)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/janet-scott-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Generic multiagency safeguarding for self-neglect; not mental health specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0105",
+   "title": "Prevention of Future Deaths report 2025-0105 (Swansea and Neath Port Talbot)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-padley-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Patients with addiction told to address it before accessing mental health care; discharged after overdose without follow-up; corroborates gatekeeping item",
+   "outcome": "merged: same lesson as PFD-2025-0455",
+   "cid": "PFD-2025-0455"
+  },
+  {
+   "id": "pfd-2025-0104",
+   "title": "Prevention of Future Deaths report 2025-0104 (London South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-dunne-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "High-risk overdose patient in ED needed 1:1 but never got it; assessor assumed someone else would arrange it; repeated absconding without reassessment",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0104"
+  },
+  {
+   "id": "pfd-2025-0102",
+   "title": "Prevention of Future Deaths report 2025-0102 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/duncan-holloway-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Concerns about private psychotherapist note-keeping and professional body training; UK regulatory, not a service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0099",
+   "title": "Prevention of Future Deaths report 2025-0099 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ronald-bainborough-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "London magistrates court warrant scheduling delays; jurisdiction-specific legal process",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0098",
+   "title": "Prevention of Future Deaths report 2025-0098 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/zahra-mohamed-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Ward relied on community team persuading a detained patient on leave to return voluntarily instead of using recall powers; she died during the delay. Corroborates decisive-recall item",
+   "outcome": "merged: same lesson as PFD-2026-0072",
+   "cid": "PFD-2026-0072"
+  },
+  {
+   "id": "pfd-2025-0097",
+   "title": "Prevention of Future Deaths report 2025-0097 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hayley-beavington-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Crisis house refused a high-risk patient; consultant left the junior to retry in three days rather than challenge; patient discharged home and died next day",
+   "outcome": "accepted",
+   "cid": "PFD-2025-0097"
+  },
+  {
+   "id": "pfd-2025-0089",
+   "title": "Prevention of Future Deaths report 2025-0089 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-bennett-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Liaison nurse asked the ED nurse to do the mental health risk assessment; crisis team required a companion before assessing; corroborates risk-ownership item",
+   "outcome": "merged: same lesson as PFD-2026-0222",
+   "cid": "PFD-2026-0222"
+  },
+  {
+   "id": "pfd-2025-0081",
+   "title": "Prevention of Future Deaths report 2025-0081 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicholas-jdourou-prevention-of-future-deaths-report/",
+   "date": "2026-12-14",
+   "reason": "Requests national guidance on cross-titration and electronic monitoring; no specific transferable action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2025-0079",
+   "title": "Prevention of Future Deaths report 2025-0079 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anthony-binfield-david-william-richards-and-rolandas-karbauskas-prevention-of-future-deaths-report-2025-0079/",
+   "date": "2026-12-14",
+   "reason": "Prison staffing and information systems; prison-only",
+   "outcome": "screened out"
+  }
+ ],
+ "queue": [
   {
    "id": "lit-38279909",
    "source": "lit",
@@ -14313,156 +14798,6 @@
    "year": "2025",
    "journal": null,
    "preview": "There was a lengthy and unnecessarily protracted period (8 Sep 23 – 12 Mar 24) in which Mr [name] was attempting to renew his licence, which meant he was unable to secure professional HGV driver employment.\n\nThe following individual events and consequent frustrations exacerbated Mr [name]’s poor mental state:\n• DVLA wrote to his GP on [date] and the GP surgery responded with the information they believed was required on [date].\n• In a call from Mr [name] to DVLA of 30 Nov 23 it was apparently confirmed that DVLA had all the necessary information and a ‘DVLA Doctor’ decision would be forthcoming soon.\n• It then transpired that was not the case and more or different inform",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0079",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0079 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anthony-binfield-david-william-richards-and-rolandas-karbauskas-prevention-of-future-deaths-report-2025-0079/",
-   "year": "2025",
-   "journal": null,
-   "preview": "Matters of Operational Concern\n\nWhile the evidence called at inquest relates to HMP Lowdham Grange, these issues are likely to be relevant across the prison estate, and for that reason I highlight my concerns to both the Minister for Prisons and NHS England as commissioners for prison healthcare.\n\n1. Recruitment, retention and training of prison and healthcare staff (response required by the Minister for Prisons and NHSE)\n\nStaffing levels\nI heard compelling evidence from prison and healthcare staff who told me they were overwhelmed, over-burdened and under-supported in their work at HMP Lowdham Grange.\n\nI understand from both prison providers (Serco and Sodexo) and the Healthcare Trust (Nott",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0081",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0081 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicholas-jdourou-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. I heard evidence that cross-titration of medication, when changing from one regimen to another, is commonplace in psychiatric care but that how to undertake this process is determined predominantly by each individual prescriber’s own practice, rather than any local or national guidance.\n\nThe local psychiatric Trust provided evidence that they were in the process of developing local guidance. However, this was proving to be complicated, owing to the range of settings in which cross-titration may be carried out (i.e. primary care, community psychiatry care, in-patient care), the complexity of the medications prescribed and a lack of evidence regarding how this should be undertaken.\n\nI am co",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0089",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0089 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-bennett-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) Evidence was heard that the mental health crisis staff do not appear to have appropriate access to the primary care mental health System One records and there is a risk that vital information is not being shared.\n\n(2) The Operational Policy Mental Health Urgent Care Department pathways appendices are not clear and do not appear to accord with the implementation.\n\n(3) Recent contact with the primary care mental health records did not appear to be accurately recorded in the System One records with suicidal ideation not recorded.\n\n(4) [name] requested a GP appointment; a telephone appointment was made with the primary care mental health nurse. The primary care mental health nurse on 1 J",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0097",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0097 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hayley-beavington-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "When planning for Ms [name]’s discharge from hospital, it was agreed that the best place for her to go was a local crisis house.\n\nUpon application, the foundation year 1 doctor (FY1) was told by the crisis house team that this was not possible because:\n\n- Ms [name] had secure accommodation; and\n- she was no longer actively suicidal.\n\nThis was despite the fact that:\n\n- there was a strong suspicion that Ms [name] was the victim of cuckooing in her own home; and\n- the team view was that she was definitely at risk of suicide.\n\nThe consultant psychiatrist in charge of Ms [name]’s care did not give the FY1 any instruction as to how to challenge the decision that the consultant beli",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0098",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0098 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/zahra-mohamed-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) It was accepted that a s135(2) warrant should have been applied for on [date]. However, if an application had been submitted to the magistrates’ court that day, it is unlikely that the warrant would have been executed before Mrs [name]’s death. In evidence, I was informed by a number of mental health professionals that the time taken for a s135(2) warrant to be obtained from the magistrates’ court and executed by the police was in the region of 2 weeks.\n(2) The process for obtaining a warrant is that an application has to be made for a video hearing at either Uxbridge or Westminster Magistrates’ Courts. It could take several days for a hearing to be arranged as the courts consid",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0099",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0099 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ronald-bainborough-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) During the inquest, evidence was heard from two consultant psychiatrists and an Approved Mental Health Act Professional (AMHP) regarding the timescales for applying for and executing s135(1) warrants. All of them had concerns about the time taken for a warrant to be issued and executed.\n\n(2) The warrant application was submitted to the Magistrates Court on [date], the hearing took place on 23 August and it was intended that the warrant would be executed on [date]. This was a timescale of 20 days. The jury was told that this timescale was typical of the time taken to apply for and execute a s135(1) warrant in the experience of the professionals giving evidence at the inq",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0102",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0102 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/duncan-holloway-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "For BCAP:\n\n1. Mr [name]’s BCAP accredited psychotherapist did not make any notes of her consultations with him, because he had asked her not to. She gave evidence that she is not bound by law or ethics to keep any notes.\n\nIs it appropriate that there is no minimum standard of note keeping following psychotherapy consultations?\n\n2. The psychotherapist said that she had never before had a client who was suicidal. She said that this is not taught at university, though she had completed a postgraduate course in working with suicidal ideation.\n\nCan it be right that suicidality is completely omitted from BCAP accredited psychotherapy training?\n\n3. When Mr [name]’s friend contacted the psychoth",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0104",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0104 (London South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-dunne-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. Individual mental health professionals appeared to have gaps in knowledge and judgment. The director who was spokesperson for the Mental Health Trust did not appear to appreciate the seriousness of these deficits.\n\n• A mental health liaison nurse, who now is manager of these nurses, did not recognise the patient as high risk, despite his having been persuaded to attend A&E by the police against his will, having just expressed suicidal ideation, made a previous attempt, with alcohol intoxication and absconsion, as at the time he denied suicidality. Even in retrospect in court she did not acknowledge her misjudgement. She also asserted incorrectly that a patient who has mental capacity cann",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0105",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0105 (Swansea and Neath Port Talbot)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-padley-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "I am concerned about the evidence I heard in this inquest that when an individual is suffering from alcohol or drug addiction alongside a mental health diagnosis, which in this case was EUPD and depression, that the focus of SUBHB is normally to advise that individual to address their addiction before they can access mental health services. I heard that addiction services do not fall within the remit of SUBHB and are provided by third-sector agencies. I heard that individuals who have a mental health diagnosis may self-medicate to manage symptoms of a mental health deterioration and that increased use of alcohol/drugs can increase the risk of self-harm to such individuals which may prove fat",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0108",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0108 (Cumbria)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/janet-scott-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "(1) Although individual agencies referred me to training they had provided to staff since Ms [name]'s death, I also received evidence that, for instance, the GP surgery might not raise a safeguarding referral if the same circumstances were repeated because social services had already been informed. This leads me to be concerned that the message that 'safeguarding is everyone's responsibility' has not been taken on board. I am concerned that future cases will occur in which a multiagency approach is not adopted or that individuals will not make safeguarding referrals because they assume that other agencies are already aware of the issue.\n\n(2)\n\n(3)",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0117",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0117 (Birmingham and Solihull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/javed-iqbal-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "The evidence demonstrated there is a continuing risk that All Care In One Ltd staff will not recognise and take appropriate action when a service user presents with serious acute mental health issues. For example:\n\n(1) At a fundamental level staff did not understand what is in the best interests of a service user:\n(a) Carers did not want to embarrass Javed, therefore they felt justified in making repetitive inaccurate contemporaneous records recording behaviour and mood was well despite having serious concerns about his worsening mental health and triggering an urgent call to his GP;\n(b) Then, having contacted the GP two days before his death, the care co-ordinator did not action the request",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0119",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0119 (Birmingham and Solihull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-lynch-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "To Birmingham and Solihull Mental Health Trust\n\n1. Internal investigation: The internal investigation did not address how and whether the offender’s use of medication should have been monitored after the clinic visit on [date]. This was important as non compliance with medication was a risk factor for relapse. In addition, during the inquest the trust confirmed they had not spoken to the CPN who attempted to visit the offender on [date] to verify whether they had attended the old or new address. This was a critical issue as the new address had not been updated on the clinical notes. This raises a concern about the quality of the investigation and whether the Trust is adequately learning ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0123",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0123 (London South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-worrell-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "1. The lack of awareness by a series of clinical staff of the potential fatal side effects of Clozapine\n\n2. Inappropriate use of community treatment order, when there was sufficient evidence to keep on a MHA section.",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0124",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0124 (Coventry)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/henok-gebrsslasie-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "i. The inquest explored issues such as ligature anchor points.\n\nii. It is known (and has been known for some years by the Coventry and Warwickshire Partnership NHS Trust) that the top of a door is a “high risk area” for ligatures in particular patients' bedrooms which have doors that may be locked by patients from the inside and thereby an unobserved patient area.\n\niii. The circumstances of this inquest touching upon the death of [name] [name] in [date] accentuated this point.\n\niv. Such risks carry with them a clear risk of death.\n\nv. Since the incident it was known that door top alarms are “the way forward” as an environmental change that would mitigate such risk and referred to in ",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "pfd-2025-0127",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2025-0127 (Swansea and Neath Port Talbot)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jean-pike-prevention-of-future-deaths-report/",
-   "year": "2025",
-   "journal": null,
-   "preview": "I am concerned that [name] was discharged from Ward F of Neath Port Talbot Hospital on two occasions shortly before her death by a consultant psychiatrist and that prior to the decision to discharge on both occasions there was no multi-disciplinary meeting between the consultant on Ward F and the professionals directly involved in caring for [name] in the community about [name]’s mental health and the risks she posed to herself in the community. This was in circumstances where the consultant knew before the decisions to discharge that these professionals, which included [name]’s care co-ordinator, were clearly stating that they were extremely concerned about [name]’s mental health and that they did no",
    "harvested": "2026-12-13"
   }
  ]
