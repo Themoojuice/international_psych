@@ -513,5 +513,405 @@
    "surprising": 3,
    "transferable": 4
   }
+ },
+ {
+  "id": "pfd-2024-0656",
+  "keep": false,
+  "reason": "Online pharmacy dispatch error; no mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0652",
+  "keep": false,
+  "reason": "Ambulance handover and adult social care; not mental health"
+ },
+ {
+  "id": "pfd-2024-0651",
+  "keep": true,
+  "reason": "Fragmented crisis prescribing and an MDT medication ban based on a misconception",
+  "type": "pitfall",
+  "title": "Name one prescriber a community patient in crisis can reach, including after hours",
+  "lesson": "A woman under a community mental health team was bounced between the ED, the mental health phone line, an out-of-hours GP service with a blanket lorazepam ban and her own GP while trying to get anxiolytic relief in crisis. The MDT had separately ruled out lorazepam because of a single microdose of psilocybin mushrooms and labelling her non-concordant for taking zopiclone when her PRN failed, reasoning the ED consultant said was unfounded. Patients under a team need one named route for urgent prescribing changes, and medication bans should be reviewed when their premise is thin.",
+  "setting": "Community mental health team, ED and out-of-hours primary care, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "psychopharm",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Patients must chase multiple services for a prescription change",
+    "quote": "The net effect of the current system in place is that an individual in Amy’s situation finds themselves needing to make multiple telephone calls or contacts with NHS 111 Option 1, NHS 111 Option 2, their Out of Hours GP Service, their own GP and their Mental Health Team, in order to try and obtain either a new prescription or change their current prescription if their mental health suddenly deteriorates."
+   },
+   {
+    "point": "No single decision maker",
+    "quote": "There is evidently no single point of contact, or single decision maker regarding prescriptions in these cases."
+   }
+  ],
+  "qld_transferability": "QLD community patients face the same split between GP, acute care team and after-hours services; a named after-hours prescribing route in the crisis plan transfers directly. NHS 111 structures are UK-specific.",
+  "cluster": "shared and private prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0650",
+  "keep": true,
+  "reason": "Smoke-free policy creating unscrutinised smoking leave at the grounds edge; very relevant to QLD smoke-free wards",
+  "type": "pitfall",
+  "title": "Treat smoking breaks as leave with risk, and fully treat nicotine withdrawal",
+  "lesson": "On a smoke-free mental health site, patients were routinely given 15-minute grounds leave to smoke, which they spent at the roadside on the edge of the grounds, a poorly supervised area where staff avoided asking where they were going. A patient slipped away and died by suicide. Smoke-free policies push smoking into informal, lightly assessed leave; services should treat it as leave requiring the usual risk decision and offer effective nicotine replacement from admission.",
+  "setting": "Acute adult mental health ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Smoking leave happened in an unsupervised spot",
+    "quote": "The result is that patients would spend their 15-minute leave smoking by the side of the road on the edge of the ward grounds, which is a poorly supervised area, and staff would avoid asking them too closely where they were going and would avoid standing close to them, even when smoking themselves."
+   },
+   {
+    "point": "Withdrawal anxiety drives the demand for leave",
+    "quote": "Although smoking cessation advice and treatment (e.g. gum, vapes etc.) are routinely offered to patients, the evidence was that many struggle to give up smoking on their admission to the ward, in part because the anxiety associated with stopping exacerbates their mental health symptoms."
+   }
+  ],
+  "qld_transferability": "QLD Health facilities are smoke-free and the same informal smoking-leave pattern is common on QLD wards. The Health Act 2006 is UK law, but the clinical lesson transfers fully.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0649",
+  "keep": true,
+  "reason": "Concrete environmental fix for seclusion medical emergencies",
+  "type": "pitfall",
+  "title": "Make sure staff observing seclusion can call an ambulance directly and paramedics know the route",
+  "lesson": "During a medical emergency in seclusion, staff on 1:1 observation could not dial emergency services from the observation-room handset, and paramedics were delayed finding their way to the patient because the quickest access route used by secure transport had never been shared with the ambulance service. Test both before you need them.",
+  "setting": "Inpatient seclusion suite, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No outside line from the seclusion observation phone",
+    "quote": "Firstly, staff conducting 121 observations upon a patient within the seclusion room were unable to make a direct 999 emergency call from the observation room as no outside line was available from this handset to respond to a medical emergency."
+   },
+   {
+    "point": "Ambulance service did not know the fastest route",
+    "quote": "The most immediate access route to the ward used by secure transport services being unknown by South Central Ambulance Service and not shared with them to assist responding to a medical emergency at Antelope House."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD seclusion areas and secure units; a simple audit of phone lines and a QAS access brief for each site.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0646",
+  "keep": true,
+  "reason": "High-intensity user care plan invisible to ambulance and other EDs",
+  "type": "pitfall",
+  "title": "Share frequent-attender care plans with ambulance services and every ED the patient may reach",
+  "lesson": "A woman with a multi-agency high-intensity use care plan was brought to a crowded ED and held in an ambulance-staffed cohorting area, where nobody could see her record or plan before she died. The plan had never been given to the ambulance service or to the other hospitals she used, and record merging delayed access by up to 10 minutes. A crisis plan only works where the patient actually turns up.",
+  "setting": "Ambulance service and emergency departments, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Ambulance staff caring for her had no access to the plan",
+    "quote": "No representative from the hospital saw Emma prior to her death and she was monitored by the SWAST paramedics in the cohorting area, so there was no access to her patient record which detailed her significant history of self harm and the Frequent Attender Care Plan."
+   },
+   {
+    "point": "Shared summary records held no care plans",
+    "quote": "ii. The Summary Care Record does not detail care plans in place for individuals in Dorset, the wider South West region and may be nationally."
+   }
+  ],
+  "qld_transferability": "QLD services write similar high-frequency presenter plans; check that QAS and all nearby EDs (including private and cross-HHS) can see them, e.g. via The Viewer or ieMR alerts.",
+  "cluster": "ed presentations and community teams",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0645",
+  "keep": false,
+  "reason": "Post-discharge key worker gap and IT interoperability; already covered, concerns thin"
+ },
+ {
+  "id": "pfd-2024-0641",
+  "keep": true,
+  "reason": "Detained patient refusing physical treatment and food for years without capacity-based action",
+  "type": "pitfall",
+  "title": "When a detained patient keeps refusing medical care or food, formally test capacity and act",
+  "lesson": "A long-term detained patient in an independent hospital refused necessary medical treatment and routinely declined food for years. The coroner found insufficient effort to persuade, insufficient consideration of capacity law, and insufficient consideration of compulsory treatment powers. Repeated refusal by a detained patient should trigger a documented capacity assessment and a plan, not passive acceptance.",
+  "setting": "Independent secure mental health hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "policy",
+   "organic"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Years of refusals without considering capacity or treatment powers",
+    "quote": "(1) The inquest heard clear evidence of regular refusals of necessary and appropriate medical treatment by patient detained under the Mental Health Act 1983, over several years with insufficient consideration of steps that were then appropriate including a lack of steps to persuade the patient, insufficient consideration of the powers under the Mental Capacity Act 2005 and insufficient consideration of utilising s.63 of the Mental Health Act 1983"
+   }
+  ],
+  "qld_transferability": "In QLD a treatment authority under the MHA 2016 covers treatment of mental illness only; physical treatment of a patient lacking capacity runs through the Guardianship and Administration Act 2000 or the statutory health attorney. The lesson to formally test capacity and use the right pathway transfers.",
+  "cluster": "physical health on mental health wards",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "pfd-2024-0640",
+  "keep": false,
+  "reason": "Veterinary drug regulation; method redacted, no clinical service lesson"
+ },
+ {
+  "id": "pfd-2024-0638",
+  "keep": false,
+  "reason": "Benefits agency payment process; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0636",
+  "keep": false,
+  "reason": "ED not applying standard self-harm assessment; standard practice, no new action"
+ },
+ {
+  "id": "pfd-2024-0635",
+  "keep": true,
+  "reason": "Olanzapine pamoate post-injection syndrome monitoring failure; directly relevant to QLD depot practice",
+  "type": "pitfall",
+  "title": "Give olanzapine pamoate only with a dedicated observer for the full three hours",
+  "lesson": "An inpatient died after an olanzapine depot injection; the trust had seen two other post-injection syndrome events in roughly 10 injections, both survived through early medical intervention. Busy ward staff were drawn away during the 3-hour observation period, the oral trial was 3-4 days rather than about 2 weeks, and the patient had a long history of refusing vital signs. Assign one qualified staff member solely to post-injection observation, tell the patient the risk, and think hard before choosing this depot for someone who refuses observations.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Local rate of post-injection syndrome was not trivial",
+    "quote": "Although the risk is rare, the Trust was aware of 2 other instances of post-injection syndrome following the administration of some 10 Olanzapine injections in the recent past, with both individuals surviving because of early intervention by medical staff."
+   },
+   {
+    "point": "Ward distraction threatens observations",
+    "quote": "Unless there is a suitably qualified medical member of staff whose sole duty it is to remain in the company of a patient who has had an Olanzapine depot injection at all times during the 3-hour post-injection observation period, there is a risk that vital signs checks will be missed and that post-injection syndrome will not be detected early enough if it occurs;"
+   },
+   {
+    "point": "Refusal of vital signs should weigh against this depot",
+    "quote": "(d) In cases where psychiatric in-patients are known to have a history of refusing vital signs checks, careful consideration and scrutiny should be given as to whether an Olanzapine depot injection is a suitable medication for such patients, especially in view of the crucial post-injection monitoring requirements."
+   }
+  ],
+  "qld_transferability": "Olanzapine pamoate is used in QLD under the same 3-hour observation requirement (recalled, not checked tonight). The SOAD second-opinion point is UK MHA-specific; the observation staffing lesson transfers fully.",
+  "cluster": "depot antipsychotic safety",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0624",
+  "keep": false,
+  "reason": "University social ostracism; outside health services"
+ },
+ {
+  "id": "pfd-2024-0622",
+  "keep": false,
+  "reason": "Substance regulation (redacted); policy-level only"
+ },
+ {
+  "id": "pfd-2024-0620",
+  "keep": true,
+  "reason": "Corroborates propranolol overdose lethality item",
+  "type": "pitfall",
+  "title": "Treat propranolol as a high-lethality drug in patients at risk of overdose",
+  "lesson": "Another coroner, four years after a national safety report, found propranolol still widely prescribed to young people with anxiety and its overdose risk still under-appreciated.",
+  "setting": "Primary care prescribing for anxiety, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "psychopharm",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Risk of propranolol overdose remains under-appreciated",
+    "quote": "My concern is that propranolol continues to be a drug which is widely prescribed, and often to young people reporting symptoms of anxiety, but that there continues to be an under-appreciation of the level of risk posed by an elevated level of propranolol medication can be."
+   }
+  ],
+  "qld_transferability": "Same prescribing pattern in QLD general practice and youth services.",
+  "cluster": "means restriction in prescribing",
+  "same_as": "PFD-2026-0156",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0615",
+  "keep": false,
+  "reason": "Housing communication by social care; vague for clinical services"
+ },
+ {
+  "id": "pfd-2024-0610",
+  "keep": false,
+  "reason": "Diffuse caseload management and dual diagnosis training concerns; no crisp transferable action"
+ },
+ {
+  "id": "pfd-2024-0606",
+  "keep": true,
+  "reason": "Inpatient lost mental health bed while on a medical ward; concrete bed-management rule",
+  "type": "pitfall",
+  "title": "Guarantee a mental health inpatient's bed back when they transfer to a medical ward",
+  "lesson": "A mental health inpatient with leg ulcers from injecting drug use was moved to medical wards three times; each time his psychiatric bed was reallocated and on medical discharge none was free, so he was sent home or to a budget hotel, slept on a ward couch and at least once slept rough. A transfer for physical care should not end the mental health admission by default; services need a rule that the patient returns to a bed.",
+  "setting": "Acute mental health ward and general hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The bed was reallocated during each medical stay",
+    "quote": "On three occasions he spent time on medical wards for infected leg ulcers, arising from his IV drug use. During these periods his mental health bed was, understandably, allocated to other patients."
+   },
+   {
+    "point": "No bed on return",
+    "quote": "I heard that a bed on the mental health ward should have been available for Mr Singh when he was discharged from the medical wards but that there is a chronic shortage of mental health beds and not just in London but nationally."
+   }
+  ],
+  "qld_transferability": "QLD units under bed pressure also back-fill beds during medical transfers; a return-bed guarantee or bed-manager escalation rule transfers directly.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0605",
+  "keep": false,
+  "reason": "Prison healthcare"
+ },
+ {
+  "id": "pfd-2024-0598",
+  "keep": false,
+  "reason": "College safeguarding communication; outside mental health services"
+ },
+ {
+  "id": "pfd-2024-0597",
+  "keep": true,
+  "reason": "Corroborates leave-conditions visibility item; adds means of contact on leave",
+  "type": "pitfall",
+  "title": "Make leave conditions visible to whoever grants leave",
+  "lesson": "A further coroner found leave conditions not verified at sign-out and patients on unescorted leave without a reliable way to contact the ward.",
+  "setting": "Inpatient mental health unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Conditions not checked at sign-out",
+    "quote": "Concern 1: Section 17 leave conditions may not always be thoroughly reviewed or clarified before a service user is signed out for leave. This lack of verification can lead to unaddressed discrepancies, which may impact the safety and appropriateness of unescorted leave."
+   },
+   {
+    "point": "Patients on leave could not reach the ward",
+    "quote": "Concern 2: There may be a lack of accessible or reliable means for service users on unescorted leave to contact the facility if they encounter difficulties."
+   }
+  ],
+  "qld_transferability": "Maps onto QLD limited community treatment and leave under the MHA 2016.",
+  "cluster": "unescorted leave decisions",
+  "same_as": "PFD-2026-0241",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0592",
+  "keep": false,
+  "reason": "Prison in-reach ACCT process"
+ },
+ {
+  "id": "pfd-2024-0588",
+  "keep": false,
+  "reason": "Generic bed shortage"
+ },
+ {
+  "id": "pfd-2024-0582",
+  "keep": false,
+  "reason": "NEWS2 escalation and observation diligence; standard practice and observation-quality cluster excluded by reviewer"
+ },
+ {
+  "id": "pfd-2024-0581",
+  "keep": false,
+  "reason": "Police guidance only"
  }
 ]
