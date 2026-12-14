@@ -1,0 +1,517 @@
+[
+ {
+  "id": "lit-43168382",
+  "keep": false,
+  "reason": "Observational outcome comparison by PD subtype; no service change to copy"
+ },
+ {
+  "id": "lit-43163674",
+  "keep": false,
+  "reason": "Narrative review on burns psychology; no outcome or model"
+ },
+ {
+  "id": "lit-43160271",
+  "keep": false,
+  "reason": "Conceptual review of LLM chatbots; no service evaluation"
+ },
+ {
+  "id": "lit-43159053",
+  "keep": false,
+  "reason": "Population survey of help-seeking barriers; no actionable change"
+ },
+ {
+  "id": "lit-43159050",
+  "keep": false,
+  "reason": "Animal model"
+ },
+ {
+  "id": "lit-43154150",
+  "keep": false,
+  "reason": "Psychometric validation"
+ },
+ {
+  "id": "lit-43148596",
+  "keep": false,
+  "reason": "Narrative article on loneliness"
+ },
+ {
+  "id": "lit-43147657",
+  "keep": false,
+  "reason": "Forensic position paper, Italian regulatory focus; no outcome"
+ },
+ {
+  "id": "lit-43143586",
+  "keep": false,
+  "reason": "Anaesthesia case report, not mental health service"
+ },
+ {
+  "id": "lit-43119810",
+  "keep": false,
+  "reason": "German DiGA policy recommendations; no outcome, regulator-specific"
+ },
+ {
+  "id": "lit-43115035",
+  "keep": false,
+  "reason": "Nursing editorial on narrative"
+ },
+ {
+  "id": "lit-43078543",
+  "keep": false,
+  "reason": "Terminology review of French mobile teams; no outcome"
+ },
+ {
+  "id": "lit-42993284",
+  "keep": false,
+  "reason": "Narrative review of ICD anxiety"
+ },
+ {
+  "id": "lit-42963392",
+  "keep": false,
+  "reason": "Dermatology narrative review"
+ },
+ {
+  "id": "lit-42904719",
+  "keep": false,
+  "reason": "Russian overview of foreign collaborative care models; no new outcome"
+ },
+ {
+  "id": "lit-42763258",
+  "keep": false,
+  "reason": "Conceptual review of AI in precision psychiatry"
+ },
+ {
+  "id": "lit-40371757",
+  "keep": false,
+  "reason": "Broad digital mental health review; no single copyable change with outcome"
+ },
+ {
+  "id": "lit-38382183",
+  "keep": false,
+  "reason": "Opinion piece on physician stigma"
+ },
+ {
+  "id": "lit-35110304",
+  "keep": false,
+  "reason": "Qualitative synthesis on emergency worker help-seeking; no service change with outcome"
+ },
+ {
+  "id": "lit-34958932",
+  "keep": false,
+  "reason": "Trial protocol without results (results already in collection as LIT-42648300)"
+ },
+ {
+  "id": "lit-34505369",
+  "keep": false,
+  "reason": "Broad digital psychiatry review"
+ },
+ {
+  "id": "lit-33725578",
+  "keep": false,
+  "reason": "Satisfaction survey of COVID telehealth transition"
+ },
+ {
+  "id": "lit-33611083",
+  "keep": false,
+  "reason": "Stigma narrative review"
+ },
+ {
+  "id": "lit-33076794",
+  "keep": false,
+  "reason": "Descriptive COVID admission patterns; no change to copy"
+ },
+ {
+  "id": "lit-32873496",
+  "keep": false,
+  "reason": "Small non-randomised 4-week video vs phone comparison in dementia dyads; weak and pandemic-specific"
+ },
+ {
+  "id": "lit-32611470",
+  "keep": false,
+  "reason": "Perspective piece"
+ },
+ {
+  "id": "lit-32401215",
+  "keep": false,
+  "reason": "COVID survey; no between-group effect"
+ },
+ {
+  "id": "lit-31214063",
+  "keep": false,
+  "reason": "Conceptual paper"
+ },
+ {
+  "id": "lit-31126806",
+  "keep": false,
+  "reason": "Systematic review of low-quality studies; no actionable service change"
+ },
+ {
+  "id": "lit-30508400",
+  "keep": false,
+  "reason": "US telehealth policy commentary"
+ },
+ {
+  "id": "lit-29877136",
+  "keep": false,
+  "reason": "US disparities research review"
+ },
+ {
+  "id": "lit-28716022",
+  "keep": false,
+  "reason": "Qualitative stakeholder views on CRT; no outcome"
+ },
+ {
+  "id": "lit-28075067",
+  "keep": false,
+  "reason": "Survey of CRT implementation variability; lesson folded into the CORE fidelity scale item"
+ },
+ {
+  "id": "lit-27905909",
+  "keep": true,
+  "reason": "Concrete, usable audit tool for home-based crisis teams with pilot across 75 teams",
+  "type": "practice-point",
+  "title": "Audit crisis home treatment teams against a structured fidelity scale",
+  "lesson": "Crisis resolution teams implemented by policy mandate vary widely and often drift from the model. The CORE CRT Fidelity Scale is a 39-item measure built by concept mapping with stakeholders and piloted in 75 UK teams as a one-day review. It discriminated low- from high-fidelity services with moderate inter-rater reliability (r about 0.65), giving services a concrete improvement checklist.",
+  "setting": "Crisis resolution and home treatment teams, United Kingdom",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "A 39-item fidelity measure was built and piloted across 75 teams",
+    "quote": "The CORE CRT fidelity scale was then piloted in 75 CRTs in the UK to assess the range of scores achieved and feasibility for use in a 1-day fidelity review process."
+   },
+   {
+    "point": "It separated low- and high-fidelity services",
+    "quote": "The wide range of item scores and total scores across CRT services in the pilot demonstrate the measure can distinguish lower and higher fidelity services."
+   }
+  ],
+  "qld_transferability": "QLD acute care and home treatment teams lack a shared fidelity standard, so the scale could be adapted for a local service review. Some items assume UK gatekeeping structures and would need translation.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-27417900",
+  "keep": false,
+  "reason": "16-person feasibility study; Open Dialogue already covered by RCT item"
+ },
+ {
+  "id": "lit-27336022",
+  "keep": false,
+  "reason": "Japanese maternal handbook; not mental health service"
+ },
+ {
+  "id": "lit-26979827",
+  "keep": false,
+  "reason": "Medical education workshop"
+ },
+ {
+  "id": "lit-26771169",
+  "keep": false,
+  "reason": "Rapid evidence synthesis with low-quality evidence; no specific change"
+ },
+ {
+  "id": "lit-26687237",
+  "keep": false,
+  "reason": "Descriptive review of youth service reform"
+ },
+ {
+  "id": "lit-25638789",
+  "keep": false,
+  "reason": "Epidemiological review"
+ },
+ {
+  "id": "lit-24484115",
+  "keep": false,
+  "reason": "Client census; no service change with outcome"
+ },
+ {
+  "id": "lit-23663493",
+  "keep": false,
+  "reason": "Review finding few rigorous evaluations; no specific actionable model"
+ },
+ {
+  "id": "lit-22149479",
+  "keep": false,
+  "reason": "US disparities review"
+ },
+ {
+  "id": "lit-21816045",
+  "keep": false,
+  "reason": "Instrument validation in Nepal"
+ },
+ {
+  "id": "lit-21292926",
+  "keep": true,
+  "reason": "Robust national policy evaluation contradicting the assumption that crisis teams cut admissions; useful counterweight to existing CRHT item",
+  "type": "pearl",
+  "title": "Do not assume rolling out crisis home treatment teams will cut admissions",
+  "lesson": "Earlier studies credited crisis resolution and home treatment teams with fewer admissions. A difference-in-differences analysis of 229 English primary care trusts (1998/99 to 2003/04), comparing areas before and after CRHT and with and without teams, found no significant difference in admissions. Model fidelity and what the team actually does likely matter more than the policy of having one.",
+  "setting": "National mental health policy, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "policy"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Policy-evaluation design across 229 areas",
+    "quote": "We used a robust policy evaluation methodology to simultaneously examine temporal changes (PCTs before versus after the introduction of CRHT teams) and cross-sectional changes (PCTs with and without CRHT teams)."
+   },
+   {
+    "point": "No admission reduction attributable to having a CRHT team",
+    "quote": "Controlling for various confounding factors, using different control groups and estimation methods, we find no significant differences in admissions between PCTs with and without CRHT teams."
+   }
+  ],
+  "qld_transferability": "Relevant when QLD services justify acute care team expansion on bed savings. The NHS primary care trust structure is UK-specific, but the warning against counting on admission reductions transfers.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-21078003",
+  "keep": false,
+  "reason": "Literature review; no outcome"
+ },
+ {
+  "id": "lit-18019042",
+  "keep": false,
+  "reason": "Methodological commentary"
+ },
+ {
+  "id": "lit-17535945",
+  "keep": false,
+  "reason": "Telepsychiatry equivalence is well established and routine in QLD; low novelty"
+ },
+ {
+  "id": "pfd-2024-0700",
+  "keep": true,
+  "reason": "Transferable lesson on direct liaison between crisis team and medical specialties when physical illness drives suicidality",
+  "type": "pitfall",
+  "title": "When physical illness drives suicidality, liaise directly with the treating medical teams",
+  "lesson": "A man with chronic pelvic pain and escalating suicidality was under home treatment while urology, pain and endocrine services each worked separately. The crisis team relied on the patient and family to relay medical plans, changed his antidepressant without speaking to the pain service, and a family request for liaison went unactioned. The coroner found the lack of coordination fed his hopelessness. When a physical condition is the engine of suicidality, the mental health team should own direct clinician-to-clinician contact with the medical teams rather than treating the GP letter chain as the hub.",
+  "setting": "Crisis home treatment team with multiple hospital specialties, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "organic"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The crisis team learnt about medical care second-hand from the patient and family",
+    "quote": "The evidence at the inquest was that the HBTT largely relied upon Mr Williamson himself and his family for their understanding of the involvement, investigation and treatment by the medical teams."
+   },
+   {
+    "point": "Lack of coordination contributed to hopelessness",
+    "quote": "The inquest found that the absence of a collaborative and coordinated approach between medical and mental health teams contributed to a feeling of hopelessness in Mr Williamson."
+   },
+   {
+    "point": "No framework existed for inter-specialty communication outside cancer care",
+    "quote": "The inquest heard that there is no formal framework (other than in cancer care and one specialist area of surgery) either locally or nationally to facilitate inter-specialty communication, particularly in complex and dynamic cases and further, that the existing channels of communication are more problematic between different NHS Trusts even within the same geographical area."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD acute care teams and C-L services; no structure here is UK-specific beyond the GP-as-hub letter culture, which QLD shares.",
+  "cluster": "medical and mental health coordination",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0699",
+  "keep": true,
+  "reason": "Corroborates unmonitored long diagnostic waits as a risk",
+  "type": "pitfall",
+  "title": "Monitor high-risk patients while they wait years for a diagnostic assessment",
+  "lesson": "A man in recovery from drug use, flagged by his GP and drug service as high risk if untreated, waited about four years on an adult ADHD assessment list with an abstinence condition attached, and relapsed fatally. Patients on long diagnostic waitlists receive no treatment or monitoring in the meantime.",
+  "setting": "Adult ADHD and substance misuse services, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Waitlisted patients are neither treated nor monitored",
+    "quote": "It is of concern that patients who have been identified specifically as being at risk as a result of undiagnosed and/or untreated ADHD (and it was also noted in the evidence that there is a shortage of medication for those patients who have been diagnosed) remain on significantly lengthy waiting lists during which time they are not receiving treatment, their condition is not monitored and there is a risk as with Mr Winson, that their condition may deteriorate or lead to risk or harmful behaviour and death."
+   }
+  ],
+  "qld_transferability": "QLD adult ADHD access is similarly constrained; the lesson about monitoring during the wait transfers.",
+  "cluster": "diagnostic waits blocking treatment",
+  "same_as": "PFD-2025-0187",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0691",
+  "keep": true,
+  "reason": "Gatekeeping team overrode care coordinator, family and patient for voluntary admission on a single snapshot",
+  "type": "pitfall",
+  "title": "Do not let a gatekeeper who has never met the patient overrule a unanimous request for admission",
+  "lesson": "A man with long-standing schizophrenia was in crisis; he, his family and his care coordinator of a year all wanted voluntary admission. Admission had to go through a separate crisis team, who saw him the next day for the first time, judged the crisis had passed and declined; he died by suicide days later. When the person who knows the patient best, the family and the patient agree on admission, a gatekeeper's one-off assessment should not override them without senior review.",
+  "setting": "Community mental health team and crisis gatekeeping, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Admission depended on a team that had never met the patient",
+    "quote": "It was heard in evidence that a different team (the Crisis Resolution and Home Treatment Team) were the ‘gatekeepers’ for admission and this team could not review Tim until the next day."
+   },
+   {
+    "point": "They declined admission on a single assessment",
+    "quote": "When reviewed by Crisis Resolution and Home Treatment Team staff (who had never met Tim before), they believed his crisis had subsided and his admission was denied."
+   },
+   {
+    "point": "Coroner's concern",
+    "quote": "I am therefore concerned that the views of an experienced mental health professional, a patient’s family, and the patient themselves, is deemed insufficient evidence for an admission to a Mental Health Unit as a voluntary inpatient."
+   }
+  ],
+  "qld_transferability": "QLD acute care teams often hold the admission gate in the same way; a rule that a declined admission against the case manager's view goes to the consultant would transfer easily. Bed pressure is equally relevant.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0690",
+  "keep": false,
+  "reason": "Systemic bed shortage and ED holding; QLD already tracks ED length of stay; low actionable novelty"
+ },
+ {
+  "id": "pfd-2024-0689",
+  "keep": false,
+  "reason": "Same case as 0690; commissioning-level concerns"
+ },
+ {
+  "id": "pfd-2024-0676",
+  "keep": false,
+  "reason": "GP record-keeping only; vague"
+ },
+ {
+  "id": "pfd-2024-0673",
+  "keep": true,
+  "reason": "Specific action: audit risk assessments for declined referrals; denial of SI used as main risk factor",
+  "type": "pitfall",
+  "title": "Audit risk assessments for referrals you decline, not only for accepted patients",
+  "lesson": "A man in crisis was referred by the crisis line to a community team, which declined him without a recorded reason, without contacting him or his partner, and without a risk formulation; he died a week later. The clinical lead said risk was low mainly because he denied suicidal thoughts. The trust audited risk assessments only for accepted clients, so declined referrals, who have no safety net, were never checked.",
+  "setting": "Crisis line and community mental health intake, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Risk was rated low on denial alone",
+    "quote": "A clinical lead for the mental health and wellbeing team within NELFT, gave evidence at the inquest in December 2024 that Mr Ford’s risk was deemed to be low because “the main factor around risk is that he denied any risk to self and denied any suicidal thoughts”."
+   },
+   {
+    "point": "Declined referrals were not audited",
+    "quote": "There are no audits into the risk assessments for those persons who are referred to the team, but not accepted by the team."
+   }
+  ],
+  "qld_transferability": "QLD intake and triage teams decline many referrals; adding declined referrals to the routine documentation audit is cheap and directly transferable.",
+  "cluster": "referral triage and access",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0672",
+  "keep": false,
+  "reason": "Prison-only concerns"
+ },
+ {
+  "id": "pfd-2024-0665",
+  "keep": false,
+  "reason": "Military chain-of-command process; not transferable to QLD health services"
+ },
+ {
+  "id": "pfd-2024-0664",
+  "keep": true,
+  "reason": "Cancelled post-discharge face-to-face review done by phone; guidance silent on declined visits",
+  "type": "pitfall",
+  "title": "Have a rule for when a patient cancels the post-discharge face-to-face review",
+  "lesson": "Two days after discharge from a voluntary admission for bipolar disorder, a woman phoned to cancel her 72-hour review; it was done by phone instead, she denied intent, and she died the next day. Local guidance required face-to-face reviews but said nothing about what to do when the patient declines. Treat a cancelled early post-discharge visit as a signal and set out the steps (repeat attempt, home visit, senior discussion) before accepting a phone review.",
+  "setting": "Community mental health team after inpatient discharge, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Guidance said face to face, with phone only as a rare exception",
+    "quote": "The CMHT best practice guidance states that a 72 hour review should take place face to face and that telephone reviews should only be used as a rare exception once all avenues to arrange a face to face meeting have been exhausted."
+   },
+   {
+    "point": "Training and guidance did not cover patients declining the visit",
+    "quote": "During the course of this I heard that training and guidance did not specifically address how to deal with service users declining a visit or meeting."
+   }
+  ],
+  "qld_transferability": "QLD services run 7-day post-discharge follow-up; most local procedures likewise do not spell out what to do when the patient cancels. Directly transferable.",
+  "cluster": "post-discharge follow-up",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ }
+]
