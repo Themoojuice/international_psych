@@ -104,12 +104,12 @@
   {
    "file": "2026-12-15-0237.json",
    "date": "2026-12-15",
-   "decided": 83,
-   "kept": 16,
-   "accepted": 13,
+   "decided": 100,
+   "kept": 19,
+   "accepted": 16,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 32,
+   "quotes": 38,
    "quotes_failed": 0,
    "corroborated": 3
   }
@@ -349,6 +349,51 @@
    "seen_in": 1
   },
   {
+   "cid": "PFD-2024-0572",
+   "id": "pfd-2024-0572",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "When calling an ambulance, lead with the ingestion, not the psychiatric history",
+   "lesson": "A drug and alcohol worker rang emergency services for a client who was not eating or drinking, appeared catatonic and had likely taken illicit substances. Because the caller also listed mental health diagnoses, the scripted dispatch system locked onto the altered-consciousness-with-mental-illness code (Category 3) and could not reach the ingestion code that would have given Category 2. Clinicians calling for help should state the overdose or ingestion and physical findings first, and services should check how their dispatch system handles psychiatric history.",
+   "setting": "Ambulance call triage, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "substance",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Mental illness history blocked the higher-priority ingestion code",
+     "quote": "The evidence I heard was that although [name] had ingested substances which might have resulted in a 25-C-2 coding (and therefore a Category 2 prioritisation for an ambulance), given that he also had a history of mental illness he was coded as 25-C-1 (and therefore a Category 3 priority) because the system does not allow for consideration of Codes 25-C-2, 25-C-3 etc if it had determined a 25-C-1 code based on the information provided."
+    },
+    {
+     "point": "People with mental illness may systematically wait longer",
+     "quote": "The operation of this system as described in the evidence I heard could result in patients who might otherwise warrant a Category 2 prioritisation being prioritised as Category 3 and therefore wait longer for an ambulance to attend. Patients with a history of mental illness would appear to fall within this group."
+    }
+   ],
+   "qld": "QAS also uses a scripted dispatch protocol (recalled, not verified tonight), so the same coding trap may apply. Teaching clinicians to lead with the medical emergency costs nothing.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "overdose and medical seriousness",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aran-bradbury-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-15",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
    "cid": "PFD-2024-0700",
    "id": "pfd-2024-0700",
    "source": "pfd",
@@ -579,6 +624,51 @@
    "seen_in": 1
   },
   {
+   "cid": "LIT-43180846",
+   "id": "lit-43180846",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Run a pharmacist-led clozapine clinic to close cardiometabolic monitoring gaps",
+   "lesson": "A US veterans outpatient service set up a clozapine clinic run by a board-certified psychiatric pharmacist with standardised side-effect rating scales. Compared with prior psychiatrist or nurse practitioner care, complete cardiometabolic monitoring (HbA1c, lipids, weight, BP) rose from 45% to 100% in 40 patients, with more systematic side-effect screening and management.",
+   "setting": "Outpatient mental health clinic, US Veterans Affairs",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "clozapine",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Pharmacist-led clinic established",
+     "quote": "In [date], an outpatient BCPP-led clozapine clinic was established to improve safety monitoring and access."
+    },
+    {
+     "point": "Monitoring and side-effect management improved",
+     "quote": "Implementation of a BCPP-led clozapine clinic improved cardiometabolic monitoring. Side-effect management increased compared with preclinic standard care likely due to systematic side-effect screening using an objective rating scale."
+    }
+   ],
+   "qld": "QLD mental health pharmacists could run clozapine clinics, though US prescribing-practitioner scope for pharmacists exceeds Australian scope, so a QLD version would be pharmacist-run monitoring with medical sign-off. Small retrospective sample.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "clozapine physical health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180846/",
+   "doi": "10.9740/mhc.2026.12.244",
+   "source_title": "Comparison of cardiometabolic monitoring and side effect management before and after implementation of a pharmacist-led clozapine clinic.",
+   "journal": "The mental health clinician",
+   "year": "2026",
+   "date": "2026-12-15",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
    "cid": "LIT-27905909",
    "id": "lit-27905909",
    "source": "lit",
@@ -705,6 +795,51 @@
    "source_title": null,
    "journal": null,
    "year": "2024",
+   "date": "2026-12-15",
+   "score": 13,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-42922018",
+   "id": "lit-42922018",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Expect real-world metabolic gains from GLP-1 agonists in schizophrenia, not just trial effects",
+   "lesson": "In Danish national registers, 3042 people with schizophrenia started a GLP-1 receptor agonist. Interrupted time-series analysis showed falls in HbA1c, LDL and triglycerides of 11.4%, 6.2% and 14.8% when started for diabetes, and 3.4%, 4.9% and 12.7% when started for overweight. The trial benefit carries over to routine care, which supports actively offering GLP-1RAs for antipsychotic-associated metabolic disease.",
+   "setting": "National registers, Denmark",
+   "countries": [
+    "DK"
+   ],
+   "country_text": "Denmark",
+   "themes": [
+    "psychopharm",
+    "early-psychosis"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Large real-world cohort",
+     "quote": "We identified 3042 individuals with schizophrenia who initiated a GLP-1RA."
+    },
+    {
+     "point": "Metabolic reductions after initiation",
+     "quote": "Initiation of GLP-1RA treatment for diabetes was followed by reductions in HbA1c, LDL and triglyceride levels of 11.4, 6.2 and 14.8%, respectively. Initiation of GLP-1RA treatment for overweight was followed by reductions in HbA1c, LDL and triglyceride levels of 3.4, 4.9 and 12.7%, respectively."
+    }
+   ],
+   "qld": "Clinically transferable; the barrier in QLD is PBS restriction of GLP-1RAs to type 2 diabetes, so obesity-only use is usually private cost (check current PBS listing before relying on this).",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 3
+   },
+   "corroborating": [],
+   "cluster": "antipsychotic metabolic management",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42922018/",
+   "doi": "10.1192/bjp.2026.10863",
+   "source_title": "Metabolic biomarker levels before and after initiation of GLP-1 receptor agonist treatment among individuals with schizophrenia: interrupted time-series analysis.",
+   "journal": "The British journal of psychiatry : the journal of mental science",
+   "year": "2026",
    "date": "2026-12-15",
    "score": 13,
    "seen_in": 1
@@ -15424,6 +15559,145 @@
    "date": "2026-12-15",
    "reason": "Police guidance only",
    "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0577",
+   "title": "Prevention of Future Deaths report 2024-0577 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-beresford-prevention-of-future-deaths-report/",
+   "date": "2026-12-15",
+   "reason": "Prison leadership and candour",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0573",
+   "title": "Prevention of Future Deaths report 2024-0573 (Yorkshire West Eastern)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martin-stubbs-prevention-of-future-deaths-report/",
+   "date": "2026-12-15",
+   "reason": "Police disciplinary process",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0572",
+   "title": "Prevention of Future Deaths report 2024-0572 (Norfolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aran-bradbury-prevention-of-future-deaths-report/",
+   "date": "2026-12-15",
+   "reason": "Dispatch coding downgrades ingestion when a psychiatric history is mentioned; actionable for clinicians calling an ambulance",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0572"
+  },
+  {
+   "id": "pfd-2024-0571",
+   "title": "Prevention of Future Deaths report 2024-0571 (Liverpool and the Wirral)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-gainford-prevention-of-future-death-report/",
+   "date": "2026-12-15",
+   "reason": "Ambulance escalation for a physical deterioration; not mental health",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0570",
+   "title": "Prevention of Future Deaths report 2024-0570 (Cambridgeshire and Peterborough)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/declan-morrison-prevention-of-future-deaths-report/",
+   "date": "2026-12-15",
+   "reason": "Placement shortage for complex needs; commissioning-level",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43180846",
+   "title": "Comparison of cardiometabolic monitoring and side effect management before and after implementation of a pharmacist-led clozapine clinic.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180846/",
+   "date": "2026-12-15",
+   "reason": "Pharmacist-led clozapine clinic with large monitoring gain; copyable model",
+   "outcome": "accepted",
+   "cid": "LIT-43180846"
+  },
+  {
+   "id": "lit-42922018",
+   "title": "Metabolic biomarker levels before and after initiation of GLP-1 receptor agonist treatment among individuals with schizophrenia: interrupted time-series analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42922018/",
+   "date": "2026-12-15",
+   "reason": "National registry confirms real-world metabolic benefit of GLP-1RA in schizophrenia",
+   "outcome": "accepted",
+   "cid": "LIT-42922018"
+  },
+  {
+   "id": "lit-42919780",
+   "title": "Association of Enteral Chloral Hydrate with Benzodiazepine Exposure and Delirium After Pediatric Cardiac Surgery: A Retrospective Before-and-After Cohort Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42919780/",
+   "date": "2026-12-15",
+   "reason": "Paediatric cardiac ICU sedation; not mental health service",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42909181",
+   "title": "Learning from neurodivergent students about their mental health and wellbeing during transition to secondary school: A systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42909181/",
+   "date": "2026-12-15",
+   "reason": "Education systematic review; inconclusive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42900430",
+   "title": "Opioid and Gabapentinoid Prescribing in Older Adults with Dementia Before and After the 2016 CDC Opioid Prescribing Guideline.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42900430/",
+   "date": "2026-12-15",
+   "reason": "US analgesic prescribing trends in dementia; not a mental health service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42886858",
+   "title": "Opioid prescribing and hospital outcomes after trauma in patients with substance use disorder: An analysis of the michigan trauma quality improvement project.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42886858/",
+   "date": "2026-12-15",
+   "reason": "Trauma surgery opioid prescribing epidemiology",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42864290",
+   "title": "[<i>Tiaoqi</i> electroacupuncture alleviates chronic pain-depression comorbidity via miRNA-124- mediated JAK2/STAT3 signaling pathway].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42864290/",
+   "date": "2026-12-15",
+   "reason": "Animal study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42860627",
+   "title": "A Multi Method Analysis of the Treatment of Perinatal Patients With Substance Use Disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42860627/",
+   "date": "2026-12-15",
+   "reason": "Staff attitude survey; education need only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42857900",
+   "title": "Jue Tone Music Therapy for Post-stroke Depression in China: A Randomized Controlled Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42857900/",
+   "date": "2026-12-15",
+   "reason": "Culturally specific adjunct music therapy RCT; low transferability",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42852935",
+   "title": "Guilt in dementia caregiving before and after the death of a person with dementia: Perspectives of current and former female family caregivers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42852935/",
+   "date": "2026-12-15",
+   "reason": "Qualitative caregiver study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42850684",
+   "title": "Perceived criminal behavior in frontotemporal dementia: A 10-year retrospective analysis of forensic cases in Türkiye.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42850684/",
+   "date": "2026-12-15",
+   "reason": "Descriptive forensic case series; teaching point but no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42844752",
+   "title": "Feasibility of Collaborative Assessment and Management of Suicidality-Brief Intervention in an Emergency Department With Youth Who Are Suicidal.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42844752/",
+   "date": "2026-12-15",
+   "reason": "20-patient feasibility pilot; too thin to act on",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -16438,26 +16712,6 @@
    "harvested": "2026-12-13"
   },
   {
-   "id": "lit-42844752",
-   "source": "lit",
-   "title": "Feasibility of Collaborative Assessment and Management of Suicidality-Brief Intervention in an Emergency Department With Youth Who Are Suicidal.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42844752/",
-   "year": "2026",
-   "journal": "Pediatric emergency care",
-   "preview": "Background Emergency departments (EDs) are key entry points for many youth experiencing suicidal thoughts and behaviors into mental health care. ED clinicians play a critical role in crisis intervention, prevention, and linking patients to ongoing care, yet many report uncertainty when assessing for and managing suicidal risk. The Collaborative Assessment and Management of suicidal thoughts and behaviors [Collaborative Assessment and Management of Suicidality (CAMS)] is an evidence-based, suicide-focused intervention that has been adapted into a single session [CAMS-Brief Intervention (CAMS-BI)]. Objective This study tested the use of CAMS-BI with youth who are suicidal and presenting to a p",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-42850684",
-   "source": "lit",
-   "title": "Perceived criminal behavior in frontotemporal dementia: A 10-year retrospective analysis of forensic cases in Türkiye.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42850684/",
-   "year": "2026",
-   "journal": "Journal of forensic sciences",
-   "preview": "Frontotemporal dementia (FTD) is associated with a disproportionately high risk of behavior perceived as criminal, yet systematic forensic data from non-Western settings remain scarce. This retrospective descriptive study characterized the sociodemographic, clinical, and criminological profile of 32 patients with a documented FTD diagnosis referred to the Council of Forensic Medicine in Türkiye for criminal responsibility assessment between November 2015 and November 2025, with the sample stratified according to whether the offense occurred before or after FTD diagnosis. The cohort was predominantly male (93.8%), with a mean age at offense of 60.75 years (SD = 12.44). Offenses were distribut",
-   "harvested": "2026-12-14"
-  },
-  {
    "id": "lit-42851589",
    "source": "lit",
    "title": "Society for Maternal-Fetal Medicine Special Statement: Guidance to reduce racial disparities in substance use screening and biological testing in pregnancy at the delivery admission.",
@@ -16478,26 +16732,6 @@
    "harvested": "2026-12-13"
   },
   {
-   "id": "lit-42852935",
-   "source": "lit",
-   "title": "Guilt in dementia caregiving before and after the death of a person with dementia: Perspectives of current and former female family caregivers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42852935/",
-   "year": "2026",
-   "journal": "Journal of women & aging",
-   "preview": "The study aims to explore how guilt in dementia caregiving is perceived and expressed by current and former female family caregivers of people with dementia in the sociocultural context of Vietnam. In this secondary, supplementary analysis, reflexive thematic analysis was conducted on a subsample of 20 female caregivers, including 10 current, active caregivers and 10 former caregivers of deceased people with dementia, drawn from a larger study on good end-of-life care in dementia among Vietnamese family caregivers. The results show that both groups of female caregivers experienced and manifested guilt in their thought processing, expressed emotions related to specific conditions or events, a",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-42857900",
-   "source": "lit",
-   "title": "Jue Tone Music Therapy for Post-stroke Depression in China: A Randomized Controlled Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42857900/",
-   "year": "2026",
-   "journal": "International journal of psychiatry in medicine",
-   "preview": "ObjectiveTo evaluate the effects of Jue tone music therapy on depressive symptoms, sleep quality, activities of daily living, and selected serum biomarkers in patients with post-stroke depression (PSD).MethodsIn this randomized controlled trial, patients with PSD were randomly assigned to a control group or an intervention group. The control group received usual care, including sertraline hydrochloride and comprehensive rehabilitation training. The intervention group received additional Jue tone music therapy based on Five Element Music Therapy for 6 weeks. Depressive symptoms were assessed using the 24-item Hamilton Depression Scale (HAMD-24) and the depression subscale of the Hospital Anxi",
-   "harvested": "2026-12-14"
-  },
-  {
    "id": "lit-42858676",
    "source": "lit",
    "title": "Toxicological profiles in adolescent suicide before and after COVID-19: A forensic autopsy study of the involvement of over-the-counter medications and sex differences in urban Japan.",
@@ -16506,26 +16740,6 @@
    "journal": "Legal medicine (Tokyo, Japan)",
    "preview": "Adolescent suicide remains a major public health concern, with recent increases observed, particularly among females in Japan. However, the toxicological characteristics in forensic settings have not yet been sufficiently described. This study examined the toxicological patterns in adolescent suicide cases before and after the onset of the coronavirus disease 2019 (COVID-19) pandemic, using forensic autopsy data from three institutions in metropolitan Japan (2015-2024). A total of 41 cases (10 males, 31 females) were included in the study. Toxicological findings were compared between the pre-2020 (n = 9) and post-2020 (n = 32) periods, with additional analyses by sex. Over-the-counter (OTC) ",
    "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42860627",
-   "source": "lit",
-   "title": "A Multi Method Analysis of the Treatment of Perinatal Patients With Substance Use Disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42860627/",
-   "year": "2026",
-   "journal": "Birth (Berkeley, Calif.)",
-   "preview": "Background In Colorado, suicide and accidental overdose are the two leading causes of death among pregnant and postpartum individuals. People with substance use disorders report mistreatment in hospital settings, yet there is limited understanding of healthcare providers' perspectives on this issue. The study aimed to investigate hospital staff perspectives on the treatment of patients in/around labor. Methods We surveyed 26 birthing hospitals in Colorado that are part of the Colorado Perinatal Care Quality Collaborative's substance use quality improvement initiative. 193 individuals from 19 frontier, rural, and urban hospitals responded. We collected quantitative data on attitudes and behav",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-42864290",
-   "source": "lit",
-   "title": "[<i>Tiaoqi</i> electroacupuncture alleviates chronic pain-depression comorbidity via miRNA-124- mediated JAK2/STAT3 signaling pathway].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42864290/",
-   "year": "2026",
-   "journal": "Zhongguo zhen jiu = Chinese acupuncture & moxibustion",
-   "preview": "Objective To observe the effects of Tiaoqi (regulating qi ) electroacupuncture (EA) on the micro ribonucleic acid-124 (miRNA-124) and Janus kinase 2/signal transducer and activator of transcription 3 (JAK2/STAT3) signaling pathway in the prefrontal cortex (PFC) of rats with chronic pain-depression comorbidity (CPDC). Methods Sixty male SD rats were randomly divided into a blank group, a model group, an EA group and an EA+inhibitor group, with 15 rats in each group. Except for the blank group, the CPDC model was established by intraplantar injection of complete Freund's adjuvant in the other groups. Twenty-four hours after successful modeling, rats in the EA+inhibitor group received stereotax",
-   "harvested": "2026-12-14"
   },
   {
    "id": "lit-42874604",
@@ -16538,26 +16752,6 @@
    "harvested": "2026-12-13"
   },
   {
-   "id": "lit-42886858",
-   "source": "lit",
-   "title": "Opioid prescribing and hospital outcomes after trauma in patients with substance use disorder: An analysis of the michigan trauma quality improvement project.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42886858/",
-   "year": "2026",
-   "journal": "The journal of trauma and acute care surgery",
-   "preview": "Background Trauma patients frequently have comorbid substance use disorders (SUD), which may complicate pain management and increase the risk of opioid-related adverse outcomes after discharge. We hypothesized that trauma patients with SUD would be prescribed more opioids at discharge than those without SUD. Methods We retrospectively analyzed a cohort of adult trauma patients across the state from 2022 to 2025 using a statewide collaborative database. Primary outcomes were opioid prescription at discharge (yes/no) and amount prescribed standardized to oxycodone 5 mg pills. A multivariable approach assessed risk-adjusted differences in outcomes among patients with SUD versus without SUD. Res",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-42900430",
-   "source": "lit",
-   "title": "Opioid and Gabapentinoid Prescribing in Older Adults with Dementia Before and After the 2016 CDC Opioid Prescribing Guideline.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42900430/",
-   "year": "2026",
-   "journal": "Journal of general internal medicine",
-   "preview": "Background In March 2016, the Centers for Disease Control and Prevention (CDC) issued guidelines advising against opioid use for most chronic pain because of their associated risks. Evaluating how this guideline affected subsequent opioid and non-opioid analgesic prescribing in older adults with dementia is critical, as this population is at heightened risk for both pain undertreatment and adverse medication effects. Objective To evaluate whether the 2016 CDC opioid prescribing guideline was associated with changes in opioid and gabapentinoid prescribing in older adults with dementia. Design Interrupted time series analysis of a longitudinal cohort from 2010 to 2022. Participants Community-d",
-   "harvested": "2026-12-14"
-  },
-  {
    "id": "lit-42905935",
    "source": "lit",
    "title": "How Can Speech and Language Therapists be Supported to Make Decisions Regarding Communication Therapy for People With Dementia? A Realist Theory-Development Study.",
@@ -16566,36 +16760,6 @@
    "journal": "International journal of language & communication disorders",
    "preview": "Introduction As of 2021, there were 57 million people with dementia worldwide, and there are 885,000 people with dementia in the UK. Communication difficulties occur in all forms of dementia. Increasing difficulty communicating thoughts and needs affects social interaction and personal relationships, with implications for individuals' and their relatives' quality of life. Speech and language therapists are trained to provide communication support to people experiencing communication difficulties. However, whether people with dementia are offered communication support from speech and language therapy services varies significantly across the UK. This study aimed to explain how speech and langu",
    "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42909181",
-   "source": "lit",
-   "title": "Learning from neurodivergent students about their mental health and wellbeing during transition to secondary school: A systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42909181/",
-   "year": "2026",
-   "journal": "JCPP advances",
-   "preview": "The impact of transition from primary to secondary education for neurodivergent children is an area where research, though emerging, has not yet produced consistent or conclusive findings. By adopting a neurodiversity-informed framework, we conducted a systematic review of empirical studies examining the child-reported impact of this transition on psychosocial and mental health outcomes amongst neurodivergent children such as autistic, children with developmental language disorder, and children with Down syndrome (DS). Six databases (PubMed, PsycInfo, Scopus, Web of Science, ASSIA, and Google Scholar) were searched from 1995 to July 2026. The review followed the preferred reporting items for",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-42919780",
-   "source": "lit",
-   "title": "Association of Enteral Chloral Hydrate with Benzodiazepine Exposure and Delirium After Pediatric Cardiac Surgery: A Retrospective Before-and-After Cohort Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42919780/",
-   "year": "2026",
-   "journal": "Journal of cardiothoracic and vascular anesthesia",
-   "preview": "Objectives To evaluate the association between the addition of enteral chloral hydrate to a postoperative sedation protocol and benzodiazepine exposure, sedation quality, withdrawal, delirium, and short-term clinical outcomes in children undergoing congenital heart surgery. Design Single-center retrospective before-and-after cohort study. Setting Pediatric cardiac intensive care unit of a tertiary referral center. Participants Eighty-six children who underwent congenital heart surgery with cardiopulmonary bypass, required postoperative mechanical ventilation for more than 24 hours, and received sedation for at least 24 hours. Interventions Patients were treated according to the institutional",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-42922018",
-   "source": "lit",
-   "title": "Metabolic biomarker levels before and after initiation of GLP-1 receptor agonist treatment among individuals with schizophrenia: interrupted time-series analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42922018/",
-   "year": "2026",
-   "journal": "The British journal of psychiatry : the journal of mental science",
-   "preview": "Background Randomised controlled trials have demonstrated that treatment with glucagon-like peptide-1 receptor agonists (GLP-1RAs) reduces body weight, waist circumference and haemoglobin A1c (HbA1c) levels in patients with schizophrenia. However, because of participant selection in clinical trials, it remains unclear whether the beneficial metabolic effects of GLP-1RAs for patients with schizophrenia extend to real-world clinical settings. Aims We investigated whether GLP-1RA treatment initiation was associated with reductions in HbA1c, low-density lipoprotein (LDL) and triglyceride levels (the latter two as proxies for weight loss) in individuals with schizophrenia. Method We used the Dani",
-   "harvested": "2026-12-14"
   },
   {
    "id": "lit-42925122",
@@ -16826,66 +16990,6 @@
    "journal": "The Gerontologist",
    "preview": "Background and objectives Growing evidence supports the use of arts to improve older adults' psychosocial and spiritual well-being. This study evaluated the effects of an expressive arts-based intervention (EABI) under the train-the-trainer program on depressive symptoms, spiritual well-being, and quality of life of older adults in Hong Kong. Research design and methods In a mixed-methods design, 84 healthcare workers in Hong Kong completed the train-the-trainer program as ambassadors and delivered the 8-week EABI to 915 older adults with mild to moderate depressive symptoms. Older adults completed validated measures of depression, spirituality, and quality of life (QoL) before and after EAB",
    "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43180846",
-   "source": "lit",
-   "title": "Comparison of cardiometabolic monitoring and side effect management before and after implementation of a pharmacist-led clozapine clinic.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43180846/",
-   "year": "2026",
-   "journal": "The mental health clinician",
-   "preview": "Introduction Board-certified psychiatric pharmacists (BCPPs) can assist with cardiometabolic monitoring and side-effect management as part of a pharmacist-led clozapine clinic. In May 2023, an outpatient BCPP-led clozapine clinic was established to improve safety monitoring and access. The purpose of this study was to compare completion of cardiometabolic monitoring and side-effect screening and management before and after clinic implementation. Methods This retrospective observational study compared outpatients prescribed clozapine who completed at least 2 visits with the BCPP-led clozapine clinic with preclinic standard care managed by a psychiatrist or nurse practitioner. The primary outc",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "pfd-2024-0570",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0570 (Cambridgeshire and Peterborough)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/declan-morrison-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) The evidence revealed that there is currently a widespread shortage of available placements for someone with Declan’s complex needs both in the community and within the NHS.\n(2) Once it was clear that Declan’s community placement had broken down in late 2021 no suitable alternative could be found. This resulted in a decline in Declan’s mental health and behaviour which ultimately necessitated his detention under the Mental Health Act. There was then nowhere suitable to detain him under Section 2 of the Mental Health Act.\n(3) The Section 136 Suite was completely inappropriate. Declan’s mental health and behaviour declined further and ultimately this resulted in his death.\n(4) Declan was i",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "pfd-2024-0571",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0571 (Liverpool and the Wirral)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-gainford-prevention-of-future-death-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "During the inquest the court heard evidence from the North West Ambulance Service (NWAS) witness who confirmed that call handlers for the service are not medically trained but receive basic medical training. The system used nationally to categorise calls is reliant upon questions asked and information which is input by the call handler to achieve a categorisation of a call. In this case, there was no evidence the call categorisation was incorrect, however, an ambulance was called on 3 occasions due to [name]'s condition, on the last occasion that call was made by a Doctor on the scene providing care for [name], who was of the opinion that he was unable to keep the patient stable due to low b",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "pfd-2024-0572",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0572 (Norfolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aran-bradbury-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1) During the course of the hearing I heard evidence from the East of England Ambulance Service Emergency Operations Centre. The evidence covered, amongst other things, how 999 calls to the Emergency Operations Centre are triaged. The evidence was that the triage process consists of the caller being asked a series of scripted questions based on the patient’s presenting condition and symptoms. The triage is undertaken using the Medical Priority Dispatch System (MPDS) triage system, which is one of two mandated for use by NHS England for Ambulance Services, both of which are operated by non-clinically trained call handlers. In terms of call codings, the evidence I heard was that these are defi",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "pfd-2024-0573",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0573 (Yorkshire West Eastern)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martin-stubbs-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Mr [name]’ father (a former officer himself and still a civilian police employee) expressed his firm belief that the length of time he had been suspended from duty had played a significant part in his son’s decision to take his life. It is a concern that someone subject to an internal disciplinary process has a legitimate expectation that that process will be dealt with expeditiously in the interests of all parties, and that that legitimate expectation was not met in Mr [name]’ case. Mr [name]’ family do not understand whether the delay in concluding the process reflects resource issues or an institutionalised practice of allowing such matters to drift without proactive management to bring t",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "pfd-2024-0577",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0577 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-beresford-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. That, notwithstanding steps since taken to improve work around ACCT processes and risk assessments, there remains an issue with understanding and assessing risk, which extends up to the leadership team at HMP Ranby.\n\n2. That there was a failure by the prison authorities to act with due reflection and candour during the inquest which, if unaddressed, will impede their ability to fully learn the lessons from deaths in custody.",
-   "harvested": "2026-12-14"
   }
  ]
 }

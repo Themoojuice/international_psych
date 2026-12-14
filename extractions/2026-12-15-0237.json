@@ -913,5 +913,183 @@
   "id": "pfd-2024-0581",
   "keep": false,
   "reason": "Police guidance only"
+ },
+ {
+  "id": "pfd-2024-0577",
+  "keep": false,
+  "reason": "Prison leadership and candour"
+ },
+ {
+  "id": "pfd-2024-0573",
+  "keep": false,
+  "reason": "Police disciplinary process"
+ },
+ {
+  "id": "pfd-2024-0572",
+  "keep": true,
+  "reason": "Dispatch coding downgrades ingestion when a psychiatric history is mentioned; actionable for clinicians calling an ambulance",
+  "type": "pitfall",
+  "title": "When calling an ambulance, lead with the ingestion, not the psychiatric history",
+  "lesson": "A drug and alcohol worker rang emergency services for a client who was not eating or drinking, appeared catatonic and had likely taken illicit substances. Because the caller also listed mental health diagnoses, the scripted dispatch system locked onto the altered-consciousness-with-mental-illness code (Category 3) and could not reach the ingestion code that would have given Category 2. Clinicians calling for help should state the overdose or ingestion and physical findings first, and services should check how their dispatch system handles psychiatric history.",
+  "setting": "Ambulance call triage, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "substance",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Mental illness history blocked the higher-priority ingestion code",
+    "quote": "The evidence I heard was that although Mr Bradbury had ingested substances which might have resulted in a 25-C-2 coding (and therefore a Category 2 prioritisation for an ambulance), given that he also had a history of mental illness he was coded as 25-C-1 (and therefore a Category 3 priority) because the system does not allow for consideration of Codes 25-C-2, 25-C-3 etc if it had determined a 25-C-1 code based on the information provided."
+   },
+   {
+    "point": "People with mental illness may systematically wait longer",
+    "quote": "The operation of this system as described in the evidence I heard could result in patients who might otherwise warrant a Category 2 prioritisation being prioritised as Category 3 and therefore wait longer for an ambulance to attend. Patients with a history of mental illness would appear to fall within this group."
+   }
+  ],
+  "qld_transferability": "QAS also uses a scripted dispatch protocol (recalled, not verified tonight), so the same coding trap may apply. Teaching clinicians to lead with the medical emergency costs nothing.",
+  "cluster": "overdose and medical seriousness",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0571",
+  "keep": false,
+  "reason": "Ambulance escalation for a physical deterioration; not mental health"
+ },
+ {
+  "id": "pfd-2024-0570",
+  "keep": false,
+  "reason": "Placement shortage for complex needs; commissioning-level"
+ },
+ {
+  "id": "lit-43180846",
+  "keep": true,
+  "reason": "Pharmacist-led clozapine clinic with large monitoring gain; copyable model",
+  "type": "pearl",
+  "title": "Run a pharmacist-led clozapine clinic to close cardiometabolic monitoring gaps",
+  "lesson": "A US veterans outpatient service set up a clozapine clinic run by a board-certified psychiatric pharmacist with standardised side-effect rating scales. Compared with prior psychiatrist or nurse practitioner care, complete cardiometabolic monitoring (HbA1c, lipids, weight, BP) rose from 45% to 100% in 40 patients, with more systematic side-effect screening and management.",
+  "setting": "Outpatient mental health clinic, US Veterans Affairs",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "clozapine",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Pharmacist-led clinic established",
+    "quote": "In May 2023, an outpatient BCPP-led clozapine clinic was established to improve safety monitoring and access."
+   },
+   {
+    "point": "Monitoring and side-effect management improved",
+    "quote": "Implementation of a BCPP-led clozapine clinic improved cardiometabolic monitoring. Side-effect management increased compared with preclinic standard care likely due to systematic side-effect screening using an objective rating scale."
+   }
+  ],
+  "qld_transferability": "QLD mental health pharmacists could run clozapine clinics, though US prescribing-practitioner scope for pharmacists exceeds Australian scope, so a QLD version would be pharmacist-run monitoring with medical sign-off. Small retrospective sample.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-42922018",
+  "keep": true,
+  "reason": "National registry confirms real-world metabolic benefit of GLP-1RA in schizophrenia",
+  "type": "pearl",
+  "title": "Expect real-world metabolic gains from GLP-1 agonists in schizophrenia, not just trial effects",
+  "lesson": "In Danish national registers, 3042 people with schizophrenia started a GLP-1 receptor agonist. Interrupted time-series analysis showed falls in HbA1c, LDL and triglycerides of 11.4%, 6.2% and 14.8% when started for diabetes, and 3.4%, 4.9% and 12.7% when started for overweight. The trial benefit carries over to routine care, which supports actively offering GLP-1RAs for antipsychotic-associated metabolic disease.",
+  "setting": "National registers, Denmark",
+  "countries": [
+   "DK"
+  ],
+  "country_text": "Denmark",
+  "themes": [
+   "psychopharm",
+   "early-psychosis"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Large real-world cohort",
+    "quote": "We identified 3042 individuals with schizophrenia who initiated a GLP-1RA."
+   },
+   {
+    "point": "Metabolic reductions after initiation",
+    "quote": "Initiation of GLP-1RA treatment for diabetes was followed by reductions in HbA1c, LDL and triglyceride levels of 11.4, 6.2 and 14.8%, respectively. Initiation of GLP-1RA treatment for overweight was followed by reductions in HbA1c, LDL and triglyceride levels of 3.4, 4.9 and 12.7%, respectively."
+   }
+  ],
+  "qld_transferability": "Clinically transferable; the barrier in QLD is PBS restriction of GLP-1RAs to type 2 diabetes, so obesity-only use is usually private cost (check current PBS listing before relying on this).",
+  "cluster": "antipsychotic metabolic management",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-42919780",
+  "keep": false,
+  "reason": "Paediatric cardiac ICU sedation; not mental health service"
+ },
+ {
+  "id": "lit-42909181",
+  "keep": false,
+  "reason": "Education systematic review; inconclusive"
+ },
+ {
+  "id": "lit-42900430",
+  "keep": false,
+  "reason": "US analgesic prescribing trends in dementia; not a mental health service change"
+ },
+ {
+  "id": "lit-42886858",
+  "keep": false,
+  "reason": "Trauma surgery opioid prescribing epidemiology"
+ },
+ {
+  "id": "lit-42864290",
+  "keep": false,
+  "reason": "Animal study"
+ },
+ {
+  "id": "lit-42860627",
+  "keep": false,
+  "reason": "Staff attitude survey; education need only"
+ },
+ {
+  "id": "lit-42857900",
+  "keep": false,
+  "reason": "Culturally specific adjunct music therapy RCT; low transferability"
+ },
+ {
+  "id": "lit-42852935",
+  "keep": false,
+  "reason": "Qualitative caregiver study"
+ },
+ {
+  "id": "lit-42850684",
+  "keep": false,
+  "reason": "Descriptive forensic case series; teaching point but no service change"
+ },
+ {
+  "id": "lit-42844752",
+  "keep": false,
+  "reason": "20-patient feasibility pilot; too thin to act on"
  }
 ]
