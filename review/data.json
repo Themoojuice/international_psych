@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:51+00:00",
+ "generated": "2026-12-15T16:40+00:00",
  "harvested": {
   "pfd": 400,
   "lit": 712
@@ -112,9 +112,240 @@
    "quotes": 38,
    "quotes_failed": 0,
    "corroborated": 3
+  },
+  {
+   "file": "2026-12-16-0238.json",
+   "date": "2026-12-16",
+   "decided": 48,
+   "kept": 8,
+   "accepted": 5,
+   "dropped_quotes": 0,
+   "dropped_other": 0,
+   "quotes": 14,
+   "quotes_failed": 0,
+   "corroborated": 3
   }
  ],
  "curated": [
+  {
+   "cid": "PFD-2024-0543",
+   "id": "pfd-2024-0543",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "When you drop risk tiers, keep a visible suicide alert and name suicide in safety plans",
+   "lesson": "A CAMHS patient with repeated suicide attempts waited months for CBT and died by suicide; the service had underestimated the risk. The trust then replaced low/medium/high ratings with narrative formulation, but the coroner warned that without an obvious record alert clinicians who do not read the narrative will miss the risk. Safety plans that let a young person write 'distress' instead of 'suicide' may fail to tell family and teachers what the risk is. CAMHS staff also did not reliably attend child protection core group meetings.",
+   "setting": "Child and adolescent mental health service, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "A suicide alert is compatible with abandoning risk tiers",
+     "quote": "It was accepted in the evidence that an alert for a risk of suicide could be included in a child’s record without undermining the move away from the three-tier classification of that risk as low, medium or high."
+    },
+    {
+     "point": "Euphemisms in safety plans can hide the risk from supporting adults",
+     "quote": "To the extent that part of the purpose of the My Safety Plan is to enable the child to communicate their risk of suicide and thereby receive help to stay safe, I am concerned that by substituting the word “distress” for “suicide”, some plans may not refer to suicide and may not therefore ensure that the nature of the risk is clearly conveyed to those from whom the child may seek support, and to the responsible adults in their life."
+    }
+   ],
+   "qld": "QLD services moving to formulation-based risk documentation in CIMHA face the same gap; a simple alert flag and plain language in youth safety plans are cheap fixes.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "safety planning quality",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/locket-williams-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-16",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-28355424",
+   "id": "lit-28355424",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Do not rely on at-risk mental state clinics to catch most emerging psychosis",
+   "lesson": "In a register of about 91,000 secondary mental health care patients with a first non-psychotic diagnosis, the 6-year psychosis risk was about 3%, roughly five times the local population risk. Patients designated at-risk mental state accounted for only about 5% of later transitions to psychosis. A simple transdiagnostic calculator using index diagnosis, age, sex and ethnicity was externally validated to flag who in the wider caseload needs an at-risk assessment.",
+   "setting": "Secondary mental health care, South London, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "early-psychosis",
+    "service"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "ARMS designation captured only a small share of transitions",
+     "quote": "The ARMS designation accounted only for a small proportion of transitions to psychosis (n = 52 of 1001; 5.19% in the derivation data set), indicating the need for transdiagnostic prediction of psychosis in secondary mental health care."
+    },
+    {
+     "point": "Six-year psychosis risk across the secondary care caseload",
+     "quote": "The overall 6-year risk of psychosis in secondary mental health care was 3.02 (95% CI, 2.88-3.15), which is higher than the 6-year risk in the local general population (0.62)."
+    }
+   ],
+   "qld": "QLD early psychosis services rely on referral into at-risk streams; the finding argues for screening adult and youth community caseloads transdiagnostically. The calculator was derived in a London population and needs local validation before use.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 4,
+    "transferable": 3
+   },
+   "corroborating": [],
+   "cluster": "early psychosis detection",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28355424/",
+   "doi": "10.1001/jamapsychiatry.2017.0284",
+   "source_title": "Development and Validation of a Clinically Based Risk Calculator for the Transdiagnostic Prediction of Psychosis.",
+   "journal": "JAMA psychiatry",
+   "year": "2017",
+   "date": "2026-12-16",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-27720402",
+   "id": "lit-27720402",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Screen first-episode psychosis with glucose tolerance, not fasting glucose alone",
+   "lesson": "Across 12 case-control studies (1137 participants), antipsychotic-naive first-episode psychosis was associated with insulin resistance and impaired glucose tolerance (odds ratio about 5.4 for IGT) but not with any difference in fasting plasma glucose. A baseline fasting glucose alone will therefore look normal in many patients who already have prediabetic physiology before any antipsychotic is started.",
+   "setting": "First-episode psychosis, international case-control studies",
+   "countries": [],
+   "country_text": "International (meta-analysis)",
+   "themes": [
+    "early-psychosis",
+    "physical"
+   ],
+   "evidence": "meta",
+   "points": [
+    {
+     "point": "IGT and insulin resistance raised, fasting glucose not",
+     "quote": "Pooled analyses found first-episode psychosis to be related to insulin resistance (mean difference 0·30 [95% CI 0·18 to 0·42]), impaired glucose tolerance (mean difference 1·31 [0·37 to 2·25]), and the number of patients with impaired glucose tolerance (odds ratio 5·44 [2·63 to 11·27]), but not fasting plasma glucose (mean difference 0·03 mmol/L [-0·04 to 0·09])."
+    }
+   ],
+   "qld": "QLD early psychosis baseline bloods usually rely on fasting glucose and lipids; adding HbA1c or an OGTT at baseline is cheap and fits existing metabolic monitoring. Contributing studies carried some risk of bias, so this sharpens screening rather than changing treatment.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "metabolic screening in first-episode psychosis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27720402/",
+   "doi": "10.1016/s2215-0366(16)30262-0",
+   "source_title": "The association between first-episode psychosis and abnormal glycaemic control: systematic review and meta-analysis.",
+   "journal": "The lancet. Psychiatry",
+   "year": "2016",
+   "date": "2026-12-16",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0568",
+   "id": "pfd-2024-0568",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Write the custody mental health assessment for the officer who decides release",
+   "lesson": "A man with schizophrenia and past suicide attempts was assessed by a criminal justice liaison service after an arrest following a family bereavement, found fit for interview and release, and died by suicide within two days. Police and his sister had raised suicide concerns, but the custody record held little of those concerns and almost no reasoning for the liaison conclusion, so the custody officer completing the release risk assessment worked from an incomplete picture.",
+   "setting": "Police custody liaison and diversion service, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The custody record lacked the concerns and history behind the referral",
+     "quote": "I am concerned that the information on the electronic custody record was inadequate and lacked detail regarding the concerns for the detained person’s mental health, as identified by police officers and family, including the risk of suicide, the content of notes found and the detained person’s history of suicidal ideation and previous engagement with mental health services."
+    },
+    {
+     "point": "The liaison clinician's reasoning was not recorded",
+     "quote": "In addition, I am concerned that the record also lacked a detailed analysis of those concerns by CJLD and comprehensive reasoning for the assessment conclusion."
+    }
+   ],
+   "qld": "QLD watch-house and court liaison clinicians assess people whose release is decided by police; recording the family and officer concerns, the suicide history and the reasoning in the shared record is directly transferable. Release from custody after a bereavement-related arrest is a recognisable high-risk window.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "custody and court liaison",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-hurst-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-16",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-23543537",
+   "id": "lit-23543537",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Peer workers in case manager roles match professionals and slightly cut crisis use",
+   "lesson": "A Cochrane review of 11 RCTs (2796 people) found that consumer-providers working in statutory services, mostly in case management roles, achieved client quality of life, symptom, admission and length-of-stay outcomes no different from professionals in the same roles. Clients of teams involving consumer-providers used crisis and emergency services slightly less (SMD -0.34), and consumer-providers spent more time face to face with clients. No harms were reported.",
+   "setting": "Statutory community mental health services, mostly United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States (Cochrane review)",
+   "themes": [
+    "service",
+    "community"
+   ],
+   "evidence": "meta",
+   "points": [
+    {
+     "point": "Outcomes equivalent to professionals in the same role",
+     "quote": "Involving consumer-providers in mental health teams results in psychosocial, mental health symptom and service use outcomes for clients that were no better or worse than those achieved by professionals employed in similar roles, particularly for case management services."
+    },
+    {
+     "point": "Small reduction in crisis service use",
+     "quote": "There was a small reduction in crisis and emergency service use for clients receiving care involving consumer-providers (SMD -0.34 (95%CI -0.60 to -0.07)."
+    }
+   ],
+   "qld": "QLD HHSs already employ lived experience workers but rarely in case-carrying roles; this supports piloting peer case management within MHA 2016 obligations held by an authorised clinician. Evidence quality is moderate to low and mostly US.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "peer workforce models",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23543537/",
+   "doi": "10.1002/14651858.cd004807.pub2",
+   "source_title": "Consumer-providers of care for adult clients of statutory mental health services.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": "2013",
+   "date": "2026-12-16",
+   "score": 13,
+   "seen_in": 1
+  },
   {
    "cid": "PFD-2024-0635",
    "id": "pfd-2024-0635",
@@ -2150,7 +2381,15 @@
     "surprising": 3,
     "transferable": 3
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27837602/",
+     "id": "lit-27837602",
+     "title": "Effect of a Multicomponent Behavioral Intervention in Adults Impaired by Psychological Distress in a Conflict-Affected Area of Pakistan: A Randomized Clinical Trial.",
+     "date": "2026-12-16",
+     "quote": "Lay health workers administered 5 weekly 90-minute individual sessions that included empirically supported strategies of problem solving, behavioral activation, strengthening social support, and stress management."
+    }
+   ],
    "cluster": "lay worker psychological therapy",
    "url": "https://pubmed.ncbi.nlm.nih.gov/28027368/",
    "doi": "10.1001/jama.2016.19102",
@@ -2159,7 +2398,7 @@
    "year": "2016",
    "date": "2026-12-13",
    "score": 14,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "LIT-17404119",
@@ -4477,7 +4716,15 @@
     "surprising": 2,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-dulling-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0549",
+     "title": "Prevention of Future Deaths report 2024-0549 (North Yorkshire and York)",
+     "date": "2026-12-16",
+     "quote": "My concern is that the call did not establish whether this risk had increased, such that Mental Health Act detention or other emergency intervention should be considered, nor offer practical advice to Mrs [name] about taking her husband to an acute hospital or calling an ambulance, nor explain what assistance it was considered or anticipated could be provided by the police."
+    }
+   ],
    "cluster": "family collateral and information sharing",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-taylor-prevention-of-future-deaths-report/",
    "doi": null,
@@ -4486,7 +4733,7 @@
    "year": "2026",
    "date": "2026-12-11",
    "score": 13,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0630",
@@ -6937,6 +7184,13 @@
      "title": "Prevention of Future Deaths report 2025-0089 (Essex and Thurrock)",
      "date": "2026-12-14",
      "quote": "The mental health liaison nurse asked the acute trust nurse to undertake the risk assessment for [name]’s mental health."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leslie-swindells-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0559",
+     "title": "Prevention of Future Deaths report 2024-0559 (Manchester South)",
+     "date": "2026-12-16",
+     "quote": "In Mr [name]' case the evidence was that he should never have had a review undertaken by someone with such a limited an understanding of mental health and that lack of understanding of mental health meant that the practitioner did not recognise the level of risk Mr [name] posed."
     }
    ],
    "cluster": "risk assessment ownership",
@@ -6947,7 +7201,7 @@
    "year": "2026",
    "date": "2026-12-09",
    "score": 13,
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2026-0173",
@@ -15698,409 +15952,401 @@
    "date": "2026-12-15",
    "reason": "20-patient feasibility pilot; too thin to act on",
    "outcome": "screened out"
-  }
- ],
- "queue": [
-  {
-   "id": "lit-15739191",
-   "source": "lit",
-   "title": "Clozapine reduces GLT-1 expression and glutamate uptake in astrocyte cultures.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15739191/",
-   "year": "2005",
-   "journal": "Glia",
-   "preview": "To test the hypothesis that clozapine-induced reduction of glutamate transporter-1 (GLT-1) expression is mediated by astrocytes, we studied the effects of clozapine on Glu transporters and Glu uptake in primary astrocyte cultures of the cerebral cortex. Astrocyte cultures treated for 48 h with clozapine exhibited a reduction in GLT-1 levels of about 50%, whereas glutamate-aspartate transporter (GLAST) levels remained unchanged. Glu uptake was also lowered, and this reduction was dose-dependent. Our findings indicate that clozapine reduces GLT-1 expression and function by a mechanism that directly involves astrocytes. A better understanding of the molecular events by which antipsychotics regu",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-15961125",
-   "source": "lit",
-   "title": "Evaluation of the role of P-glycoprotein in the uptake of paroxetine, clozapine, phenytoin and carbamazapine by bovine retinal endothelial cells.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15961125/",
-   "year": "2005",
-   "journal": "Neuropharmacology",
-   "preview": "Expression of the drug transport proteins, including P-glycoprotein (Pgp), in the brain vascular endothelium represents a challenge for the effective delivery of drugs for the treatment of several central nervous system (CNS) disorders including depression, schizophrenia and epilepsy. It has been hypothesized that Pgp plays a major role in drug efflux at the blood-brain barrier, and may be an underlying factor in the variable responses of patients to CNS drugs. However, the role of Pgp in the transport of many CNS drugs has not been directly demonstrated. To explore the role of Pgp in drug transport across an endothelial cell barrier derived from the central nervous system, the expression an",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-15992396",
-   "source": "lit",
-   "title": "The impact of substance use disorders on clinical outcome in 643 patients with first-episode psychosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15992396/",
-   "year": "2005",
-   "journal": "Acta psychiatrica Scandinavica",
-   "preview": "Objective Studies investigating the impact of comorbid substance use disorders (SUD) in psychosis have tended to focus on cross-sectional data, with few studies examining the effects of substance use course on clinical outcome. The main aim of the present study was to assess the impact of baseline SUD and course of SUD on remission of positive symptoms. Method The Early Psychosis Prevention and Intervention Centre admitted 786 first-episode psychosis (FEP) patients between 1998 and 2000. Data on SUD and clinical outcome were collected from patients' medical records (MR) of 643 patients who met inclusion criteria. Results Lifetime prevalence of SUD was 74%, with 62% having a SUD at baseline. ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-16518132",
-   "source": "lit",
-   "title": "Augmentation strategies of clozapine with antipsychotics in the treatment of ultraresistant schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16518132/",
-   "year": "2006",
-   "journal": "Clinical neuropharmacology",
-   "preview": "Background Approximately 40% to 70% of neuroleptic-resistant schizophrenic patients are nonresponders to clozapine. Several clozapine augmentation strategies have come into clinical practice although often without evidence-based support. Among these strategies, the combined use of clozapine with another antipsychotic has been reported for up to 35% of patients receiving clozapine. Objective The purposes of the present work were to (1) review the available literature on the efficacy and safety of the clozapine augmentation with another antipsychotic using a MEDLINE search of the literature from 1978 to December 2005 and (2) to propose an operational definition of schizophrenia refractory to c",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-16543298",
-   "source": "lit",
-   "title": "The REACT study: randomised evaluation of assertive community treatment in north London.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16543298/",
-   "year": "2006",
-   "journal": "BMJ (Clinical research ed.)",
-   "preview": "Objective To compare outcomes of care from assertive community treatment teams with care by community mental health teams for people with serious mental illnesses. Design Non-blind randomised controlled trial. Setting Two inner London boroughs. Participants 251 men and women under the care of adult secondary mental health services with recent high use of inpatient care and difficulties engaging with community services. Interventions Treatment from assertive community treatment team (127 participants) or continuation of care from community mental health team (124 participants). Main outcome measures Primary outcome was inpatient bed use 18 months after randomisation. Secondary outcomes includ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-17329462",
-   "source": "lit",
-   "title": "The effectiveness of assertive community treatment for homeless populations with severe mental illness: a meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/17329462/",
-   "year": "2007",
-   "journal": "The American journal of psychiatry",
-   "preview": "Objective The purpose of this study was to assess the effectiveness of assertive community treatment in the rehabilitation of homeless persons with severe mental illness using a meta-analysis. Method A structured literature search identified studies for review. Inclusion criteria were the use of an assertive community treatment-based rehabilitation treatment in an experimental or quasi-experimental model, exclusive treatment of homeless subjects, and follow-up of housing and psychiatric outcomes. Two reviewers independently abstracted data on methodology and outcomes from included studies. The authors calculated effect differences, summary effects and confidence intervals (CIs) for housing, ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-19573499",
-   "source": "lit",
-   "title": "Intervention in individuals at ultra-high risk for psychosis: a review and future directions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19573499/",
-   "year": "2009",
-   "journal": "The Journal of clinical psychiatry",
-   "preview": "Objective Over the last 15 years, a focus on early intervention in psychotic disorders has emerged. Initially, the early psychosis movement focused on timely recognition and phase-specific treatment of first-episode psychosis. However, early psychosis researchers suspected that pushing the point of intervention even further back to the prodromal phase of psychotic disorders may result in even better outcomes. This article reviews intervention research in the ultra-high-risk phase of psychotic disorders. Data sources A literature search of intervention trials with ultra-high-risk cohorts published after 1980 was conducted on PubMed with the search terms prodrome and intervention. Study select",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-20859108",
-   "source": "lit",
-   "title": "Strategies for addressing adherence problems in patients with serious and persistent mental illness: recommendations from the expert consensus guidelines.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/20859108/",
-   "year": "2010",
-   "journal": "Journal of psychiatric practice",
-   "preview": "Poor adherence to medication can have devastating consequences for patients with serious mental illness. The literature review and recommendations in this article are reprinted from The Expert Consensus Guideline Series: Adherence Problems in Patients with Serious and Persistent Mental Illness, published in 2009. The expert consensus survey (39 questions, 521 options) on adherence problems in schizophrenia and bipolar disorder was completed by 41 experts in 2008. This article first reviews the literature on interventions aimed at improving adherence. It then presents the experts' recommendations for targeting factors that can contribute to nonadherence and relates them to the literature. The",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-20927766",
-   "source": "lit",
-   "title": "Intensive case management for severe mental illness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/20927766/",
-   "year": "2010",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background Intensive Case Management (ICM) is a community based package of care, aiming to provide long term care for severely mentally ill people who do not require immediate admission. ICM evolved from two original community models of care, Assertive Community Treatment (ACT) and Case Management (CM), where ICM emphasises the importance of small caseload (less than 20) and high intensity input. Objectives To assess the effects of Intensive Case Management (caseload 20) and with standard community care in people with severe mental illness. To evaluate whether the effect of ICM on hospitalisation depends on its fidelity to the ACT model and on the setting. Search strategy For the current upd",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-21208860",
-   "source": "lit",
-   "title": "Effect of Wellness Recovery Action Plan (WRAP) participation on psychiatric symptoms, sense of hope, and recovery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/21208860/",
-   "year": "2011",
-   "journal": "Psychiatric rehabilitation journal",
-   "preview": "Objective Self-management of psychiatric illness is a central tenet of consumer-directed mental health treatment. While several manualized self-management programs have been developed in recent years, the most widely disseminated is the Wellness Recovery Action Plan (WRAP). This study examined the effects of WRAP participation on psychiatric symptoms, hope, and recovery outcomes for people with severe and persistent mental illness. Methods A quasi-experimental study, with an experimental (n=58) and a comparison (n=56) group was conducted. WRAP sessions (8-12 week) were facilitated by one staff person and one peer worker at five community mental health centers in a Midwestern state. The Modif",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-22029430",
-   "source": "lit",
-   "title": "Problem-solving therapy for depression and common mental disorders in Zimbabwe: piloting a task-shifting primary mental health care intervention in a population with a high prevalence of people living with HIV.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22029430/",
-   "year": "2011",
-   "journal": "BMC public health",
-   "preview": "Background There is limited evidence that interventions for depression and other common mental disorders (CMD) can be integrated sustainably into primary health care in Africa. We aimed to pilot a low-cost multi-component 'Friendship Bench Intervention' for CMD, locally adapted from problem-solving therapy and delivered by trained and supervised female lay workers to learn if was feasible and possibly effective as well as how best to implement it on a larger scale. Method We trained lay workers for 8 days in screening and monitoring CMD and in delivering the intervention. Ten lay workers screened consecutive adult attenders who either were referred or self-referred to the Friendship Bench be",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-23543537",
-   "source": "lit",
-   "title": "Consumer-providers of care for adult clients of statutory mental health services.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23543537/",
-   "year": "2013",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background In mental health services, the past several decades has seen a slow but steady trend towards employment of past or present consumers of the service to work alongside mental health professionals in providing services. However the effects of this employment on clients (service recipients) and services has remained unclear.We conducted a systematic review of randomised trials assessing the effects of employing consumers of mental health services as providers of statutory mental health services to clients. In this review this role is called 'consumer-provider' and the term 'statutory mental health services' refers to public services, those required by statute or law, or public service",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-24161092",
-   "source": "lit",
-   "title": "The acceptability and feasibility of task-sharing for mental healthcare in low and middle income countries: a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24161092/",
-   "year": "2013",
-   "journal": "Social science & medicine (1982)",
-   "preview": "Task-sharing has frequently been proposed as a strategy to overcome human resource shortages in order to scale up mental health care. Although evidence suggests this approach is effective, to date no review has been conducted to assess its acceptability and feasibility among service users and health care practitioners. This review summarises current findings and provides evidence-based recommendations to improve the success and sustainability of task-sharing approaches. All study designs were included and both qualitative and quantitative data were extracted and reviewed using a comparative thematic analysis. In total, 21 studies were included, nine of which were of strong or adequate qualit",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-24409157",
-   "source": "lit",
-   "title": "A systematic review of cognitive function in first-episode psychosis, including a discussion on childhood trauma, stress, and inflammation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24409157/",
-   "year": "2014",
-   "journal": "Frontiers in psychiatry",
-   "preview": "Objective To carry out a systematic review of the literature addressing cognitive functions in first-episode psychosis (FEP), divided into domains. Although this is not a full \"cognitive-genetics-in-schizophrenia review,\" we will also include putative ideas of mechanism(s) behind these impairments, focusing on how early stress, and genetic vulnerability may moderate cognitive function in psychosis. Method Relevant studies were identified via computer literature searches for research published up to and including January 2013, only case-control studies were included for the neurocognitive meta-analysis. Results Patients with FEP present global cognitive impairment compared to healthy controls",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-24535333",
-   "source": "lit",
-   "title": "First-episode psychosis and disengagement from treatment: a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24535333/",
-   "year": "2014",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objectives This review examined rates and definitions of disengagement among services for first-episode psychosis (FEP) and identified the most relevant demographic and clinical predictors of disengagement. Methods A comprehensive search for and review of published studies that reported rates and predictors of disengagement within FEP services were conducted. The databases PubMed (1966-2012) and PsycINFO (1882-2012) were searched. Relevant terms were used to search the Internet and the reference sections of relevant papers for other pertinent studies. Independent searches for recent publications by leading researchers in the field were also conducted. Results Ten articles were included in th",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-25089962",
-   "source": "lit",
-   "title": "Acceptability and feasibility of using non-specialist health workers to deliver mental health care: stakeholder perceptions from the PRIME district sites in Ethiopia, India, Nepal, South Africa, and Uganda.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25089962/",
-   "year": "2014",
-   "journal": "Social science & medicine (1982)",
-   "preview": "Three-quarters of the global mental health burden exists in low- and middle-income countries (LMICs), yet the lack of mental health services in resource-poor settings is striking. Task-sharing (also, task-shifting), where mental health care is provided by non-specialists, has been proposed to improve access to mental health care in LMICs. This multi-site qualitative study investigates the acceptability and feasibility of task-sharing mental health care in LMICs by examining perceptions of primary care service providers (physicians, nurses, and community health workers), community members, and service users in one district in each of the five countries participating in the PRogramme for Impro",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-25376977",
-   "source": "lit",
-   "title": "\"Schizophrenia past clozapine\": reasons for clozapine discontinuation, mortality, and alternative antipsychotic prescribing.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25376977/",
-   "year": "2015",
-   "journal": "Pharmacopsychiatry",
-   "preview": "Introduction The clinical records of 190 patients with schizophrenia who discontinued clozapine between 1990 and 2012 in the county of Northamptonshire were examined, in an attempt to answer the following questions. Why do patients stop clozapine? What do physicians prescribe as an alternative? What is the mortality in this patient group? Methods Patients' data were extracted using their electronic records, then analysed using descriptive statistical methods. Results Non-compliance with treatment, or with the mandatory white blood cell monitoring, was the most common reason (55.3%) for clozapine cessation, followed by neutropaenia and other adverse effects (25.2%). Death (mean age 48 years) ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-25847276",
-   "source": "lit",
-   "title": "Therapist competence in global mental health: Development of the ENhancing Assessment of Common Therapeutic factors (ENACT) rating scale.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25847276/",
-   "year": "2015",
-   "journal": "Behaviour research and therapy",
-   "preview": "Lack of reliable and valid measures of therapist competence is a barrier to dissemination and implementation of psychological treatments in global mental health. We developed the ENhancing Assessment of Common Therapeutic factors (ENACT) rating scale for training and supervision across settings varied by culture and access to mental health resources. We employed a four-step process in Nepal: (1) Item generation: We extracted 1081 items (grouped into 104 domains) from 56 existing tools; role-plays with Nepali therapists generated 11 additional domains. (2) Item relevance: From the 115 domains, Nepali therapists selected 49 domains of therapeutic importance and high comprehensibility. (3) Item",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-26240748",
-   "source": "lit",
-   "title": "Clozapine prescribing in the UK: views and experience of consultant psychiatrists.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26240748/",
-   "year": "2015",
-   "journal": "Therapeutic advances in psychopharmacology",
-   "preview": "Objectives It has been repeatedly shown that clozapine is underutilized and there is delayed use of it in clinical practice. Method An online survey was sent to 2771 consultant psychiatrists registered with the Royal College of Psychiatrists in the UK. A total of 243 responded to this survey. The survey elicited their views and experiences in using clozapine as well as to identify what may be the underlying causes for its underutilization. Results Over 75% acknowledged that they had good training in using clozapine and about 56% had clozapine-dedicated service. However, 40.5% preferred to use several other antipsychotics prior to considering clozapine. A third felt it was not safe to start c",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-26620289",
-   "source": "lit",
-   "title": "A Multiple-City RCT of Housing First With Assertive Community Treatment for Homeless Canadians With Serious Mental Illness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26620289/",
-   "year": "2016",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Housing First with assertive community treatment (ACT) is a promising approach to assist people with serious mental illness to exit homelessness. The article presents two-year findings from a multisite trial on the effectiveness of Housing First with ACT. Methods The study design was a randomized controlled trial conducted in five Canadian cities. A sample of 950 participants with serious mental illness who were absolutely homeless or precariously housed were randomly assigned to receive either Housing First with ACT (N=469) or treatment as usual (N=481). Results Housing First participants spent more time in stable housing than participants in treatment as usual (71% versus 29%, ad",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-26720504",
-   "source": "lit",
-   "title": "Housing First for People With Severe Mental Illness Who Are Homeless: A Review of the Research and Findings From the At Home-Chez soi Demonstration Project.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26720504/",
-   "year": "2015",
-   "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-   "preview": "Objective To provide a review of the extant research literature on Housing First (HF) for people with severe mental illness (SMI) who are homeless and to describe the findings of the recently completed At Home (AH)-Chez soi (CS) demonstration project. HF represents a paradigm shift in the delivery of community mental health services, whereby people with SMI who are homeless are supported through assertive community treatment or intensive case management to move into regular housing. Method The AH-CS demonstration project entailed a randomized controlled trial conducted in 5 Canadian cities between 2009 and 2013. Mixed methods were used to examine the implementation of HF programs and partici",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-27304831",
-   "source": "lit",
-   "title": "Metformin for Clozapine Associated Obesity: A Systematic Review and Meta-Analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27304831/",
-   "year": "2016",
-   "journal": "PloS one",
-   "preview": "Background Although clozapine is the gold-standard for treatment refractory schizophrenia, it has the worst metabolic profile of all antipsychotics. This is partly mediated by clozapine's impact on glucagon-like peptide (GLP-1). There is an absence of robust evidence for effective treatments for clozapine associated weight gain and metabolic syndrome. Metformin, with its role in increasing GLP-1 may aid weight loss among people on clozapine. Methods We conducted a systematic-review and meta-analysis of metformin versus placebo for change in weight and metabolic syndrome for people on clozapine without diabetes mellitus. We searched the Cochrane Schizophrenia Group's trial register, Pubmed an",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-27569526",
-   "source": "lit",
-   "title": "Multisite prediction of 4-week and 52-week treatment outcomes in patients with first-episode psychosis: a machine learning approach.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27569526/",
-   "year": "2016",
-   "journal": "The lancet. Psychiatry",
-   "preview": "Background At present, no tools exist to estimate objectively the risk of poor treatment outcomes in patients with first-episode psychosis. Such tools could improve treatment by informing clinical decision-making before the commencement of treatment. We tested whether such a tool could be successfully built and validated using routinely available, patient-reportable information. Methods By applying machine learning to data from 334 patients in the European First Episode Schizophrenia Trial (EUFEST; International Clinical Trials Registry Platform number, ISRCTN68736636), we developed a tool to predict poor versus good treatment outcome (Global Assessment of Functioning [GAF] score ≥65 vs GAF ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-27720402",
-   "source": "lit",
-   "title": "The association between first-episode psychosis and abnormal glycaemic control: systematic review and meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27720402/",
-   "year": "2016",
-   "journal": "The lancet. Psychiatry",
-   "preview": "Background Schizophrenia might share intrinsic inflammatory disease pathways with type 2 diabetes. We aimed to assess whether first-episode psychosis, which could be described as developing schizophrenia, is associated with prediabetic markers, or developing diabetes, to determine whether intrinsic disease links could cause the disorders to develop in unison. We hypothesised that biochemical measures of prediabetic states would be more common in antipsychotic naive patients with first-episode psychosis than in healthy matched controls. Methods For this systematic review and meta-analysis, using PRISMA criteria, we searched Embase, MEDLINE, PsycINFO, Web of Science, and Google Scholar for cli",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-27837602",
-   "source": "lit",
-   "title": "Effect of a Multicomponent Behavioral Intervention in Adults Impaired by Psychological Distress in a Conflict-Affected Area of Pakistan: A Randomized Clinical Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27837602/",
-   "year": "2016",
-   "journal": "JAMA",
-   "preview": "Importance The mental health consequences of conflict and violence are wide-ranging and pervasive. Scalable interventions to address a range of mental health problems are needed. Objective To test the effectiveness of a multicomponent behavioral intervention delivered by lay health workers to adults with psychological distress in primary care settings. Design, setting, and participants A randomized clinical trial was conducted from November 1, 2014, through January 28, 2016, in 3 primary care centers in Peshawar, Pakistan, that included 346 adult primary care attendees with high levels of both psychological distress and functional impairment according to the 12-item General Health Questionna",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-28067944",
-   "source": "lit",
-   "title": "Intensive case management for severe mental illness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28067944/",
-   "year": "2017",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background Intensive Case Management (ICM) is a community-based package of care aiming to provide long-term care for severely mentally ill people who do not require immediate admission. Intensive Case Management evolved from two original community models of care, Assertive Community Treatment (ACT) and Case Management (CM), where ICM emphasises the importance of small caseload (fewer than 20) and high-intensity input. Objectives To assess the effects of ICM as a means of caring for severely mentally ill people in the community in comparison with non-ICM (caseload greater than 20) and with standard community care. We did not distinguish between models of ICM. In addition, to assess whether th",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-28102908",
-   "source": "lit",
-   "title": "Addressing critical gaps in the treatment of eating disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28102908/",
-   "year": "2017",
-   "journal": "The International journal of eating disorders",
-   "preview": "Remarkable progress has been made in developing psychosocial interventions for eating disorders and other mental disorders. Two priorities in providing treatment consist of addressing the research-practice gap and the treatment gap. The research-practice gap pertains to the dissemination of evidence-based treatments from controlled settings to routine clinical care. Closing the gap between what is known about effective treatment and what is actually provided to patients who receive care is crucial in improving mental health care, particularly for conditions such as eating disorders. The treatment gap pertains to extending treatments in ways that will reach the large number of people in need ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-28355424",
-   "source": "lit",
-   "title": "Development and Validation of a Clinically Based Risk Calculator for the Transdiagnostic Prediction of Psychosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28355424/",
-   "year": "2017",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance The overall effect of At Risk Mental State (ARMS) services for the detection of individuals who will develop psychosis in secondary mental health care is undetermined. Objective To measure the proportion of individuals with a first episode of psychosis detected by ARMS services in secondary mental health services, and to develop and externally validate a practical web-based individualized risk calculator tool for the transdiagnostic prediction of psychosis in secondary mental health care. Design, setting, and participants Clinical register-based cohort study. Patients were drawn from electronic, real-world, real-time clinical records relating to 2008 to 2015 routine secondary ment",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-28423216",
-   "source": "lit",
-   "title": "Tokenistic or genuinely effective? Exploring the views of voluntary sector staff regarding the emerging peer support worker role in mental health.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28423216/",
-   "year": "2017",
-   "journal": "Journal of psychiatric and mental health nursing",
-   "preview": "What is known on the subject The introduction of PSWs within mental health services has grown substantially both internationally and locally; however, no recognized studies have focused on the evolvement of this role within a Northern Ireland (NI) context. Research is increasingly focusing on service users' and PSWs perspectives on mental health service provision. Despite this, few studies exist which exclusively report staff views in relation to the PSW role. What the paper adds to existing knowledge Results of the current study identified varying perspectives on the peer role. Some participants believed that the PSW role was tokenistic; others opposed these views, highlighting the value of",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-30922102",
-   "source": "lit",
-   "title": "Pharmacogenomic Variants and Drug Interactions Identified Through the Genetic Analysis of Clozapine Metabolism.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30922102/",
-   "year": "2019",
-   "journal": "The American journal of psychiatry",
-   "preview": "Objective Clozapine is the only effective medication for treatment-resistant schizophrenia, but its worldwide use is still limited because of its complex titration protocols. While the discovery of pharmacogenomic variants of clozapine metabolism may improve clinical management, no robust findings have yet been reported. This study is the first to adopt the framework of genome-wide association studies (GWASs) to discover genetic markers of clozapine plasma concentrations in a large sample of patients with treatment-resistant schizophrenia. Methods The authors used mixed-model regression to combine data from multiple assays of clozapine metabolite plasma concentrations from a clozapine monito",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-31106671",
-   "source": "lit",
-   "title": "What happens when peer support workers are introduced as members of community-based clinical mental health service delivery teams: a qualitative study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31106671/",
-   "year": "2020",
-   "journal": "Journal of interprofessional care",
-   "preview": "The insights of people who have experienced mental health issues are at the core of recovery frameworks. The inclusion of peer support workers in clinical care teams is crucial to a recovery-supportive focus. Peer support workers facilitate egalitarian spaces for non-peer staff and consumers to frankly discuss the lived experience of mental illness. This study was part of a larger evaluation study which aimed to explore the implementation of a newly formed community-based mental health team in South-East Queensland, Australia. The paper reports the role of peer support workers and answers two research questions: \"How is peer support work constructed in an interprofessional clinical care team",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-32357903",
-   "source": "lit",
-   "title": "Peer support for people with severe mental illness versus usual care in high-, middle- and low-income countries: study protocol for a pragmatic, multicentre, randomised controlled trial (UPSIDES-RCT).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32357903/",
-   "year": "2020",
-   "journal": "Trials",
-   "preview": "Background Peer support is an established intervention involving a person recovering from mental illness supporting others with mental illness. Peer support is an under-used resource in global mental health. Building upon comprehensive formative research, this study will rigorously evaluate the impact of peer support at multiple levels, including service user outcomes (psychosocial and clinical), peer support worker outcomes (work role and empowerment), service outcomes (cost-effectiveness and return on investment), and implementation outcomes (adoption, sustainability and organisational change). Methods UPSIDES-RCT is a pragmatic, parallel-group, multicentre, randomised controlled trial ass",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-33501659",
-   "source": "lit",
-   "title": "An evaluation of the variation and underuse of clozapine in the United Kingdom.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33501659/",
-   "year": "2021",
-   "journal": "Acta psychiatrica Scandinavica",
-   "preview": "Background Clozapine is the only licensed treatment for treatment refractory schizophrenia. Despite this, it remains grossly underused relative to the prevalence of refractory schizophrenia. The extent of underuse and the degree of regional variation in prescribing in the United Kingdom is unknown. It is also unclear, how the UK compares with other European countries in rates of clozapine prescribing. Methods We obtained data relating to all clozapine prescribing in the UK from the relevant clozapine registries. We examined regional variation in clozapine use across England, corrected for the known prevalence of severe mental illness (SMI). We also compared the UK rate of clozapine use per 1",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-34132736",
-   "source": "lit",
-   "title": "Neurocognitive Functioning in Individuals at Clinical High Risk for Psychosis: A Systematic Review and Meta-analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34132736/",
-   "year": "2021",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance Neurocognitive functioning is a potential biomarker to advance detection, prognosis, and preventive care for individuals at clinical high risk for psychosis (CHR-P). The current consistency and magnitude of neurocognitive functioning in individuals at CHR-P are undetermined. Objective To provide an updated synthesis of evidence on the consistency and magnitude of neurocognitive functioning in individuals at CHR-P. Data sources Web of Science database, Cochrane Central Register of Reviews, and Ovid/PsycINFO and trial registries up to July 1, 2020. Study selection Multistep literature search compliant with Preferred Reporting Items for Systematic Reviews and Meta-analyses and Meta-a",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-34137149",
-   "source": "lit",
-   "title": "Skin in the game: The professionalization of lived experience roles in mental health.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34137149/",
-   "year": "2021",
-   "journal": "International journal of mental health nursing",
-   "preview": "The lived experience workforce has moved from being a grassroots support and activist movement to become the fastest growing workforce within mental health. As lived experience work becomes assimilated within mainstream mental health service delivery, it faces mounting pressure to become more professionalized. Professionalization has evoked both optimism and fear, with diverging views within the lived experience workforce. In this paper, an assessment of the existing professionalization of the lived experience workforce is undertaken by drawing on theoretical positions and indices of what constitutes a profession. The arguments for and against professionalization are explored to identify the",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-34222796",
-   "source": "lit",
-   "title": "Barriers and facilitators of peer support work in a large psychiatric hospital: a thematic analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34222796/",
-   "year": "2021",
-   "journal": "General psychiatry",
-   "preview": "Background Peer support workers are an important addition to the mental healthcare profession. However, much of the literature and knowledge of the peer support role is derived from western countries. This concept is relatively new in Asian countries. Aims The study sought to improve the understanding of the barriers and facilitators of peer support work in a large psychiatric hospital in Singapore. Methods This study used qualitative data from a larger mixed-methods study. Thematic analysis was conducted based on the five steps recommended by Braun and Clarke (2006): (1) familiarisation of data whereby transcripts were read and reread, (2) generating initial codes, (3) searching for themes ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-34334095",
-   "source": "lit",
-   "title": "Task shifting in primary care to tackle healthcare worker shortages: An umbrella review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34334095/",
-   "year": "2021",
-   "journal": "The European journal of general practice",
-   "preview": "Background Task shifting is an approach to help address the shortage of healthcare workers through reallocating human resources but its impact on primary care is unclear. Objectives To provide an overview of reviews describing task shifts from physicians to allied healthcare workers in primary care and its impact on clinical outcomes. Methods Six electronic databases were searched up to 15 December 2020, to identify reviews describing task shifting in primary care. Two reviewers independently screened the references for relevant studies, extracted the data and assessed the methodological quality of included reviews using AMSTAR-2. Results Twenty-one reviews that described task shifting in pr",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-35650562",
-   "source": "lit",
-   "title": "The impact of working as a peer worker in mental health services: a longitudinal mixed methods study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/35650562/",
-   "year": "2022",
-   "journal": "BMC psychiatry",
-   "preview": "Background Peer workers are increasingly employed in mental health services to use their own experiences of mental distress in supporting others with similar experiences. While evidence is emerging of the benefits of peer support for people using services, the impact on peer workers is less clear. There is a lack of research that takes a longitudinal approach to exploring impact on both employment outcomes for peer workers, and their experiences of working in the peer worker role. Methods In a longitudinal mixed methods study, 32 peer workers providing peer support for discharge from inpatient to community mental health care - as part of a randomised controlled trial - undertook in-depth qua",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "lit-36073709",
-   "source": "lit",
-   "title": "Psychiatric diagnosis and treatment in the 21st century: paradigm shifts versus incremental integration.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/36073709/",
-   "year": "2022",
-   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
-   "preview": "Psychiatry has always been characterized by a range of different models of and approaches to mental disorder, which have sometimes brought progress in clinical practice, but have often also been accompanied by critique from within and without the field. Psychiatric nosology has been a particular focus of debate in recent decades; successive editions of the DSM and ICD have strongly influenced both psychiatric practice and research, but have also led to assertions that psychiatry is in crisis, and to advocacy for entirely new paradigms for diagnosis and assessment. When thinking about etiology, many researchers currently refer to a biopsychosocial model, but this approach has received signifi",
-   "harvested": "2026-12-15"
   },
   {
    "id": "lit-36396756",
-   "source": "lit",
    "title": "Peer Workers in Co-production and Co-creation in Mental Health and Substance Use Services: A Scoping Review.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/36396756/",
-   "year": "2023",
-   "journal": "Administration and policy in mental health",
-   "preview": "People with lived experience of mental health challenges are extensively employed as peer workers within mental health and substance use services worldwide. Research shows that peer workers benefit individuals using such services and can have essential roles in developing recovery-oriented services. However, understanding how peer workers' contributions, by their role, functions, and input can be better used remains a critical challenge. Research on public sector innovation has focused on relevant actors collaborating to tackle complex demands. Co-production and co-creation are concepts used to describe this collaboration. Co-production refers to the collaboration between providers and users",
-   "harvested": "2026-12-15"
+   "date": "2026-12-16",
+   "reason": "Scoping review of peer worker roles; no actionable change or outcome",
+   "outcome": "screened out"
   },
+  {
+   "id": "lit-36073709",
+   "title": "Psychiatric diagnosis and treatment in the 21st century: paradigm shifts versus incremental integration.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36073709/",
+   "date": "2026-12-16",
+   "reason": "Narrative review of psychiatric paradigms; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-35650562",
+   "title": "The impact of working as a peer worker in mental health services: a longitudinal mixed methods study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35650562/",
+   "date": "2026-12-16",
+   "reason": "Peer worker wellbeing over 12 months; no service outcome or copyable change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-34334095",
+   "title": "Task shifting in primary care to tackle healthcare worker shortages: An umbrella review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34334095/",
+   "date": "2026-12-16",
+   "reason": "Umbrella review of primary care task shifting, not mental-health specific or actionable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-34222796",
+   "title": "Barriers and facilitators of peer support work in a large psychiatric hospital: a thematic analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34222796/",
+   "date": "2026-12-16",
+   "reason": "Qualitative barriers to peer work; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-34137149",
+   "title": "Skin in the game: The professionalization of lived experience roles in mental health.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34137149/",
+   "date": "2026-12-16",
+   "reason": "Discussion paper on professionalisation of lived experience roles",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-34132736",
+   "title": "Neurocognitive Functioning in Individuals at Clinical High Risk for Psychosis: A Systematic Review and Meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34132736/",
+   "date": "2026-12-16",
+   "reason": "Meta-analysis of neurocognition in CHR-P; not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-33501659",
+   "title": "An evaluation of the variation and underuse of clozapine in the United Kingdom.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33501659/",
+   "date": "2026-12-16",
+   "reason": "Descriptive registry data on UK clozapine underuse; no change evaluated",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32357903",
+   "title": "Peer support for people with severe mental illness versus usual care in high-, middle- and low-income countries: study protocol for a pragmatic, multicentre, randomised controlled trial (UPSIDES-RCT).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32357903/",
+   "date": "2026-12-16",
+   "reason": "Trial protocol without results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31106671",
+   "title": "What happens when peer support workers are introduced as members of community-based clinical mental health service delivery teams: a qualitative study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31106671/",
+   "date": "2026-12-16",
+   "reason": "Qualitative study of peer worker integration; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30922102",
+   "title": "Pharmacogenomic Variants and Drug Interactions Identified Through the Genetic Analysis of Clozapine Metabolism.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30922102/",
+   "date": "2026-12-16",
+   "reason": "Pharmacogenomic GWAS; no service or prescribing change tested",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28423216",
+   "title": "Tokenistic or genuinely effective? Exploring the views of voluntary sector staff regarding the emerging peer support worker role in mental health.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28423216/",
+   "date": "2026-12-16",
+   "reason": "Qualitative staff views on peer role",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28355424",
+   "title": "Development and Validation of a Clinically Based Risk Calculator for the Transdiagnostic Prediction of Psychosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28355424/",
+   "date": "2026-12-16",
+   "reason": "Registry evidence that ARMS clinics catch only ~5% of eventual psychosis in secondary care; directly challenges how early psychosis services find cases",
+   "outcome": "accepted",
+   "cid": "LIT-28355424"
+  },
+  {
+   "id": "lit-28102908",
+   "title": "Addressing critical gaps in the treatment of eating disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28102908/",
+   "date": "2026-12-16",
+   "reason": "Commentary on eating disorder treatment gaps",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28067944",
+   "title": "Intensive case management for severe mental illness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28067944/",
+   "date": "2026-12-16",
+   "reason": "ICM Cochrane review; same lesson as LIT-17631513 which reviewer excluded",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27837602",
+   "title": "Effect of a Multicomponent Behavioral Intervention in Adults Impaired by Psychological Distress in a Conflict-Affected Area of Pakistan: A Randomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27837602/",
+   "date": "2026-12-16",
+   "reason": "RCT corroborating lay-worker brief problem-solving therapy in primary care",
+   "outcome": "merged: same lesson as LIT-28027368",
+   "cid": "LIT-28027368"
+  },
+  {
+   "id": "lit-27720402",
+   "title": "The association between first-episode psychosis and abnormal glycaemic control: systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27720402/",
+   "date": "2026-12-16",
+   "reason": "Meta-analysis shows fasting glucose misses the glycaemic abnormality present in drug-naive FEP; changes how baseline screening is done",
+   "outcome": "accepted",
+   "cid": "LIT-27720402"
+  },
+  {
+   "id": "lit-27569526",
+   "title": "Multisite prediction of 4-week and 52-week treatment outcomes in patients with first-episode psychosis: a machine learning approach.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27569526/",
+   "date": "2026-12-16",
+   "reason": "ML prognostic model without external replication or service use",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27304831",
+   "title": "Metformin for Clozapine Associated Obesity: A Systematic Review and Meta-Analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27304831/",
+   "date": "2026-12-16",
+   "reason": "Metformin for clozapine weight gain is already standard practice; not novel",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26720504",
+   "title": "Housing First for People With Severe Mental Illness Who Are Homeless: A Review of the Research and Findings From the At Home-Chez soi Demonstration Project.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26720504/",
+   "date": "2026-12-16",
+   "reason": "Review of At Home/Chez Soi; housing-first lesson is well known and not a clinician-level change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26620289",
+   "title": "A Multiple-City RCT of Housing First With Assertive Community Treatment for Homeless Canadians With Serious Mental Illness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26620289/",
+   "date": "2026-12-16",
+   "reason": "Housing First RCT; strong but well known and depends on housing funding, scores under threshold",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26240748",
+   "title": "Clozapine prescribing in the UK: views and experience of consultant psychiatrists.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26240748/",
+   "date": "2026-12-16",
+   "reason": "Attitude survey on clozapine prescribing",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25847276",
+   "title": "Therapist competence in global mental health: Development of the ENhancing Assessment of Common Therapeutic factors (ENACT) rating scale.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25847276/",
+   "date": "2026-12-16",
+   "reason": "Therapist competence scale development; no patient outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25376977",
+   "title": "\"Schizophrenia past clozapine\": reasons for clozapine discontinuation, mortality, and alternative antipsychotic prescribing.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25376977/",
+   "date": "2026-12-16",
+   "reason": "Descriptive record review of clozapine discontinuation; no change evaluated",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25089962",
+   "title": "Acceptability and feasibility of using non-specialist health workers to deliver mental health care: stakeholder perceptions from the PRIME district sites in Ethiopia, India, Nepal, South Africa, and Uganda.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25089962/",
+   "date": "2026-12-16",
+   "reason": "Qualitative pre-implementation stakeholder views",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24535333",
+   "title": "First-episode psychosis and disengagement from treatment: a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24535333/",
+   "date": "2026-12-16",
+   "reason": "Review of disengagement predictors in FEP; no intervention tested",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24409157",
+   "title": "A systematic review of cognitive function in first-episode psychosis, including a discussion on childhood trauma, stress, and inflammation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24409157/",
+   "date": "2026-12-16",
+   "reason": "Review of cognition in FEP; not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24161092",
+   "title": "The acceptability and feasibility of task-sharing for mental healthcare in low and middle income countries: a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24161092/",
+   "date": "2026-12-16",
+   "reason": "Review of task-sharing acceptability; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23543537",
+   "title": "Consumer-providers of care for adult clients of statutory mental health services.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23543537/",
+   "date": "2026-12-16",
+   "reason": "Cochrane evidence that peer workers in case management roles match professional outcomes, with a small fall in crisis use",
+   "outcome": "accepted",
+   "cid": "LIT-23543537"
+  },
+  {
+   "id": "lit-22029430",
+   "title": "Problem-solving therapy for depression and common mental disorders in Zimbabwe: piloting a task-shifting primary mental health care intervention in a population with a high prevalence of people living with HIV.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22029430/",
+   "date": "2026-12-16",
+   "reason": "Uncontrolled pilot of the Friendship Bench; the lay-worker PST lesson is already held",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-21208860",
+   "title": "Effect of Wellness Recovery Action Plan (WRAP) participation on psychiatric symptoms, sense of hope, and recovery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21208860/",
+   "date": "2026-12-16",
+   "reason": "Small quasi-experimental WRAP study; peer recovery workbook lesson already held",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-20927766",
+   "title": "Intensive case management for severe mental illness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20927766/",
+   "date": "2026-12-16",
+   "reason": "Earlier version of ICM Cochrane review; reviewer excluded this lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-20859108",
+   "title": "Strategies for addressing adherence problems in patients with serious and persistent mental illness: recommendations from the expert consensus guidelines.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20859108/",
+   "date": "2026-12-16",
+   "reason": "Expert consensus reprint on adherence; no new service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19573499",
+   "title": "Intervention in individuals at ultra-high risk for psychosis: a review and future directions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19573499/",
+   "date": "2026-12-16",
+   "reason": "Narrative review of UHR interventions",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-17329462",
+   "title": "The effectiveness of assertive community treatment for homeless populations with severe mental illness: a meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17329462/",
+   "date": "2026-12-16",
+   "reason": "ACT for homeless meta-analysis; well-known lesson, housing-model dependent",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-16543298",
+   "title": "The REACT study: randomised evaluation of assertive community treatment in north London.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16543298/",
+   "date": "2026-12-16",
+   "reason": "REACT ACT vs CMHT null trial; sits in the intensive community treatment cluster the reviewer rejected",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-16518132",
+   "title": "Augmentation strategies of clozapine with antipsychotics in the treatment of ultraresistant schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16518132/",
+   "date": "2026-12-16",
+   "reason": "Review of clozapine augmentation with no conclusion",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-15992396",
+   "title": "The impact of substance use disorders on clinical outcome in 643 patients with first-episode psychosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15992396/",
+   "date": "2026-12-16",
+   "reason": "Record review of substance use in FEP; integrated-care lesson is standard",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-15961125",
+   "title": "Evaluation of the role of P-glycoprotein in the uptake of paroxetine, clozapine, phenytoin and carbamazapine by bovine retinal endothelial cells.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15961125/",
+   "date": "2026-12-16",
+   "reason": "Basic pharmacology in bovine cells",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-15739191",
+   "title": "Clozapine reduces GLT-1 expression and glutamate uptake in astrocyte cultures.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15739191/",
+   "date": "2026-12-16",
+   "reason": "Basic science in astrocyte cultures",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0568",
+   "title": "Prevention of Future Deaths report 2024-0568 (Sunderland)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-hurst-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Liaison and diversion assessment in custody was too thin for the officer deciding release; transferable to QLD watch-house and court liaison work",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0568"
+  },
+  {
+   "id": "pfd-2024-0559",
+   "title": "Prevention of Future Deaths report 2024-0559 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leslie-swindells-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Corroborates unqualified staff assessing a deteriorating patient; adds telephone review and unclear role scope",
+   "outcome": "merged: same lesson as PFD-2026-0222",
+   "cid": "PFD-2026-0222"
+  },
+  {
+   "id": "pfd-2024-0550",
+   "title": "Prevention of Future Deaths report 2024-0550 (Leicester and South Leicestershire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-sleaford-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Prison-only first aid and cell entry concerns",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0549",
+   "title": "Prevention of Future Deaths report 2024-0549 (North Yorkshire and York)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-dulling-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Corroborates acting on a family's report of escalating risk; crisis line told the carer only to call police",
+   "outcome": "merged: same lesson as PFD-2026-0020",
+   "cid": "PFD-2026-0020"
+  },
+  {
+   "id": "pfd-2024-0548",
+   "title": "Prevention of Future Deaths report 2024-0548 (Herefordshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caroline-staite-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Vague concerns about voluntary-sector referral procedures",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0546",
+   "title": "Prevention of Future Deaths report 2024-0546 (Liverpool and the Wirral)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-chase-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Veteran service resourcing; no clinician-level lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0544",
+   "title": "Prevention of Future Deaths report 2024-0544 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bethany-langton-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Regulatory concern about online sale of a lethal substance; online means research already held",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0543",
+   "title": "Prevention of Future Deaths report 2024-0543 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/locket-williams-prevention-of-future-deaths-report/",
+   "date": "2026-12-16",
+   "reason": "Counterweight to dropping low/medium/high risk ratings: keep a visible suicide-risk alert and say suicide in the safety plan",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0543"
+  }
+ ],
+ "queue": [
   {
    "id": "lit-38279909",
    "source": "lit",
@@ -17719,86 +17965,6 @@
    "year": "2024",
    "journal": null,
    "preview": "Concern 1\n\nThe “Special Educational Needs and Disability Code of Practice: 0 to 25 years”, which was issued by the Department for Education and the Department of Health and Social Care, provides statutory guidance for organisations which work with and support children and young people who have special educational needs or disabilities. The Code indicates that Local Authorities must carry out their functions with a view to identifying all the children and young people in their area who have or may have SEN or who have or may have a disability (Section 22 of the Children and Families Act 2014). At the inquest hearing, I heard that such children and young people must be identified as soon as po",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0543",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0543 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/locket-williams-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Concern 1\n\nThe evidence at the inquest hearing revealed that, at the time of [name]’s death, there were no psychiatric in-patient beds available for children in Surrey. It was recognised in the evidence that sending children out of the County, and sometimes to hospitals at a great distance away from their home, may be detrimental to their overall welfare, including their suicide risk, and may militate against their admission at all.\n\nAt the prevention of future deaths hearing, I was told that a new, 12-bedded, unit named Emerald Place has since been opened by the Trust in partnership with a private provider. However, a concern about the level of in-county psychiatric in-patient beds for chil",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0544",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0544 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bethany-langton-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. The continued ease of availability of [REDACTED] to members of the public.\n\nThe substance is lethal when ingested, even in relatively small quantities. Its use in suicide is increasing. The substance is readily available to purchase online without the need for any explanation of the purchaser’s intended use for the substance, or an end user certificate/licence to track where it is being distributed.\n\n2. Lack of awareness amongst businesses that the substance is being obtained for this purpose.\n\nThe company who supplied Beth with the [REDACTED] used in her death had no idea that the substance might be sourced by individuals for this purpose. Had they been aware of the risk, they would like",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0546",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0546 (Liverpool and the Wirral)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-chase-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The lack of mental health/alcoholism/addiction support, treatment and therapy provided to veterans whilst they are:\n\n1. Serving within the armed forces.\n2. Undergoing intensive combat training whilst serving within the armed forces.\n3. When they are released from the armed forces.\n\nThe availability of resources appears to be extremely limited with some ex-veterans having to wait 18 months before a place is available.",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0548",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0548 (Herefordshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caroline-staite-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) The Neighbourhood Mental Health Team should ensure that their procedures are sufficiently robust regarding the sifting of clients for consideration by Mind.\n\n(2) The procedure for the return of patients from Mind to the care of the Neighbourhood Mental Health Team should be transparent and encouraged if the Mind worker feels that is appropriate.\n\n(3) If so requested by the Mind worker the patient should be returned to the care of the Neighbourhood Mental Health Team and the involvement of the Mind worker discontinued.",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0549",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0549 (North Yorkshire and York)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-dulling-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "In respect of Tees Esk and Wear Valley NHS Foundation Trust -\n\n1. I heard evidence that on [date], the day after Mr [name] had been assessed at home by two members of the Crisis Team, his wife contacted the All Age Crisis Line number she had been given. She spoke to a clinician from the Crisis Team and reported that she and her husband were outside their home address, he was angry and distressed and she needed help. The advice given to Mrs [name] was to call the police if she was concerned for her safety. Mrs [name] ended the call frustrated at the lack of practical advice and assistance.\n\n2. Mr [name] had been deemed to present a risk of harm to himself and others when assessed ",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0550",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0550 (Leicester and South Leicestershire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-sleaford-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1) Evidence was heard that the majority of those prison officers who had commenced in their roles prior to 2018 had no first aid/basic life-saving skills and no ability/training in undertaking cardiopulmonary resuscitation (‘CPR’). Officers who had completed prison officer training between approximately [date] and [date] did have first aid training, but there had been no refresher training, subsequently, for that cohort.\n\n2) Evidence was heard that after [date], basic first aid training (including CPR training) has been omitted from the foundation training programme for those training to be prison officers, meaning that NO new prison officers will have first aid/related training.",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0559",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0559 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leslie-swindells-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. The inquest heard evidence that the practitioner who saw Mr [name] had very limited training in mental health and was employed in a role described as a mental health assistant practitioner. The evidence was that there was limited understanding of the scope of their role by GPs and what was covered by the term routine mental health appointments.\n\n2. In Mr [name]' case the evidence was that he should never have had a review undertaken by someone with such a limited an understanding of mental health and that lack of understanding of mental health meant that the practitioner did not recognise the level of risk Mr [name] posed.\n\n3. The appointment had been booked via the reception tea",
-   "harvested": "2026-12-15"
-  },
-  {
-   "id": "pfd-2024-0568",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0568 (Sunderland)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-hurst-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "At the Inquest I heard evidence that, following [name]’s arrest, concerns were expressed by police officers involved in the investigation as to his mental health, and by [name]’s sister as to his risk of ending his own life. These concerns were repeated by [name]’s sister to the Criminal Justice Liaison and Diversion Service (CJLD) prior to his assessment. The evidence was that when completing the release risk assessment, the custody sergeant had been greatly assisted by the information recorded on the electronic custody record regarding the concerns that led to the mental health assessment and the assessment itself, in addition to the custody sergeant’s own observations. The evidence highlighted ",
    "harvested": "2026-12-15"
   }
  ]

@@ -1,0 +1,481 @@
+[
+ {
+  "id": "lit-36396756",
+  "keep": false,
+  "reason": "Scoping review of peer worker roles; no actionable change or outcome"
+ },
+ {
+  "id": "lit-36073709",
+  "keep": false,
+  "reason": "Narrative review of psychiatric paradigms; no service change"
+ },
+ {
+  "id": "lit-35650562",
+  "keep": false,
+  "reason": "Peer worker wellbeing over 12 months; no service outcome or copyable change"
+ },
+ {
+  "id": "lit-34334095",
+  "keep": false,
+  "reason": "Umbrella review of primary care task shifting, not mental-health specific or actionable"
+ },
+ {
+  "id": "lit-34222796",
+  "keep": false,
+  "reason": "Qualitative barriers to peer work; no outcome"
+ },
+ {
+  "id": "lit-34137149",
+  "keep": false,
+  "reason": "Discussion paper on professionalisation of lived experience roles"
+ },
+ {
+  "id": "lit-34132736",
+  "keep": false,
+  "reason": "Meta-analysis of neurocognition in CHR-P; not a service change"
+ },
+ {
+  "id": "lit-33501659",
+  "keep": false,
+  "reason": "Descriptive registry data on UK clozapine underuse; no change evaluated"
+ },
+ {
+  "id": "lit-32357903",
+  "keep": false,
+  "reason": "Trial protocol without results"
+ },
+ {
+  "id": "lit-31106671",
+  "keep": false,
+  "reason": "Qualitative study of peer worker integration; no outcome"
+ },
+ {
+  "id": "lit-30922102",
+  "keep": false,
+  "reason": "Pharmacogenomic GWAS; no service or prescribing change tested"
+ },
+ {
+  "id": "lit-28423216",
+  "keep": false,
+  "reason": "Qualitative staff views on peer role"
+ },
+ {
+  "id": "lit-28355424",
+  "keep": true,
+  "reason": "Registry evidence that ARMS clinics catch only ~5% of eventual psychosis in secondary care; directly challenges how early psychosis services find cases",
+  "type": "pearl",
+  "title": "Do not rely on at-risk mental state clinics to catch most emerging psychosis",
+  "lesson": "In a register of about 91,000 secondary mental health care patients with a first non-psychotic diagnosis, the 6-year psychosis risk was about 3%, roughly five times the local population risk. Patients designated at-risk mental state accounted for only about 5% of later transitions to psychosis. A simple transdiagnostic calculator using index diagnosis, age, sex and ethnicity was externally validated to flag who in the wider caseload needs an at-risk assessment.",
+  "setting": "Secondary mental health care, South London, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "early-psychosis",
+   "service"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "ARMS designation captured only a small share of transitions",
+    "quote": "The ARMS designation accounted only for a small proportion of transitions to psychosis (n = 52 of 1001; 5.19% in the derivation data set), indicating the need for transdiagnostic prediction of psychosis in secondary mental health care."
+   },
+   {
+    "point": "Six-year psychosis risk across the secondary care caseload",
+    "quote": "The overall 6-year risk of psychosis in secondary mental health care was 3.02 (95% CI, 2.88-3.15), which is higher than the 6-year risk in the local general population (0.62)."
+   }
+  ],
+  "qld_transferability": "QLD early psychosis services rely on referral into at-risk streams; the finding argues for screening adult and youth community caseloads transdiagnostically. The calculator was derived in a London population and needs local validation before use.",
+  "cluster": "early psychosis detection",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-28102908",
+  "keep": false,
+  "reason": "Commentary on eating disorder treatment gaps"
+ },
+ {
+  "id": "lit-28067944",
+  "keep": false,
+  "reason": "ICM Cochrane review; same lesson as LIT-17631513 which reviewer excluded"
+ },
+ {
+  "id": "lit-27837602",
+  "keep": true,
+  "reason": "RCT corroborating lay-worker brief problem-solving therapy in primary care",
+  "type": "pearl",
+  "title": "Train lay health workers to deliver five-session Problem Management Plus in primary care",
+  "lesson": "In a conflict-affected area of Pakistan, lay health workers delivered five weekly 90-minute sessions combining problem solving, behavioural activation, social support and stress management to 346 distressed primary care attendees. At 3 months HADS anxiety and depression scores were each about 3 points lower than enhanced usual care, with gains in PTSD symptoms and function.",
+  "setting": "Primary care centres, conflict-affected Pakistan",
+  "countries": [],
+  "country_text": "Pakistan",
+  "themes": [
+   "task-shifting",
+   "psychotherapy"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Five lay-delivered sessions",
+    "quote": "Lay health workers administered 5 weekly 90-minute individual sessions that included empirically supported strategies of problem solving, behavioral activation, strengthening social support, and stress management."
+   },
+   {
+    "point": "Clinically significant symptom reductions",
+    "quote": "Among adults impaired by psychological distress in a conflict-affected area, lay health worker administration of a brief multicomponent intervention based on established behavioral strategies, compared with enhanced usual care, resulted in clinically significant reductions in anxiety and depressive symptoms at 3 months."
+   }
+  ],
+  "qld_transferability": "Relevant to refugee and asylum-seeker services and remote QLD where clinicians are scarce; PM+ is WHO-manualised so adoption is feasible. Supervision structures would need to be funded.",
+  "cluster": "lay worker psychological therapy",
+  "same_as": "LIT-28027368",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-27720402",
+  "keep": true,
+  "reason": "Meta-analysis shows fasting glucose misses the glycaemic abnormality present in drug-naive FEP; changes how baseline screening is done",
+  "type": "pearl",
+  "title": "Screen first-episode psychosis with glucose tolerance, not fasting glucose alone",
+  "lesson": "Across 12 case-control studies (1137 participants), antipsychotic-naive first-episode psychosis was associated with insulin resistance and impaired glucose tolerance (odds ratio about 5.4 for IGT) but not with any difference in fasting plasma glucose. A baseline fasting glucose alone will therefore look normal in many patients who already have prediabetic physiology before any antipsychotic is started.",
+  "setting": "First-episode psychosis, international case-control studies",
+  "countries": [],
+  "country_text": "International (meta-analysis)",
+  "themes": [
+   "early-psychosis",
+   "physical"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "IGT and insulin resistance raised, fasting glucose not",
+    "quote": "Pooled analyses found first-episode psychosis to be related to insulin resistance (mean difference 0·30 [95% CI 0·18 to 0·42]), impaired glucose tolerance (mean difference 1·31 [0·37 to 2·25]), and the number of patients with impaired glucose tolerance (odds ratio 5·44 [2·63 to 11·27]), but not fasting plasma glucose (mean difference 0·03 mmol/L [-0·04 to 0·09])."
+   }
+  ],
+  "qld_transferability": "QLD early psychosis baseline bloods usually rely on fasting glucose and lipids; adding HbA1c or an OGTT at baseline is cheap and fits existing metabolic monitoring. Contributing studies carried some risk of bias, so this sharpens screening rather than changing treatment.",
+  "cluster": "metabolic screening in first-episode psychosis",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-27569526",
+  "keep": false,
+  "reason": "ML prognostic model without external replication or service use"
+ },
+ {
+  "id": "lit-27304831",
+  "keep": false,
+  "reason": "Metformin for clozapine weight gain is already standard practice; not novel"
+ },
+ {
+  "id": "lit-26720504",
+  "keep": false,
+  "reason": "Review of At Home/Chez Soi; housing-first lesson is well known and not a clinician-level change"
+ },
+ {
+  "id": "lit-26620289",
+  "keep": false,
+  "reason": "Housing First RCT; strong but well known and depends on housing funding, scores under threshold"
+ },
+ {
+  "id": "lit-26240748",
+  "keep": false,
+  "reason": "Attitude survey on clozapine prescribing"
+ },
+ {
+  "id": "lit-25847276",
+  "keep": false,
+  "reason": "Therapist competence scale development; no patient outcome"
+ },
+ {
+  "id": "lit-25376977",
+  "keep": false,
+  "reason": "Descriptive record review of clozapine discontinuation; no change evaluated"
+ },
+ {
+  "id": "lit-25089962",
+  "keep": false,
+  "reason": "Qualitative pre-implementation stakeholder views"
+ },
+ {
+  "id": "lit-24535333",
+  "keep": false,
+  "reason": "Review of disengagement predictors in FEP; no intervention tested"
+ },
+ {
+  "id": "lit-24409157",
+  "keep": false,
+  "reason": "Review of cognition in FEP; not a service change"
+ },
+ {
+  "id": "lit-24161092",
+  "keep": false,
+  "reason": "Review of task-sharing acceptability; no outcome"
+ },
+ {
+  "id": "lit-23543537",
+  "keep": true,
+  "reason": "Cochrane evidence that peer workers in case management roles match professional outcomes, with a small fall in crisis use",
+  "type": "practice-point",
+  "title": "Peer workers in case manager roles match professionals and slightly cut crisis use",
+  "lesson": "A Cochrane review of 11 RCTs (2796 people) found that consumer-providers working in statutory services, mostly in case management roles, achieved client quality of life, symptom, admission and length-of-stay outcomes no different from professionals in the same roles. Clients of teams involving consumer-providers used crisis and emergency services slightly less (SMD -0.34), and consumer-providers spent more time face to face with clients. No harms were reported.",
+  "setting": "Statutory community mental health services, mostly United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States (Cochrane review)",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Outcomes equivalent to professionals in the same role",
+    "quote": "Involving consumer-providers in mental health teams results in psychosocial, mental health symptom and service use outcomes for clients that were no better or worse than those achieved by professionals employed in similar roles, particularly for case management services."
+   },
+   {
+    "point": "Small reduction in crisis service use",
+    "quote": "There was a small reduction in crisis and emergency service use for clients receiving care involving consumer-providers (SMD -0.34 (95%CI -0.60 to -0.07)."
+   }
+  ],
+  "qld_transferability": "QLD HHSs already employ lived experience workers but rarely in case-carrying roles; this supports piloting peer case management within MHA 2016 obligations held by an authorised clinician. Evidence quality is moderate to low and mostly US.",
+  "cluster": "peer workforce models",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-22029430",
+  "keep": false,
+  "reason": "Uncontrolled pilot of the Friendship Bench; the lay-worker PST lesson is already held"
+ },
+ {
+  "id": "lit-21208860",
+  "keep": false,
+  "reason": "Small quasi-experimental WRAP study; peer recovery workbook lesson already held"
+ },
+ {
+  "id": "lit-20927766",
+  "keep": false,
+  "reason": "Earlier version of ICM Cochrane review; reviewer excluded this lesson"
+ },
+ {
+  "id": "lit-20859108",
+  "keep": false,
+  "reason": "Expert consensus reprint on adherence; no new service change"
+ },
+ {
+  "id": "lit-19573499",
+  "keep": false,
+  "reason": "Narrative review of UHR interventions"
+ },
+ {
+  "id": "lit-17329462",
+  "keep": false,
+  "reason": "ACT for homeless meta-analysis; well-known lesson, housing-model dependent"
+ },
+ {
+  "id": "lit-16543298",
+  "keep": false,
+  "reason": "REACT ACT vs CMHT null trial; sits in the intensive community treatment cluster the reviewer rejected"
+ },
+ {
+  "id": "lit-16518132",
+  "keep": false,
+  "reason": "Review of clozapine augmentation with no conclusion"
+ },
+ {
+  "id": "lit-15992396",
+  "keep": false,
+  "reason": "Record review of substance use in FEP; integrated-care lesson is standard"
+ },
+ {
+  "id": "lit-15961125",
+  "keep": false,
+  "reason": "Basic pharmacology in bovine cells"
+ },
+ {
+  "id": "lit-15739191",
+  "keep": false,
+  "reason": "Basic science in astrocyte cultures"
+ },
+ {
+  "id": "pfd-2024-0568",
+  "keep": true,
+  "reason": "Liaison and diversion assessment in custody was too thin for the officer deciding release; transferable to QLD watch-house and court liaison work",
+  "type": "pitfall",
+  "title": "Write the custody mental health assessment for the officer who decides release",
+  "lesson": "A man with schizophrenia and past suicide attempts was assessed by a criminal justice liaison service after an arrest following a family bereavement, found fit for interview and release, and died by suicide within two days. Police and his sister had raised suicide concerns, but the custody record held little of those concerns and almost no reasoning for the liaison conclusion, so the custody officer completing the release risk assessment worked from an incomplete picture.",
+  "setting": "Police custody liaison and diversion service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The custody record lacked the concerns and history behind the referral",
+    "quote": "I am concerned that the information on the electronic custody record was inadequate and lacked detail regarding the concerns for the detained person’s mental health, as identified by police officers and family, including the risk of suicide, the content of notes found and the detained person’s history of suicidal ideation and previous engagement with mental health services."
+   },
+   {
+    "point": "The liaison clinician's reasoning was not recorded",
+    "quote": "In addition, I am concerned that the record also lacked a detailed analysis of those concerns by CJLD and comprehensive reasoning for the assessment conclusion."
+   }
+  ],
+  "qld_transferability": "QLD watch-house and court liaison clinicians assess people whose release is decided by police; recording the family and officer concerns, the suicide history and the reasoning in the shared record is directly transferable. Release from custody after a bereavement-related arrest is a recognisable high-risk window.",
+  "cluster": "custody and court liaison",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0559",
+  "keep": true,
+  "reason": "Corroborates unqualified staff assessing a deteriorating patient; adds telephone review and unclear role scope",
+  "type": "pitfall",
+  "title": "Do not let staff with minimal mental health training assess a deteriorating patient by phone",
+  "lesson": "A man stable on olanzapine and venlafaxine relapsed with paranoia; his family rang the GP practice, and he was booked two days later by reception with a mental health assistant practitioner who assessed him by phone, did not explore suicidal ideation, gave no safety-netting and never sent the planned referral. He died by suicide within a week. GPs did not understand the limits of the role and supervision was undefined.",
+  "setting": "General practice mental health assistant practitioner, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Lack of training meant the risk was not recognised",
+    "quote": "In Mr Swindells' case the evidence was that he should never have had a review undertaken by someone with such a limited an understanding of mental health and that lack of understanding of mental health meant that the practitioner did not recognise the level of risk Mr Swindells posed."
+   },
+   {
+    "point": "Most reviews were by telephone despite being harder to assess",
+    "quote": "The inquest was told that approximately 80% of the practitioner’s mental health reviews took place in this way although it was accepted in evidence that it was far more challenging to assess an individual’s mental health via telephone than face to face."
+   }
+  ],
+  "qld_transferability": "The specific role is UK primary care, but QLD services increasingly use non-clinical and assistant roles in intake and phone triage; the lesson about defining scope, supervision and escalation transfers.",
+  "cluster": "risk assessment ownership",
+  "same_as": "PFD-2026-0222",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0550",
+  "keep": false,
+  "reason": "Prison-only first aid and cell entry concerns"
+ },
+ {
+  "id": "pfd-2024-0549",
+  "keep": true,
+  "reason": "Corroborates acting on a family's report of escalating risk; crisis line told the carer only to call police",
+  "type": "pitfall",
+  "title": "When a carer calls the crisis line mid-escalation, reassess risk and give practical options",
+  "lesson": "A day after a crisis team judged a man with dementia and Parkinson's disease a risk to himself and others, his wife rang the crisis line from outside their home saying he was angry and distressed. She was told only to call police if worried for her safety. The call did not establish whether risk had risen enough to consider detention or emergency intervention, or advise on ambulance or hospital options.",
+  "setting": "All-age crisis line, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The call neither reassessed risk nor gave practical options",
+    "quote": "My concern is that the call did not establish whether this risk had increased, such that Mental Health Act detention or other emergency intervention should be considered, nor offer practical advice to Mrs Dulling about taking her husband to an acute hospital or calling an ambulance, nor explain what assistance it was considered or anticipated could be provided by the police."
+   }
+  ],
+  "qld_transferability": "1300 MH CALL and acute care team phone triage in QLD face the same calls; scripting a risk re-check and concrete options for carers transfers directly.",
+  "cluster": "family collateral and information sharing",
+  "same_as": "PFD-2026-0020",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0548",
+  "keep": false,
+  "reason": "Vague concerns about voluntary-sector referral procedures"
+ },
+ {
+  "id": "pfd-2024-0546",
+  "keep": false,
+  "reason": "Veteran service resourcing; no clinician-level lesson"
+ },
+ {
+  "id": "pfd-2024-0544",
+  "keep": false,
+  "reason": "Regulatory concern about online sale of a lethal substance; online means research already held"
+ },
+ {
+  "id": "pfd-2024-0543",
+  "keep": true,
+  "reason": "Counterweight to dropping low/medium/high risk ratings: keep a visible suicide-risk alert and say suicide in the safety plan",
+  "type": "pitfall",
+  "title": "When you drop risk tiers, keep a visible suicide alert and name suicide in safety plans",
+  "lesson": "A CAMHS patient with repeated suicide attempts waited months for CBT and died by suicide; the service had underestimated the risk. The trust then replaced low/medium/high ratings with narrative formulation, but the coroner warned that without an obvious record alert clinicians who do not read the narrative will miss the risk. Safety plans that let a young person write 'distress' instead of 'suicide' may fail to tell family and teachers what the risk is. CAMHS staff also did not reliably attend child protection core group meetings.",
+  "setting": "Child and adolescent mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "A suicide alert is compatible with abandoning risk tiers",
+    "quote": "It was accepted in the evidence that an alert for a risk of suicide could be included in a child’s record without undermining the move away from the three-tier classification of that risk as low, medium or high."
+   },
+   {
+    "point": "Euphemisms in safety plans can hide the risk from supporting adults",
+    "quote": "To the extent that part of the purpose of the My Safety Plan is to enable the child to communicate their risk of suicide and thereby receive help to stay safe, I am concerned that by substituting the word “distress” for “suicide”, some plans may not refer to suicide and may not therefore ensure that the nature of the risk is clearly conveyed to those from whom the child may seek support, and to the responsible adults in their life."
+   }
+  ],
+  "qld_transferability": "QLD services moving to formulation-based risk documentation in CIMHA face the same gap; a simple alert flag and plain language in youth safety plans are cheap fixes.",
+  "cluster": "safety planning quality",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ }
+]
