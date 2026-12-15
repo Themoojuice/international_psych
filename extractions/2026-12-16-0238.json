@@ -477,5 +477,617 @@
    "surprising": 4,
    "transferable": 4
   }
+ },
+ {
+  "id": "pfd-2024-0542",
+  "keep": false,
+  "reason": "Education funding and school safeguarding-file transfer; no mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0541",
+  "keep": false,
+  "reason": "Prison mental health in-reach; prison-only setting"
+ },
+ {
+  "id": "pfd-2024-0539",
+  "keep": false,
+  "reason": "Concerns too vague (observations need review, oxygen cylinder ran out)"
+ },
+ {
+  "id": "pfd-2024-0537",
+  "keep": false,
+  "reason": "AMHP referral-route problem specific to English structures; weak transfer to QLD"
+ },
+ {
+  "id": "pfd-2024-0535",
+  "keep": false,
+  "reason": "Vague documentation and training concerns"
+ },
+ {
+  "id": "pfd-2024-0532",
+  "keep": true,
+  "reason": "Psychosis in frontal lobe epilepsy fell between mental health and neurology; EI referral rejected despite clear psychosis; ended in homicide",
+  "type": "pitfall",
+  "title": "Manage psychosis in epilepsy jointly with neurology, and do not bounce it from early psychosis",
+  "lesson": "A young adult with drug-resistant frontal lobe epilepsy and known postictal psychosis deteriorated over two years, voiced thoughts of killing someone, and later killed both parents. Referrals bounced between the access team, IAPT, GP and neurology; the neurologist was not told of crisis contacts; the consultant review of starting an antipsychotic alongside antiseizure medication never happened; and early intervention rejected him despite documented psychosis. A later GP referral for paranoia and suicidal ideation was screened as routine.",
+  "setting": "Community mental health access, home treatment and early intervention, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "organic",
+   "early-psychosis",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Services never linked the epilepsy and the psychosis",
+    "quote": "There was a lack of communication between services about the relationship between the diagnosis of epilepsy and the psychotic symptoms experienced by the person responsible for the deaths."
+   },
+   {
+    "point": "Neurology was left out after a crisis presentation",
+    "quote": "He was referred to the Home Treatment Team, but his consultant neurologist was not informed."
+   },
+   {
+    "point": "Early intervention rejected him despite clear psychosis",
+    "quote": "On 4 May 2022 a referral to the Early Intervention Service was rejected as not meeting the criteria for first episode psychosis, despite clear evidence of psychosis in the assessment by the Liaison Psychiatry Team on 29 April 2022 and in subsequent contacts with the Home Treatment Team."
+   }
+  ],
+  "qld_transferability": "QLD early psychosis and acute care teams also apply 'primary psychosis' criteria that can exclude epilepsy-related psychosis. A named consultant owning the antipsychotic decision with neurology, and copying the neurologist into crisis contacts, transfers directly.",
+  "cluster": "epilepsy and psychosis",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0524",
+  "keep": false,
+  "reason": "Diffuse multi-agency concerns (policing, repatriation, GP list removal); no single transferable action"
+ },
+ {
+  "id": "pfd-2024-0522",
+  "keep": false,
+  "reason": "Police mental health triage funding; police-only"
+ },
+ {
+  "id": "pfd-2024-0516",
+  "keep": false,
+  "reason": "Custody release concern too general; reconsider MHA assessment before release is not a specific action"
+ },
+ {
+  "id": "pfd-2024-0515",
+  "keep": true,
+  "reason": "Corroborates disengagement as a clinical signal: 31 failed encounters and 12 failed home visits without a welfare check",
+  "type": "pitfall",
+  "title": "Request a welfare check when repeated home visits and calls fail",
+  "lesson": "A woman living alone with schizophrenia, recurrent depression and multiple medical conditions had no contact with her GP or rehabilitation team for about nine months, with 31 failed GP mental health review encounters and, after a caseload review, 12 unsuccessful home visits and 6 failed calls. Her care coordinator had left and she waited unallocated. No welfare check was requested of housing or police until neighbours raised concern, by which time she had been dead for months.",
+  "setting": "Community rehabilitation team and general practice, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Repeated failed contacts were logged but not escalated",
+    "quote": "After a review on 29 December 2023 there were then 12 unsuccessful home visits and 6 failed telephone attempts."
+   },
+   {
+    "point": "No welfare check was requested",
+    "quote": "Despite this, no welfare check was undertaken, nor any request for a welfare made to her housing officer or police, until neighbours raised concerns on 14 May 2024."
+   }
+  ],
+  "qld_transferability": "QLD community teams carry unallocated and hard-to-engage clients too; a rule that a set number of failed visits triggers a police or housing welfare check transfers directly.",
+  "cluster": "disengagement as risk",
+  "same_as": "PFD-2026-0210",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0514",
+  "keep": false,
+  "reason": "English bed shortage and section 2 detention mechanics; not transferable"
+ },
+ {
+  "id": "pfd-2024-0511",
+  "keep": false,
+  "reason": "Police training concerns; police-only"
+ },
+ {
+  "id": "pfd-2024-0500",
+  "keep": false,
+  "reason": "Bridge barrier estates concern"
+ },
+ {
+  "id": "pfd-2024-0499",
+  "keep": true,
+  "reason": "Home treatment discharged to a therapy service whose exclusion criteria rejected recent attempters; then a wrong discharge letter",
+  "type": "pitfall",
+  "title": "Check the receiving therapy service will accept a recent attempter before discharging to it",
+  "lesson": "After a serious hanging attempt a young man was discharged from home treatment with a referral to talking therapies, which refused him because its stability criteria excluded anyone with a suicide attempt or serious self-harm in the previous 3 months. The home treatment team did not know this rule. He was later discharged from the community team without MDT review and sent a letter wrongly saying psychological help was not provided there; he withdrew and died by suicide.",
+  "setting": "Home treatment, talking therapies and community mental health team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service",
+   "psychotherapy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The therapy service excluded recent attempters, unknown to the referrer",
+    "quote": "One of the criteria for stability was that the individual should not have attempted suicide or serious self-harm for 3 months."
+   },
+   {
+    "point": "Inconsistent definitions of stability along the pathway",
+    "quote": "I am concerned that the lack of shared understanding and definition of ‘stability’ for patients along the talking therapies pathway creates a risk of future deaths."
+   }
+  ],
+  "qld_transferability": "QLD acute care teams often step patients down to PHN-funded psychology or NGO programs that exclude recent suicide attempts; confirming acceptance before discharge, and checking discharge letters for accuracy, transfers directly.",
+  "cluster": "gatekeeping and exclusion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0498",
+  "keep": false,
+  "reason": "Diffuse police and safeguarding information-sharing concerns; no single clinical action"
+ },
+ {
+  "id": "pfd-2024-0493",
+  "keep": true,
+  "reason": "Crisis service had an upper age cut-off of 65; family and GP were sent to a service that refused her",
+  "type": "pitfall",
+  "title": "Remove upper age cut-offs from crisis services",
+  "lesson": "A woman over 65 with new depression after her mother went into care took an overdose; the GP's urgent referral went a week late, and the family's calls for crisis help were refused once her age was mentioned because the crisis service only took people 65 or under. A consultant home visit was planned for the following week, but she died by suicide first. The GP had given the crisis number without knowing the age limit.",
+  "setting": "Community mental health crisis service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No crisis service for over-65s",
+    "quote": "During the course of the evidence from both family and medical witnesses it became clear that there were no adequate systems in place for providing crisis support to patients over the age of 65."
+   },
+   {
+    "point": "Referral halted on mention of age",
+    "quote": "Furthermore, the family's evidence was that when they called 101 seeking medical input and support for Ms Guest, they were told they would be referred to the crisis team but as soon as Ms Guest's age was mentioned they halted that process and said that they would not be able to refer her after all because of her age."
+   }
+  ],
+  "qld_transferability": "Some QLD HHSs split adult and older persons streams; checking that after-hours acute care response has no age gap for older adults with new-onset illness is a simple audit.",
+  "cluster": "gatekeeping and exclusion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "pfd-2024-0487",
+  "keep": false,
+  "reason": "UK triage scale response-time coding; not transferable"
+ },
+ {
+  "id": "pfd-2024-0484",
+  "keep": true,
+  "reason": "Corroborates searching after leave: patient returned intoxicated from AWOL, no recorded search, room never searched, later fatal heroin; also an unnoticed double-maximum dose",
+  "type": "pitfall",
+  "title": "Search and record the search when a detained patient returns intoxicated from leave",
+  "lesson": "A woman on a hospital order in a low secure unit returned a day late from unescorted leave under the influence of drugs and alcohol. Staff said they searched her but recorded nothing, and her room and the grounds were never searched in the nine days before she died with heroin on board; wraps were later found among her belongings. Separately, a psychotropic had been prescribed at double the stated maximum for six months without the pharmacist, nurses or MDT noticing.",
+  "setting": "Independent low secure mental health hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "substance",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No search was recorded or repeated after an intoxicated return",
+    "quote": "Despite the seriousness of the 19.4.23 incident, no searches were carried out in her room or the hospital grounds in the period following her return."
+   },
+   {
+    "point": "A dose error passed every check for six months",
+    "quote": "The MDT meetings which took place did not check the dose, or reflect upon its potential interaction with the several other medications prescribed."
+   }
+  ],
+  "qld_transferability": "Applies directly to QLD authorised mental health services and forensic units managing limited community treatment under the MHA 2016.",
+  "cluster": "ward environmental safety",
+  "same_as": "PFD-2025-0297",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0482",
+  "keep": false,
+  "reason": "Dementia social care support; no mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0467",
+  "keep": true,
+  "reason": "A crisis patient's complaint form containing a note of intent went unread into an envelope; distinct, cheap fix",
+  "type": "pitfall",
+  "title": "Have a clinician read complaint forms written by crisis patients the same day",
+  "lesson": "A woman under home treatment became agitated after an appointment, refused her taxi, and filled in a complaint form at reception that amounted to a note of intent; minutes later she was found in the waiting-area toilet with a hypoxic injury from which she later died. The trust process was for administrative staff to seal complaint forms unread and send them to another site, so the content was not seen clinically and was even missing from the serious incident investigation.",
+  "setting": "Crisis resolution and home treatment team outpatient base, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Complaint forms are sealed unread by administrative staff",
+    "quote": "I am told the administrative staff do not read complaint forms and it is the process that complaint forms are placed in an envelope without being read or considered and are sent straight to another hospital."
+   },
+   {
+    "point": "Important risk information can be missed or delayed",
+    "quote": "I am concerned that important information from a patient could be missed and there could also be a significant delay in administering treatment or intervention."
+   }
+  ],
+  "qld_transferability": "QLD services route complaints through patient liaison offices, often off site; a rule that a clinician screens any complaint or note handed in by a current crisis patient that day is simple to adopt. Bathrooms in waiting areas are a related environmental risk.",
+  "cluster": "patient communications as risk signals",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0460",
+  "keep": false,
+  "reason": "Prison IPP sentence concerns; prison-only"
+ },
+ {
+  "id": "pfd-2024-0459",
+  "keep": false,
+  "reason": "Waitlist delay with death judged unlikely preventable; concern is audit follow-up only"
+ },
+ {
+  "id": "pfd-2024-0456",
+  "keep": true,
+  "reason": "Corroborates giving family the written leave conditions; adds audit data showing about 50% compliance",
+  "type": "pitfall",
+  "title": "Give the accompanying carer the leave conditions in writing, and audit it",
+  "lesson": "A detained man with schizoaffective disorder was granted section 17 leave whose salient condition was that he must never be left alone, but leave conditions were widened on the wrong forms and never conveyed to his mother; he died during leave. The trust's audit of giving the leave form to the accompanying carer showed only 50% to 76% compliance, and a new digital system had removed the requirement for the escort to sign the form.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The mother was never told the leave conditions",
+    "quote": "At inquest, Matthew’s mother gave evidence that she was never informed of the terms upon which Matthew’s section 17 leave had been authorised by those responsible for his treatment and specifically that Matthew should never be left alone or unaccompanied whilst on section 17 leave nor was she provided with a copy of Matthew’s section 17 leave form."
+   },
+   {
+    "point": "Compliance in giving carers the leave form was low",
+    "quote": "That evidence demonstrated a 50% compliance rate in 12/2023, a 52% compliance rate in 3/2024 and a 76% compliance rate in 5/2024, with a compliance rate of 80% or above considered to be “good” by reference to the Trust’s compliance criteria."
+   }
+  ],
+  "qld_transferability": "QLD limited community treatment conditions under the MHA 2016 are often relayed verbally to family; giving the escort a written copy and auditing it transfers directly, especially as forms move into electronic systems.",
+  "cluster": "unescorted leave decisions",
+  "same_as": "PFD-2026-0111",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0453",
+  "keep": false,
+  "reason": "English housing allocation rules; not transferable"
+ },
+ {
+  "id": "pfd-2024-0449",
+  "keep": false,
+  "reason": "Serious incident review quality; no clinical action"
+ },
+ {
+  "id": "pfd-2024-0448",
+  "keep": false,
+  "reason": "National bed shortage; system-level only"
+ },
+ {
+  "id": "pfd-2024-0444",
+  "keep": true,
+  "reason": "Corroborates direct ambulance access on wards: over 30 minutes to call 999 in PICU, senior nurse still believed nurses cannot call without a doctor",
+  "type": "pitfall",
+  "title": "Any ward nurse may call an ambulance directly; do not route a collapse through seniors",
+  "lesson": "A detained woman in PICU, recently secluded, was found unresponsive and the ambulance was cancelled after doctors attributed it to oversedation. Two days later she collapsed again; staff took minutes to recognise she was unrousable, summoned the duty senior nurse by radio instead of the alarm, and over half an hour passed before an ambulance was called. More than two years on, a senior nurse told the inquest nurses would never call an ambulance without a more senior clinician's instruction.",
+  "setting": "Psychiatric intensive care unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "physical",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Over half an hour before an ambulance was called",
+    "quote": "In total, Ms Osman had been on the floor and unresponsive for over half an hour before an ambulance was called."
+   },
+   {
+    "point": "Do not assume behaviour is psychiatric",
+    "quote": "(a) CDP2 – ‘Staff should consider whether patients’ behaviour might be due to being physically unwell and not assume that this is due to their mental health condition.’"
+   }
+  ],
+  "qld_transferability": "QLD mental health units vary in whether nurses feel authorised to call 000 directly; a standing instruction, drilled, transfers directly. A first unexplained unresponsive episode in a sedated PICU patient warrants transfer, not cancellation.",
+  "cluster": "ward emergency response",
+  "same_as": "PFD-2024-0649",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0443",
+  "keep": true,
+  "reason": "Corroborates the private-to-public discharge gap: private admission discharged with no safety plan, no home treatment link and no consultant-to-consultant contact",
+  "type": "pitfall",
+  "title": "Link private inpatient discharges to public follow-up and talk consultant to consultant",
+  "lesson": "A man with bipolar disorder had two private admissions weeks apart and also NHS care. He was discharged from the second with no safety plan, no discharge risk assessment, no 48-hour call and no contact with the local home treatment team; the private outpatient consultant did not know of the second admission. There was no consultant-to-consultant communication across the private and public services before he died by suicide after an alcohol relapse.",
+  "setting": "Private psychiatric hospitals and NHS community services, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No link to the public home treatment team on discharge",
+    "quote": "There was no engagement prior to discharge with the local Home Based Treatment Team."
+   },
+   {
+    "point": "No communication between private and NHS consultants",
+    "quote": "There was a complete absence of any consultant–consultant discussions or communication, given this patient was receiving care from both the NHS and privately."
+   }
+  ],
+  "qld_transferability": "QLD has a large private inpatient sector; patients discharged from private hospitals often have no public acute care follow-up unless someone refers. Directly transferable.",
+  "cluster": "private hospital discharge",
+  "same_as": "PFD-2024-0439",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0442",
+  "keep": false,
+  "reason": "Prison investigation learning dissemination; prison-only"
+ },
+ {
+  "id": "pfd-2024-0441",
+  "keep": true,
+  "reason": "Corroborates VTE risk on psychiatric wards; adds that normalising observations do not exclude PE and immobility-only tools miss risk",
+  "type": "pitfall",
+  "title": "Do not let normalising observations reassure you after a sudden deterioration that could be PE",
+  "lesson": "A detained woman with diabetes, taking little food or fluid and refusing her diabetic medication, was judged not at VTE risk on admission because her mobility was near baseline. On day 8 her NEWS rose to 7 with an unrecordable blood pressure, then normalised on repeat, and attention went to hyperglycaemia; she arrested on day 10 from a massive PE. Observations can settle as a clot moves on, and the mobility-led tool and NICE guidance do not capture psychiatric inpatient risk.",
+  "setting": "Acute psychiatric inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The tool stops at mobility",
+    "quote": "Despite evidence to suggest that mobility is not the ultimate deciding factor of risk of DVT, the risk assessment tool as currently drafted and relied upon by clinicians would suggest that there is no further need for assessment."
+   },
+   {
+    "point": "Deranged observations can normalise as the clot passes",
+    "quote": "Based on the evidence of the expert physician, a common presentation of a clot can be a derangement in observations such as respiratory rate and heart rate, but these can normalise as the clot passes further on and the blockage eases."
+   }
+  ],
+  "qld_transferability": "QLD mental health units use similar VTE tools; treating dehydration, poor intake, catatonia-like withdrawal and hyperglycaemia as risk factors, and investigating a transient NEWS spike, transfers directly.",
+  "cluster": "physical health on mental health wards",
+  "same_as": "PFD-2025-0552",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0439",
+  "keep": true,
+  "reason": "Private inpatient discharged without referral to public home treatment, which would have accepted him; directly relevant to QLD's large private sector",
+  "type": "pitfall",
+  "title": "Refer private inpatients to public home treatment on discharge; they are still eligible",
+  "lesson": "A man admitted after a ligature attempt went to a private hospital, family-funded, because the only public bed was far away. On discharge he got only a 48-hour phone call; no referral went to the NHS home treatment team, which would have seen him face to face within 72 hours and for up to 4 weeks, and would have accepted him. Private staff misunderstood what the public team offered, and no service was sure he was entitled. He died by suicide nine days after discharge.",
+  "setting": "Private psychiatric hospital and NHS home treatment team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No referral was made to public follow-up",
+    "quote": "The court heard evidence that no referral was made to the NHS Mental Health Trust for follow up via the Home Based Treatment Team."
+   },
+   {
+    "point": "The public team would have provided face-to-face follow-up",
+    "quote": "The court heard if a referral had been made to the Home Based Treatment Team they would have conducted a face to face follow up within 72 hours and if necessary, would have remained engaged with Mr Sulzbacher for up to 4 weeks."
+   }
+  ],
+  "qld_transferability": "QLD private hospitals discharge to private psychiatrists and GPs; public acute care teams accept post-discharge referrals but rarely receive them. Agreeing a referral pathway for high-risk private discharges, and telling ED clinicians it exists when they divert to private beds, transfers directly.",
+  "cluster": "private hospital discharge",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0434",
+  "keep": false,
+  "reason": "CAMHS waiting-list resourcing; system-level only"
+ },
+ {
+  "id": "lit-43181409",
+  "keep": false,
+  "reason": "Inter-rater reliability of delirium severity ratings; research method"
+ },
+ {
+  "id": "lit-42826252",
+  "keep": false,
+  "reason": "Ethnic inequalities in IAPT outcomes; descriptive"
+ },
+ {
+  "id": "lit-42822001",
+  "keep": false,
+  "reason": "Small pre-post nursing home video feedback study, staff-perception outcomes"
+ },
+ {
+  "id": "lit-42817614",
+  "keep": false,
+  "reason": "Living lab protocol without results"
+ },
+ {
+  "id": "lit-42747775",
+  "keep": false,
+  "reason": "Population cohort of positive mental health; no service change"
+ },
+ {
+  "id": "lit-42681581",
+  "keep": false,
+  "reason": "Small cohort on COVID and dementia decline; no service change"
+ },
+ {
+  "id": "lit-42628247",
+  "keep": false,
+  "reason": "Pilot dietary trial with null mood effect"
+ },
+ {
+  "id": "lit-42617347",
+  "keep": false,
+  "reason": "Process-only aspiration KPI pilot in dementia long-term care, explicitly no outcome claims"
+ },
+ {
+  "id": "lit-42600078",
+  "keep": false,
+  "reason": "Screening compliance QI with no figures reported in abstract and no patient outcome"
+ },
+ {
+  "id": "lit-42579149",
+  "keep": false,
+  "reason": "Cohort on sleep as prodrome; no service change"
+ },
+ {
+  "id": "lit-42553526",
+  "keep": false,
+  "reason": "Orthopaedic PRO correlation study; not mental health service"
+ },
+ {
+  "id": "lit-42550043",
+  "keep": false,
+  "reason": "Oncology survivorship clinic, uncontrolled pre-post; outside mental health services"
+ },
+ {
+  "id": "lit-42503444",
+  "keep": false,
+  "reason": "Actigraphy biomarker study"
+ },
+ {
+  "id": "lit-42454741",
+  "keep": false,
+  "reason": "Process-outcome mechanism analysis in caregiver CBT"
+ },
+ {
+  "id": "lit-42413308",
+  "keep": false,
+  "reason": "Descriptive claims data on LAI initiation in Japan"
+ },
+ {
+  "id": "lit-42370774",
+  "keep": false,
+  "reason": "Mirror-image LAI cohort; regression to the mean, lesson already standard"
+ },
+ {
+  "id": "lit-42319434",
+  "keep": false,
+  "reason": "Descriptive diagnostic and prescribing trends; no service change"
+ },
+ {
+  "id": "lit-42285851",
+  "keep": false,
+  "reason": "Small PAINAD QI with no significant changes and no pain outcome gain"
+ },
+ {
+  "id": "lit-42263791",
+  "keep": false,
+  "reason": "Basic immunology of lithium"
+ },
+ {
+  "id": "lit-42157099",
+  "keep": false,
+  "reason": "Conceptual framework without outcome data"
  }
 ]
