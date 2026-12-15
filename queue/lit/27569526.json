@@ -1,0 +1,20 @@
+{
+ "id": "lit-27569526",
+ "source": "lit",
+ "url": "https://pubmed.ncbi.nlm.nih.gov/27569526/",
+ "doi": "10.1016/s2215-0366(16)30171-7",
+ "title": "Multisite prediction of 4-week and 52-week treatment outcomes in patients with first-episode psychosis: a machine learning approach.",
+ "journal": "The lancet. Psychiatry",
+ "year": "2016",
+ "affiliations": [
+  "Department of Psychiatry and Psychotherapy, Ludwig-Maximilian-University, Munich, Germany. Electronic address: Nikolaos.Koutsouleris@med.uni-muenchen.de.",
+  "Department of Psychiatry, Rudolf Magnus Institute of Neuroscience, Utrecht, Netherlands.",
+  "Department of Psychology, Yale University, New Haven, CT, USA; Centre for Outcomes Research and Evaluation, Yale-New Haven Hospital, New Haven, CT, USA."
+ ],
+ "text": "TITLE: Multisite prediction of 4-week and 52-week treatment outcomes in patients with first-episode psychosis: a machine learning approach.\n\nABSTRACT: Background At present, no tools exist to estimate objectively the risk of poor treatment outcomes in patients with first-episode psychosis. Such tools could improve treatment by informing clinical decision-making before the commencement of treatment. We tested whether such a tool could be successfully built and validated using routinely available, patient-reportable information. Methods By applying machine learning to data from 334 patients in the European First Episode Schizophrenia Trial (EUFEST; International Clinical Trials Registry Platform number, ISRCTN68736636), we developed a tool to predict poor versus good treatment outcome (Global Assessment of Functioning [GAF] score ≥65 vs GAF Findings The generalisability of our outcome predictions were estimated with cross-validation (test-fold balanced accuracy [BAC] of 75·0% for 4-week outcomes and 73·8% for and 52-week outcomes), and leave-site-out validation across 44 European sites (BAC of 72·1% for 4-week outcomes and 71·1% for 52-week outcomes). We identified a smaller group of ten predictors still providing a BAC of 71·7% in 108 patients never used for model discovery. Unemployment, poor education, functional deficits, and unmet psychosocial needs predicted both endpoints, whereas previous depressive episodes, male sex, and suicidality additionally predicted poor 1-year outcomes. 52-week predictions identified patients at risk for symptom persistence, non-adherence to treatment, readmission to hospital and poor quality of life. Specifically among these patients, amisulpride and olanzapine showed superior efficacy versus haloperidol, quetiapine, and ziprasidone. Interpretation Our results suggest that prognostic models operating on brief, patient-reportable pre-treatment data might provide useful insight into individualised outcome trajectories, optimising treatment selection, and targeted clinical trial designs. To embed these tools into real-world care, replication is needed in external first-episode samples with overlapping variables, which are not available in the field at present. Funding The European Group for Research in Schizophrenia.",
+ "preview": "Background At present, no tools exist to estimate objectively the risk of poor treatment outcomes in patients with first-episode psychosis. Such tools could improve treatment by informing clinical decision-making before the commencement of treatment. We tested whether such a tool could be successfully built and validated using routinely available, patient-reportable information. Methods By applying machine learning to data from 334 patients in the European First Episode Schizophrenia Trial (EUFEST; International Clinical Trials Registry Platform number, ISRCTN68736636), we developed a tool to predict poor versus good treatment outcome (Global Assessment of Functioning [GAF] score ≥65 vs GAF ",
+ "harvested": "2026-12-15",
+ "priority": 2,
+ "topic": "early intervention models",
+ "language": "eng"
+}
