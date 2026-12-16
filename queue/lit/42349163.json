@@ -1,0 +1,20 @@
+{
+ "id": "lit-42349163",
+ "source": "lit",
+ "url": "https://pubmed.ncbi.nlm.nih.gov/42349163/",
+ "doi": "10.1016/j.schres.2026.06.014",
+ "title": "Reduced synaptic plasticity and E/I imbalance drive peripersonal space boundaries expansion in schizophrenia.",
+ "journal": "Schizophrenia research",
+ "year": "2026",
+ "affiliations": [
+  "Department of Psychology, Pontifical Catholic University of Peru, Av. Universitaria 1801, San Miguel, 15088, Lima, Peru; Instituto de Investigaciones Psicológicas, Facultad de Psicología, Universidad Nacional de Córdoba-CONICET, Enf. Gordillo esq. Enrique Barros, 3er piso, Cdad. Univ. UNC, X5000, Córdoba, Argentina. Electronic address: renato.paredes@pucp.edu.pe.",
+  "School of Philosophy, Psychology and Language Science, University of Edinburgh, 3 Charles Street, EH8 9AB, Edinburgh, UK.",
+  "Department of Medicine and Surgery, Unit of Neuroscience, University of Parma, Via Gramsci 41, Parma, 43125, Italy."
+ ],
+ "text": "TITLE: Reduced synaptic plasticity and E/I imbalance drive peripersonal space boundaries expansion in schizophrenia.\n\nABSTRACT: Abnormal encoding of peripersonal space (PPS) is believed to affect bodily self disruptions in schizophrenia (SCZ). Empirical studies show that SCZ patients exhibit a narrower PPS than controls but maintain its plasticity. Computational research links this smaller PPS to increased excitation of sensory neurons and reduced feedforward synaptic density. However, it is unclear how such differences influence learning during the expansion of PPS boundaries. We hypothesise that Hebbian plasticity can account for PPS expansion after active tool use training. To explore the effect of such mechanisms on PPS plasticity, we developed a SCZ network model which was fit to behavioural data before and after tool manipulation. We found that PPS expansion occurs in spite of E/I imbalance or reduced synaptic density, but does not match the post-training PPS representation of patients. A better fit was obtained after altering plasticity by either reducing the learning rate, increasing the forgetting rate or increasing the plasticity threshold. We discuss our findings in terms of dysfunctional plasticity in SCZ and highlight the key challenges in identifying the neurobiological correlates of reduced plasticity within PPS networks. Because current empirical data supports multiple viable mechanisms, we propose experiments to distinguish between the proposed plasticity accounts and clarify mixed findings on PPS representation in SCZ.",
+ "preview": "Abnormal encoding of peripersonal space (PPS) is believed to affect bodily self disruptions in schizophrenia (SCZ). Empirical studies show that SCZ patients exhibit a narrower PPS than controls but maintain its plasticity. Computational research links this smaller PPS to increased excitation of sensory neurons and reduced feedforward synaptic density. However, it is unclear how such differences influence learning during the expansion of PPS boundaries. We hypothesise that Hebbian plasticity can account for PPS expansion after active tool use training. To explore the effect of such mechanisms on PPS plasticity, we developed a SCZ network model which was fit to behavioural data before and afte",
+ "harvested": "2026-12-16",
+ "priority": 1,
+ "topic": null,
+ "language": "eng"
+}
