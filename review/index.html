@@ -50,6 +50,8 @@
   .rv-btn.ghost { border-color: transparent; color: var(--muted); padding: 9px 8px; }
   .status { font-size: .78rem; color: var(--muted); margin-left: auto; }
   .status.local { color: var(--cp); } .status.sent { color: var(--accent); }
+  .r-bulk { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 0 0 14px; font-size: .85rem; color: var(--muted); }
+  .r-bulk .rv-btn.armed { background: var(--pp); border-color: var(--pp); color: #fff; }
   .r-note { font-size: .85rem; color: var(--muted); padding: 0 16px 12px; font-style: italic; }
 
   .r-row { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
@@ -125,6 +127,7 @@
 
 <div class="rv-bar" id="rv-bar"><div class="rv-bar-in">
   <div class="rv-bar-txt" id="rv-bar-txt"></div>
+  <button class="rv-btn ghost" id="undo-bulk" style="display:none">Undo</button>
   <button class="rv-btn ghost" id="copy">Copy</button>
   <a class="rv-btn primary" id="submit" target="_blank" rel="noopener">Submit</a>
 </div></div>
@@ -159,6 +162,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const TYPE = { pitfall: "Pitfall", pearl: "Pearl", "practice-point": "Practice point" };
 const dots = n => "●".repeat(n) + "○".repeat(5 - n);
 const st = { view: "todo", type: "", when: "all", sort: "score", q: "", cluster: "" };
+let lastBulk = [], bulkArmed = false, bulkTimer = null;
 let D = null, lastDate = null, byCid = {}, current = [], openCid = null, pushed = false;
 
 // ---------- decisions: local (this device) over server (applied) ----------
@@ -244,7 +248,10 @@ function render() {
   }
   current = filtered();
   const empty = { todo: "Nothing left to review" + (st.when === "last" ? " from the latest night" : ""), include: "Nothing included yet", exclude: "Nothing excluded yet" }[st.view];
-  L.innerHTML = current.length ? current.map(card).join("") : `<p class="r-empty">${empty}${q ? " matching that search" : ""}.</p>`;
+  const bulk = st.view === "todo" && current.length
+    ? `<div class="r-bulk"><button class="rv-btn inc ${bulkArmed ? "armed" : ""}" id="bulk">${bulkArmed ? `Tap again to include ${current.length}` : `✓ Include all ${current.length} shown`}</button>
+       <span>Exclude the ones you don't want first; the rest go in one tap.</span></div>` : "";
+  L.innerHTML = bulk + (current.length ? current.map(card).join("") : `<p class="r-empty">${empty}${q ? " matching that search" : ""}.</p>`);
 }
 function refreshCard(cid) {
   const el = document.getElementById("c-" + cid), it = byCid[cid];
@@ -253,11 +260,11 @@ function refreshCard(cid) {
 }
 
 // ---------- submit ----------
-function bodyFor(entries) {
+function bodyFor(entries, withList = true) {
   const inc = entries.filter(([, v]) => v.d === "include").length;
   const obj = Object.fromEntries(entries.map(([cid, v]) => [cid, v.note ? [v.d[0], v.note] : v.d[0]]));
   const lines = entries.map(([cid, v]) => `- ${v.d === "include" ? "✓" : "✕"} ${cid}: ${(byCid[cid] || {}).title || ""}`.slice(0, 110));
-  return `<!-- review-decisions v1 -->\nInclude ${inc}, exclude ${entries.length - inc}. Submitting this issue applies them automatically.\n\n\`\`\`json\n${JSON.stringify(obj)}\n\`\`\`\n\n<details><summary>Items</summary>\n\n${lines.join("\n")}\n</details>\n`;
+  return `<!-- review-decisions v1 -->\nInclude ${inc}, exclude ${entries.length - inc}. Submitting this issue applies them automatically.\n\n\`\`\`json\n${JSON.stringify(obj)}\n\`\`\`\n${withList ? `\n<details><summary>Items</summary>\n\n${lines.join("\n")}\n</details>\n` : ""}`;
 }
 const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Brisbane" });
 function batch(onlyUnsent) {
@@ -265,8 +272,10 @@ function batch(onlyUnsent) {
   let url = "", take = entries.length;
   while (take > 0) {
     const part = entries.slice(0, take);
-    url = `${REPO}/issues/new?title=${encodeURIComponent(`Review decisions ${today()} (${part.length})`)}&body=${encodeURIComponent(bodyFor(part))}`;
-    if (url.length <= MAX_URL) return { url, part, rest: entries.length - take };
+    for (const withList of [true, false]) {
+      url = `${REPO}/issues/new?title=${encodeURIComponent(`Review decisions ${today()} (${part.length})`)}&body=${encodeURIComponent(bodyFor(part, withList))}`;
+      if (url.length <= MAX_URL) return { url, part, rest: entries.length - take };
+    }
     take = Math.max(1, Math.floor(take * 0.7));
   }
   return { url: "", part: [], rest: 0 };
@@ -276,6 +285,7 @@ function bar() {
   $("#rv-bar").classList.toggle("show", all.length > 0);
   if (!all.length) return;
   const b = batch(unsent > 0);
+  $("#undo-bulk").style.display = lastBulk.some(c => local[c] && !local[c].sent) ? "" : "none";
   $("#submit").href = b.url || "#";
   $("#submit").textContent = unsent ? `Submit ${b.part.length}` : "Resend";
   $("#rv-bar-txt").innerHTML = unsent
@@ -381,7 +391,23 @@ window.addEventListener("popstate", () => {
 });
 
 // ---------- list events ----------
+$("#undo-bulk").addEventListener("click", () => {
+  lastBulk.forEach(c => { if (local[c] && !local[c].sent) delete local[c]; });
+  toast(`Undid ${lastBulk.length} includes.`); lastBulk = []; save(); render();
+});
 $("#list").addEventListener("click", e => {
+  if (e.target.closest("#bulk")) {
+    if (!bulkArmed) {
+      bulkArmed = true; render();
+      clearTimeout(bulkTimer); bulkTimer = setTimeout(() => { bulkArmed = false; render(); }, 4000);
+      return;
+    }
+    bulkArmed = false; clearTimeout(bulkTimer);
+    lastBulk = current.filter(x => !decision(x)).map(x => x.cid);
+    lastBulk.forEach(c => setDecision(c, "include", ""));
+    toast(`Included ${lastBulk.length}. Tap Submit to send.`);
+    render(); return;
+  }
   const a = e.target.closest("[data-act]");
   if (a) {
     const it = byCid[a.dataset.cid], cur = decision(it), want = a.dataset.act;
