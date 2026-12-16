@@ -429,5 +429,467 @@
    "surprising": 3,
    "transferable": 4
   }
+ },
+ {
+  "id": "lit-25602903",
+  "keep": false,
+  "reason": "Police curriculum development with knowledge-score outcome only"
+ },
+ {
+  "id": "lit-25321337",
+  "keep": false,
+  "reason": "Baseline prevalence of cardiometabolic risk in first-episode psychosis; prevalence only and already covered by metabolic screening item"
+ },
+ {
+  "id": "lit-24670976",
+  "keep": false,
+  "reason": "Lithium renal failure association (HR 2.5) is well known and already drives standard monitoring; no service change"
+ },
+ {
+  "id": "lit-23596350",
+  "keep": false,
+  "reason": "Narrative review of lithium neuroprotection"
+ },
+ {
+  "id": "lit-23545716",
+  "keep": true,
+  "reason": "National case-control identifying a short final admission and recent adverse life events as risks for suicide within two weeks of discharge, with half dying before first follow-up",
+  "type": "pitfall",
+  "title": "Treat discharge after an admission under a week as high risk and see them before day 7",
+  "lesson": "In a national English case-control study of suicides within two weeks of discharge, 55% died within the first week and about half of those before their first follow-up appointment. A final admission shorter than a week and recent adverse life events were independently associated with suicide, while enhanced aftercare was protective. Short admissions and discharges into adverse circumstances should trigger the earliest follow-up the service can provide.",
+  "setting": "Psychiatric inpatient discharges, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Deaths before the first follow-up",
+    "quote": "Fifty-five percent of suicides occurred within a week of discharge, 49% of whom died before their first follow-up appointment."
+   },
+   {
+    "point": "Short admission and adverse life events as risk factors",
+    "quote": "Conditional logistic regression analyses indicated that recent adverse life events and a short (less than one week) final admission were independently associated with postdischarge suicide, as were older age and comorbid psychiatric disorders."
+   }
+  ],
+  "qld_transferability": "QLD short-stay units and brief admissions are common; the finding argues for flagging admissions under seven days for next-day or 48-hour contact rather than the generic 7-day target. CPA is UK-specific, but its QLD analogue is care coordination with a named clinician.",
+  "cluster": "post-discharge follow-up",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-23444423",
+  "keep": false,
+  "reason": "IPD meta-analysis that severity does not reduce benefit from low-intensity interventions; relevant to primary care stepped care rather than specialist service change"
+ },
+ {
+  "id": "lit-23153955",
+  "keep": false,
+  "reason": "Systematic review of diet in schizophrenia; descriptive"
+ },
+ {
+  "id": "lit-22866043",
+  "keep": false,
+  "reason": "Review of human-animal interaction and oxytocin; not actionable"
+ },
+ {
+  "id": "lit-22732135",
+  "keep": false,
+  "reason": "Secondary mediation analysis of mobile self-monitoring in mild youth depression; small effect, not a service change"
+ },
+ {
+  "id": "lit-22412124",
+  "keep": false,
+  "reason": "Review of cancer caregiver support; outside mental health service scope"
+ },
+ {
+  "id": "lit-19933714",
+  "keep": false,
+  "reason": "Vignette survey of police officers; police-only"
+ },
+ {
+  "id": "lit-19918088",
+  "keep": false,
+  "reason": "US telephone collaborative care after CABG; primary care/cardiac, little transfer to specialist mental health services"
+ },
+ {
+  "id": "lit-18269305",
+  "keep": false,
+  "reason": "IMPACT cost analysis in US HMOs; funding context does not transfer"
+ },
+ {
+  "id": "lit-17139031",
+  "keep": false,
+  "reason": "Meta-regression of collaborative care ingredients; useful but generic and primary-care focused"
+ },
+ {
+  "id": "lit-16750958",
+  "keep": false,
+  "reason": "Narrative review of lithium for internists"
+ },
+ {
+  "id": "lit-15974500",
+  "keep": false,
+  "reason": "Descriptive comparison of CIT police referrals; police-only"
+ },
+ {
+  "id": "pfd-2024-0433",
+  "keep": false,
+  "reason": "Prison-only ACCT process concerns"
+ },
+ {
+  "id": "pfd-2024-0431",
+  "keep": false,
+  "reason": "Residential rehabilitation wait times; commissioning concern without a specific clinical lesson"
+ },
+ {
+  "id": "pfd-2024-0427",
+  "keep": true,
+  "reason": "Ambulance crew could not see the multi-agency frequent-attender plan because of device limits; corroborates sharing plans with ambulance services",
+  "type": "pitfall",
+  "title": "Check that ambulance crews can actually open the shared frequent-attender plan on scene",
+  "lesson": "After a disclosed overdose, a crew attended, the patient refused help and they left without a capacity assessment or escalation; the multi-agency plan that covered capacity and engagement was not seen because device limits meant crews had to spot a flag and phone control. A plan signed by the ambulance service is useless if it is not readable at the door. Services that write these plans should test the access route with the ambulance service.",
+  "setting": "Crisis team and ambulance service, North East England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Crew unaware of the multi-agency plan",
+    "quote": "I am concerned that the information was not seen by the ambulance crew and paramedic who attended, and I am not reassured that it will be available to first responders on future occasions as it seems that the limits of the technology require the ambulance crew or paramedic to spot the flag and to contact the control room, presumably for a verbal account of the information only."
+   },
+   {
+    "point": "No capacity assessment or escalation after refusal",
+    "quote": "There was no assessment of her capacity to decline potentially life-saving assessment and treatment."
+   }
+  ],
+  "qld_transferability": "QAS and QLD mental health services share alerts and plans for frequent presenters; worth confirming the plan content, not just a flag, reaches crews on their devices.",
+  "cluster": "ed presentations and community teams",
+  "same_as": "PFD-2024-0646",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0423",
+  "keep": false,
+  "reason": "Prison-only ACCT and regime concerns"
+ },
+ {
+  "id": "pfd-2024-0422",
+  "keep": true,
+  "reason": "Novel pitfall: an informal suicidal patient was allowed to be driven by family to a distant bed without a recorded transport risk formulation, with recent ideation of jumping into traffic unrecorded",
+  "type": "pitfall",
+  "title": "Do a structured transport risk assessment before family drive a suicidal patient to a bed",
+  "lesson": "A voluntary patient with repeated recent ideation of jumping in front of traffic waited nearly 48 hours in a crisis decision unit, then was allowed to be driven by his spouse on a long motorway journey to an out-of-area private bed. The ideation had not been entered in the risk screen, the nurse in charge did not record a transport risk formulation, and the driver was not told of the risk. When family offer transport, apply the same structured questions used for involuntary transfers: method of ideation, distance and road type, current mental state, the driver as a trigger, and what the driver needs to know.",
+  "setting": "Psychiatric decision unit awaiting out-of-area bed, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No policy for family transport of informal patients",
+    "quote": "The mental health service’s policies, procedures and guidelines did not set out a clear approach to assist regarding what should happen when a patient requests for family to transfer them to another location for an informal admission."
+   },
+   {
+    "point": "Generic risk/benefit wording is not enough",
+    "quote": "My concern is the above cited guidance in simply stating the decision should be based on ‘appropriateness’ and ‘the risk/benefit ratio’ does not sufficiently prompt clinicians to consider the full range of key issues and is inconsistent with the more expansive guidance in C52 for when an ambulance is to be used."
+   }
+  ],
+  "qld_transferability": "QLD services regularly transfer informal patients to distant beds when local units are full. A short transport checklist mirroring the one used for involuntary transport under the MHA 2016 would close this gap.",
+  "cluster": "patient transport risk",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0420",
+  "keep": true,
+  "reason": "Referral for a suicidal patient with terminal cancer was declined by the community team and bounced between services; corroborates liaising across medical and mental health teams",
+  "type": "pitfall",
+  "title": "Do not decline a suicidal terminally ill patient as palliative care's problem",
+  "lesson": "A man with metastatic cancer and documented suicidal ideation was referred by his GP to the community mental health team, which declined and suggested palliative care should help; he died by suicide a week later. No team accepted that his mental health care was in its remit. Services need an agreed owner, typically consultation-liaison or the community team with palliative input, for suicidal patients with terminal illness.",
+  "setting": "Community mental health and acute hospital liaison, North England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Coroner's concern on terminal illness",
+    "quote": "I am concerned that there is a risk that in future cases mental health support will not be provided to those suffering from terminal illness and that this may lead to other patients experiencing crisis and attempting to end their lives."
+   },
+   {
+    "point": "Unclear responsibility",
+    "quote": "I consider that the lack of clarity as to the responsibility for providing such care may cause further deaths."
+   }
+  ],
+  "qld_transferability": "QLD has VAD alongside palliative services, which can blur ownership of suicidality in terminal illness; an explicit referral pathway between CL psychiatry, palliative care and community teams is transferable.",
+  "cluster": "gatekeeping and exclusion",
+  "same_as": "PFD-2024-0700",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0418",
+  "keep": false,
+  "reason": "Court mental health treatment requirement not transferred between trusts; UK-specific order and death not linked"
+ },
+ {
+  "id": "pfd-2024-0407",
+  "keep": true,
+  "reason": "Aripiprazole monotherapy relied on as prophylaxis for both poles; expert evidence that it does not protect against bipolar depression",
+  "type": "pitfall",
+  "title": "Do not rely on aripiprazole monotherapy to prevent bipolar depression",
+  "lesson": "After a manic episode, a patient was maintained on aripiprazole alone as prophylaxis for both poles, then had a depressive relapse after a bereavement and died by suicide without a face-to-face review. Expert evidence was that aripiprazole protects against mania but not against depressive relapse. When the maintenance agent covers only the manic pole, plan for depressive relapse explicitly: consider lithium or quetiapine, give the family relapse signs, and see the patient after major life events.",
+  "setting": "Community mental health team after discharge, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "psychopharm",
+   "mood"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Aripiprazole is better at preventing mania than depression",
+    "quote": "The BMJ refers to aripiprazole being used as a monotherapy to treat bipolar disorder, though does advise that it is more effective in preventing mania than depression."
+   },
+   {
+    "point": "No family relapse information or support after bereavement",
+    "quote": "Support was not put in place by the community team following the bereavement. Her family were not given information about signs of relapse."
+   }
+  ],
+  "qld_transferability": "Aripiprazole and LAI aripiprazole are widely used as bipolar maintenance in QLD; the lesson on polarity coverage and post-bereavement contact transfers directly.",
+  "cluster": "bipolar maintenance polarity",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0405",
+  "keep": true,
+  "reason": "Discharged from hospital to out-of-area hotel with copy-pasted risk assessment, then discharged from community team after phone contacts alone; corroborates face-to-face contact floor",
+  "type": "pitfall",
+  "title": "Do not discharge an out-of-area placed patient from the community team on phone contact alone",
+  "lesson": "A man with likely schizophrenia was discharged after a six-month detention to temporary hotel accommodation outside his team's area, having said he would stop antipsychotics. The risk assessment repeated the same denial of suicidal ideation throughout, with no formulation. He was never seen face to face and was discharged from the community team after worrying phone contacts, without informing the GP. Risk formulation should weigh history and circumstances over a patient's answers, and community discharge needs a face-to-face review.",
+  "setting": "Inpatient and community mental health team, East of England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Out-of-area placement and no face-to-face contact",
+    "quote": "Danny was placed out of area and was not seen face to face by his care co-ordinator before his discharge from the community team."
+   },
+   {
+    "point": "Staff could not describe a risk assessment process",
+    "quote": "Witnesses from consultant level to care co-ordinator level, were unable to describe a robust risk assessment process."
+   }
+  ],
+  "qld_transferability": "Discharge to temporary accommodation in another HHS catchment happens in QLD; the receiving-team handover and face-to-face floor before closure apply directly.",
+  "cluster": "disengagement as risk",
+  "same_as": "PFD-2025-0522",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0393",
+  "keep": false,
+  "reason": "Prison-only food and fluid monitoring"
+ },
+ {
+  "id": "pfd-2024-0391",
+  "keep": false,
+  "reason": "Montelukast reference point, call recording and wait-time concerns are system-level; no specific service action beyond existing triage items"
+ },
+ {
+  "id": "pfd-2024-0387",
+  "keep": false,
+  "reason": "Health board investigation quality; not a clinical lesson"
+ },
+ {
+  "id": "pfd-2024-0386",
+  "keep": true,
+  "reason": "A ward safety plan (bedroom locked so the patient stayed in view) was ended at night without risk assessment, silently changing effective observation after a ligature find",
+  "type": "pitfall",
+  "title": "Treat ending a ward safety-plan measure like reducing the observation level",
+  "lesson": "After a non-fixed ligature was found, a detained patient was kept in communal areas by locking her bedroom, so she was in view almost all the time while nominally on 15-minute checks. On the night shift the room was reopened without any risk review, and observations were then missed and backfilled. Changes to safety-plan measures that effectively provide observation should require the same review and medical input as a formal reduction in observation level.",
+  "setting": "Acute inpatient ward, London",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Safety plan ended without assessment",
+    "quote": "However, during the night shift, that safety plan was ended without a formal (or any adequate) risk assessment taking place."
+   },
+   {
+    "point": "Policy gap between observations and safety plan measures",
+    "quote": "In accordance with the Trust’s policy, safe and supportive observation levels cannot be decreased without the input of a doctor."
+   }
+  ],
+  "qld_transferability": "QLD inpatient units use similar individual safety plans alongside observation levels; the policy gap is easy to check in local procedures.",
+  "cluster": "ward safety plan changes",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0384",
+  "keep": false,
+  "reason": "Calls for research on clozapine and blood cancers; no actionable change"
+ },
+ {
+  "id": "pfd-2024-0383",
+  "keep": false,
+  "reason": "Concerns are about staff accountability and action-plan timeliness; ED left-before-assessment lesson already held"
+ },
+ {
+  "id": "pfd-2024-0379",
+  "keep": false,
+  "reason": "Falsified observation records; observation-quality cluster rejected by reviewer"
+ },
+ {
+  "id": "pfd-2024-0377",
+  "keep": true,
+  "reason": "Private psychiatrist judged a woman with severe postnatal depression at significant suicide risk but could not refer directly to the public crisis team; distinct from existing private-prescriber item",
+  "type": "pitfall",
+  "title": "Take urgent crisis referrals directly from private psychiatrists, and keep the public referral open",
+  "lesson": "A woman waiting months on a routine public triage list saw a private psychiatrist, who diagnosed severe postnatal depression with significant suicide risk and recommended admission, which she declined on cost. He believed he could not refer directly to the crisis team, his letter to the GP was delayed, and she died the next day. Public services should publish a direct urgent pathway for private clinicians and should not downgrade a referral because the person is paying for interim private care.",
+  "setting": "Single point of access and private psychiatry, London",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Direct urgent pathway for private practitioners",
+    "quote": "Consideration should be given to ensuring that the pathway for urgent/crisis referrals from private practitioners to the NHS are clear to all (both for this area and throughout the country) and, if it is not already the case, to ensuring a process that allows private practitioners to arrange crisis support through the NHS directly."
+   },
+   {
+    "point": "Interim private care should not make public care look unnecessary",
+    "quote": "Consideration should be given to ensuring that there is sufficient clarity in processes such as referrals and crisis support where private practitioners are providing treatment as well as the NHS, ensuring sharing of information and notes where relevant and necessary and ensuring that the NHS provision is not assessed as unnecessary simply because someone has obtained private support as an interim measure."
+   }
+  ],
+  "qld_transferability": "Very relevant in QLD, where many patients see private psychiatrists while waiting for or alongside public care. The QLD acute care team / 1300 MH CALL route for private psychiatrists should be explicit and known.",
+  "cluster": "shared and private prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0374",
+  "keep": false,
+  "reason": "Informing next of kin of rescheduled appointments for a cognitively impaired patient; sensible but death not linked and narrow"
+ },
+ {
+  "id": "pfd-2024-0373",
+  "keep": true,
+  "reason": "Type 1 diabetes with disordered eating: insulin omission causing DKA should be treated as self-harm, but only a physical DKA protocol existed",
+  "type": "pitfall",
+  "title": "Treat DKA from deliberate insulin omission as self-harm and trigger a mental health review",
+  "lesson": "A young woman with type 1 diabetes and disordered eating (T1DE) died by suicide after repeated care across medical, eating disorder and private inpatient services. The coroner found no diagnostic criteria or pathway for T1DE and that DKA from deliberate insulin omission had a physical protocol but no mental health one. Medical teams should treat recurrent DKA from omitted insulin as self-harm, with a mental health and eating disorder assessment as part of the DKA pathway.",
+  "setting": "Acute medical, diabetes and eating disorder services, East of England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "organic",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No mental health protocol for DKA from insulin omission",
+    "quote": "Specifically, there is no formal diagnosis for T1DE, no treatment pathway for T1DE and no complete treatment pathway for Diabetic Ketoacidosis (DKA), an acute clinical emergency associated with T1DE caused by deliberate omission of insulin, which should be seen as an act of self harm - there being a physical protocol, but no mental health protocol, for DKA."
+   },
+   {
+    "point": "Lack of integrated diabetes and eating disorder care",
+    "quote": "(b) At a local level in East and North Hertfordshire there is no integrated healthcare system for patients with diabetes and eating disorder as there is in the west of the county."
+   }
+  ],
+  "qld_transferability": "QLD hospital DKA pathways are endocrine-led; adding a CL psychiatry or eating disorder trigger for recurrent DKA with suspected omission is a simple, transferable change.",
+  "cluster": "eating disorder medical risk",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0367",
+  "keep": false,
+  "reason": "Redacted drug and old case; discharge-after-overdose coordination lesson already covered"
  }
 ]

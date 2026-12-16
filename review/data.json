@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:39+00:00",
+ "generated": "2026-12-16T16:41+00:00",
  "harvested": {
   "pfd": 440,
   "lit": 800
@@ -128,17 +128,242 @@
   {
    "file": "2026-12-17-0238.json",
    "date": "2026-12-17",
-   "decided": 32,
-   "kept": 9,
-   "accepted": 6,
+   "decided": 68,
+   "kept": 18,
+   "accepted": 11,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 17,
+   "quotes": 35,
    "quotes_failed": 0,
-   "corroborated": 3
+   "corroborated": 7
   }
  ],
  "curated": [
+  {
+   "cid": "PFD-2024-0422",
+   "id": "pfd-2024-0422",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Do a structured transport risk assessment before family drive a suicidal patient to a bed",
+   "lesson": "A voluntary patient with repeated recent ideation of jumping in front of traffic waited nearly 48 hours in a crisis decision unit, then was allowed to be driven by his spouse on a long motorway journey to an out-of-area private bed. The ideation had not been entered in the risk screen, the nurse in charge did not record a transport risk formulation, and the driver was not told of the risk. When family offer transport, apply the same structured questions used for involuntary transfers: method of ideation, distance and road type, current mental state, the driver as a trigger, and what the driver needs to know.",
+   "setting": "Psychiatric decision unit awaiting out-of-area bed, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "family"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "No policy for family transport of informal patients",
+     "quote": "The mental health service’s policies, procedures and guidelines did not set out a clear approach to assist regarding what should happen when a patient requests for family to transfer them to another location for an informal admission."
+    },
+    {
+     "point": "Generic risk/benefit wording is not enough",
+     "quote": "My concern is the above cited guidance in simply stating the decision should be based on ‘appropriateness’ and ‘the risk/benefit ratio’ does not sufficiently prompt clinicians to consider the full range of key issues and is inconsistent with the more expansive guidance in C52 for when an ambulance is to be used."
+    }
+   ],
+   "qld": "QLD services regularly transfer informal patients to distant beds when local units are full. A short transport checklist mirroring the one used for involuntary transport under the MHA 2016 would close this gap.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "patient transport risk",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kieran-lavin-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-17",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0407",
+   "id": "pfd-2024-0407",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Do not rely on aripiprazole monotherapy to prevent bipolar depression",
+   "lesson": "After a manic episode, a patient was maintained on aripiprazole alone as prophylaxis for both poles, then had a depressive relapse after a bereavement and died by suicide without a face-to-face review. Expert evidence was that aripiprazole protects against mania but not against depressive relapse. When the maintenance agent covers only the manic pole, plan for depressive relapse explicitly: consider lithium or quetiapine, give the family relapse signs, and see the patient after major life events.",
+   "setting": "Community mental health team after discharge, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "psychopharm",
+    "mood"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Aripiprazole is better at preventing mania than depression",
+     "quote": "The BMJ refers to aripiprazole being used as a monotherapy to treat bipolar disorder, though does advise that it is more effective in preventing mania than depression."
+    },
+    {
+     "point": "No family relapse information or support after bereavement",
+     "quote": "Support was not put in place by the community team following the bereavement. Her family were not given information about signs of relapse."
+    }
+   ],
+   "qld": "Aripiprazole and LAI aripiprazole are widely used as bipolar maintenance in QLD; the lesson on polarity coverage and post-bereavement contact transfers directly.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "bipolar maintenance polarity",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jessica-de-souza-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-17",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0386",
+   "id": "pfd-2024-0386",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Treat ending a ward safety-plan measure like reducing the observation level",
+   "lesson": "After a non-fixed ligature was found, a detained patient was kept in communal areas by locking her bedroom, so she was in view almost all the time while nominally on 15-minute checks. On the night shift the room was reopened without any risk review, and observations were then missed and backfilled. Changes to safety-plan measures that effectively provide observation should require the same review and medical input as a formal reduction in observation level.",
+   "setting": "Acute inpatient ward, London",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "coercion"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Safety plan ended without assessment",
+     "quote": "However, during the night shift, that safety plan was ended without a formal (or any adequate) risk assessment taking place."
+    },
+    {
+     "point": "Policy gap between observations and safety plan measures",
+     "quote": "In accordance with the Trust’s policy, safe and supportive observation levels cannot be decreased without the input of a doctor."
+    }
+   ],
+   "qld": "QLD inpatient units use similar individual safety plans alongside observation levels; the policy gap is easy to check in local procedures.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "ward safety plan changes",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-elliott-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-17",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0377",
+   "id": "pfd-2024-0377",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Take urgent crisis referrals directly from private psychiatrists, and keep the public referral open",
+   "lesson": "A woman waiting months on a routine public triage list saw a private psychiatrist, who diagnosed severe postnatal depression with significant suicide risk and recommended admission, which she declined on cost. He believed he could not refer directly to the crisis team, his letter to the GP was delayed, and she died the next day. Public services should publish a direct urgent pathway for private clinicians and should not downgrade a referral because the person is paying for interim private care.",
+   "setting": "Single point of access and private psychiatry, London",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Direct urgent pathway for private practitioners",
+     "quote": "Consideration should be given to ensuring that the pathway for urgent/crisis referrals from private practitioners to the NHS are clear to all (both for this area and throughout the country) and, if it is not already the case, to ensuring a process that allows private practitioners to arrange crisis support through the NHS directly."
+    },
+    {
+     "point": "Interim private care should not make public care look unnecessary",
+     "quote": "Consideration should be given to ensuring that there is sufficient clarity in processes such as referrals and crisis support where private practitioners are providing treatment as well as the NHS, ensuring sharing of information and notes where relevant and necessary and ensuring that the NHS provision is not assessed as unnecessary simply because someone has obtained private support as an interim measure."
+    }
+   ],
+   "qld": "Very relevant in QLD, where many patients see private psychiatrists while waiting for or alongside public care. The QLD acute care team / 1300 MH CALL route for private psychiatrists should be explicit and known.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "shared and private prescribing",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/judith-obholzer-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-17",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0373",
+   "id": "pfd-2024-0373",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Treat DKA from deliberate insulin omission as self-harm and trigger a mental health review",
+   "lesson": "A young woman with type 1 diabetes and disordered eating (T1DE) died by suicide after repeated care across medical, eating disorder and private inpatient services. The coroner found no diagnostic criteria or pathway for T1DE and that DKA from deliberate insulin omission had a physical protocol but no mental health one. Medical teams should treat recurrent DKA from omitted insulin as self-harm, with a mental health and eating disorder assessment as part of the DKA pathway.",
+   "setting": "Acute medical, diabetes and eating disorder services, East of England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "organic",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "No mental health protocol for DKA from insulin omission",
+     "quote": "Specifically, there is no formal diagnosis for T1DE, no treatment pathway for T1DE and no complete treatment pathway for Diabetic Ketoacidosis (DKA), an acute clinical emergency associated with T1DE caused by deliberate omission of insulin, which should be seen as an act of self harm - there being a physical protocol, but no mental health protocol, for DKA."
+    },
+    {
+     "point": "Lack of integrated diabetes and eating disorder care",
+     "quote": "(b) At a local level in East and North Hertfordshire there is no integrated healthcare system for patients with diabetes and eating disorder as there is in the west of the county."
+    }
+   ],
+   "qld": "QLD hospital DKA pathways are endocrine-led; adding a CL psychiatry or eating disorder trigger for recurrent DKA with suspected omission is a simple, transferable change.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "eating disorder medical risk",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/megan-davidson-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-17",
+   "score": 15,
+   "seen_in": 1
+  },
   {
    "cid": "LIT-31922669",
    "id": "lit-31922669",
@@ -1253,7 +1478,15 @@
     "surprising": 3,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-lindsay-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0420",
+     "title": "Prevention of Future Deaths report 2024-0420 (Cumbria)",
+     "date": "2026-12-17",
+     "quote": "I am concerned that there is a risk that in future cases mental health support will not be provided to those suffering from terminal illness and that this may lead to other patients experiencing crisis and attempting to end their lives."
+    }
+   ],
    "cluster": "medical and mental health coordination",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/antony-williamson-prevention-of-future-deaths-report/",
    "doi": null,
@@ -1265,7 +1498,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2024-0664",
@@ -1398,7 +1631,15 @@
     "surprising": 3,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-wilson-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0427",
+     "title": "Prevention of Future Deaths report 2024-0427 (County Durham and Darlington)",
+     "date": "2026-12-17",
+     "quote": "I am concerned that the information was not seen by the ambulance crew and paramedic who attended, and I am not reassured that it will be available to first responders on future occasions as it seems that the limits of the technology require the ambulance crew or paramedic to spot the flag and to contact the control room, presumably for a verbal account of the information only."
+    }
+   ],
    "cluster": "ed presentations and community teams",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-sanders-prevention-of-future-deaths-report/",
    "doi": null,
@@ -1410,7 +1651,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2024-0606",
@@ -2103,6 +2344,13 @@
      "title": "Suicidal Risk Following Hospital Discharge: A Review.",
      "date": "2026-12-17",
      "quote": "Among all 48 studies, cumulative distribution of suicidal events included 26.4% (25.9-26.9) within the initial month, 40.8% (40.2-41.4) within 3 months, and 73.2% (72.7-73.7) within 12 months of discharge."
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23545716/",
+     "id": "lit-23545716",
+     "title": "Suicide within two weeks of discharge from psychiatric inpatient care: a case-control study.",
+     "date": "2026-12-17",
+     "quote": "Fifty-five percent of suicides occurred within a week of discharge, 49% of whom died before their first follow-up appointment."
     }
    ],
    "cluster": "post-discharge follow-up",
@@ -2116,7 +2364,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2025-0097",
@@ -5128,6 +5376,13 @@
      "title": "Prevention of Future Deaths report 2025-0520 (West Sussex, Brighton and Hove)",
      "date": "2026-12-11",
      "quote": "I was encouraged by evidence I heard from SPFT that in their development of a Care Plan Approach and the inception of Community Mental Health Teams there will be a local policy requirement for MH Practitioners to see patients in person at least six monthly."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danny-anderson-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0405",
+     "title": "Prevention of Future Deaths report 2024-0405 (London East)",
+     "date": "2026-12-17",
+     "quote": "[name] was placed out of area and was not seen face to face by his care co-ordinator before his discharge from the community team."
     }
    ],
    "cluster": "disengagement as risk",
@@ -5141,7 +5396,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2025-0509",
@@ -17807,169 +18062,306 @@
    "reason": "Meta-analysis gives a concrete exercise dose (about 90 min/week moderate-vigorous, supervised) that reduced psychotic symptoms; a copyable prescription",
    "outcome": "accepted",
    "cid": "LIT-25650668"
-  }
- ],
- "queue": [
-  {
-   "id": "lit-15974500",
-   "source": "lit",
-   "title": "Psychiatric disposition of patients brought in by crisis intervention team police officers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/15974500/",
-   "year": "2005",
-   "journal": "Community mental health journal",
-   "preview": "Background As part of an effort to improve police interactions with mentally ill citizens, and improve mental health care delivery to subjects in acute distress, the University of Louisville, in conjunction with the Louisville Metro Police, established the crisis intervention team (CIT). CIT is composed of uniformed officers who receive extensive training in crisis intervention and psychiatric issues and who are preferentially called to investigate police calls that may involve a mentally ill individual. Methods In an effort to determine the characteristics of the individuals brought to the emergency psychiatric service (EPS) by CIT officers, a comparative (CIT vs. mental inquest warrant [MI",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-16750958",
-   "source": "lit",
-   "title": "Lithium: clinical considerations in internal medicine.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16750958/",
-   "year": "2006",
-   "journal": "The American journal of medicine",
-   "preview": "Bipolar Disorders affect up to 5% of the population. While the pharmacological options for the treatment of bipolar disorder have expanded over the past several years, lithium remains an inexpensive and efficacious treatment for bipolar disorder. Lithium has been demonstrated to be an effective treatment for acute mania, bipolar depression, the prophylactic treatment of bipolar disorder, and as an augmentation agent in the treatment of unipolar major depression. Lithium also is the only mood stabilizer that has been demonstrated to lower the suicide rate in patients with bipolar disorder. Use in special populations, side effects and toxicity, and drug interactions are discussed. Important la",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-17139031",
-   "source": "lit",
-   "title": "Collaborative care for depression in primary care. Making sense of a complex intervention: systematic review and meta-regression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/17139031/",
-   "year": "2006",
-   "journal": "The British journal of psychiatry : the journal of mental science",
-   "preview": "Background The management of depression in primary care is a significant issue for health services worldwide. \"Collaborative care\" interventions are effective, but little is known about which aspects of these complex interventions are essential. Aims To use meta-regression to identify \"active ingredients\" in collaborative care models for depression in primary care. Method Studies were identified using systematic searches of electronic databases. The content of collaborative care interventions was coded, together with outcome data on antidepressant use and depressive symptoms. Meta-regression was used to examine relationships between intervention content and outcomes. Results There was no sig",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-18269305",
-   "source": "lit",
-   "title": "Long-term cost effects of collaborative care for late-life depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18269305/",
-   "year": "2008",
-   "journal": "The American journal of managed care",
-   "preview": "Objective To determine the long-term effects on total healthcare costs of the Improving Mood: Promoting Access to Collaborative Treatment (IMPACT) program for late-life depression compared with usual care. Study design Randomized controlled trial with enrollment from July 1999 through August 2001. The IMPACT trial, conducted in primary care practices in 8 delivery organizations across the United States, enrolled 1801 depressed primary care patients 60 years or older. Data are from the 2 IMPACT sites for which 4-year cost data were available. Trial enrollment across these 2 health maintenance organizations was 551 patients. Methods Participants were randomly assigned to the IMPACT interventio",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-19918088",
-   "source": "lit",
-   "title": "Telephone-delivered collaborative care for treating post-CABG depression: a randomized controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19918088/",
-   "year": "2009",
-   "journal": "JAMA",
-   "preview": "Context Depressive symptoms commonly follow coronary artery bypass graft (CABG) surgery and are associated with less positive clinical outcomes. Objective To test the effectiveness of telephone-delivered collaborative care for post-CABG depression vs usual physician care. Design, setting, and participants Single-blind effectiveness trial at 7 university-based and community hospitals in or near Pittsburgh, Pennsylvania. Participants were 302 post-CABG patients with depression (150, intervention; 152, usual care) and a comparison group of 151 randomly sampled post-CABG patients without depression recruited between March 2004 and September 2007 and observed as outpatients until June 2008. Inter",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-19933714",
-   "source": "lit",
-   "title": "Use of force preferences and perceived effectiveness of actions among Crisis Intervention Team (CIT) police officers and non-CIT officers in an escalating psychiatric crisis involving a subject with schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19933714/",
-   "year": "2011",
-   "journal": "Schizophrenia bulletin",
-   "preview": "Background Few studies have examined police officers' use of force toward individuals with schizophrenia, despite the widely disseminated Crisis Intervention Team (CIT) model of partnership between mental health and law enforcement that seeks to reduce use of force and enhance safety of officers and individuals with mental illnesses. This study tested the hypotheses that CIT-trained officers would select a lower level of force, identify nonphysical actions as more effective, and perceive physical force as less effective in an escalating psychiatric crisis, compared with non-CIT-trained officers. Methods Police officers (n = 135)-48 CIT trained and 87 non-CIT trained-completed a survey contai",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-22412124",
-   "source": "lit",
-   "title": "Psychosocial care for family caregivers of patients with cancer.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22412124/",
-   "year": "2012",
-   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
-   "preview": "Purpose To understand family caregivers' needs for better preparation and care, this state-of-the-science review examines the effect of caregiving on the health and well-being of caregivers, the efficacy of research-tested interventions on patient and caregiver outcomes, implications of the research on policy and practice, and recommendations for practice and future research. Methods We reviewed research that described the multiple effects of cancer on caregivers' well-being. Five meta-analyses were analyzed to determine the effect of interventions with caregivers on patient and caregiver outcomes. In addition, we reviewed legislation such as the Affordable Care Act and the Family Leave Act ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-22732135",
-   "source": "lit",
-   "title": "Self-monitoring using mobile phones in the early stages of adolescent depression: randomized controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22732135/",
-   "year": "2012",
-   "journal": "Journal of medical Internet research",
-   "preview": "Background The stepped-care approach, where people with early symptoms of depression are stepped up from low-intensity interventions to higher-level interventions as needed, has the potential to assist many people with mild depressive symptoms. Self-monitoring techniques assist people to understand their mental health symptoms by increasing their emotional self-awareness (ESA) and can be easily distributed on mobile phones at low cost. Increasing ESA is an important first step in psychotherapy and has the potential to intervene before mild depressive symptoms progress to major depressive disorder. In this secondary analysis we examined a mobile phone self-monitoring tool used by young people",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-22866043",
-   "source": "lit",
-   "title": "Psychosocial and psychophysiological effects of human-animal interactions: the possible role of oxytocin.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22866043/",
-   "year": "2012",
-   "journal": "Frontiers in psychology",
-   "preview": "During the last decade it has become more widely accepted that pet ownership and animal assistance in therapy and education may have a multitude of positive effects on humans. Here, we review the evidence from 69 original studies on human-animal interactions (HAI) which met our inclusion criteria with regard to sample size, peer-review, and standard scientific research design. Among the well-documented effects of HAI in humans of different ages, with and without special medical, or mental health conditions are benefits for: social attention, social behavior, interpersonal interactions, and mood; stress-related parameters such as cortisol, heart rate, and blood pressure; self-reported fear an",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-23153955",
-   "source": "lit",
-   "title": "The dietary pattern of patients with schizophrenia: a systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23153955/",
-   "year": "2013",
-   "journal": "Journal of psychiatric research",
-   "preview": "Objective People with schizophrenia show a high incidence of metabolic syndrome, which is associated with a high mortality from cardiovascular disease. The aetiology of the metabolic syndrome in schizophrenia is multi-factorial and may involve antipsychotic treatment, high levels of stress and unhealthy lifestyle, such as poor diet. As a poor diet can predispose to the development of metabolic abnormalities, the aims of this review are to clarify: 1) the dietary patterns of patients with schizophrenia, 2) the association of these dietary patterns with a worse metabolic profile, and 3) the possible factors influencing these dietary patterns. Methods A search was conducted on Pubmed, The Cochr",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-23444423",
-   "source": "lit",
-   "title": "Influence of initial severity of depression on effectiveness of low intensity interventions: meta-analysis of individual patient data.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23444423/",
-   "year": "2013",
-   "journal": "BMJ (Clinical research ed.)",
-   "preview": "Objective To assess how initial severity of depression affects the benefit derived from low intensity interventions for depression. Design Meta-analysis of individual patient data from 16 datasets comparing low intensity interventions with usual care. Setting Primary care and community settings. Participants 2470 patients with depression. Interventions Low intensity interventions for depression (such as guided self help by means of written materials and limited professional support, and internet delivered interventions). Main outcome measures Depression outcomes (measured with the Beck Depression Inventory or Center for Epidemiologic Studies Depression Scale), and the effect of initial depre",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-23545716",
-   "source": "lit",
-   "title": "Suicide within two weeks of discharge from psychiatric inpatient care: a case-control study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23545716/",
-   "year": "2013",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Suicide risk after discharge from psychiatric inpatient care is high, particularly in the first few weeks. The aim of the study was to identify risk factors and protective factors (that is, factors associated with a reduced risk of suicide), including variation in health care received, for suicide among patients in the two-week postdischarge period. Methods This was a national population-based retrospective case-control study of 100 psychiatric patients in England (2004-2006), age 18-65, who died by suicide within two weeks of hospital discharge. These patients were matched on discharge date with 100 living control group patients. Results Fifty-five percent of suicides occurred wit",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-23596350",
-   "source": "lit",
-   "title": "Lithium and neuroprotection: translational evidence and implications for the treatment of neuropsychiatric disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23596350/",
-   "year": "2013",
-   "journal": "Neuropsychiatric disease and treatment",
-   "preview": "In the last two decades, a growing body of evidence has shown that lithium has several neuroprotective effects. Several neurobiological mechanisms have been proposed to underlie these clinical effects. Evidence from preclinical studies suggests that neuroprotection induced by lithium is mainly related to its potent inhibition of the enzyme glycogen synthase kinase-3β (GSK-3β) and its downstream effects, ie, reduction of both tau protein phosphorylation and amyloid-β42 production. Additional neuroprotective effects include increased neurotrophic support, reduced proinflammatory status, and decreased oxidative stress. More recently, neuroimaging studies in humans have demonstrated that chronic",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-24670976",
-   "source": "lit",
-   "title": "Renal failure in lithium-treated bipolar disorder: a retrospective cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24670976/",
-   "year": "2014",
-   "journal": "PloS one",
-   "preview": "Objective Lithium users are offered routine renal monitoring but few studies have quantified the risk to renal health. The aim of this study was to assess the association between use of lithium carbonate and incidence of renal failure in patients with bipolar disorder. Methods This was a retrospective cohort study using the General Practice Research Database (GPRD) and a nested validation study of lithium exposure and renal failure. A cohort of 6360 participants aged over 18 years had a first recorded diagnosis of bipolar disorder between January 1, 1990 and December 31, 2007. Data were examined from electronic primary care records from 418 general practices across the UK. The primary outcom",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-25321337",
-   "source": "lit",
-   "title": "Cardiometabolic risk in patients with first-episode schizophrenia spectrum disorders: baseline results from the RAISE-ETP study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25321337/",
-   "year": "2014",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance The fact that individuals with schizophrenia have high cardiovascular morbidity and mortality is well established. However, risk status and moderators or mediators in the earliest stages of illness are less clear. Objective To assess cardiometabolic risk in first-episode schizophrenia spectrum disorders (FES) and its relationship to illness duration, antipsychotic treatment duration and type, sex, and race/ethnicity. Design, setting, and participants Baseline results of the Recovery After an Initial Schizophrenia Episode (RAISE) study, collected between July 22, 2010, and July 5, 2012, from 34 community mental health facilities without major research, teaching, or clinical FES pro",
-   "harvested": "2026-12-16"
   },
   {
    "id": "lit-25602903",
-   "source": "lit",
    "title": "Adapting the Crisis Intervention Team (CIT) model of police-mental health collaboration in a low-income, post-conflict country: curriculum development in Liberia, West Africa.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/25602903/",
-   "year": "2015",
-   "journal": "American journal of public health",
-   "preview": "Objectives We sought to develop a curriculum and collaboration model for law enforcement and mental health services in Liberia, West Africa. Methods In 2013 we conducted key informant interviews with law enforcement officers, mental health clinicians, and mental health service users in Liberia, and facilitated a 3-day curriculum workshop. Results Mental health service users reported prior violent interactions with officers. Officers and clinicians identified incarceration and lack of treatment of mental health service users as key problems, and they jointly drafted a curriculum based upon the Crisis Intervention Team (CIT) model adapted for Liberia. Officers' mental health knowledge improved",
-   "harvested": "2026-12-16"
+   "date": "2026-12-17",
+   "reason": "Police curriculum development with knowledge-score outcome only",
+   "outcome": "screened out"
   },
+  {
+   "id": "lit-25321337",
+   "title": "Cardiometabolic risk in patients with first-episode schizophrenia spectrum disorders: baseline results from the RAISE-ETP study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25321337/",
+   "date": "2026-12-17",
+   "reason": "Baseline prevalence of cardiometabolic risk in first-episode psychosis; prevalence only and already covered by metabolic screening item",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24670976",
+   "title": "Renal failure in lithium-treated bipolar disorder: a retrospective cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24670976/",
+   "date": "2026-12-17",
+   "reason": "Lithium renal failure association (HR 2.5) is well known and already drives standard monitoring; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23596350",
+   "title": "Lithium and neuroprotection: translational evidence and implications for the treatment of neuropsychiatric disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23596350/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of lithium neuroprotection",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23545716",
+   "title": "Suicide within two weeks of discharge from psychiatric inpatient care: a case-control study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23545716/",
+   "date": "2026-12-17",
+   "reason": "National case-control identifying a short final admission and recent adverse life events as risks for suicide within two weeks of discharge, with half dying before first follow-up",
+   "outcome": "merged: same lesson as LIT-18507877",
+   "cid": "LIT-18507877"
+  },
+  {
+   "id": "lit-23444423",
+   "title": "Influence of initial severity of depression on effectiveness of low intensity interventions: meta-analysis of individual patient data.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23444423/",
+   "date": "2026-12-17",
+   "reason": "IPD meta-analysis that severity does not reduce benefit from low-intensity interventions; relevant to primary care stepped care rather than specialist service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23153955",
+   "title": "The dietary pattern of patients with schizophrenia: a systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23153955/",
+   "date": "2026-12-17",
+   "reason": "Systematic review of diet in schizophrenia; descriptive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22866043",
+   "title": "Psychosocial and psychophysiological effects of human-animal interactions: the possible role of oxytocin.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22866043/",
+   "date": "2026-12-17",
+   "reason": "Review of human-animal interaction and oxytocin; not actionable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22732135",
+   "title": "Self-monitoring using mobile phones in the early stages of adolescent depression: randomized controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22732135/",
+   "date": "2026-12-17",
+   "reason": "Secondary mediation analysis of mobile self-monitoring in mild youth depression; small effect, not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22412124",
+   "title": "Psychosocial care for family caregivers of patients with cancer.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22412124/",
+   "date": "2026-12-17",
+   "reason": "Review of cancer caregiver support; outside mental health service scope",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19933714",
+   "title": "Use of force preferences and perceived effectiveness of actions among Crisis Intervention Team (CIT) police officers and non-CIT officers in an escalating psychiatric crisis involving a subject with schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19933714/",
+   "date": "2026-12-17",
+   "reason": "Vignette survey of police officers; police-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19918088",
+   "title": "Telephone-delivered collaborative care for treating post-CABG depression: a randomized controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19918088/",
+   "date": "2026-12-17",
+   "reason": "US telephone collaborative care after CABG; primary care/cardiac, little transfer to specialist mental health services",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-18269305",
+   "title": "Long-term cost effects of collaborative care for late-life depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18269305/",
+   "date": "2026-12-17",
+   "reason": "IMPACT cost analysis in US HMOs; funding context does not transfer",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-17139031",
+   "title": "Collaborative care for depression in primary care. Making sense of a complex intervention: systematic review and meta-regression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17139031/",
+   "date": "2026-12-17",
+   "reason": "Meta-regression of collaborative care ingredients; useful but generic and primary-care focused",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-16750958",
+   "title": "Lithium: clinical considerations in internal medicine.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16750958/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of lithium for internists",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-15974500",
+   "title": "Psychiatric disposition of patients brought in by crisis intervention team police officers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15974500/",
+   "date": "2026-12-17",
+   "reason": "Descriptive comparison of CIT police referrals; police-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0433",
+   "title": "Prevention of Future Deaths report 2024-0433 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kevin-mcdonnell-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Prison-only ACCT process concerns",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0431",
+   "title": "Prevention of Future Deaths report 2024-0431 (London South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emily-collishaw-prevention-of-future-death-report/",
+   "date": "2026-12-17",
+   "reason": "Residential rehabilitation wait times; commissioning concern without a specific clinical lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0427",
+   "title": "Prevention of Future Deaths report 2024-0427 (County Durham and Darlington)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-wilson-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Ambulance crew could not see the multi-agency frequent-attender plan because of device limits; corroborates sharing plans with ambulance services",
+   "outcome": "merged: same lesson as PFD-2024-0646",
+   "cid": "PFD-2024-0646"
+  },
+  {
+   "id": "pfd-2024-0423",
+   "title": "Prevention of Future Deaths report 2024-0423 (London West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-braben-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Prison-only ACCT and regime concerns",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0422",
+   "title": "Prevention of Future Deaths report 2024-0422 (Birmingham and Solihull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kieran-lavin-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Novel pitfall: an informal suicidal patient was allowed to be driven by family to a distant bed without a recorded transport risk formulation, with recent ideation of jumping into traffic unrecorded",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0422"
+  },
+  {
+   "id": "pfd-2024-0420",
+   "title": "Prevention of Future Deaths report 2024-0420 (Cumbria)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-lindsay-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Referral for a suicidal patient with terminal cancer was declined by the community team and bounced between services; corroborates liaising across medical and mental health teams",
+   "outcome": "merged: same lesson as PFD-2024-0700",
+   "cid": "PFD-2024-0700"
+  },
+  {
+   "id": "pfd-2024-0418",
+   "title": "Prevention of Future Deaths report 2024-0418 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-purkis-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Court mental health treatment requirement not transferred between trusts; UK-specific order and death not linked",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0407",
+   "title": "Prevention of Future Deaths report 2024-0407 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jessica-de-souza-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Aripiprazole monotherapy relied on as prophylaxis for both poles; expert evidence that it does not protect against bipolar depression",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0407"
+  },
+  {
+   "id": "pfd-2024-0405",
+   "title": "Prevention of Future Deaths report 2024-0405 (London East)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danny-anderson-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Discharged from hospital to out-of-area hotel with copy-pasted risk assessment, then discharged from community team after phone contacts alone; corroborates face-to-face contact floor",
+   "outcome": "merged: same lesson as PFD-2025-0522",
+   "cid": "PFD-2025-0522"
+  },
+  {
+   "id": "pfd-2024-0393",
+   "title": "Prevention of Future Deaths report 2024-0393 (County Durham and Darlington)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/russell-irvine-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Prison-only food and fluid monitoring",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0391",
+   "title": "Prevention of Future Deaths report 2024-0391 (Suffolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gemima-christodoulou-peace-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Montelukast reference point, call recording and wait-time concerns are system-level; no specific service action beyond existing triage items",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0387",
+   "title": "Prevention of Future Deaths report 2024-0387 (North Wales (East and Central))",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/philip-evans-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Health board investigation quality; not a clinical lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0386",
+   "title": "Prevention of Future Deaths report 2024-0386 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-elliott-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "A ward safety plan (bedroom locked so the patient stayed in view) was ended at night without risk assessment, silently changing effective observation after a ligature find",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0386"
+  },
+  {
+   "id": "pfd-2024-0384",
+   "title": "Prevention of Future Deaths report 2024-0384 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sasha-drysdale-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Calls for research on clozapine and blood cancers; no actionable change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0383",
+   "title": "Prevention of Future Deaths report 2024-0383 (North Wales (East and Central))",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-roberts-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Concerns are about staff accountability and action-plan timeliness; ED left-before-assessment lesson already held",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0379",
+   "title": "Prevention of Future Deaths report 2024-0379 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mahamoud-ali-prevention-of-future-death-report/",
+   "date": "2026-12-17",
+   "reason": "Falsified observation records; observation-quality cluster rejected by reviewer",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0377",
+   "title": "Prevention of Future Deaths report 2024-0377 (London Inner West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/judith-obholzer-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Private psychiatrist judged a woman with severe postnatal depression at significant suicide risk but could not refer directly to the public crisis team; distinct from existing private-prescriber item",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0377"
+  },
+  {
+   "id": "pfd-2024-0374",
+   "title": "Prevention of Future Deaths report 2024-0374 (Suffolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/owen-gardner-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Informing next of kin of rescheduled appointments for a cognitively impaired patient; sensible but death not linked and narrow",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0373",
+   "title": "Prevention of Future Deaths report 2024-0373 (Hertfordshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/megan-davidson-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Type 1 diabetes with disordered eating: insulin omission causing DKA should be treated as self-harm, but only a physical DKA protocol existed",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0373"
+  },
+  {
+   "id": "pfd-2024-0367",
+   "title": "Prevention of Future Deaths report 2024-0367 (County Durham and Darlington)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-naylor-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Redacted drug and old case; discharge-after-overdose coordination lesson already covered",
+   "outcome": "screened out"
+  }
+ ],
+ "queue": [
   {
    "id": "lit-38279909",
    "source": "lit",
@@ -19658,206 +20050,6 @@
    "year": "2024",
    "journal": null,
    "preview": "The evidence heard at the inquest touching Ben’s death was specific to students on taught graduate research courses at the University of Reading, and my concerns set out below are specific to that group. I am copying this report to Universities UK as I consider there may be a wider application to comparable student groups in other universities nationally.\n\n(1) About 5 years ago, following concerns from academic staff that they were not equipped to support students with welfare issues, Reading University stripped out the pastoral care function from the academic supervisor role, leaving only ‘academic advisors/tutors’. There is alternative provision made for welfare but it is not part of the t",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0367",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0367 (County Durham and Darlington)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-naylor-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) There is no specific protocol or policy in place to ensure that patients are warned of the acute risk of respiratory depression and death following administration of the drug [REDACTED] should they drink alcohol or misuse drugs.\n\n(2) There appears to be a lack of a joined up process between acute clinicians, alcohol and drug treatment teams, and mental health teams, to consider the safety of a discharge, and to ensure that crucial information relevant to risk is shared appropriately (which may also be, to an extent, hampered by a continuing inability to see each other's records), and whether discharge should be delayed or care stepped down, until a place of safety is identified, and to e",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0373",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0373 (Hertfordshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/megan-davidson-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(a) On a national level there is not a system which is capable of being operated in a way which will ensure proper integrated healthcare for patients with T1DE. Specifically, there is no formal diagnosis for T1DE, no treatment pathway for T1DE and no complete treatment pathway for Diabetic Ketoacidosis (DKA), an acute clinical emergency associated with T1DE caused by deliberate omission of insulin, which should be seen as an act of self harm - there being a physical protocol, but no mental health protocol, for DKA. I heard independent evidence from [REDACTED], Professor of Psychiatry and Medicine at the Institute of Psychiatry, Psychology and Neurosciences at Kings College London that \"the l",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0374",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0374 (Suffolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/owen-gardner-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "In evidence it was heard that [name] had a limited short-term memory and a cognitive deficit, due to the previous traumatic brain injuries that he had suffered.\n\nAs a result of [name]’s limited short-term memory and cognitive deficit, it was agreed that his next of kin would be informed of all of the appointments [name] had with the NSFT clinicians providing his care.\n\nEvidence at inquest heard that [name]’s next of kin had been informed of such meetings on some occasions, but that it did not occur on every occasion.\n\nIn addition, evidence was heard that when meetings were changed at short notice (due to unforeseen circumstances, staff sickness or leave absence), [name] himself would be informed, but ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0377",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0377 (London Inner West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/judith-obholzer-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. In the course of the evidence it was confirmed that there is a significant pressure on NHS mental health services. It seems likely that there will be an increase in patients obtaining private support while waiting for NHS support (and often only being able to afford such support for a limited time and to a limited extent and doing so only while waiting for NHS support), as happened in this case. Consideration should be given to ensuring that there is sufficient clarity in processes such as referrals and crisis support where private practitioners are providing treatment as well as the NHS, ensuring sharing of information and notes where relevant and necessary and ensuring that the NHS prov",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0379",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0379 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mahamoud-ali-prevention-of-future-death-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) Although Mr [name] was meant to be under 15-minute observations, a registered mental health nurse on Lea Ward gave evidence that on [date] at around 1740 she saw that the observations board had not been completed for 1700, 1715 and 1730. She then completed it as if she had conducted those observations, recording that Mr [name] was asleep.\n\nEast London NHS Foundation Trust (the Trust) has acknowledged that the deliberate falsification of observation records is not acceptable.\n\nEvidence has been provided by the Trust that since Mr [name]’s death on [date], there have been 11 fatal incidents where observation records may have been filled in when observations have not been conducted. ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0383",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0383 (North Wales (East and Central))",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-roberts-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "An investigation by the Health Board has identified that there were failings in relation to the care afforded to Mr [name] both following the February mental health referral and at ED on 14 August, however the evidence at inquest indicated that the persons with responsibility for these issues had not been spoken to, nor played a part in the investigation process (respectively being the team manager of LPMHSS and the nurse in charge of ED).\n\nFurthermore an action plan provided by the health board advised that by the end of 5 2024 a leaflet would be available and would be given to patients attending ED with mental health issues and would be provided to them at the time of triage to provide ad",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0384",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0384 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sasha-drysdale-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The court heard evidence as to a small number of studies conducted internationally which, whilst having small sample sizes, could be read as suggesting an increased incidence of certain forms of blood cancer amongst those taking Clozapine.\n\nI am concerned that further research is needed to either refute or confirm whether or not taking Clozapine materially increases the risk of a patient developing certain blood cancers.",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0386",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0386 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-elliott-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Concern 1\nThere were issues with record keeping across the board. Including, a telephone call from [name]’s mother reporting concerning messages was not recorded or passed on; an entry relating to a different patient was recorded in [name]’s records; staff were sharing log on details or not logging off from their account (also raising data protection concerns); and the written handover document was inadequate, failing to record vital information.\n\nConcern 2\nThe Trust’s policy is very clear on what should be recorded on the safe and supportive observation charts. In addition, all of the witnesses could explain in evidence, the expectation and what good practice looks like. However, only one staff",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0387",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0387 (North Wales (East and Central))",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/philip-evans-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The Health Board conducted an investigation into [name]’s death to include a review of his previous mental health care and treatment as well as Emergency Department (ED) care and treatment. This did not identify any concerns from an ED perspective (conducted by a Head of Nursing). The report had been reviewed and approved by the Director of Nursing for the Mental Health and Learning Division and the Integrated Health Council Director.\n\nA request for a statement as part of my investigation from an ED perspective prompted a second review of the ED care and treatment which was completed only on [date]. This was undertaken by an Emergency Department matron, approved by the Divisional Direc",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0391",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0391 (Suffolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gemima-christodoulou-peace-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Currently a treating clinician would need to undertake independent review on every prescription medication a patient is taking, to identify if any of those medications have a reported side-effect of increasing suicidal behaviour.\n\nFor some medications this side-effect is very rare, so it is highly unlikely that a treating clinician could know all the medications identified as having a risk of increasing suicidal behaviour.\n\nAt present there is no single reference point which a treating clinician can access, to readily and quickly identify if a patient is on a prescribed medication which is known to increase suicidal behaviour in some patients.\n\n2. There are currently only a limited number",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0393",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0393 (County Durham and Darlington)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/russell-irvine-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "[name] [name] [name] died three days after his entry into HMP Durham on [date] following his licence recall into custody, about which he protested and told reception healthcare staff that he had refused food and fluids for the previous two days. The evidence demonstrated that this information was not escalated in accordance with established policy which meant that Mr [name]'s food and fluid intake was not adequately or at all monitored by prison wing staff.\n\nAs to food and fluid monitoring generally and notwithstanding the availability of internal policies mandating necessary action in cases of known food and fluid refusal, evidence from prison officers at inquest was to the effect th",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0405",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0405 (London East)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danny-anderson-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "There was no evidence of any adequate formulation of risk prior to [name]’s discharge from hospital on [date] and no evidence of any adequate risk formulation prior to [name]’s discharge from the community mental health team in [date].\n\nThe statement “[name] does not present with any suicidal ideation or self-harming behaviour” was copied and pasted multiple times throughout the risk assessment template on [date]. There was no analysis or formulation of risk for [name].\n\nFrom review of the records throughout the admission, I am concerned that there was an over-reliance upon [name]’s answer to questions posed about suicidal ideation and intent. At the point of discharge, ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0407",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0407 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jessica-de-souza-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "i. The treating psychiatrists gave evidence that, following the acute manic episode, Jessica was prescribed aripiprazole as a maintenance prophylactic drug to control both polarities of bipolar disorder.\nii. The clinicians relied on the BNF and the BMJ Best Practice Bipolar Disorder in Adults to support their decision to prescribe aripiprazole as prophylaxis for both polarities as a monotherapy.\niii. NICE Guidance on Bipolar Disorder [CG185] suggests aripiprazole may be considered as a maintenance treatment to prevent relapse in bipolar disorder.\niv. The BMJ refers to aripiprazole being used as a monotherapy to treat bipolar disorder, though does advise that it is more effective in preventin",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0418",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0418 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-purkis-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "My concern here is that [name] [name] had been, in the period leading up to his death, the subject of a mental health treatment requirement (MHTR) imposed by the Crown Court as part of a community order, but the Trust that ended up treating him were not aware of it, and discharged him from its care without learning about it. There is no evidence that it made any difference in this case but that is because of the particular (and unfortunate) circumstances of how long it took to find Mr [name] and the corresponding absence of evidence about how he died. There is, however, a real risk that it might make a difference in another case. This order was handed down by a sympathetic Crown Court judge, su",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0420",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0420 (Cumbria)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-lindsay-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) I am concerned that providing treatment for [name] mental health was passed between several teams, with none of them being willing to accept that it fell within the ambit of services they had been commissioned to provide. I am concerned that there is a risk that in future cases mental health support will not be provided to those suffering from terminal illness and that this may lead to other patients experiencing crisis and attempting to end their lives. I consider that the lack of clarity as to the responsibility for providing such care may cause further deaths.\n\n(2)\n\n(3)",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0422",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0422 (Birmingham and Solihull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kieran-lavin-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Critical suicide risk information was not recorded at all or not recorded in a timely manner. On [date], the experienced nurse did not record at all in the ‘suicide’ box on the ‘level 1 – risk screening’ the first report of suicidal ideation via road traffic collision. She described this omission as an error and the likely explanation was that she was the only nurse working on a very busy shift. On [date], the experienced nurse did not in a timely manner record in the ‘suicide’ box on the ‘level 1 – risk screening’ the second report of suicidal ideation via road traffic collision received by 11am. She said the likely explanation for not updating the ‘suicide’ box until 8:51pm (and aft",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0423",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0423 (London West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-braben-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. The birth of a child is not recognised as a specific risk factor in PSI 64/2011 which means that staff may underestimate its significance on mental health.\n\n2. The robustness of the process for ensuring that the ACCT post-closure process is followed, particularly following a move to another location.\n\n3. Training of staff in the ACCT process.\n\n4. Prisoners being kept in their cells for up to 23 hours a day, with a negative effect on their mental health.\n\n5. The manner of training of gym instructors which entails potential trainees having to attend training at a distant location for significant periods of time rather than locally as well as the length of the course, both of which serve as ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0427",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0427 (County Durham and Darlington)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-wilson-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) Although I received reassurance following the internal investigation that actions have been completed and lessons learnt in relation to this death, I remain concerned about the fact that the ambulance crew and paramedic were entirely unaware of the familiar faces plan in place for [name] which contained crucially important information pertinent as to how best to assist her, secure her engagement and in relation to issues of both capacity and risk. I was told in evidence that the difficulty related to a data limit upon the electronic devices utilised by NEAS, and that therefore there should be a flag on electronic communications and that the control room would need to be contacted to obta",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0431",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0431 (London South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emily-collishaw-prevention-of-future-death-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. [name]’s mother reported that it took some time for the organisations working with her daughter to agree their roles and that the degree of support was insufficient to maintain her physical health or promote abstinence over such a long period of six months before she died. The family felt that the referral for residential care should have been made earlier, especially as her housing situation was a risk to her health. It was accepted that [name] did not engage consistently but did reduce intake on a number of occasions, only to relapse.\n\n2. The inquest heard from professionals that the period of waiting for a residential rehabilitation placement was about three months, but could be as long ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0433",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0433 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kevin-mcdonnell-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Prison staff were unfamiliar with the need for ACCT observations and conversations to be meaningful and have purpose. Witnesses repeatedly described these checks as simply “proof of life” checks. One witness gave the example of an ACCT observation being completed simply by hearing a noise from within the cell or observing the prisoner collecting his lunch from two landings above. Such cursory observations of prisoners at risk of suicide and self-harm is inconsistent with the aims and objectives of the ACCT PSI (64/2011).\n\n2. Prison staff have not read and understood the [date] annex to PSI 64/2011. There was a failure to share risk pertinent information about [name] to all staff caring ",
    "harvested": "2026-12-16"
   }
  ]
