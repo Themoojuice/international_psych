@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:06+00:00",
+ "generated": "2026-12-16T16:39+00:00",
  "harvested": {
   "pfd": 440,
   "lit": 800
@@ -124,9 +124,286 @@
    "quotes": 37,
    "quotes_failed": 0,
    "corroborated": 8
+  },
+  {
+   "file": "2026-12-17-0238.json",
+   "date": "2026-12-17",
+   "decided": 32,
+   "kept": 9,
+   "accepted": 6,
+   "dropped_quotes": 0,
+   "dropped_other": 0,
+   "quotes": 17,
+   "quotes_failed": 0,
+   "corroborated": 3
   }
  ],
  "curated": [
+  {
+   "cid": "LIT-31922669",
+   "id": "lit-31922669",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Tell patients long-term antipsychotics are linked to lower, not higher, mortality",
+   "lesson": "In a Finnish national cohort of 62,250 people with schizophrenia followed up to 20 years, periods on antipsychotics carried no excess somatic or cardiovascular hospitalisation compared with periods off them in the same person. Antipsychotic use was associated with about half the all-cause mortality, and clozapine with the lowest all-cause and suicide mortality. Use this when patients, families or GPs argue for stopping maintenance treatment on physical-health grounds, while still monitoring metabolic risk.",
+   "setting": "National inpatient-treated schizophrenia cohort, Finland",
+   "countries": [
+    "FI"
+   ],
+   "country_text": "Finland",
+   "themes": [
+    "psychopharm",
+    "clozapine"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "No excess physical hospitalisation during antipsychotic use",
+     "quote": "The adjusted hazard ratios (aHRs) for any somatic hospitalization and cardiovascular hospitalization were 1.00 (95% CI: 0.98-1.03) and 1.00 (95% CI: 0.92-1.07) during use of any antipsychotic compared to non-exposure periods within the same individual."
+    },
+    {
+     "point": "Cumulative 20-year mortality by exposure",
+     "quote": "The cumulative mortality rates during maximum follow-up of 20 years were 46.2% for no antipsychotic use, 25.7% for any antipsychotic use, and 15.6% for clozapine use."
+    }
+   ],
+   "qld": "Directly usable in shared decision-making about maintenance treatment and clozapine in QLD services. Observational data, so residual confounding (healthier adherers) inflates the mortality gap; frame as association.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "antipsychotic long-term mortality",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31922669/",
+   "doi": "10.1002/wps.20699",
+   "source_title": "20-year follow-up study of physical morbidity and mortality in relationship to antipsychotic treatment in a nationwide cohort of 62,250 patients with schizophrenia (FIN20).",
+   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
+   "year": "2020",
+   "date": "2026-12-17",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-29660641",
+   "id": "lit-29660641",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Expect higher ECT response in postpartum depression and psychosis than outside it",
+   "lesson": "In the Swedish ECT quality register, 185 women treated within six months of delivery for depression or psychosis were matched with 185 non-postpartum patients. Response one week after ECT was 87.0% postpartum versus 73.5% in the comparison group, and greater baseline severity was the only predictor of response. Severe postpartum illness should prompt early consideration of ECT rather than serial medication trials.",
+   "setting": "National ECT quality register, Sweden",
+   "countries": [
+    "SE"
+   ],
+   "country_text": "Sweden",
+   "themes": [
+    "physical",
+    "mood"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Postpartum response rate versus matched comparison",
+     "quote": "More cases (87.0%) than comparison group subjects (73.5%) responded to ECT (p = 0.001)."
+    },
+    {
+     "point": "Severity predicted response",
+     "quote": "Adjusted binary regression analysis revealed that more severe symptoms prior to treatment were the only statistically significant predictor of response."
+    }
+   ],
+   "qld": "Relevant to QLD mother-baby units and perinatal teams, where ECT access is often delayed by caution about the postpartum period. No untreated control group, so it shows relative responsiveness, not efficacy against medication.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "ect access and indications",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29660641/",
+   "doi": "10.1016/j.jad.2018.04.043",
+   "source_title": "Improvement of postpartum depression and psychosis after electroconvulsive therapy: A population-based study with a matched comparison group.",
+   "journal": "Journal of affective disorders",
+   "year": "2018",
+   "date": "2026-12-17",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-28865389",
+   "id": "lit-28865389",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Review benzodiazepines and lamotrigine before ECT; both predicted lower remission",
+   "lesson": "In 1,671 depressed patients in the Swedish ECT register, 42.8% reached self-rated remission. Concurrent lamotrigine and benzodiazepines were associated with lower remission, and a pulse width of 0.50 ms or more with higher remission, alongside older age and psychotic features. Reducing or withholding these drugs before treatment and attending to stimulus technique are modifiable steps.",
+   "setting": "Community ECT services, Sweden",
+   "countries": [
+    "SE"
+   ],
+   "country_text": "Sweden",
+   "themes": [
+    "physical",
+    "psychopharm"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Predictors of remission including concomitant drugs and technique",
+     "quote": "Older age, education length over 9 years, psychotic symptoms, shorter duration of preceding antidepressant use, pulse width stimulus≥0.50ms, absence of substance use disorders, anxiety diagnosis, lamotrigine, and benzodiazepines, were associated with remission."
+    },
+    {
+     "point": "Authors' conclusion on optimising technique and medication",
+     "quote": "Additionally, ECT outcomes can be further improved by optimizing the treatment technique and concomitant medication."
+    }
+   ],
+   "qld": "Easy to build into QLD ECT work-up checklists. Observational, so benzodiazepine use may partly mark anxious or chronic illness; still a reasonable default to minimise.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "ect technique and cognition",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28865389/",
+   "doi": "10.1016/j.eurpsy.2017.06.015",
+   "source_title": "Self-assessed remission rates after electroconvulsive therapy of depressive disorders.",
+   "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
+   "year": "2017",
+   "date": "2026-12-17",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-25650668",
+   "id": "lit-25650668",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Prescribe about 90 minutes a week of supervised moderate-vigorous exercise in schizophrenia",
+   "lesson": "Across 20 studies of exercise in non-affective psychosis, interventions delivering around 90 minutes a week of moderate-to-vigorous exercise reduced psychiatric symptoms with a large effect and improved functioning and neurocognition. Exercise did not shift BMI, so it should be framed as a symptom and fitness treatment, delivered in supervised or group format, not as weight management.",
+   "setting": "Community and inpatient psychosis services, multinational meta-analysis",
+   "countries": [],
+   "country_text": "International",
+   "themes": [
+    "early-psychosis",
+    "service"
+   ],
+   "evidence": "meta",
+   "points": [
+    {
+     "point": "Dose associated with symptom reduction",
+     "quote": "Psychiatric symptoms were significantly reduced by interventions using around 90 min of moderate-to-vigorous exercise per week (standardized mean difference: 0.72, 95% confidence interval -1.14 to -0.29)."
+    },
+    {
+     "point": "No BMI effect",
+     "quote": "Exercise interventions had no significant effect on body mass index, but can improve physical fitness and other cardiometabolic risk factors."
+    }
+   ],
+   "qld": "QLD services with exercise physiologists (e.g. in early psychosis teams) can set this as a minimum dose. Small, heterogeneous trials, so the effect size is likely inflated.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "exercise as treatment in smi",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25650668/",
+   "doi": "10.1017/s0033291714003110",
+   "source_title": "A systematic review and meta-analysis of exercise interventions in schizophrenia patients.",
+   "journal": "Psychological medicine",
+   "year": "2015",
+   "date": "2026-12-17",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-30758491",
+   "id": "lit-30758491",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Add a fixed schedule of 11 caring text messages over a year after suicidal crisis",
+   "lesson": "In a US military RCT of 658 suicidal service members, adding 11 brief caring text messages over 12 months (day 1, week 1, monthly then two-monthly, plus birthday) to usual care did not change the primary outcomes of current ideation or risk incidents. It did reduce any ideation over follow-up and suicide attempts (9.0% vs 14.9%). It is cheap enough to add to standard aftercare, but evidence is mixed.",
+   "setting": "Military primary and behavioural health care, United States",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "suicide"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "The message schedule",
+     "quote": "Both groups received standard care, and the Caring Contacts group also received consisted of 11 text messages delivered on day 1, at week 1, at months 1, 2, 3, 4, 6, 8, 10, and 12, and on participants' birthdays."
+    },
+    {
+     "point": "Fewer suicide attempts with caring texts",
+     "quote": "However, participants who received Caring Contacts (172 of 216 participants [79.6%]) had lower odds than those receiving standard care alone (179 of 204 participants [87.7%]) of experiencing any suicidal ideation between baseline and follow-up (odds ratio, 0.56 [95% CI, 0.33-0.95]; P = .03) and fewer had attempted suicide since baseline (21 of 233 [9.0%] in the group receiving Caring Contacts vs 34 of 228 [14.9%] in the standard-care group; odds ratio, 0.52 [95% CI, 0.29-0.92]; P = .03)."
+    }
+   ],
+   "qld": "Easy to bolt onto QLD aftercare (e.g. alongside The Way Back) via existing SMS systems. Young male military sample with null primary outcomes, so treat as low-cost adjunct, not a substitute for contact.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 3
+   },
+   "corroborating": [],
+   "cluster": "caring contacts after suicidal crisis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30758491/",
+   "doi": "10.1001/jamapsychiatry.2018.4530",
+   "source_title": "Effect of Augmenting Standard Care for Military Personnel With Brief Caring Text Messages for Suicide Prevention: A Randomized Clinical Trial.",
+   "journal": "JAMA psychiatry",
+   "year": "2019",
+   "date": "2026-12-17",
+   "score": 13,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-30375703",
+   "id": "lit-30375703",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Target lithium 0.4-0.8 mmol/L at 60-79 and 0.4-0.7 mmol/L from 80",
+   "lesson": "An ISBD Delphi of 25 old-age bipolar experts from nine countries kept lithium as first-choice maintenance monotherapy in older adults, at lower targets than for younger adults: 0.4-0.8 mmol/L at ages 60-79 and 0.4-0.7 mmol/L from age 80. They recommend laboratories report a separate older-adult therapeutic range so standard adult ranges do not prompt over-titration.",
+   "setting": "International expert consensus (ISBD task force)",
+   "countries": [],
+   "country_text": "International (9 countries)",
+   "themes": [
+    "psychopharm",
+    "mood"
+   ],
+   "evidence": "guideline",
+   "points": [
+    {
+     "point": "Age-banded target levels",
+     "quote": "Serum levels of 0.4-0.8 mmol/L were recommended for ages 60-79 and serum levels of 0.4-0.7 mmol/L were recommended for ages 80 and over."
+    },
+    {
+     "point": "Separate laboratory reference range",
+     "quote": "Lithium remains the preferred choice for maintenance monotherapy in OABD. Laboratories should report the therapeutic range for serum levels of lithium separately for older adults."
+    }
+   ],
+   "qld": "Directly applicable in QLD older persons' mental health services; asking Pathology Queensland about an age-specific reporting comment is a concrete, cheap action.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "lithium in older adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30375703/",
+   "doi": "10.1111/bdi.12714",
+   "source_title": "Delphi survey of maintenance lithium treatment in older adults with bipolar disorder: An ISBD task force report.",
+   "journal": "Bipolar disorders",
+   "year": "2019",
+   "date": "2026-12-17",
+   "score": 13,
+   "seen_in": 1
+  },
   {
    "cid": "PFD-2024-0439",
    "id": "pfd-2024-0439",
@@ -1488,7 +1765,15 @@
     "surprising": 4,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26301588/",
+     "id": "lit-26301588",
+     "title": "Suicide risk after nonfatal self-harm: a national cohort study, 2000-2008.",
+     "date": "2026-12-17",
+     "quote": "Hanging as index self-harm method was a strong predictor of later suicide in both males (adjusted HR = 5.3; 95% CI, 4.0-7.0) and females (adjusted HR = 4.5; 95% CI, 2.5-8.1)."
+    }
+   ],
    "cluster": "violent-method attempt aftercare",
    "url": "https://pubmed.ncbi.nlm.nih.gov/20627975/",
    "doi": "10.1136/bmj.c3222",
@@ -1500,7 +1785,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0127",
@@ -1811,7 +2096,15 @@
     "surprising": 2,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31274577/",
+     "id": "lit-31274577",
+     "title": "Suicidal Risk Following Hospital Discharge: A Review.",
+     "date": "2026-12-17",
+     "quote": "Among all 48 studies, cumulative distribution of suicidal events included 26.4% (25.9-26.9) within the initial month, 40.8% (40.2-41.4) within 3 months, and 73.2% (72.7-73.7) within 12 months of discharge."
+    }
+   ],
    "cluster": "post-discharge follow-up",
    "url": "https://pubmed.ncbi.nlm.nih.gov/18507877/",
    "doi": "10.1017/s0033291708003644",
@@ -1823,7 +2116,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0097",
@@ -2730,7 +3023,15 @@
     "surprising": 3,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31909674/",
+     "id": "lit-31909674",
+     "title": "Electroconvulsive therapy, depression severity and mortality: Data from the Danish National Patient Registry.",
+     "date": "2026-12-17",
+     "quote": "The adjusted hazard ratio for the association between electroconvulsive therapy and suicide in patients with mild depression was 6.99 (3.30-14.43), whereas it was 1.10 (0.55-2.20) in those with severe depression and psychotic symptoms."
+    }
+   ],
    "cluster": "ect access and indications",
    "url": "https://pubmed.ncbi.nlm.nih.gov/34287633/",
    "doi": "10.1001/jamanetworkopen.2021.16589",
@@ -2742,7 +3043,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "LIT-28027368",
@@ -17241,6 +17542,271 @@
    "date": "2026-12-16",
    "reason": "Conceptual framework without outcome data",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-37713568",
+   "title": "Comorbidity between major depressive disorder and physical diseases: a comprehensive review of epidemiology, mechanisms and management.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37713568/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of MDD-physical comorbidity; no specific service change or outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-34034099",
+   "title": "Comparative outcomes in electroconvulsive therapy (ECT): A naturalistic comparison between outcomes in psychosis, mania, depression, psychotic depression and catatonia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34034099/",
+   "date": "2026-12-17",
+   "reason": "Uncontrolled registry pre-post across ECT indications; useful context but weak and not a copyable change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-33971727",
+   "title": "Barriers to the Implementation of Electroconvulsive Therapy (ECT): Results From a Nationwide Survey of ECT Practitioners.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33971727/",
+   "date": "2026-12-17",
+   "reason": "Practitioner barrier survey; no outcome from a change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-33913799",
+   "title": "The Effectiveness of the Safety Planning Intervention for Adults Experiencing Suicide-Related Distress: A Systematic Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33913799/",
+   "date": "2026-12-17",
+   "reason": "Systematic review of safety planning; lesson already covered in safety planning cluster",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32047393",
+   "title": "Challenges and Opportunities to Meet the Mental Health Needs of Underserved and Disenfranchised Populations in the United States.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32047393/",
+   "date": "2026-12-17",
+   "reason": "Narrative commentary on US access disparities",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31922669",
+   "title": "20-year follow-up study of physical morbidity and mortality in relationship to antipsychotic treatment in a nationwide cohort of 62,250 patients with schizophrenia (FIN20).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31922669/",
+   "date": "2026-12-17",
+   "reason": "Large national within-individual cohort that answers a common clinical worry: long-term antipsychotic use did not raise physical hospitalisation and was associated with roughly halved mortality, lowest on clozapine",
+   "outcome": "accepted",
+   "cid": "LIT-31922669"
+  },
+  {
+   "id": "lit-31909674",
+   "title": "Electroconvulsive therapy, depression severity and mortality: Data from the Danish National Patient Registry.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31909674/",
+   "date": "2026-12-17",
+   "reason": "Danish registry corroborates that ECT benefit on suicide is concentrated in severe and psychotic depression",
+   "outcome": "merged: same lesson as LIT-34287633",
+   "cid": "LIT-34287633"
+  },
+  {
+   "id": "lit-31551327",
+   "title": "Effectiveness of Police Crisis Intervention Training Programs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31551327/",
+   "date": "2026-12-17",
+   "reason": "Police CIT training review; police-only and no objective outcome benefit",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31274577",
+   "title": "Suicidal Risk Following Hospital Discharge: A Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31274577/",
+   "date": "2026-12-17",
+   "reason": "Pooled review of 1.7 million discharges quantifies how front-loaded post-discharge suicide risk is; corroborates early follow-up item",
+   "outcome": "merged: same lesson as LIT-18507877",
+   "cid": "LIT-18507877"
+  },
+  {
+   "id": "lit-30927093",
+   "title": "Community Interventions to Promote Mental Health and Social Equity.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30927093/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of community interventions; no specific service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30888709",
+   "title": "Electroconvulsive therapy for treatment-resistant schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30888709/",
+   "date": "2026-12-17",
+   "reason": "Cochrane ECT in treatment-resistant schizophrenia: moderate-quality response benefit only, already reflected in standard guidance; low novelty",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30758491",
+   "title": "Effect of Augmenting Standard Care for Military Personnel With Brief Caring Text Messages for Suicide Prevention: A Randomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30758491/",
+   "date": "2026-12-17",
+   "reason": "RCT of a cheap, fully specified caring-texts schedule; null primary outcomes but fewer attempts; distinct from phone follow-up already held",
+   "outcome": "accepted",
+   "cid": "LIT-30758491"
+  },
+  {
+   "id": "lit-30506447",
+   "title": "Lithium during pregnancy and after delivery: a review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30506447/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of lithium in pregnancy; standard guidance, no service outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30467739",
+   "title": "Barriers and facilitators to implementing an urban co-responding police-mental health team.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30467739/",
+   "date": "2026-12-17",
+   "reason": "Qualitative implementation study of a police co-response team; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30390660",
+   "title": "Lithium and nephrotoxicity: a literature review of approaches to clinical management and risk stratification.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30390660/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of lithium nephrotoxicity",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-30375703",
+   "title": "Delphi survey of maintenance lithium treatment in older adults with bipolar disorder: An ISBD task force report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30375703/",
+   "date": "2026-12-17",
+   "reason": "International expert consensus gives specific age-banded lithium targets for older adults, filling a gap most guidelines leave",
+   "outcome": "accepted",
+   "cid": "LIT-30375703"
+  },
+  {
+   "id": "lit-30257806",
+   "title": "EPA guidance on physical activity as a treatment for severe mental illness: a meta-review of the evidence and Position Statement from the European Psychiatric Association (EPA), supported by the International Organization of Physical Therapists in Mental Health (IOPTMH).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30257806/",
+   "date": "2026-12-17",
+   "reason": "Meta-review/position statement on physical activity in SMI; well-known message, no specific service model with outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29970972",
+   "title": "\"Zero Suicide\" - A model for reducing suicide in United States behavioral healthcare.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29970972/",
+   "date": "2026-12-17",
+   "reason": "Describes a Zero Suicide implementation study design; no results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29796968",
+   "title": "Recommendations for the use of ECT in pregnancy: literature review and proposed clinical protocol.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29796968/",
+   "date": "2026-12-17",
+   "reason": "Narrative review and proposed protocol for ECT in pregnancy; no outcome data",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29660641",
+   "title": "Improvement of postpartum depression and psychosis after electroconvulsive therapy: A population-based study with a matched comparison group.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29660641/",
+   "date": "2026-12-17",
+   "reason": "Matched national register comparison showing postpartum depression/psychosis responds to ECT better than the same illnesses outside the postpartum period",
+   "outcome": "accepted",
+   "cid": "LIT-29660641"
+  },
+  {
+   "id": "lit-29247520",
+   "title": "Lithium-induced electrocardiographic changes: A complete review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29247520/",
+   "date": "2026-12-17",
+   "reason": "Review of lithium ECG changes; no service change or outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29159822",
+   "title": "Everyday police work during mental health encounters: A study of call resolutions in Chicago and their implications for diversion.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29159822/",
+   "date": "2026-12-17",
+   "reason": "Descriptive study of police call resolutions; police-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29052275",
+   "title": "Effectiveness of current policing-related mental health interventions: A systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29052275/",
+   "date": "2026-12-17",
+   "reason": "Systematic review of police-mental health models with no robust evidence; police-focused and not actionable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28865389",
+   "title": "Self-assessed remission rates after electroconvulsive therapy of depressive disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28865389/",
+   "date": "2026-12-17",
+   "reason": "Large register study naming modifiable predictors of ECT remission: concurrent lamotrigine and benzodiazepines, and pulse width",
+   "outcome": "accepted",
+   "cid": "LIT-28865389"
+  },
+  {
+   "id": "lit-28658011",
+   "title": "The Clinical Alliance and Research in Electroconvulsive Therapy Network: An Australian Initiative for Improving Service Delivery of Electroconvulsive Therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28658011/",
+   "date": "2026-12-17",
+   "reason": "Describes an ECT research network and baseline practice survey; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27516079",
+   "title": "Lithium Poisoning.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27516079/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of lithium poisoning",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26828397",
+   "title": "An Emergency Department Intervention and Follow-Up to Reduce Suicide Risk in the VA: Acceptability and Effectiveness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26828397/",
+   "date": "2026-12-17",
+   "reason": "Acceptability interviews only; satisfaction outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26698822",
+   "title": "Best strategies for reducing the suicide rate in Australia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26698822/",
+   "date": "2026-12-17",
+   "reason": "Modelled preventable fractions, not an evaluated change; useful for planners but not actionable at service level",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26383041",
+   "title": "Examining implementation of mobile, police-mental health crisis intervention teams in a large urban center.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26383041/",
+   "date": "2026-12-17",
+   "reason": "Qualitative implementation evaluation of police co-response; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26301588",
+   "title": "Suicide risk after nonfatal self-harm: a national cohort study, 2000-2008.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26301588/",
+   "date": "2026-12-17",
+   "reason": "National cohort quantifying suicide risk after self-harm by diagnosis and method; corroborates the hanging-attempt aftercare item and adds bipolar/psychosis",
+   "outcome": "merged: same lesson as LIT-20627975",
+   "cid": "LIT-20627975"
+  },
+  {
+   "id": "lit-25957394",
+   "title": "Antipsychotic medication in schizophrenia: a review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25957394/",
+   "date": "2026-12-17",
+   "reason": "Narrative review of antipsychotics",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-25650668",
+   "title": "A systematic review and meta-analysis of exercise interventions in schizophrenia patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25650668/",
+   "date": "2026-12-17",
+   "reason": "Meta-analysis gives a concrete exercise dose (about 90 min/week moderate-vigorous, supervised) that reduced psychotic symptoms; a copyable prescription",
+   "outcome": "accepted",
+   "cid": "LIT-25650668"
   }
  ],
  "queue": [
@@ -17402,326 +17968,6 @@
    "year": "2015",
    "journal": "American journal of public health",
    "preview": "Objectives We sought to develop a curriculum and collaboration model for law enforcement and mental health services in Liberia, West Africa. Methods In 2013 we conducted key informant interviews with law enforcement officers, mental health clinicians, and mental health service users in Liberia, and facilitated a 3-day curriculum workshop. Results Mental health service users reported prior violent interactions with officers. Officers and clinicians identified incarceration and lack of treatment of mental health service users as key problems, and they jointly drafted a curriculum based upon the Crisis Intervention Team (CIT) model adapted for Liberia. Officers' mental health knowledge improved",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-25650668",
-   "source": "lit",
-   "title": "A systematic review and meta-analysis of exercise interventions in schizophrenia patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25650668/",
-   "year": "2015",
-   "journal": "Psychological medicine",
-   "preview": "Background The typically poor outcomes of schizophrenia could be improved through interventions that reduce cardiometabolic risk, negative symptoms and cognitive deficits; aspects of the illness which often go untreated. The present review and meta-analysis aimed to establish the effectiveness of exercise for improving both physical and mental health outcomes in schizophrenia patients. Method We conducted a systematic literature search to identify all studies that examined the physical or mental effects of exercise interventions in non-affective psychotic disorders. Of 1581 references, 20 eligible studies were identified. Data on study design, sample characteristics, outcomes and feasibility",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-25957394",
-   "source": "lit",
-   "title": "Antipsychotic medication in schizophrenia: a review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25957394/",
-   "year": "2015",
-   "journal": "British medical bulletin",
-   "preview": "Introduction Antipsychotic medications are mainstays in the treatment of schizophrenia and a range of other psychotic disorders. Sources of data Recent meta-analyses of antipsychotic efficacy and tolerability have been included in this review, along with key papers on antipsychotic use in schizophrenia and other psychotic illnesses. Areas of agreement The heterogeneity in terms of individuals' response to antipsychotic treatment and the current inability to predict response leads to a trial-and-error strategy with treatment choice. Clozapine is the only effective medication for treatment-resistant schizophrenia. Areas of controversy There are a significant number of side effects associated w",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-26301588",
-   "source": "lit",
-   "title": "Suicide risk after nonfatal self-harm: a national cohort study, 2000-2008.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26301588/",
-   "year": "2016",
-   "journal": "The Journal of clinical psychiatry",
-   "preview": "Objective To study the short-term risk of suicide after nonfatal deliberate self-harm and its association with coexisting mental disorders and with the method of self-harm used. Method We used linked Swedish national registers to design a cohort study with 34,219 individuals (59% females) who were admitted to hospital in 2000-2005 after deliberate self-harm (ICD-10-defined). They were followed for 3-9 years. The studied outcome was completed suicide; Cox regression models yielded hazard ratios (HRs) for suicide risk. Temporal patterns were plotted with Kaplan-Meier survival curves, calculated separately for each mental disorder and for the method used at the previous self-harm event. Results",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-26383041",
-   "source": "lit",
-   "title": "Examining implementation of mobile, police-mental health crisis intervention teams in a large urban center.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26383041/",
-   "year": "2015",
-   "journal": "Journal of mental health (Abingdon, England)",
-   "preview": "Background Mobile Crisis Intervention Teams (MCITs) have emerged as a police and mental health system co-response to assist police in responding to individuals experiencing mental health crises. There is a gap in knowledge regarding the critical program components that contribute to successful MCIT implementation. Aims This evaluation study aimed to understand processes of implementation of a multi-site MCIT program in a large urban center and to identify program strengths and challenges, as well as levels of satisfaction in service delivery. Methods Fifty-seven stakeholders participated in qualitative interviews and focus groups, including: MCIT consumers and staff, individuals from the hea",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-26698822",
-   "source": "lit",
-   "title": "Best strategies for reducing the suicide rate in Australia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26698822/",
-   "year": "2016",
-   "journal": "The Australian and New Zealand journal of psychiatry",
-   "preview": "Objectives There is accumulating evidence about effectiveness of a number of suicide prevention interventions, and a multilevel systems approach seems promising in reducing suicide risk. This approach requires that components ranging from individual-level to public health interventions are implemented simultaneously in a localised region. This paper presents estimated reductive effects on suicide attempts and deaths that might be expected in Australia if active components of the systems approach were to be implemented. Method The study estimated population preventable fractions which indicate the extent to which suicide attempts and deaths might be decreased if the each of the proposed inter",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-26828397",
-   "source": "lit",
-   "title": "An Emergency Department Intervention and Follow-Up to Reduce Suicide Risk in the VA: Acceptability and Effectiveness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26828397/",
-   "year": "2016",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Emergency departments (EDs) are often the primary contact point for suicidal individuals. The post-ED visit period is a high suicide risk time. To address the need for support during this time, a novel intervention was implemented in five Department of Veterans Affairs medical center EDs. The intervention combined the Safety Planning Intervention (SPI) with structured follow-up and monitoring (SFU) by telephone for suicidal individuals who did not require hospitalization. This study assessed the intervention's acceptability and perceived usefulness. Methods A selected sample of 100 intervention participants completed a semistructured interview consisting of open-ended questions abo",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-27516079",
-   "source": "lit",
-   "title": "Lithium Poisoning.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27516079/",
-   "year": "2017",
-   "journal": "Journal of intensive care medicine",
-   "preview": "Lithium is a commonly prescribed treatment for bipolar affective disorder. However, treatment is complicated by lithium's narrow therapeutic index and the influence of kidney function, both of which increase the risk of toxicity. Therefore, careful attention to dosing, monitoring, and titration is required. The cause of lithium poisoning influences treatment and 3 patterns are described: acute, acute-on-chronic, and chronic. Chronic poisoning is the most common etiology, is usually unintentional, and results from lithium intake exceeding elimination. This is most commonly due to impaired kidney function caused by volume depletion from lithium-induced nephrogenic diabetes insipidus or intercu",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-28658011",
-   "source": "lit",
-   "title": "The Clinical Alliance and Research in Electroconvulsive Therapy Network: An Australian Initiative for Improving Service Delivery of Electroconvulsive Therapy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28658011/",
-   "year": "2018",
-   "journal": "The journal of ECT",
-   "preview": "Objective There is currently substantial heterogeneity in electroconvulsive therapy (ECT) treatment methods between clinical settings. Understanding how this variation in clinical practice is related to treatment outcomes is essential for optimizing service delivery. The Clinical Alliance and Research in ECT Network is a clinical and research framework with the aims of improving clinical practice, enabling auditing and benchmarking, and facilitating the collection of naturalistic clinical data. Methods The network framework and clinical and treatment variables collected and rationale for the use of particular outcome measures are described. Survey results detailing the use of ECT across init",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-28865389",
-   "source": "lit",
-   "title": "Self-assessed remission rates after electroconvulsive therapy of depressive disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28865389/",
-   "year": "2017",
-   "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
-   "preview": "Background Electroconvulsive therapy (ECT) effectively treats severe depression, but not all patients remit. The aim of the study was to identify clinical factors that associate with ECT-induced remission in a community setting. Methods Depressed patients who underwent ECT in 2011-2014 were identified from the Swedish National Quality Register for ECT. Remission was defined as self-rated Montgomery-Åsberg Depression Rating Scale scores of 0-10 after ECT. Other registers provided data on previous antidepressant use, comorbidities, and demographics. Results Of 1671 patients fulfilling the inclusion criteria, 42.8% achieved remission. Older age, education length over 9 years, psychotic symptoms",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-29052275",
-   "source": "lit",
-   "title": "Effectiveness of current policing-related mental health interventions: A systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29052275/",
-   "year": "2018",
-   "journal": "Criminal behaviour and mental health : CBMH",
-   "preview": "Background There are three commonly used mental health interventions associated with policing: liaison and diversion, street triage and having specialist staff embedded in police contact control rooms. Crisis intervention teams (CITs), already used in the USA, are now attracting wider interest, including in the UK. Investment in these interventions is growing, so it is important to have evidence of their effectiveness. Aim To conduct a systematic literature review to answer questions about effectiveness of police-mental health service models for responding to people with mental disorder and suspected offending or public safety problems. Methods A population/participant, intervention/indicato",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-29159822",
-   "source": "lit",
-   "title": "Everyday police work during mental health encounters: A study of call resolutions in Chicago and their implications for diversion.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29159822/",
-   "year": "2017",
-   "journal": "Behavioral sciences & the law",
-   "preview": "In recent decades, there has been sustained focus on police responses to persons experiencing mental health crises. The Crisis Intervention Team (CIT) model has been a seminal effort to improve safety, reduce arrests and enhance the use of emergency psychiatric assessment. With CIT well established, new discussions have emerged around how to further enhance the police-public health interface, including diversion from hospital emergency departments. In this context, this article takes stock of current police practices, utilizing descriptive data on 428 mental health-related calls addressed by Chicago Police over 3 years triangulated with insights from 21 in-depth officer interviews. During th",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-29247520",
-   "source": "lit",
-   "title": "Lithium-induced electrocardiographic changes: A complete review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29247520/",
-   "year": "2017",
-   "journal": "Clinical cardiology",
-   "preview": "Lithium has been used for the treatment of bipolar disorder for more than 6 decades. Reports of cardiac side effects resulting in both benign electrocardiographic (ECG) changes and near fatal arrhythmias have been reported in the literature. A systematic literature search was conducted on 2 electronic databases-PubMed and Medline-for the time period between January 1970 and March 2016 using the key word \"lithium,\" along with \"electrocardiography\" or \"ECG.\" All articles and their references were then screened by title for relevance by 2 authors and a librarian. A total of 406 articles were found on literature search, of which 56 met the screening criteria. T wave inversion was the most freque",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-29660641",
-   "source": "lit",
-   "title": "Improvement of postpartum depression and psychosis after electroconvulsive therapy: A population-based study with a matched comparison group.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29660641/",
-   "year": "2018",
-   "journal": "Journal of affective disorders",
-   "preview": "Introduction Electroconvulsive therapy (ECT) is used to treat postpartum depression and psychosis based on clinical experience and small observational studies. Aims The primary aim was to test the hypothesis that the response rate to ECT for depression and psychosis is higher during the postpartum period than outside this period. The secondary aim was to identify predictors of a response to ECT during the postpartum period. Materials and methods Cases with postpartum depression and/or psychosis received ECT within 6 months of delivery. A matched comparison group with depression and/or psychosis (not within the postpartum period) was identified from the Swedish National Quality Register for E",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-29796968",
-   "source": "lit",
-   "title": "Recommendations for the use of ECT in pregnancy: literature review and proposed clinical protocol.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29796968/",
-   "year": "2018",
-   "journal": "Archives of women's mental health",
-   "preview": "Psychiatric disorders are common in pregnancy, affecting 15-29% of pregnant women. Untreated depression has negative health consequences for mother and fetus. Electroconvulsive therapy (ECT) is an effective option for the treatment of severe depression, high suicide risk, catatonia, medication-resistant illness, psychotic agitation, severe physical decline, and other life-threatening conditions. To our knowledge, however, there is no literature that consolidates all the evidence on maternal and fetal risks associated with untreated depression, medications, and ECT then translating it into one cohesive protocol that could serve as a management guide and a source of reassurance to health-care ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-29970972",
-   "source": "lit",
-   "title": "\"Zero Suicide\" - A model for reducing suicide in United States behavioral healthcare.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29970972/",
-   "year": "2018",
-   "journal": "Suicidologi",
-   "preview": "Suicide is a serious public health concern in the US, especially for those served in outpatient behavioral health. Over the past decade, there has been a dramatic increase in US suicide rates, and a significant proportion of those dying by or attempting suicide were treated in outpatient behavioral healthcare within the prior year. In response, the US Action Alliance released the National Strategy for Suicide Prevention in 2012, a key tenet of which is the \"Zero Suicide\" (ZS) model. ZS provides resources for administrators and providers to create a systematic approach to quality improvement for suicide prevention in healthcare systems via seven essential elements (Lead, Train, Identify, Enga",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30257806",
-   "source": "lit",
-   "title": "EPA guidance on physical activity as a treatment for severe mental illness: a meta-review of the evidence and Position Statement from the European Psychiatric Association (EPA), supported by the International Organization of Physical Therapists in Mental Health (IOPTMH).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30257806/",
-   "year": "2018",
-   "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
-   "preview": "Physical activity (PA) may be therapeutic for people with severe mental illness (SMI) who generally have low PA and experience numerous life style-related medical complications. We conducted a meta-review of PA interventions and their impact on health outcomes for people with SMI, including schizophrenia-spectrum disorders, major depressive disorder (MDD) and bipolar disorder. We searched major electronic databases until January 2018 for systematic reviews with/without meta-analysis that investigated PA for any SMI. We rated the quality of studies with the AMSTAR tool, grading the quality of evidence, and identifying gaps, future research needs and clinical practice recommendations. For MDD,",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30375703",
-   "source": "lit",
-   "title": "Delphi survey of maintenance lithium treatment in older adults with bipolar disorder: An ISBD task force report.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30375703/",
-   "year": "2019",
-   "journal": "Bipolar disorders",
-   "preview": "Objectives Despite the growing numbers and proportion of older adults with bipolar disorder (OABD), there are very limited guidelines for the use of lithium with its double-edged potential for effectiveness and toxicity in this population. The primary aims of this Delphi survey were: (a) To determine the place of lithium among the preferred choices for maintenance treatment of OABD. (b) To provide detailed clinical guidelines for the safe and effective use of lithium in OABD. Methods In the face of limited evidence, the Delphi survey method was used to achieve consensus by a group of 25 experts in OABD from nine countries. An oversight committee monitored and analyzed the results of each sur",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30390660",
-   "source": "lit",
-   "title": "Lithium and nephrotoxicity: a literature review of approaches to clinical management and risk stratification.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30390660/",
-   "year": "2018",
-   "journal": "BMC nephrology",
-   "preview": "Background Despite lithium being the most efficacious treatment for bipolar disorder, its use has been decreasing at least in part due to concerns about its potential to cause significant nephrotoxicity. Whilst the ability of lithium to cause nephrogenic diabetes insipidus is well established, its ability to cause chronic kidney disease is a much more vexing issue, with various studies suggesting both positive and negative causality. Despite these differences, the weight of evidence suggests that lithium has the potential to cause end stage kidney disease, albeit over a prolonged period. Methods A search strategy for this review was developed to identify appropriate studies, sourced from the",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30467739",
-   "source": "lit",
-   "title": "Barriers and facilitators to implementing an urban co-responding police-mental health team.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30467739/",
-   "year": "2018",
-   "journal": "Health & justice",
-   "preview": "Background In an effort to reduce the increasing number of persons with mental illness (PMI) experiencing incarceration, co-responding police-mental health teams are being utilized as a way to divert PMI from the criminal justice system. Co-response teams are typically an inter-agency collaboration between police and mental health professionals, and in some cases include emergency medical personnel. These teams are intended to facilitate emergency response by linking patients to mental health resources rather than the criminal justice system, thus reducing burdens on both the criminal justice systems as well as local healthcare systems. The current study examines the barriers and facilitator",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30506447",
-   "source": "lit",
-   "title": "Lithium during pregnancy and after delivery: a review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30506447/",
-   "year": "2018",
-   "journal": "International journal of bipolar disorders",
-   "preview": "Lithium is an effective treatment in pregnancy and postpartum for the prevention of relapse in bipolar disorder. However, lithium has also been associated with risks during pregnancy for both the mother and the unborn child. Recent large studies have confirmed the association between first trimester lithium exposure and an increased risk of congenital malformations. Importantly, the risk estimates from these studies are lower than previously reported. Tapering of lithium during the first trimester could be considered but should be weighed against the risks of relapse. There seems to be no association between lithium use and pregnancy or delivery related outcomes, but more research is needed ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30758491",
-   "source": "lit",
-   "title": "Effect of Augmenting Standard Care for Military Personnel With Brief Caring Text Messages for Suicide Prevention: A Randomized Clinical Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30758491/",
-   "year": "2019",
-   "journal": "JAMA psychiatry",
-   "preview": "Importance Accessible and cost-effective interventions for suicidality are needed to address high rates of suicidal behavior among military service members. Caring Contacts are brief periodic messages that express unconditional care and concern and have been previously shown to prevent suicide deaths, attempts, ideation, and hospitalizations. Objective To test the effectiveness of augmenting standard military health care with Caring Contacts delivered via text message to reduce suicidal thoughts and behaviors over 12 months. Design, setting, and participants This randomized clinical trial was conducted at 3 military installations in the southern and western United States. Soldiers and Marine",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30888709",
-   "source": "lit",
-   "title": "Electroconvulsive therapy for treatment-resistant schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30888709/",
-   "year": "2019",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background Electroconvulsive therapy (ECT) involves the induction of a seizure by the administration of an electrical stimulus via electrodes usually placed bilaterally on the scalp and was introduced as a treatment for schizophrenia in 1938. However, ECT is a controversial treatment with concerns about long-term side effects such a memory loss. Therefore, it is important to determine its clinical efficacy and safety for people with schizophrenia who are not responding to their treatment. Objectives Our primary objective was to assess the effects (benefits and harms) of ECT for people with treatment-resistant schizophrenia.Our secondary objectives were to determine whether ECT produces a dif",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-30927093",
-   "source": "lit",
-   "title": "Community Interventions to Promote Mental Health and Social Equity.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30927093/",
-   "year": "2019",
-   "journal": "Current psychiatry reports",
-   "preview": "Purpose of review We review recent community interventions to promote mental health and social equity. We define community interventions as those that involve multi-sector partnerships, emphasize community members as integral to the intervention, and/or deliver services in community settings. We examine literature in seven topic areas: collaborative care, early psychosis, school-based interventions, homelessness, criminal justice, global mental health, and mental health promotion/prevention. We adapt the social-ecological model for health promotion and provide a framework for understanding the actions of community interventions. Recent findings There are recent examples of effective interven",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-31274577",
-   "source": "lit",
-   "title": "Suicidal Risk Following Hospital Discharge: A Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31274577/",
-   "year": "2019",
-   "journal": "Harvard review of psychiatry",
-   "preview": "Learning objectives After participating in this activity, learners should be better able to:• Evaluate risk of suicide and suicide attempts following psychiatric hospitalization• Assess the relationship between suicide attempts and completed suicides BACKGROUND: Suicidal risks among psychiatric patients appear to be especially high soon after hospitalization. Given the importance of such outcomes, and the lack of recent reviews of post-discharge suicide attempt risks, we evaluated reported findings on the risk of suicide and attempts following psychiatric hospitalization. Methods With systematic, computerized searching, we identified 48 studies (1964-2017) involving 1,700,785 subjects. Follo",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-31551327",
-   "source": "lit",
-   "title": "Effectiveness of Police Crisis Intervention Training Programs.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31551327/",
-   "year": "2019",
-   "journal": "The journal of the American Academy of Psychiatry and the Law",
-   "preview": "Approximately 1,000 people in the United States were fatally shot by police officers during 2018, and people with mental illness were involved in approximately 25 percent of those fatalities. Crisis Intervention Team (CIT) training is a specialized police curriculum that aims to reduce the risk of serious injury or death during an emergency interaction between persons with mental illness and police officers. CIT has been implemented widely both nationally and internationally. Given the increasing resources devoted to CIT, efforts to analyze its effectiveness and outcomes relative to other approaches are important. Studies of CIT and similar interventions are found within both the mental heal",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-31909674",
-   "source": "lit",
-   "title": "Electroconvulsive therapy, depression severity and mortality: Data from the Danish National Patient Registry.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31909674/",
-   "year": "2020",
-   "journal": "Journal of psychopharmacology (Oxford, England)",
-   "preview": "Background The effects of electroconvulsive therapy are usually estimated from changes in depression scales from studies with relatively small patient samples. Larger patient samples can be achieved from epidemiological registers, which provide information on other social and clinical predictors, results and risks. Aims To examine whether depression severity predicts the use of electroconvulsive therapy, risk of re-hospitalization, suicidal behaviour and mortality following electroconvulsive therapy in patients with major depression. Methods A cohort of 92,895 patients diagnosed with single or recurrent depression between 2005 and 2016 in the Danish National Patient Registry was followed for",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-31922669",
-   "source": "lit",
-   "title": "20-year follow-up study of physical morbidity and mortality in relationship to antipsychotic treatment in a nationwide cohort of 62,250 patients with schizophrenia (FIN20).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31922669/",
-   "year": "2020",
-   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
-   "preview": "Antipsychotics are effective in preventing relapses of schizophrenia, but it is generally believed that their long-term use is harmful for patients' physical well-being. However, there are no long-term studies which have verified this view. This nationwide, register-based cohort study aimed to assess the risk of hospitalization due to physical health problems, as a marker for severe physical morbidity, and the risk of all-cause mortality, as well as of cardiovascular and suicidal death, associated with antipsychotic use in all patients treated for schizophrenia in inpatient care between 1972 and 2014 in Finland (N=62,250), with up to 20 years of follow-up (median: 14.1 years). The use of ant",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-32047393",
-   "source": "lit",
-   "title": "Challenges and Opportunities to Meet the Mental Health Needs of Underserved and Disenfranchised Populations in the United States.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32047393/",
-   "year": "2020",
-   "journal": "Focus (American Psychiatric Publishing)",
-   "preview": "This article investigates the gap in access to and quality of mental health care in the United States. This work first discusses how minority populations are most affected by the treatment gap. It summarizes recent literature on the topic for better understanding the needs of psychiatrically underserved and disenfranchised populations and the causes of mental health disparities. It reviews some of the barriers to behavioral health care, including lack of insurance coverage, lack of community-based interventions, unequal access to evidence-based practices, stigma, mental health workforce shortages, and geographical maldistribution of providers. Second, it reviews opportunities to address thes",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-33913799",
-   "source": "lit",
-   "title": "The Effectiveness of the Safety Planning Intervention for Adults Experiencing Suicide-Related Distress: A Systematic Review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33913799/",
-   "year": "2022",
-   "journal": "Archives of suicide research : official journal of the International Academy for Suicide Research",
-   "preview": "The safety planning intervention (SPI) is gaining momentum in suicide prevention practice and research. This systematic review sought to determine the effectiveness of the SPI for adults experiencing suicide-related distress. Systematic searches of international, peer-reviewed literature were conducted in six databases (Cochrane Trials, Embase, Emcare, Medline, PsycINFO and Web of Science), including terms for safety planning, suicide, and suicide-related outcomes. A total of 565 results were included for screening. Result screening (title/abstract and full-text), data extraction and critical appraisal were conducted in duplicate. Twenty-six studies met the inclusion criteria. Studies were p",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-33971727",
-   "source": "lit",
-   "title": "Barriers to the Implementation of Electroconvulsive Therapy (ECT): Results From a Nationwide Survey of ECT Practitioners.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33971727/",
-   "year": "2021",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective Electroconvulsive therapy (ECT) is an effective treatment for major depressive disorder; yet, its use is confined to Methods Qualitative interviews were conducted with U.S.-based ECT providers to identify potential barriers. A quantitative survey was created asking providers to rank-order barriers to starting a new ECT service or expanding existing services. Results Survey responses were received from 192 physicians. Respondents were representative of all ECT providers found in the Medicare Provider Utilization and Payment Database with respect to gender and geographic distribution. Approximately one-third (N=58, 30%) of survey respondents graduated from one of 12 residency program",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-34034099",
-   "source": "lit",
-   "title": "Comparative outcomes in electroconvulsive therapy (ECT): A naturalistic comparison between outcomes in psychosis, mania, depression, psychotic depression and catatonia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34034099/",
-   "year": "2021",
-   "journal": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
-   "preview": "Electroconvulsive Therapy's (ECT) use and place in treatment guidelines varies worldwide with a primary indication of depression in Western countries and acute psychosis in Asian countries. There is sparse evidence about the relative effectiveness of ECT among different indications that may account for this discrepancy. We aimed to compare the clinical global impression of disease severity, cognitive change, subjective quality of life (QoL) and global functioning after ECT given for treatment of the indications of acute psychosis, mania, depression, psychotic depression and catatonia. We conducted a retrospective naturalistic cohort study with post-hoc analyses of patients' ECT registry data",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-37713568",
-   "source": "lit",
-   "title": "Comorbidity between major depressive disorder and physical diseases: a comprehensive review of epidemiology, mechanisms and management.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37713568/",
-   "year": "2023",
-   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
-   "preview": "Populations with common physical diseases - such as cardiovascular diseases, cancer and neurodegenerative disorders - experience substantially higher rates of major depressive disorder (MDD) than the general population. On the other hand, people living with MDD have a greater risk for many physical diseases. This high level of comorbidity is associated with worse outcomes, reduced adherence to treatment, increased mortality, and greater health care utilization and costs. Comorbidity can also result in a range of clinical challenges, such as a more complicated therapeutic alliance, issues pertaining to adaptive health behaviors, drug-drug interactions and adverse events induced by medications",
    "harvested": "2026-12-16"
   },
   {

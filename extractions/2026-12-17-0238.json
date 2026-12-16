@@ -1,0 +1,433 @@
+[
+ {
+  "id": "lit-37713568",
+  "keep": false,
+  "reason": "Narrative review of MDD-physical comorbidity; no specific service change or outcome"
+ },
+ {
+  "id": "lit-34034099",
+  "keep": false,
+  "reason": "Uncontrolled registry pre-post across ECT indications; useful context but weak and not a copyable change"
+ },
+ {
+  "id": "lit-33971727",
+  "keep": false,
+  "reason": "Practitioner barrier survey; no outcome from a change"
+ },
+ {
+  "id": "lit-33913799",
+  "keep": false,
+  "reason": "Systematic review of safety planning; lesson already covered in safety planning cluster"
+ },
+ {
+  "id": "lit-32047393",
+  "keep": false,
+  "reason": "Narrative commentary on US access disparities"
+ },
+ {
+  "id": "lit-31922669",
+  "keep": true,
+  "reason": "Large national within-individual cohort that answers a common clinical worry: long-term antipsychotic use did not raise physical hospitalisation and was associated with roughly halved mortality, lowest on clozapine",
+  "type": "pearl",
+  "title": "Tell patients long-term antipsychotics are linked to lower, not higher, mortality",
+  "lesson": "In a Finnish national cohort of 62,250 people with schizophrenia followed up to 20 years, periods on antipsychotics carried no excess somatic or cardiovascular hospitalisation compared with periods off them in the same person. Antipsychotic use was associated with about half the all-cause mortality, and clozapine with the lowest all-cause and suicide mortality. Use this when patients, families or GPs argue for stopping maintenance treatment on physical-health grounds, while still monitoring metabolic risk.",
+  "setting": "National inpatient-treated schizophrenia cohort, Finland",
+  "countries": [
+   "FI"
+  ],
+  "country_text": "Finland",
+  "themes": [
+   "psychopharm",
+   "clozapine"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "No excess physical hospitalisation during antipsychotic use",
+    "quote": "The adjusted hazard ratios (aHRs) for any somatic hospitalization and cardiovascular hospitalization were 1.00 (95% CI: 0.98-1.03) and 1.00 (95% CI: 0.92-1.07) during use of any antipsychotic compared to non-exposure periods within the same individual."
+   },
+   {
+    "point": "Cumulative 20-year mortality by exposure",
+    "quote": "The cumulative mortality rates during maximum follow-up of 20 years were 46.2% for no antipsychotic use, 25.7% for any antipsychotic use, and 15.6% for clozapine use."
+   }
+  ],
+  "qld_transferability": "Directly usable in shared decision-making about maintenance treatment and clozapine in QLD services. Observational data, so residual confounding (healthier adherers) inflates the mortality gap; frame as association.",
+  "cluster": "antipsychotic long-term mortality",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-31909674",
+  "keep": true,
+  "reason": "Danish registry corroborates that ECT benefit on suicide is concentrated in severe and psychotic depression",
+  "type": "pearl",
+  "title": "Prioritise ECT for severe and psychotic depression, where suicide benefit is clearest",
+  "lesson": "In 92,895 Danish patients with depression, ECT was associated with lower all-cause mortality, and the relative risk of suicide and attempts after ECT was lowest in the most severe depression. In mild depression the association with suicide was strongly adverse, likely reflecting confounding by indication, so severity should drive selection.",
+  "setting": "National patient registry, Denmark",
+  "countries": [
+   "DK"
+  ],
+  "country_text": "Denmark",
+  "themes": [
+   "physical",
+   "suicide"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Suicide risk after ECT by depression severity",
+    "quote": "The adjusted hazard ratio for the association between electroconvulsive therapy and suicide in patients with mild depression was 6.99 (3.30-14.43), whereas it was 1.10 (0.55-2.20) in those with severe depression and psychotic symptoms."
+   }
+  ],
+  "qld_transferability": "Consistent with RANZCP ECT guidance; supports prioritising scarce ECT slots for severe and psychotic depression.",
+  "cluster": "ect access and indications",
+  "same_as": "LIT-34287633",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-31551327",
+  "keep": false,
+  "reason": "Police CIT training review; police-only and no objective outcome benefit"
+ },
+ {
+  "id": "lit-31274577",
+  "keep": true,
+  "reason": "Pooled review of 1.7 million discharges quantifies how front-loaded post-discharge suicide risk is; corroborates early follow-up item",
+  "type": "pearl",
+  "title": "Concentrate aftercare in the first three months: 41% of post-discharge suicidal events fall there",
+  "lesson": "Across 48 studies of 1.7 million patients, the pooled post-discharge suicide rate was 241 per 100,000 person-years. About a quarter of suicidal events in the year after psychiatric discharge occurred in the first month and about 41% within three months. Aftercare intensity should be front-loaded and planned before discharge.",
+  "setting": "Psychiatric inpatient discharges, multinational review",
+  "countries": [],
+  "country_text": "International",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Timing of suicidal events after discharge",
+    "quote": "Among all 48 studies, cumulative distribution of suicidal events included 26.4% (25.9-26.9) within the initial month, 40.8% (40.2-41.4) within 3 months, and 73.2% (72.7-73.7) within 12 months of discharge."
+   },
+   {
+    "point": "Pooled suicide rate after discharge",
+    "quote": "The overall observed pooled, annualized rate of completed suicide was 241 (confidence interval, 238-243) per 100,000 person-exposure years in 41 studies, and for attempts, 722 (698-746) in 13 studies."
+   }
+  ],
+  "qld_transferability": "Supports QLD's 7-day follow-up KPI and argues for sustained contact through the first three months rather than a single check.",
+  "cluster": "post-discharge follow-up",
+  "same_as": "LIT-18507877",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-30927093",
+  "keep": false,
+  "reason": "Narrative review of community interventions; no specific service change"
+ },
+ {
+  "id": "lit-30888709",
+  "keep": false,
+  "reason": "Cochrane ECT in treatment-resistant schizophrenia: moderate-quality response benefit only, already reflected in standard guidance; low novelty"
+ },
+ {
+  "id": "lit-30758491",
+  "keep": true,
+  "reason": "RCT of a cheap, fully specified caring-texts schedule; null primary outcomes but fewer attempts; distinct from phone follow-up already held",
+  "type": "practice-point",
+  "title": "Add a fixed schedule of 11 caring text messages over a year after suicidal crisis",
+  "lesson": "In a US military RCT of 658 suicidal service members, adding 11 brief caring text messages over 12 months (day 1, week 1, monthly then two-monthly, plus birthday) to usual care did not change the primary outcomes of current ideation or risk incidents. It did reduce any ideation over follow-up and suicide attempts (9.0% vs 14.9%). It is cheap enough to add to standard aftercare, but evidence is mixed.",
+  "setting": "Military primary and behavioural health care, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "suicide"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "The message schedule",
+    "quote": "Both groups received standard care, and the Caring Contacts group also received consisted of 11 text messages delivered on day 1, at week 1, at months 1, 2, 3, 4, 6, 8, 10, and 12, and on participants' birthdays."
+   },
+   {
+    "point": "Fewer suicide attempts with caring texts",
+    "quote": "However, participants who received Caring Contacts (172 of 216 participants [79.6%]) had lower odds than those receiving standard care alone (179 of 204 participants [87.7%]) of experiencing any suicidal ideation between baseline and follow-up (odds ratio, 0.56 [95% CI, 0.33-0.95]; P = .03) and fewer had attempted suicide since baseline (21 of 233 [9.0%] in the group receiving Caring Contacts vs 34 of 228 [14.9%] in the standard-care group; odds ratio, 0.52 [95% CI, 0.29-0.92]; P = .03)."
+   }
+  ],
+  "qld_transferability": "Easy to bolt onto QLD aftercare (e.g. alongside The Way Back) via existing SMS systems. Young male military sample with null primary outcomes, so treat as low-cost adjunct, not a substitute for contact.",
+  "cluster": "caring contacts after suicidal crisis",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-30506447",
+  "keep": false,
+  "reason": "Narrative review of lithium in pregnancy; standard guidance, no service outcome"
+ },
+ {
+  "id": "lit-30467739",
+  "keep": false,
+  "reason": "Qualitative implementation study of a police co-response team; no outcome"
+ },
+ {
+  "id": "lit-30390660",
+  "keep": false,
+  "reason": "Narrative review of lithium nephrotoxicity"
+ },
+ {
+  "id": "lit-30375703",
+  "keep": true,
+  "reason": "International expert consensus gives specific age-banded lithium targets for older adults, filling a gap most guidelines leave",
+  "type": "practice-point",
+  "title": "Target lithium 0.4-0.8 mmol/L at 60-79 and 0.4-0.7 mmol/L from 80",
+  "lesson": "An ISBD Delphi of 25 old-age bipolar experts from nine countries kept lithium as first-choice maintenance monotherapy in older adults, at lower targets than for younger adults: 0.4-0.8 mmol/L at ages 60-79 and 0.4-0.7 mmol/L from age 80. They recommend laboratories report a separate older-adult therapeutic range so standard adult ranges do not prompt over-titration.",
+  "setting": "International expert consensus (ISBD task force)",
+  "countries": [],
+  "country_text": "International (9 countries)",
+  "themes": [
+   "psychopharm",
+   "mood"
+  ],
+  "evidence": "guideline",
+  "points": [
+   {
+    "point": "Age-banded target levels",
+    "quote": "Serum levels of 0.4-0.8 mmol/L were recommended for ages 60-79 and serum levels of 0.4-0.7 mmol/L were recommended for ages 80 and over."
+   },
+   {
+    "point": "Separate laboratory reference range",
+    "quote": "Lithium remains the preferred choice for maintenance monotherapy in OABD. Laboratories should report the therapeutic range for serum levels of lithium separately for older adults."
+   }
+  ],
+  "qld_transferability": "Directly applicable in QLD older persons' mental health services; asking Pathology Queensland about an age-specific reporting comment is a concrete, cheap action.",
+  "cluster": "lithium in older adults",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-30257806",
+  "keep": false,
+  "reason": "Meta-review/position statement on physical activity in SMI; well-known message, no specific service model with outcome"
+ },
+ {
+  "id": "lit-29970972",
+  "keep": false,
+  "reason": "Describes a Zero Suicide implementation study design; no results"
+ },
+ {
+  "id": "lit-29796968",
+  "keep": false,
+  "reason": "Narrative review and proposed protocol for ECT in pregnancy; no outcome data"
+ },
+ {
+  "id": "lit-29660641",
+  "keep": true,
+  "reason": "Matched national register comparison showing postpartum depression/psychosis responds to ECT better than the same illnesses outside the postpartum period",
+  "type": "pearl",
+  "title": "Expect higher ECT response in postpartum depression and psychosis than outside it",
+  "lesson": "In the Swedish ECT quality register, 185 women treated within six months of delivery for depression or psychosis were matched with 185 non-postpartum patients. Response one week after ECT was 87.0% postpartum versus 73.5% in the comparison group, and greater baseline severity was the only predictor of response. Severe postpartum illness should prompt early consideration of ECT rather than serial medication trials.",
+  "setting": "National ECT quality register, Sweden",
+  "countries": [
+   "SE"
+  ],
+  "country_text": "Sweden",
+  "themes": [
+   "physical",
+   "mood"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Postpartum response rate versus matched comparison",
+    "quote": "More cases (87.0%) than comparison group subjects (73.5%) responded to ECT (p = 0.001)."
+   },
+   {
+    "point": "Severity predicted response",
+    "quote": "Adjusted binary regression analysis revealed that more severe symptoms prior to treatment were the only statistically significant predictor of response."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD mother-baby units and perinatal teams, where ECT access is often delayed by caution about the postpartum period. No untreated control group, so it shows relative responsiveness, not efficacy against medication.",
+  "cluster": "ect access and indications",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-29247520",
+  "keep": false,
+  "reason": "Review of lithium ECG changes; no service change or outcome"
+ },
+ {
+  "id": "lit-29159822",
+  "keep": false,
+  "reason": "Descriptive study of police call resolutions; police-only"
+ },
+ {
+  "id": "lit-29052275",
+  "keep": false,
+  "reason": "Systematic review of police-mental health models with no robust evidence; police-focused and not actionable"
+ },
+ {
+  "id": "lit-28865389",
+  "keep": true,
+  "reason": "Large register study naming modifiable predictors of ECT remission: concurrent lamotrigine and benzodiazepines, and pulse width",
+  "type": "practice-point",
+  "title": "Review benzodiazepines and lamotrigine before ECT; both predicted lower remission",
+  "lesson": "In 1,671 depressed patients in the Swedish ECT register, 42.8% reached self-rated remission. Concurrent lamotrigine and benzodiazepines were associated with lower remission, and a pulse width of 0.50 ms or more with higher remission, alongside older age and psychotic features. Reducing or withholding these drugs before treatment and attending to stimulus technique are modifiable steps.",
+  "setting": "Community ECT services, Sweden",
+  "countries": [
+   "SE"
+  ],
+  "country_text": "Sweden",
+  "themes": [
+   "physical",
+   "psychopharm"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Predictors of remission including concomitant drugs and technique",
+    "quote": "Older age, education length over 9 years, psychotic symptoms, shorter duration of preceding antidepressant use, pulse width stimulus≥0.50ms, absence of substance use disorders, anxiety diagnosis, lamotrigine, and benzodiazepines, were associated with remission."
+   },
+   {
+    "point": "Authors' conclusion on optimising technique and medication",
+    "quote": "Additionally, ECT outcomes can be further improved by optimizing the treatment technique and concomitant medication."
+   }
+  ],
+  "qld_transferability": "Easy to build into QLD ECT work-up checklists. Observational, so benzodiazepine use may partly mark anxious or chronic illness; still a reasonable default to minimise.",
+  "cluster": "ect technique and cognition",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-28658011",
+  "keep": false,
+  "reason": "Describes an ECT research network and baseline practice survey; no outcome"
+ },
+ {
+  "id": "lit-27516079",
+  "keep": false,
+  "reason": "Narrative review of lithium poisoning"
+ },
+ {
+  "id": "lit-26828397",
+  "keep": false,
+  "reason": "Acceptability interviews only; satisfaction outcome"
+ },
+ {
+  "id": "lit-26698822",
+  "keep": false,
+  "reason": "Modelled preventable fractions, not an evaluated change; useful for planners but not actionable at service level"
+ },
+ {
+  "id": "lit-26383041",
+  "keep": false,
+  "reason": "Qualitative implementation evaluation of police co-response; no outcome"
+ },
+ {
+  "id": "lit-26301588",
+  "keep": true,
+  "reason": "National cohort quantifying suicide risk after self-harm by diagnosis and method; corroborates the hanging-attempt aftercare item and adds bipolar/psychosis",
+  "type": "pearl",
+  "title": "After self-harm, prioritise aftercare for bipolar, psychosis and non-poisoning methods",
+  "lesson": "In 34,219 Swedish patients admitted after self-harm, coexisting bipolar disorder or psychotic disorder carried roughly five- to six-fold higher suicide risk, and hanging as the index method about five-fold. One in five people with bipolar disorder whose index self-harm was not poisoning had died by suicide within 3-9 years. Aftercare should target and treat the underlying severe mental illness, not just the self-harm episode.",
+  "setting": "National hospital admissions after self-harm, Sweden",
+  "countries": [
+   "SE"
+  ],
+  "country_text": "Sweden",
+  "themes": [
+   "suicide",
+   "mood"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Hanging as index method predicts later suicide",
+    "quote": "Hanging as index self-harm method was a strong predictor of later suicide in both males (adjusted HR = 5.3; 95% CI, 4.0-7.0) and females (adjusted HR = 4.5; 95% CI, 2.5-8.1)."
+   },
+   {
+    "point": "Bipolar disorder with non-poisoning self-harm",
+    "quote": "Of those with bipolar disorder who used a method other than poisoning at the index event, 20.4% had already committed suicide after 3-9 years."
+   }
+  ],
+  "qld_transferability": "Directly usable to prioritise aftercare referrals after self-harm admissions in QLD hospitals, including general medical admissions.",
+  "cluster": "violent-method attempt aftercare",
+  "same_as": "LIT-20627975",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-25957394",
+  "keep": false,
+  "reason": "Narrative review of antipsychotics"
+ },
+ {
+  "id": "lit-25650668",
+  "keep": true,
+  "reason": "Meta-analysis gives a concrete exercise dose (about 90 min/week moderate-vigorous, supervised) that reduced psychotic symptoms; a copyable prescription",
+  "type": "practice-point",
+  "title": "Prescribe about 90 minutes a week of supervised moderate-vigorous exercise in schizophrenia",
+  "lesson": "Across 20 studies of exercise in non-affective psychosis, interventions delivering around 90 minutes a week of moderate-to-vigorous exercise reduced psychiatric symptoms with a large effect and improved functioning and neurocognition. Exercise did not shift BMI, so it should be framed as a symptom and fitness treatment, delivered in supervised or group format, not as weight management.",
+  "setting": "Community and inpatient psychosis services, multinational meta-analysis",
+  "countries": [],
+  "country_text": "International",
+  "themes": [
+   "early-psychosis",
+   "service"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Dose associated with symptom reduction",
+    "quote": "Psychiatric symptoms were significantly reduced by interventions using around 90 min of moderate-to-vigorous exercise per week (standardized mean difference: 0.72, 95% confidence interval -1.14 to -0.29)."
+   },
+   {
+    "point": "No BMI effect",
+    "quote": "Exercise interventions had no significant effect on body mass index, but can improve physical fitness and other cardiometabolic risk factors."
+   }
+  ],
+  "qld_transferability": "QLD services with exercise physiologists (e.g. in early psychosis teams) can set this as a minimum dose. Small, heterogeneous trials, so the effect size is likely inflated.",
+  "cluster": "exercise as treatment in smi",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ }
+]
