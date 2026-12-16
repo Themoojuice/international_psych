@@ -891,5 +891,260 @@
   "id": "pfd-2024-0367",
   "keep": false,
   "reason": "Redacted drug and old case; discharge-after-overdose coordination lesson already covered"
+ },
+ {
+  "id": "pfd-2024-0365",
+  "keep": false,
+  "reason": "University pastoral care structure; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0364",
+  "keep": false,
+  "reason": "Police custody and UK liaison-diversion procedures; custody-focused"
+ },
+ {
+  "id": "pfd-2024-0362",
+  "keep": false,
+  "reason": "GP deregistration process; UK primary care registration does not transfer"
+ },
+ {
+  "id": "pfd-2024-0350",
+  "keep": true,
+  "reason": "Psychiatrist's post-overdose recommendation for 3/4-day dispensing was never implemented by the GP practice; corroborates shortening dispensing intervals after overdose",
+  "type": "pitfall",
+  "title": "Confirm a recommended staged-supply change was actually implemented after an overdose",
+  "lesson": "After an opioid overdose admission, a consultant psychiatrist recommended switching from weekly to alternating 3- and 4-day supplies. The practice pharmacist judged it confusing to set up, and weekly supply continued until a fatal mixed overdose, although the dispensing pharmacist said it could be done. Recommending staged supply is not enough: confirm with the prescriber and pharmacy that it has started, and say exactly how to set it up.",
+  "setting": "General practice and community pharmacy after psychiatric recommendation, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The recommendation after overdose",
+    "quote": "On 12 April 2023 following an admission to hospital following an overdose causing opiate toxicity it was recommended that the prescribing of her medication be changed to 4 day and 3 day prescriptions to minimise the risk of overdose."
+   },
+   {
+    "point": "The pharmacy could have done it",
+    "quote": "The dispensing pharmacist said that non blister pack 3 and 4 day prescription can be facilitated."
+   }
+  ],
+  "qld_transferability": "QLD psychiatrists often advise GPs on staged supply after overdose; a closed-loop check with the GP and community pharmacy is a cheap step. Death was not shown to be preventable by the change.",
+  "cluster": "means restriction in prescribing",
+  "same_as": "PFD-2025-0542",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0349",
+  "keep": false,
+  "reason": "Menopause and mental health awareness concern; no specific actionable service change"
+ },
+ {
+  "id": "pfd-2024-0341",
+  "keep": false,
+  "reason": "Records access and psychologist staffing in Wales; system-level"
+ },
+ {
+  "id": "pfd-2024-0340",
+  "keep": false,
+  "reason": "Employer disclosure procedures; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0337",
+  "keep": false,
+  "reason": "Ambulance response delay and record access; mainly ambulance dispatch"
+ },
+ {
+  "id": "pfd-2024-0334",
+  "keep": false,
+  "reason": "Police employer management culture"
+ },
+ {
+  "id": "pfd-2024-0333",
+  "keep": false,
+  "reason": "Domestic abuse awareness across agencies; vague for mental health services"
+ },
+ {
+  "id": "pfd-2024-0332",
+  "keep": false,
+  "reason": "Staffing levels and an overdue action plan; no specific clinical lesson"
+ },
+ {
+  "id": "pfd-2024-0331",
+  "keep": false,
+  "reason": "Medical-ward patient on a holding power without liaison input; near-duplicate of a medical-boarding item the reviewer excluded"
+ },
+ {
+  "id": "pfd-2024-0330",
+  "keep": false,
+  "reason": "Prison-only ACCT and cell concerns"
+ },
+ {
+  "id": "pfd-2024-0329",
+  "keep": false,
+  "reason": "Concerns are about medical/endoscopic management of swallowed foreign bodies and deterioration on a medical ward"
+ },
+ {
+  "id": "pfd-2024-0328",
+  "keep": false,
+  "reason": "Leaving-care independent visitor training; social care, not mental health service"
+ },
+ {
+  "id": "pfd-2024-0324",
+  "keep": true,
+  "reason": "Mental health staff in a place of safety did not know acute behavioural disturbance is a medical emergency; agitated cocaine-intoxicated man accepted under a police detention power and died",
+  "type": "pitfall",
+  "title": "Teach place-of-safety staff to recognise acute behavioural disturbance as a medical emergency",
+  "lesson": "A young man with paranoia after cocaine use, tachycardic and sweating, was sedated in ED, judged medically fit and moved to a mental health place of safety, where agitation limited observations; he later vomited, became hypoxic and febrile, and died. The police officer raised acute behavioural disturbance; the mental health practitioners knew little about it. Mental health staff receiving agitated stimulant-intoxicated patients need ABD training, mandatory physical observations even when agitation makes them hard, and a low threshold to return the patient to ED.",
+  "setting": "Emergency department and section 136 suite, South West England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "organic",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Mental health staff unaware of ABD",
+    "quote": "It was clear that none of the mental health nursing staff were aware of ABD and the fact it is a medical emergency."
+   },
+   {
+    "point": "Practitioners knew little about ABD at the point of decision",
+    "quote": "The two mental health practitioners said that they knew very little about ABD."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD EDs and mental health units receiving people under emergency examination authorities after methamphetamine use; ABD recognition and observation standards are transferable.",
+  "cluster": "acute behavioural disturbance",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0322",
+  "keep": false,
+  "reason": "GP opioid and benzodiazepine prescribing policy; primary care pain management"
+ },
+ {
+  "id": "pfd-2024-0320",
+  "keep": false,
+  "reason": "Out-of-area specialist PD bed scarcity and NHS commissioning process; UK funding structure"
+ },
+ {
+  "id": "pfd-2024-0319",
+  "keep": false,
+  "reason": "Paramedic flumazenil stocking; ambulance formulary issue"
+ },
+ {
+  "id": "pfd-2024-0318",
+  "keep": true,
+  "reason": "Crisis team MDT downgraded a triage high-risk rating to low risk without meeting the man, misrecorded his method and declined medical review; corroborates risk assessment ownership item",
+  "type": "pitfall",
+  "title": "Record why an MDT downgrades risk, and do not refuse medical review without reasons",
+  "lesson": "A man with a recent aborted suffocation attempt was triaged as high risk, then rated low risk at crisis team MDTs where most attendees had never met him, based on a misrecorded note that he did not intend to repeat the method. Repeated requests for medical review were declined without documented rationale, a severe depression was missed, and he was discharged with only delayed counselling. Later, a safety call was made without reading his records. MDT risk downgrades need written reasons tied to the primary notes.",
+  "setting": "Crisis resolution home treatment team, East Midlands England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "MDT decisions poorly documented",
+    "quote": "The issue of poor documentation relating to MDT meetings and their decision making is something which could have ramifications across the whole Trust and also for other bodies who come together to provide care for patients."
+   },
+   {
+    "point": "Medical review refused without rationale",
+    "quote": "There were several requests made to MDT meetings for Mr Larsen to have a medic review, the MDT deemed this to be unnecessary but there is no documentation explaining the rationale of those decisions."
+   }
+  ],
+  "qld_transferability": "QLD acute care teams run similar daily MDT huddles; recording the reason for any risk downgrade and for declining a psychiatrist review is a cheap, auditable fix.",
+  "cluster": "risk assessment ownership",
+  "same_as": "PFD-2026-0222",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43188359",
+  "keep": false,
+  "reason": "Student screen-time RCT with wellbeing outcomes; not a service change"
+ },
+ {
+  "id": "lit-43186192",
+  "keep": false,
+  "reason": "Five-patient VR case series with no symptom change"
+ },
+ {
+  "id": "lit-43185891",
+  "keep": false,
+  "reason": "Methodological report on effect sizes"
+ },
+ {
+  "id": "lit-43185171",
+  "keep": false,
+  "reason": "Dementia community priority-setting conference abstract"
+ },
+ {
+  "id": "lit-43184595",
+  "keep": false,
+  "reason": "Blood pressure and vascular dementia cohort abstract; not mental health service"
+ },
+ {
+  "id": "lit-43183402",
+  "keep": false,
+  "reason": "Study protocol for memory clinic biomarkers; no results"
+ },
+ {
+  "id": "lit-43155060",
+  "keep": false,
+  "reason": "Prenatal cannabis neuroimaging association study; not actionable"
+ },
+ {
+  "id": "lit-43127460",
+  "keep": false,
+  "reason": "US county-level HIV service availability in SUD facilities; descriptive, US funding context"
+ },
+ {
+  "id": "lit-43120522",
+  "keep": false,
+  "reason": "Nursing student education with knowledge and satisfaction outcomes only"
+ },
+ {
+  "id": "lit-42939257",
+  "keep": false,
+  "reason": "Rodent DBS study"
+ },
+ {
+  "id": "lit-42902289",
+  "keep": false,
+  "reason": "Small caregiver telenursing RCT with burden/resilience scales only; no service or patient outcome"
+ },
+ {
+  "id": "lit-42881654",
+  "keep": false,
+  "reason": "CKD and depressive symptom trajectories; association study, not actionable"
  }
 ]

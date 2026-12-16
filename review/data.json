@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:41+00:00",
+ "generated": "2026-12-16T16:42+00:00",
  "harvested": {
   "pfd": 440,
   "lit": 800
@@ -128,14 +128,14 @@
   {
    "file": "2026-12-17-0238.json",
    "date": "2026-12-17",
-   "decided": 68,
-   "kept": 18,
-   "accepted": 11,
+   "decided": 100,
+   "kept": 21,
+   "accepted": 12,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 35,
+   "quotes": 41,
    "quotes_failed": 0,
-   "corroborated": 7
+   "corroborated": 9
   }
  ],
  "curated": [
@@ -356,6 +356,51 @@
    "corroborating": [],
    "cluster": "eating disorder medical risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/megan-davidson-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-17",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0324",
+   "id": "pfd-2024-0324",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Teach place-of-safety staff to recognise acute behavioural disturbance as a medical emergency",
+   "lesson": "A young man with paranoia after cocaine use, tachycardic and sweating, was sedated in ED, judged medically fit and moved to a mental health place of safety, where agitation limited observations; he later vomited, became hypoxic and febrile, and died. The police officer raised acute behavioural disturbance; the mental health practitioners knew little about it. Mental health staff receiving agitated stimulant-intoxicated patients need ABD training, mandatory physical observations even when agitation makes them hard, and a low threshold to return the patient to ED.",
+   "setting": "Emergency department and section 136 suite, South West England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "organic",
+    "substance"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Mental health staff unaware of ABD",
+     "quote": "It was clear that none of the mental health nursing staff were aware of ABD and the fact it is a medical emergency."
+    },
+    {
+     "point": "Practitioners knew little about ABD at the point of decision",
+     "quote": "The two mental health practitioners said that they knew very little about ABD."
+    }
+   ],
+   "qld": "Directly relevant to QLD EDs and mental health units receiving people under emergency examination authorities after methamphetamine use; ABD recognition and observation standards are transferable.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "acute behavioural disturbance",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/harry-vass-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
@@ -5112,6 +5157,13 @@
      "title": "Prevention of Future Deaths report 2025-0479 (Essex and Thurrock)",
      "date": "2026-12-11",
      "quote": "Both GPs confirmed that at the time of Mr [name]’s involvement with the Practice continuing up to and including the date of the inquest, there continued to be no system, policy or process in place to ensure that vulnerable patients with a history of addiction and/or self-harm and/or suicidal ideation and/or prescription medication overdose received or receive appropriate medication reviews to consider the frequency and volume of repeat prescribed medication."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/debra-bates-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0350",
+     "title": "Prevention of Future Deaths report 2024-0350 (Derby and Derbyshire)",
+     "date": "2026-12-17",
+     "quote": "On [date] following an admission to hospital following an overdose causing opiate toxicity it was recommended that the prescribing of her medication be changed to 4 day and 3 day prescriptions to minimise the risk of overdose."
     }
    ],
    "cluster": "means restriction in prescribing",
@@ -5125,7 +5177,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "LIT-42238971",
@@ -8211,6 +8263,13 @@
      "title": "Prevention of Future Deaths report 2024-0559 (Manchester South)",
      "date": "2026-12-16",
      "quote": "In Mr [name]' case the evidence was that he should never have had a review undertaken by someone with such a limited an understanding of mental health and that lack of understanding of mental health meant that the practitioner did not recognise the level of risk Mr [name] posed."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-larsen-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0318",
+     "title": "Prevention of Future Deaths report 2024-0318 (Rutland and North Leicestershire)",
+     "date": "2026-12-17",
+     "quote": "The issue of poor documentation relating to MDT meetings and their decision making is something which could have ramifications across the whole Trust and also for other bodies who come together to provide care for patients."
     }
    ],
    "cluster": "risk assessment ownership",
@@ -8221,7 +8280,7 @@
    "year": "2026",
    "date": "2026-12-09",
    "score": 13,
-   "seen_in": 3
+   "seen_in": 4
   },
   {
    "cid": "PFD-2026-0173",
@@ -18359,6 +18418,265 @@
    "date": "2026-12-17",
    "reason": "Redacted drug and old case; discharge-after-overdose coordination lesson already covered",
    "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0365",
+   "title": "Prevention of Future Deaths report 2024-0365 (Berkshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ben-faux-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "University pastoral care structure; not a mental health service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0364",
+   "title": "Prevention of Future Deaths report 2024-0364 (East Sussex)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/miles-hurley-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Police custody and UK liaison-diversion procedures; custody-focused",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0362",
+   "title": "Prevention of Future Deaths report 2024-0362 (East Sussex)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/thomas-geraghty-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "GP deregistration process; UK primary care registration does not transfer",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0350",
+   "title": "Prevention of Future Deaths report 2024-0350 (Derby and Derbyshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/debra-bates-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Psychiatrist's post-overdose recommendation for 3/4-day dispensing was never implemented by the GP practice; corroborates shortening dispensing intervals after overdose",
+   "outcome": "merged: same lesson as PFD-2025-0542",
+   "cid": "PFD-2025-0542"
+  },
+  {
+   "id": "pfd-2024-0349",
+   "title": "Prevention of Future Deaths report 2024-0349 (Somerset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-moore-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Menopause and mental health awareness concern; no specific actionable service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0341",
+   "title": "Prevention of Future Deaths report 2024-0341 (South Wales Central)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/isobel-stapleton-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Records access and psychologist staffing in Wales; system-level",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0340",
+   "title": "Prevention of Future Deaths report 2024-0340 (Herefordshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-lacey-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Employer disclosure procedures; not a mental health service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0337",
+   "title": "Prevention of Future Deaths report 2024-0337 (Northamptonshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/liam-mccarlie-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Ambulance response delay and record access; mainly ambulance dispatch",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0334",
+   "title": "Prevention of Future Deaths report 2024-0334 (Bedfordshire and Luton)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-forster-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Police employer management culture",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0333",
+   "title": "Prevention of Future Deaths report 2024-0333 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-ann-ince-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Domestic abuse awareness across agencies; vague for mental health services",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0332",
+   "title": "Prevention of Future Deaths report 2024-0332 (Birmingham and Solihull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shelemiah-peterkin-prevention-of-future-death-report/",
+   "date": "2026-12-17",
+   "reason": "Staffing levels and an overdue action plan; no specific clinical lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0331",
+   "title": "Prevention of Future Deaths report 2024-0331 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-deeley-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Medical-ward patient on a holding power without liaison input; near-duplicate of a medical-boarding item the reviewer excluded",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0330",
+   "title": "Prevention of Future Deaths report 2024-0330 (Derby and Derbyshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/yasmin-adams-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Prison-only ACCT and cell concerns",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0329",
+   "title": "Prevention of Future Deaths report 2024-0329 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chloe-hunt-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Concerns are about medical/endoscopic management of swallowed foreign bodies and deterioration on a medical ward",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0328",
+   "title": "Prevention of Future Deaths report 2024-0328 (Yorkshire West Western)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacob-shorter-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Leaving-care independent visitor training; social care, not mental health service",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0324",
+   "title": "Prevention of Future Deaths report 2024-0324 (Avon)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/harry-vass-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Mental health staff in a place of safety did not know acute behavioural disturbance is a medical emergency; agitated cocaine-intoxicated man accepted under a police detention power and died",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0324"
+  },
+  {
+   "id": "pfd-2024-0322",
+   "title": "Prevention of Future Deaths report 2024-0322 (Cornwall and the Isles of Scilly)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-jones-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "GP opioid and benzodiazepine prescribing policy; primary care pain management",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0320",
+   "title": "Prevention of Future Deaths report 2024-0320 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amina-ismail-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Out-of-area specialist PD bed scarcity and NHS commissioning process; UK funding structure",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0319",
+   "title": "Prevention of Future Deaths report 2024-0319 (Swansea and Neath Port Talbot)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stefan-walker-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Paramedic flumazenil stocking; ambulance formulary issue",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0318",
+   "title": "Prevention of Future Deaths report 2024-0318 (Rutland and North Leicestershire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-larsen-prevention-of-future-deaths-report/",
+   "date": "2026-12-17",
+   "reason": "Crisis team MDT downgraded a triage high-risk rating to low risk without meeting the man, misrecorded his method and declined medical review; corroborates risk assessment ownership item",
+   "outcome": "merged: same lesson as PFD-2026-0222",
+   "cid": "PFD-2026-0222"
+  },
+  {
+   "id": "lit-43188359",
+   "title": "Digital detox and mental health among university students: a randomized controlled trial of screen-time reduction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188359/",
+   "date": "2026-12-17",
+   "reason": "Student screen-time RCT with wellbeing outcomes; not a service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43186192",
+   "title": "Virtual Reality-Enhanced Behavioral Activation for Older Adults With Major Depressive Disorder: Case Series.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186192/",
+   "date": "2026-12-17",
+   "reason": "Five-patient VR case series with no symptom change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43185891",
+   "title": "Small Effects, Large Impact: A Methodological Report From National Mental Health Data.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43185891/",
+   "date": "2026-12-17",
+   "reason": "Methodological report on effect sizes",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43185171",
+   "title": "Abstract Supplement: Biomarkers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43185171/",
+   "date": "2026-12-17",
+   "reason": "Dementia community priority-setting conference abstract",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43184595",
+   "title": "Abstract Supplement: Biomarkers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43184595/",
+   "date": "2026-12-17",
+   "reason": "Blood pressure and vascular dementia cohort abstract; not mental health service",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43183402",
+   "title": "Abstract Supplement: Biomarkers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43183402/",
+   "date": "2026-12-17",
+   "reason": "Study protocol for memory clinic biomarkers; no results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43155060",
+   "title": "Prenatal cannabis exposure associated with altered brain connectivity: neural correlates of cognitive and mental health variability in offspring.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155060/",
+   "date": "2026-12-17",
+   "reason": "Prenatal cannabis neuroimaging association study; not actionable",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43127460",
+   "title": "HIV service integration in substance use treatment facilities in the fentanyl era, 2015-2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127460/",
+   "date": "2026-12-17",
+   "reason": "US county-level HIV service availability in SUD facilities; descriptive, US funding context",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43120522",
+   "title": "The effect of microlearning on nursing students' knowledge and satisfaction in psychiatric emergencies education: a quasi-experimental study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120522/",
+   "date": "2026-12-17",
+   "reason": "Nursing student education with knowledge and satisfaction outcomes only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42939257",
+   "title": "Deep Brain Stimulation Modulates Nucleus Accumbens Theta-Band Power in a Rodent Model of Schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42939257/",
+   "date": "2026-12-17",
+   "reason": "Rodent DBS study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42902289",
+   "title": "From caregiver burden to psychological resilience and positive emotional outcomes: the effectiveness of innovative psychiatric nursing intervention among family caregivers of patients with bipolar disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42902289/",
+   "date": "2026-12-17",
+   "reason": "Small caregiver telenursing RCT with burden/resilience scales only; no service or patient outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42881654",
+   "title": "Changes in Cognition, Depressive Symptoms and Functional Limitation Before and After Incident Chronic Kidney Disease: A Three-Cohort Longitudinal Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42881654/",
+   "date": "2026-12-17",
+   "reason": "CKD and depressive symptom trajectories; association study, not actionable",
+   "outcome": "screened out"
   }
  ],
  "queue": [
@@ -19493,26 +19811,6 @@
    "harvested": "2026-12-13"
   },
   {
-   "id": "lit-42881654",
-   "source": "lit",
-   "title": "Changes in Cognition, Depressive Symptoms and Functional Limitation Before and After Incident Chronic Kidney Disease: A Three-Cohort Longitudinal Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42881654/",
-   "year": "2026",
-   "journal": "Healthcare (Basel, Switzerland)",
-   "preview": "Background: Chronic kidney disease (CKD) is linked to cognitive, psychological and functional decline, yet few studies track these domains together around the first detection of incident disease. We examined three longitudinal outcomes while preserving observed CKD onset and ordinary study time for participants who remained free of CKD. Methods: We analysed harmonised longitudinal survey and biomarker data from CHARLS (China, 2011-2018), HRS (United States, 2006-2016) and SHARE (Europe and Israel, 2015-2022) among adults aged 50 years or older. The main comparison included 75,044 participants (2480 with incident CKD and 72,564 free of CKD). Global cognition, depressive symptoms and functiona",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42902289",
-   "source": "lit",
-   "title": "From caregiver burden to psychological resilience and positive emotional outcomes: the effectiveness of innovative psychiatric nursing intervention among family caregivers of patients with bipolar disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42902289/",
-   "year": "2026",
-   "journal": "BMC nursing",
-   "preview": "Background Family caregivers of people with bipolar disorder (BD) often experience substantial caregiver burden (CB), lower psychological resilience (PR), and fewer caregiving rewarding feelings (CRF), which generally affect caregiver well-being and patient care. In this study, we assessed the effectiveness of an innovative psychiatric nursing intervention in reducing CB, improving PR, and fostering CRF among family caregivers of patients with BD. Methods A two-arm randomized controlled pre- and post-test study was conducted with 70 family caregivers recruited from a psychiatric hospital in Egypt. Eligible family caregivers were recruited using convenience sampling and were subsequently rand",
-   "harvested": "2026-12-16"
-  },
-  {
    "id": "lit-42905935",
    "source": "lit",
    "title": "How Can Speech and Language Therapists be Supported to Make Decisions Regarding Communication Therapy for People With Dementia? A Realist Theory-Development Study.",
@@ -19571,16 +19869,6 @@
    "journal": "Disaster medicine and public health preparedness",
    "preview": "Objective Natural disasters can increase the risk of suicidal behavior, particularly in resource-limited settings. We characterized suicidal ideation and attempts before and after Hurricanes Irma and Maria (September 2017) in Puerto Rico using crisis-hotline surveillance data. Methods We conducted a retrospective descriptive analysis of suicide-related calls to Línea PAS , Puerto Rico's 24/7 government crisis hotline, from January 2015 through December 2021 (84 months). Monthly counts of suicidal-ideation and suicide-attempt calls were aggregated, stratified by sex and age group, and displayed as a time series with September 2017 as the index event, with exact Poisson and Wilson 95% confiden",
    "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42939257",
-   "source": "lit",
-   "title": "Deep Brain Stimulation Modulates Nucleus Accumbens Theta-Band Power in a Rodent Model of Schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42939257/",
-   "year": "2026",
-   "journal": "Brain sciences",
-   "preview": "Background/objectives Deep brain stimulation has proven a powerful treatment option for various neuropsychiatric diseases. In psychiatry, this is particularly relevant for schizophrenia, where up to one third of patients do not respond to current treatment options. To further understand the possible mechanisms of deep brain stimulation for schizophrenia, this study combined deep brain stimulation with electrophysiological recordings. Methods Injections of polyriboinosinic/polyribocytidilic acid were administered during pregnancy to induce a well-established maternal immune activation model of schizophrenia. Seven model offspring animals and nine control male Wistar rats underwent a high-freq",
-   "harvested": "2026-12-16"
   },
   {
    "id": "lit-42947462",
@@ -19761,296 +20049,6 @@
    "journal": "The Gerontologist",
    "preview": "Background and objectives Growing evidence supports the use of arts to improve older adults' psychosocial and spiritual well-being. This study evaluated the effects of an expressive arts-based intervention (EABI) under the train-the-trainer program on depressive symptoms, spiritual well-being, and quality of life of older adults in Hong Kong. Research design and methods In a mixed-methods design, 84 healthcare workers in Hong Kong completed the train-the-trainer program as ambassadors and delivered the 8-week EABI to 915 older adults with mild to moderate depressive symptoms. Older adults completed validated measures of depression, spirituality, and quality of life (QoL) before and after EAB",
    "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-43120522",
-   "source": "lit",
-   "title": "The effect of microlearning on nursing students' knowledge and satisfaction in psychiatric emergencies education: a quasi-experimental study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43120522/",
-   "year": "2026",
-   "journal": "BMC medical education",
-   "preview": "Background Psychiatric emergencies, including suicidal behaviors, violence, and delirium, are complex conditions that require prompt intervention. Nurses and nursing students play a key role in the early identification and management of these situations; however, traditional teaching methods alone may not adequately meet their educational and clinical needs. Although microlearning has been widely studied in medical education, evidence on its use for teaching psychiatric emergencies to nursing students remains limited. Therefore, this study aimed to examine the effect of microlearning on nursing students' knowledge and satisfaction in this area. Methods This single-group quasi-experimental st",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43127460",
-   "source": "lit",
-   "title": "HIV service integration in substance use treatment facilities in the fentanyl era, 2015-2023.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43127460/",
-   "year": "2026",
-   "journal": "BMC public health",
-   "preview": "Background Illicitly manufactured fentanyl has reshaped the overdose crisis in the United States (US), driving unprecedented mortality while altering injection practices in ways that heighten HIV transmission risk among people who use drugs. Integrated HIV services within substance use disorder (SUD) treatment facilities represent a critical intervention point for this syndemic, yet whether service availability expanded commensurately with fentanyl's geographic diffusion remains unknown. Methods We conducted a longitudinal, county-level study of US counties from 2015 to 2023 using geocoded facility listings from the National Survey of Substance Abuse Treatment Services (and the National Subs",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43155060",
-   "source": "lit",
-   "title": "Prenatal cannabis exposure associated with altered brain connectivity: neural correlates of cognitive and mental health variability in offspring.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43155060/",
-   "year": "2026",
-   "journal": "Translational psychiatry",
-   "preview": "Emerging evidence from human and preclinical studies suggests that prenatal cannabis exposure (PCE) may be associated with offspring neurodevelopmental outcomes. Although prior studies have linked PCE to cognitive and mental health differences in offspring, the large-scale functional brain network organization associated with these outcomes remains incompletely understood. In this study, we leveraged baseline data from the ongoing Adolescent Brain Cognitive Development (ABCD) Study, which enrolled more than 11,000 children aged 9-10 years. We first examined associations between PCE, occurring before and after maternal awareness of pregnancy, and offspring psychopathology and cognitive perfor",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43183402",
-   "source": "lit",
-   "title": "Abstract Supplement: Biomarkers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43183402/",
-   "year": "2026",
-   "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "preview": "Background Patients in Memory Clinics (MC) can present with 'mixed pathology'-dementia (multiple pathologies underlying dementia), but methods to establish 'mixed pathology' are lacking. This means patients cannot be accurately informed on their diagnosis. Novel biomarkers for Small Vessel Disease (SVD), Dementia with Lewy Bodies (DLB), Alzheimer's Disease (AD) and Frontotemporal Dementia (FTD) were developed recently. The role of these biomarkers to assess mixed pathology in real-world clinical practice has not been established. We therefore set out to evaluate their impact on diagnosis in the context of suspected mixed pathology in a Real-World MC setting. Methods We will include 150 MC pa",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43184595",
-   "source": "lit",
-   "title": "Abstract Supplement: Biomarkers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43184595/",
-   "year": "2026",
-   "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "preview": "Background Cerebral small vessel disease (cSVD) is implicated in vascular dementia (VaD), yet underlying haemodynamic mechanisms remain incompletely understood. Diastolic blood pressure (DBP) extremes may either compromise cerebral perfusion or drive neurovascular injury. We investigated associations between DBP, resting heart-rate (HR), and incident VaD in UK Biobank (UKB). Methods UKB is a community-based prospective cohort of >500,000 participants recruited since 2007, with face-to-face assessment and healthcare record linkage. We examined associations between baseline DBP, HR, and incident VaD using Cox proportional hazards regression, adjusting for age, sex, cardiometabolic risk factors",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43185171",
-   "source": "lit",
-   "title": "Abstract Supplement: Biomarkers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43185171/",
-   "year": "2026",
-   "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "preview": "Background Dementia prevalence is rising globally, with the steepest projected increases in East Africa. As brain health and prevention gain prominence in global public health, evidence from African settings remains limited, and community perspectives are rarely incorporated into research agendas. Understanding locally meaningful risk factors is essential for developing culturally acceptable prevention strategies. This study conducted a community-based priority-setting exercise in Kilimanjaro, Tanzania, to identify dementia-related concerns, perceived risk factors, and feasible intervention priorities. Methods Workshops were conducted in three altitude-stratified villages (Orori, Masama Tell",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43185891",
-   "source": "lit",
-   "title": "Small Effects, Large Impact: A Methodological Report From National Mental Health Data.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43185891/",
-   "year": "2026",
-   "journal": "Psychological reports",
-   "preview": "Even small changes in mean scores can have large population-level impacts. In this methodological report, we provide an empirical demonstration of this principle using two independent nationally representative datasets on paternal anxiety and depression symptoms from before and after the COVID-19 pandemic, highlighting the value of interpreting effect sizes through traditional and alternative metrics. Data are from two nationally representative surveys conducted in 2018 ( N = 570) and 2024 ( N = 425). In both surveys, fathers completed the Generalized Anxiety Disorder-7 Assessment (GAD-7) and the Patient Health Questionnaire-8 (PHQ-8). T-tests and effect sizes were calculated to assess chang",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43186192",
-   "source": "lit",
-   "title": "Virtual Reality-Enhanced Behavioral Activation for Older Adults With Major Depressive Disorder: Case Series.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43186192/",
-   "year": "2026",
-   "journal": "JMIR mental health",
-   "preview": "Background Major depressive disorder (MDD) is prevalent among older adults and associated with functional impairment and increased suicide risk. Behavioral activation (BA) is an evidence-based treatment for depression; however, physical limitations and medical conditions may restrict access to rewarding activities. Virtual reality (VR) may enhance BA by providing accessible opportunities to engage in pleasurable and meaningful experiences. Objective The study aimed to examine the feasibility, acceptability, tolerability, and preliminary clinical outcomes of a VR-enhanced BA intervention for older adults with MDD and to assess whether passive, immersive, 360° content provides positive reinfor",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-43188359",
-   "source": "lit",
-   "title": "Digital detox and mental health among university students: a randomized controlled trial of screen-time reduction.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43188359/",
-   "year": "2026",
-   "journal": "BMC psychology",
-   "preview": "Digital devices have become inseparable from everyday life. However, contemporary studies indicate that excessive screen use can adversely affect mental health. This study examined the psychological impact of a structured Digital Detox intervention among undergraduate students at Prince Sattam bin Abdulaziz University (PSAU) in Saudi Arabia, using a randomized controlled trial design. A total of 80 students were randomly assigned to either an experimental or a control group. The participants in the experimental group reduced their non-academic screen time by 50% for two weeks. The students in the control group, however, maintained their daily digital routine. Levels of stress, affect, and at",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0318",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0318 (Rutland and North Leicestershire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-larsen-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Pre-amble\n\nMr [name] was a 52 year old male with no history of mental health problems until he presented to his GP in [date] to discuss a decline in his mental health. Mr [name] reported going through a very difficult time, his business was being liquidated and he felt he had let his family and business associates down. Mr [name] advised the GP that he had placed a bag over his head a few days before the consultation but stopped short of seeing his attempt to end his life through because he thought about his children who were a protective factor for him.\n\nMr [name]’s GP referred him to the CRISIS Home Resolution Treatment Team, part of the Leicestershire Partnership NHS Trust, who acc",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0319",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0319 (Swansea and Neath Port Talbot)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stefan-walker-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) I was told that paramedics and ambulance crew do not carry flumazenil (but often do carry naloxone). The availability of flumazenil was happenstance in this case because Stefan was on an acute psychiatric ward where the said antagonist was being kept and could be prescribed by the ward pharmacist and administered by the doctors (with the support of paramedics when they arrived).\n(2) I am concerned that there may be other acute circumstances when the use of this particular antagonist (flumazenil) could make a difference (say in the case of the collapse of a person on the street or otherwise in the community) but will not be available since paramedics do not carry it.\n(3) I and the jury he",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0320",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0320 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amina-ismail-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "This is now the third inquest (two within the past 8 months) I have heard where the delayed transfer of an out-of-area patient from an independent provider’s hospital has been a contributory factor in that patient’s death. Two of those cases involving prolonged stays on PICU units; in this case some 13 months and in the other, some 11 months.\n\nThese cases illustrate,\na) Underfunding for local mental health beds.\nIt took some 6 weeks in 2022 to transfer [name] from the PD specialist placement at Nield House (where the treating team felt that they could not keep [name] safe) to a PICU some 90 miles from home.\nFurther, there were no local PICU beds available for transfer out of The Priory, Cheadl",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0322",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0322 (Cornwall and the Isles of Scilly)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-jones-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) There was no agreement with [name] before starting opioids, regarding a treatment strategy and plan for end of treatment as recommended by NICE. There was no practice policy requiring such an agreement.\n(2) There was no policy in place at the GP practice regarding long term (longer than 3 months) prescription of opioids.\n(3) There were no warning flags in place at the practice at the 3-month stage of morphine prescription, to reflect the MHRA/CHM advice referred to in NICE guidance, regarding the increased risk of addiction beyond this period.\n(4) There was no policy in place at the GP practice regarding co-prescription of opioids and benzodiazepines, to reflect the MHRA/CHM advice refer",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0324",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0324 (Avon)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/harry-vass-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "• Due to [name]’s level of agitation, he did not undergo the level of observations that would and should have happened either in the emergency department or once on the Mason Unit which may have assisted in assessing his physical health.\n• It was clear that none of the mental health nursing staff were aware of ABD and the fact it is a medical emergency.\n• The decision as to whether a person has ABD is important, [name] said that “this group are vulnerable to cardiac arrest”, that “deaths are multifactorial”, that “normally in the background a body is maintaining safe limits for e.g. pulse rate, blood pressure, temperature, but with acute disturbance in behaviour the body loses control of ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0328",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0328 (Yorkshire West Western)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacob-shorter-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) Whilst the Independent Visitor was made aware of previous suicidal ideation this was not passed on to the foster carer or anyone else. Calderdale were unable to tell me of the training they receive or the escalation route for concerns or disclosures of this type. There is a clear risk that if this type of information is not passed on and adequate training is not provided in terms of mental health then this could cause future deaths.",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0329",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0329 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chloe-hunt-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "a. [name] explained on [date] in Accident & Emergency to the doctor her background of complex trauma and how difficult she found it to be in hospital. This was not factored into a plan for treatment.\na. Imaging established [name] had swallowed 3 full-sized pens, 2 free in her stomach and 1 was impacted in her duodenum. There was a lack of consideration of the complexities of removal to guide whether the removal should be endoscopic or surgical. Endoscopy could not be converted into a procedure under anaesthetic in the interventional radiology suite.\nb. The requirement for reintubation after each pen removal and the difficulty for a patient to tolerate multiple procedures without anaesth",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0330",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0330 (Derby and Derbyshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/yasmin-adams-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Immediately prior to [name]’s death there had been a gap of twenty-nine minutes in her ACCT observations and at the time she was subject to four checks per hour. The relevant guidance for ACCT observation checks understandably states that the checks should not take place at set time to lessen the chances of a prisoner being able to predict when observations will occur, but the guidance does not advise avoiding overly long gaps between observation (e.g. twenty-nine minutes as in [name]’s case).\n\n2. The inquest heard that HMP Foston Hall no longer has fixed shower rails in prisoner’s cell bathroom areas. It could not be confirmed to the court that other prisons across the prison estate do n",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0331",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0331 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-deeley-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "While a patient is admitted to an acute Trust ward for treatment for physical health treatment and is being held under section 5 (2) Mental Health Act for a Mental Health Act assessment due to concerns the patient presents a risk to themselves or others with a mental disorder, it permits the patient to be held for a maximum period of 72 hours.\n\na. Patients admitted into the Accident & Emergency department detained under various sections of the Mental Health Act have a Responsible Clinician allocated. Patients who are not under section have access to the Mental Health Liaison Team.\nb. Patients admitted onto a ward at the acute Trust detained under various sections of the Mental Health Act hav",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0332",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0332 (Birmingham and Solihull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shelemiah-peterkin-prevention-of-future-death-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Matter 1\n\n1. I heard evidence that there was a 6-day delay in the Community Mental Health Team making a referral to the Home Treatment Team which was put down to \"clinical pressures\". Upon discussion, these \"clinical pressures\" related to staffing levels and the evidence was that at the time the team was meant to have 7 clinical members of staff but only had 3. I was told that matters have improved somewhat and that now there is sufficient staffing levels.\n2. However, it was confirmed that gaps in staffing levels do occur which can have a knock-on effect of causing issues with service delivery and care for patients.\n3. It is not difficult to foresee that inadequate staffing levels will give ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0333",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0333 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-ann-ince-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The inquest heard evidence that agencies involved in supporting her in the months leading up to her death had a limited understanding of how behaviours could be twisted in a coercive and controlling relationship to make it appear as if the victim was part of the problem. In this situation it was clear that [name] was the victim of so-called “love bombing” which meant that she was barraged with messages from the perpetrator. The impact of that on a victim’s mental health was not recognised.\n\nHer children had expressed their concerns to their school. The school had been proactive in sharing those concerns but there was little evidence that other agencies were then listening to “the voice of t",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0334",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0334 (Bedfordshire and Luton)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-forster-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Although I was informed during the inquest process about various changes that have been made to MPS employment policy and processes since Nikki's death, including the introduction of a new 'Raising Concerns' policy in [date], I believe there remains evidence of a culture of poor management and institutional defensiveness, as highlighted in the Baroness Casey Review, which these changes do not address. There is no point in encouraging concerns to be raised whilst this culture persists.\n\nMy investigation into Nikki’s death revealed clear evidence of officers, particularly the more junior ranking officers, having a fear of speaking out about their management and also an unwillingness, by the ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0337",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0337 (Northamptonshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/liam-mccarlie-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "During the inquest I heard evidence from the Senior Quality Manager for Coroner Services at the East Midlands Ambulance Service NHS Trust (“EMAS”). She explained that some Integrated Care Boards had introduced a scheme whereby a mental health nurse would accompany a paramedic in a car and in appropriate cases would be dispatched to a patient for the purposes of meeting both their physical and mental health needs. The NHS Northamptonshire Integrated Care Board (“the Northamptonshire ICB”) did not adopt this scheme. Instead, the Northamptonshire ICB have introduced a mental health nurse located within the Emergency Operations Centres (“the EOC”) for the purpose of providing advice and, in appr",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0340",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0340 (Herefordshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-lacey-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Procedures should be clear and known to employers concerning the appropriate disclosure of a colleague's ongoing mental health difficulties for the benefit of both the individual concerned and the safety of the wider public.",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0341",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0341 (South Wales Central)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/isobel-stapleton-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) Mental health practitioners are not easily able to access all of a patient’s relevant clinical records pending the introduction of a “Once for Wales” solution, for which there is currently no timetable for implementation.\n\n(2) Mental health practitioners may not be aware of the existence of all such records, some of which may be in paper.\n\n(3) Mental health practitioners in Wales currently have no way easily to access NHS England clinical records.\n\n(4) The inpatient hospital team at the Royal Glamorgan Hospital did and does not have access to a clinical psychologist to provide direct assessment and treatment of a patient.\n\n(5) The home treatment team covering Merthyr Tydfil does not have",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0349",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0349 (Somerset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-moore-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "There appeared to be a lack of continuity and joined-up care between those trying to treat Mrs [name]’s menopausal symptoms and those trying to treat her mental health presentation and this suggested:\n(a) A lack of understanding and appreciation of the menopause and the effect this hormonal change and/or imbalance may have on women; and\n(b) A lack of understanding and appreciation of a potential link between menopause and a woman experiencing mental health decline.\n\nI referred in questioning to the recognised mental health conditions of Post Natal Depression (PND) and Post Natal Psychosis (PNP) where it appears to be more widely understood and appreciated amongst treating professionals that c",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0350",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0350 (Derby and Derbyshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/debra-bates-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "A recommendation had been made by [REDACTED], Consultant Psychiatrist for regular prescriptions to be supplied (blisters) on a 3 days followed by a 4 days cycle. This would limit the amount of prescription medication available to her at any one time. [name] [name] had a chaotic prescription pill use which appears to be fuelling her turbulence\n\nThe dispensing pharmacist said that non blister pack 3 and 4 day prescription can be facilitated. These could be post dated to be collected on Tuesdays and Fridays for example.\n\nA task was sent to the practice pharmacist to discuss the case. The response was that 3 and 4 day prescriptions could cause confusion as double items would need to be added to th",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0362",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0362 (East Sussex)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/thomas-geraghty-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Mr [name] had been prescribed anti-psychotic medication since 2007, which he took on a daily basis. His symptoms responded well to the medication and his mental health was assessed in 2015 as stable. Mr [name] informed his family that he felt safe taking his medication and had intended to remain on it for life. In [date], Mr [name]’s GP surgery noted that he had moved out of its catchment area and a letter was sent to him advising him to register with a new surgery closer to his new home address. Mr [name] does not appear to have registered with a new surgery and remained a patient of his original surgery. He continued to receive a repeat prescription for his anti-psychotic med",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0364",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0364 (East Sussex)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/miles-hurley-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Lack of effective communication between police officers\n\nThe absence of a formal written handover between police officers regarding how an individual is presenting to be able to more accurately assess and appropriately direct assessment and care, particularly for first time offenders such as [name] who was not known to the police. Prior to and at the time of his arrest he was recognised by members of the public and the arresting police officers as showing significant signs of disturbance in his mental health with incongruent speech, inappropriate behavioural affect, and delusional beliefs such as thinking he was playing ‘Grand Theft Auto’ whilst driving recklessly, on a background of intox",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "pfd-2024-0365",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0365 (Berkshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ben-faux-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The evidence heard at the inquest touching Ben’s death was specific to students on taught graduate research courses at the University of Reading, and my concerns set out below are specific to that group. I am copying this report to Universities UK as I consider there may be a wider application to comparable student groups in other universities nationally.\n\n(1) About 5 years ago, following concerns from academic staff that they were not equipped to support students with welfare issues, Reading University stripped out the pastoral care function from the academic supervisor role, leaving only ‘academic advisors/tutors’. There is alternative provision made for welfare but it is not part of the t",
-   "harvested": "2026-12-16"
   }
  ]
 }
