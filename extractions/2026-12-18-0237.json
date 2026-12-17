@@ -1,0 +1,636 @@
+[
+ {
+  "id": "pfd-2024-0315",
+  "keep": true,
+  "reason": "Specific, novel pitfall: fire evacuation put a patient awaiting detention outside an unsecured area and he absconded; bed-shortage concern itself is not actionable",
+  "type": "pitfall",
+  "title": "Plan fire evacuation for detained and held patients to a secure muster point",
+  "lesson": "A patient held in a mental health assessment suite pending a detention bed was evacuated with everyone else during a false fire alarm to an unsecured area and ran off immediately, dying by suicide the next day. There was no evacuation procedure for people liable to be detained. Fire plans for assessment suites, EDs and wards should name a secure muster point and staff escort for detained or held patients.",
+  "setting": "Mental health assessment suite, London",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No evacuation policy for patients liable to detention",
+    "quote": "There was no fire evacuation policy for those liable to be detained and accordingly Juan Martin was evacuated along with other patients to an insecure area outside the Lotus Assessment Suite."
+   },
+   {
+    "point": "Immediate abscond during evacuation",
+    "quote": "He immediately ran off and was visible on CCTV in the vicinity of the hospital for approximately up to 8 minutes after."
+   }
+  ],
+  "qld_transferability": "Directly transferable: QLD EDs, crisis stabilisation units and AMHUs hold patients on examination or treatment authorities and run routine fire drills. Worth checking every unit's evacuation plan names a secure muster arrangement for involuntary patients.",
+  "cluster": "absconding and awol",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0312",
+  "keep": false,
+  "reason": "Online sale of zopiclone and hospital-to-pharmacy morphine communication; regulatory and general medical, no mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0311",
+  "keep": false,
+  "reason": "Ambulance dispatch and antidote carriage; not a mental health service action"
+ },
+ {
+  "id": "pfd-2024-0296",
+  "keep": true,
+  "reason": "Concrete interface lesson for high-risk missing detained patients: give police the written risk assessment and use an escalation route when they downgrade",
+  "type": "pitfall",
+  "title": "Hand police the written risk assessment when a high-risk detained patient goes missing",
+  "lesson": "A detained inpatient with psychotic depression and command hallucinations forced his way off the ward; police searched briefly and he was found dead outside the search area the next day. Ward staff were not giving police the policy's risk-rating form, no daily multi-agency review of the missing patient happened, and police often downgraded the clinicians' risk category without telling the service. Give attending officers the written risk assessment at the first call, and know the escalation route if police rate the risk lower.",
+  "setting": "Acute inpatient unit and police, West Midlands",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "coercion",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Written risk assessment in police hands may change their grading",
+    "quote": "In the event of a conflict about risk category, requiring attending constables to take early possession of the written risk assessment may lead to the police identifying they have overlooked key information and revisit their own risk category."
+   },
+   {
+    "point": "Clinician risk view dismissed in the moment",
+    "quote": "However, this case demonstrates how in the heat of the moment an (inexperienced) attending constable can overlook that expertise and quickly dismiss it."
+   }
+  ],
+  "qld_transferability": "QLD absence-without-permission procedures under the MHA 2016 involve QPS; Right Care Right Person is UK-specific, but handing over a written risk summary and agreeing an escalation contact with QPS is directly transferable.",
+  "cluster": "absconding and awol",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0295",
+  "keep": true,
+  "reason": "Child-removal notification as a predictable suicide trigger with no risk process; actionable for mental health teams of parents involved with child protection",
+  "type": "pitfall",
+  "title": "Treat notice of child-removal proceedings as an acute suicide-risk event",
+  "lesson": "A mother with EUPD and a history of domestic violence attempted suicide the day after being told care proceedings for her children would start, and later died. Child protection focused properly on the children, but nobody risk-assessed the parent at notification, and the mental health team wrongly assumed she had her own social worker. When a patient is about to receive, or has received, news of child-removal proceedings, the treating team should know the date and plan a risk review and support around it.",
+  "setting": "Community mental health and children's services, Suffolk",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "family",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No risk assessment at the point of notification",
+    "quote": "As a recipient of a ‘Clare’s Law’ Domestic Violence Disclosure, it was acknowledged that she was of greater vulnerability, but no system is currently in place which allows a risk assessment to be undertaken at the time the Public Law Outline notification is given to a parent."
+   },
+   {
+    "point": "Near-lethal attempt the next day",
+    "quote": "The day after Kate was told of the Public Law Outline notification, she intentionally crashed her car in an unsuccessful attempt to end her life, requiring 4 weeks in an Intensive Treatment Unit to recover from the serious injuries she received."
+   },
+   {
+    "point": "Mental health team assumed someone else held her",
+    "quote": "It was heard that mental health professionals had assumed Kate had a Social Worker of her own, and expressed surprise when finding out that she did not."
+   }
+  ],
+  "qld_transferability": "Transfers well to QLD Child Safety interfaces; the specific legal process differs, but agreeing with Child Safety that the treating team is told before a parent is notified of removal is achievable locally.",
+  "cluster": "risk at life events",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0294",
+  "keep": false,
+  "reason": "Prison transfer and prison healthcare directory; prison-only"
+ },
+ {
+  "id": "pfd-2024-0291",
+  "keep": false,
+  "reason": "Inconsistent national definitions of escorted leave; policy-level, no concrete service action"
+ },
+ {
+  "id": "pfd-2024-0288",
+  "keep": true,
+  "reason": "Recovery colleges accepting probation referrals without a risk protocol; transferable to QLD recovery colleges and forensic liaison",
+  "type": "pitfall",
+  "title": "Agree a written risk protocol before a recovery college accepts probation referrals",
+  "lesson": "A man on life licence for sexual offences was signposted by probation to a trust-run recovery college, met a fellow student there and murdered her. The college and probation had agreed to take referrals but never set up a documented system for sharing and managing risk. Any open-access recovery or wellbeing programme taking justice referrals needs a written agreement on what risk information is shared, who holds it, and how contact with other students is managed.",
+  "setting": "NHS recovery college and probation, Greater Manchester",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No documented risk system between college and probation",
+    "quote": "There was a failure by the college and Probation to set up a clear, documented system for how this would work and how risk would be managed."
+   },
+   {
+    "point": "Referral without protocol increases risk",
+    "quote": "If referrals were made without a protocol being in place that dealt with managing risk then the risk posed increased further."
+   }
+  ],
+  "qld_transferability": "QLD HHS recovery colleges and Community Forensic Outreach interfaces with QCS probation and parole are comparable. A rare event, but a cheap protocol fix.",
+  "cluster": "interagency handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "pfd-2024-0282",
+  "keep": false,
+  "reason": "National bed shortage; no actionable local lesson beyond existing waiting-for-a-bed items"
+ },
+ {
+  "id": "pfd-2024-0277",
+  "keep": true,
+  "reason": "Specific, novel, cheap fix: avoid or protect admissions that land at nursing handover, with the bed team as the control point",
+  "type": "pitfall",
+  "title": "Do not admit high-risk patients during nursing handover without naming who does admission tasks",
+  "lesson": "A detained patient at high risk of self-harm arrived on the ward half an hour before nursing handover; it was unclear which shift owned the admission risk assessment, care plan and observation level, and she died. Avoiding handover-time admissions was informal practice, not policy, and staff assumed it was impossible because many agencies request beds, although one bed-management team controls them. Write it into the admission policy: bed management avoids handover windows, and when that fails a named nurse owns the admission tasks.",
+  "setting": "Acute mental health unit, Derbyshire",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Unclear ownership of admission tasks across handover",
+    "quote": "The evidence at inquest was contradictory as to which shift had assumed responsibility for completing admission tasks including risk assessments and care / safety plans."
+   },
+   {
+    "point": "Recognised risk of handover admissions",
+    "quote": "It was recognised that admission shortly before or during shift handover can increase risks relating to the quality of information sharing and the allocation of admission tasks such as assessing the level of observations required."
+   },
+   {
+    "point": "The bed team is the single control point",
+    "quote": "This appeared to overlook the fact that it is the bed allocation team based at the trust who are the central point of contact."
+   }
+  ],
+  "qld_transferability": "Directly transferable: QLD acute units take ED and patient-flow admissions around the clock and few policies protect handover. Patient flow units could adopt this at no cost.",
+  "cluster": "admission to the ward",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0276",
+  "keep": false,
+  "reason": "Terrorism, Prevent and MAPPA intelligence sharing; not a general mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0273",
+  "keep": true,
+  "same_as": "PFD-2026-0153",
+  "reason": "Crisis team did not seek the private psychiatrist's information before a one-off assessment; corroborates asking about private psychiatric care",
+  "type": "pitfall",
+  "title": "Contact the private psychiatrist before closing a crisis assessment",
+  "lesson": "A student with bipolar disorder, under a private psychiatrist elsewhere, was discharged by a crisis team after a one-hour assessment without anyone obtaining the private clinician's risk information; she later died. The crisis team procedure only required liaison once a patient was taken on, not at the point of assessment. Assessors should ask about and contact private treaters before deciding risk, even for one-off assessments.",
+  "setting": "Crisis team, Leicestershire",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No expectation to contact private clinicians",
+    "quote": "That is anything but clear as to any expectation upon staff to ensure they have at their disposal all of the relevant risk information at the time of making that assessment; nor does it in my view set out any expectation upon staff to proactively make contact with treating clinicians in the private sector to gain information."
+   },
+   {
+    "point": "Discharged after a one-hour assessment without full information",
+    "quote": "It would not capture situations such as Lily’s, who was discharged from the Crisis Team after a 1 hour assessment and therefore was not under their care and treatment, I having found a failure to obtain all relevant information pertinent to her risk in assessing that risk."
+   }
+  ],
+  "qld_transferability": "QLD acute care teams frequently assess patients with private psychiatrists; same lesson, same fix.",
+  "cluster": "shared and private prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0269",
+  "keep": false,
+  "reason": "Risk tool narrative appended rather than re-rated; real but generic documentation concern, weak action"
+ },
+ {
+  "id": "pfd-2024-0267",
+  "keep": true,
+  "reason": "Discharge after detention with unresolved diagnosis, written up as a 'model patient', with no route back; family then could not get him seen and the patient killed his mother",
+  "type": "pitfall",
+  "title": "Write diagnostic uncertainty and a route back into the discharge summary",
+  "lesson": "A young man detained for bizarre behaviour, mutism and fasting was discharged without diagnosis and described as a 'model patient', though the treating team had been unsure whether this was emerging psychosis. Over the next year his mother could not get him reassessed: referrals were closed when he did not answer the phone. When discharging with an unresolved picture, state the uncertainty, name the warning signs, and give family a defined route back; and do not discharge non-responders without a clinical look at why they did not respond.",
+  "setting": "Acute inpatient unit and CMHT, Cornwall",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "diagnosis",
+   "family",
+   "early-psychosis"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Uncertainty missing from discharge summary",
+    "quote": "This uncertainty was not reflected in the discharge summary which described [REDACTED] as a ‘model patient.’"
+   },
+   {
+    "point": "No diagnosis, no plan",
+    "quote": "He was discharged without a diagnosis or a plan for future care."
+   },
+   {
+    "point": "Non-response treated as opt-out",
+    "quote": "In my view, there needs to be some form of triage or clinical attention given to why a patient has not responded and whether it is appropriate to discharge."
+   }
+  ],
+  "qld_transferability": "Transferable. The UK nearest relative right to request assessment has no direct QLD equivalent, but families can seek an examination authority via the MHRT, which is worth telling them about at discharge.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0259",
+  "keep": false,
+  "reason": "Generic missed multi-agency meetings and safeguarding referrals; no specific action"
+ },
+ {
+  "id": "pfd-2024-0256",
+  "keep": true,
+  "reason": "Concrete resuscitation equipment pitfall on a mental health ward: two-valve oxygen cylinder left half-closed, patient ventilated on room air",
+  "type": "pitfall",
+  "title": "Drill ward staff on opening both valves of the emergency oxygen cylinder",
+  "lesson": "During resuscitation of an inpatient found ligatured, staff used an oxygen cylinder that needs both a top and a side valve opened; the side valve stayed shut, so he was ventilated on room air for 5-10 minutes. Even trained staff forget the second valve under pressure. Check which cylinder model the ward stocks, label it, and include opening it in emergency drills.",
+  "setting": "Acute mental health unit, North Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "physical",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Side valve unopened",
+    "quote": "The side valve had not been opened meaning that for 5-10 minutes Ben was ventilated on room air only."
+   },
+   {
+    "point": "Two valves confusing even with training",
+    "quote": "The evidence at Inquest was that having two valves was confusing for users and at times of high intensity and highly charged situations, even with training, those operating the cylinder may not necessarily recall that there are two valves to open."
+   }
+  ],
+  "qld_transferability": "Mental health wards in QLD rarely run resuscitation and use whatever cylinders the hospital stocks. Worth a check of local equipment and a line in drills.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0254",
+  "keep": false,
+  "reason": "Workforce shortage, lack of crisis house and autism waitlist; commissioning-level, no local action"
+ },
+ {
+  "id": "pfd-2024-0252",
+  "keep": false,
+  "reason": "GP annual SMI reviews not done before an unprescribed opioid death; primary-care process, weak mental health lesson"
+ },
+ {
+  "id": "pfd-2024-0248",
+  "keep": false,
+  "reason": "Social housing bidding for a palliative patient; not a mental health service action"
+ },
+ {
+  "id": "pfd-2024-0247",
+  "keep": false,
+  "reason": "Adult social care self-neglect checklist; social-care process, no clear mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0246",
+  "keep": false,
+  "reason": "Ambulance staff unfamiliar with MHA transport policy; ambulance training, already covered by transport risk item"
+ },
+ {
+  "id": "pfd-2024-0242",
+  "keep": false,
+  "reason": "Car park fencing; estates and council"
+ },
+ {
+  "id": "pfd-2024-0241",
+  "keep": true,
+  "same_as": "PFD-2025-0471",
+  "reason": "Lower-tier crisis line ran blind to the treating team's risk information and never notified them of contact; corroborates handover between peer or third-sector crisis services and the treating team",
+  "type": "pitfall",
+  "title": "Link third-sector crisis lines to the treating team's risk information and notify them of contacts",
+  "lesson": "A woman under home treatment was in contact with a commissioned 'lesser crisis' café line that had no access to the mental health team's risk information and sent no notice back to the team after calls; she later died by overdose. Calls were judged at face value. Commissioned crisis lines and cafés need an agreed route to see key risk flags for open patients and to notify the treating team the same day.",
+  "setting": "Third-sector crisis line and crisis team, Cheshire",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Crisis line assessed at face value without background",
+    "quote": "They will take an assessment of that person at face value based on how they are in the call, as they do not have access to the information held by the mental health team."
+   },
+   {
+    "point": "No notification back to the treating team",
+    "quote": "In addition, there does not appear to be any notification to the mental health team to say that the person has been in contact such that this can be followed up."
+   }
+  ],
+  "qld_transferability": "QLD has commissioned safe spaces, crisis support lines and peer-run services alongside 1300 MH CALL; whether they notify the treating team is worth checking locally.",
+  "cluster": "interagency handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0238",
+  "keep": false,
+  "reason": "Ambulance category 2 response times; not a mental health service action"
+ },
+ {
+  "id": "pfd-2024-0234",
+  "keep": false,
+  "reason": "Missing record of a cancelled CMHT appointment after phone triage; documentation concern without a specific action"
+ },
+ {
+  "id": "pfd-2024-0232",
+  "keep": true,
+  "same_as": "PFD-2025-0571",
+  "reason": "Coroner named the absence of a route for family to report concerns when the patient withholds consent after discharge from detention; corroborates the family information item",
+  "type": "pitfall",
+  "title": "Give families a route to report concerns even when the patient declines information sharing",
+  "lesson": "A man with schizophrenia discharged after detention relapsed while care coordination relied on phone contact and the family had no clear route to raise concerns, because he did not want information shared. Confidentiality limits what you tell the family, not what you hear from them. Give them a named contact at discharge.",
+  "setting": "Community mental health team, Berkshire",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No clear family route",
+    "quote": "4. Absence of a clear route for family to report concerns, even where a patient does not wish confidential information to be given to their family."
+   },
+   {
+    "point": "Coordination after detention",
+    "quote": "1. I am concerned about whether systems are in place for sufficiently robust care coordination for patients who have been discharged from a mental health setting, particularly in the context of detained/recently detained patients."
+   }
+  ],
+  "qld_transferability": "Consistent with QLD MHA 2016 support person and nominated support person provisions; directly transferable.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0229",
+  "keep": false,
+  "reason": "UK national gender identity service waits; national policy, UK-specific"
+ },
+ {
+  "id": "pfd-2024-0226",
+  "keep": false,
+  "reason": "VTE assessment during ED waits; general medical, not specific to mental health patients here"
+ },
+ {
+  "id": "pfd-2024-0225",
+  "keep": false,
+  "reason": "Independent investigation of deaths under MHA detention; national policy"
+ },
+ {
+  "id": "pfd-2024-0224",
+  "keep": true,
+  "same_as": "PFD-2026-0270",
+  "reason": "Repeated family requests for MHA assessment declined without collateral, relying on stale records; son then assaulted his father fatally. Corroborates assessor ownership of collateral",
+  "type": "pitfall",
+  "title": "Gather the family's collateral before declining their request for an assessment",
+  "lesson": "Over a year a family made three formal requests for a Mental Health Act assessment of their son, who had paranoid delusions about his father. Each response relied on out-of-date records, collected little or no collateral, and gave little weight to what the family offered; he later absconded from detention and fatally assaulted his father. Sessional assessors also could not see the clinical record. When family ask for an assessment, the assessor must gather and weigh their account and current records before deciding.",
+  "setting": "AMHP service and health board, South Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "family",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Third request refused on stale records without collateral",
+    "quote": "I found that the response of the AMPH service to the third NR request from the Harrisons on 19 December 2021 (which was to refuse to carry out a formal mental health act assessment) was not in accordance with s.13(4) MHA 83 as no collateral information was sought and what had been provided by the Harrison family was not afforded sufficient weight with reliance being placed solely on the records on the system which were out of date."
+   },
+   {
+    "point": "Assessing doctors without record access",
+    "quote": "I heard evidence in the inquest that doctors approved under s.12 MHA 83, and used by SBUHB to conduct assessments under the MHA 83, only have access to a patient’s medical records if they are employed by SBUHB."
+   }
+  ],
+  "qld_transferability": "QLD has no AMHP or nearest-relative request, but families ask acute care teams for assessments and examination authorities all the time; the collateral duty transfers. The record-access point applies to visiting and locum psychiatrists.",
+  "cluster": "risk assessment ownership",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0223",
+  "keep": false,
+  "reason": "Border Force powers over imported toxic substance; policing and legal"
+ },
+ {
+  "id": "pfd-2024-0222",
+  "keep": false,
+  "reason": "Commissioning age gap for OT sensory assessment at 17; commissioning-level"
+ },
+ {
+  "id": "pfd-2024-0220",
+  "keep": true,
+  "same_as": "PFD-2025-0542",
+  "reason": "Known stockpiler discharged with standard 14-day supply, unclear quantities, and no automatic notice to GP; corroborates means restriction on dispensing",
+  "type": "pitfall",
+  "title": "Set discharge supply by stockpiling risk, not standard practice, and tell the GP what was issued",
+  "lesson": "A patient admitted after a large overdose, known to stockpile and whose doctor's request to dispose of her stock had not been actioned, was discharged with the 'standard' 14 days of medication and no clear record of what was issued. The GP was only told by manual email. Discharge supply quantity should be an explicit decision when stockpiling is known, recorded, and transmitted to the GP.",
+  "setting": "Acute inpatient unit, Suffolk",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Standard 14-day supply to a known stockpiler",
+    "quote": "It is therefore a concern that according to Rachel's notes that on the day of her discharge she was supplied with 14 days of medication."
+   },
+   {
+    "point": "Disposal of stock not actioned",
+    "quote": "It was known that Rachel was at risk of stockpiling medication as in the Serious Incident Requiring Investigation (SIRI) report it is noted that a request made on 7 March 2017 by her treating doctor, for the disposal of her stocks of medication had not been actioned."
+   },
+   {
+    "point": "No automated GP notice of discharge medicines",
+    "quote": "Also of concern was evidence given by a senior consultant that there is no automated notification to a patient's GP of the type and amounts of prescription medicines issued to a patient upon discharge from Woodlands."
+   }
+  ],
+  "qld_transferability": "QLD discharge supply is typically a set number of days via hospital pharmacy; same issue, same fix.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2024-0219",
+  "keep": true,
+  "same_as": "PFD-2024-0386",
+  "reason": "Ad hoc waking-night cover withdrawn in one step the night after self-harm, ligature assessment removed undocumented; corroborates treating removal of a safety measure like an observation step-down",
+  "type": "pitfall",
+  "title": "Step down overnight supervision gradually after self-harm, and document why",
+  "lesson": "A young person in residential care self-harmed under all-night waking supervision; the next night, after a 'good day', there was no cover and no checks for 11 hours and they died. A personal ligature risk assessment had earlier been removed with no record of when or why. Removing a safety measure needs a documented decision and a stepped plan, just like reducing observations.",
+  "setting": "Children's residential care, Leicestershire",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No step-down from waking night cover",
+    "quote": "Further, there is no step down process to wean children off ad hoc waking night cover."
+   },
+   {
+    "point": "Decision left to staff instinct",
+    "quote": "I heard evidence to confirm that the decision is based upon the gut instinct of the staff on duty at the time."
+   },
+   {
+    "point": "Ligature assessment removed undocumented",
+    "quote": "This lack of documentation is a grave concern."
+   }
+  ],
+  "qld_transferability": "Applies to QLD residential care for children in care and to youth step-up/step-down units; also a useful consult point for CYMHS working with residential carers.",
+  "cluster": "ward safety plan changes",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2024-0218",
+  "keep": false,
+  "reason": "Facial tattoo on escorted leave in 2011; governance point with no clear transferable action"
+ },
+ {
+  "id": "pfd-2024-0215",
+  "keep": false,
+  "reason": "Family not engaged and suicide not asked about; well-established basics already in the collection"
+ },
+ {
+  "id": "pfd-2024-0210",
+  "keep": false,
+  "reason": "IPP sentences; prison and sentencing policy"
+ },
+ {
+  "id": "pfd-2024-0206",
+  "keep": false,
+  "reason": "General hospital discharge of a self-neglecting patient; general medical capacity issue"
+ },
+ {
+  "id": "pfd-2024-0200",
+  "keep": false,
+  "reason": "Care-home choking and first aid training; marginal mental health lesson"
+ },
+ {
+  "id": "pfd-2024-0197",
+  "keep": false,
+  "reason": "Prison release without accommodation; housing and prison"
+ }
+]
