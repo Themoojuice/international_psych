@@ -632,5 +632,250 @@
   "id": "pfd-2024-0197",
   "keep": false,
   "reason": "Prison release without accommodation; housing and prison"
+ },
+ {
+  "id": "lit-42927453",
+  "keep": false,
+  "reason": "Register cohort design paper on dementia incidence; no service change"
+ },
+ {
+  "id": "lit-42925122",
+  "keep": false,
+  "reason": "Mirror-image utilisation study of LAIs in bipolar disorder; design cannot separate selection from effect, no actionable change beyond existing practice"
+ },
+ {
+  "id": "lit-42905935",
+  "keep": false,
+  "reason": "Speech therapist decision-making theory; no outcome"
+ },
+ {
+  "id": "lit-42874604",
+  "keep": true,
+  "reason": "Large CPRD interrupted time-series with clear monitoring implication: most HbA1c rise is in the first 90 days, olanzapine worst, and prediabetes at baseline carries a 19% two-year diabetes risk",
+  "type": "practice-point",
+  "title": "Recheck HbA1c and weight at 12 weeks after starting an antipsychotic, harder in prediabetes",
+  "lesson": "In 96,849 people with SMI in English primary care, HbA1c and weight rose fastest in the first 90 days after starting an oral second-generation antipsychotic, then HbA1c flattened while weight kept climbing slowly. Olanzapine had the steepest rises; quetiapine raised weight with little HbA1c change. People with baseline prediabetes had a 19% two-year cumulative incidence of type 2 diabetes against 3% with normal HbA1c. Measure both at baseline and 12 weeks, and treat baseline prediabetes as an indication for early metabolic intervention.",
+  "setting": "Primary care electronic records, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "psychopharm",
+   "physical"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Steep rise in first 90 days",
+    "quote": "In the 0-90 days following antipsychotic treatment initiation, HbA 1c increased at a rate of 0·12 mmol/mol per week (0·09-0·15) and weight at 0·21 kg (0·20-0·22) per week."
+   },
+   {
+    "point": "Prediabetes at baseline predicts diabetes",
+    "quote": "Among 918 individuals with baseline prediabetes, 126 (13·7%)developed type 2 diabetes, corresponding to an estimated 2-year cumulative incidence of 19·0%, compared with 152 (1·7%) of 9171 individuals with normal baseline HbA 1c , corresponding to an estimated 2-year cumulative incidence of 3·0%."
+   },
+   {
+    "point": "Monitoring recommendation",
+    "quote": "Imperfect concordance between HbA 1c and weight supports baseline and 12-week monitoring of both outcomes, followed by risk-stratified monitoring and intervention."
+   }
+  ],
+  "qld_transferability": "Fits existing QLD metabolic monitoring expectations; the useful additions are the 12-week HbA1c, not just weight, and flagging baseline prediabetes for early metformin or lifestyle intervention.",
+  "cluster": "antipsychotic metabolic management",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-42858676",
+  "keep": false,
+  "reason": "Small forensic toxicology series; descriptive, no service change"
+ },
+ {
+  "id": "lit-42852847",
+  "keep": false,
+  "reason": "EMS suicide policy development without outcome data; US prehospital"
+ },
+ {
+  "id": "lit-42851589",
+  "keep": false,
+  "reason": "US obstetric screening equity statement; no outcome"
+ },
+ {
+  "id": "lit-42841822",
+  "keep": false,
+  "reason": "Hospitalisation trend analysis; no service change"
+ },
+ {
+  "id": "lit-42841665",
+  "keep": false,
+  "reason": "Mouse microbiome study"
+ },
+ {
+  "id": "lit-42838134",
+  "keep": false,
+  "reason": "Postoperative delirium and vital signs; surgical, no service change"
+ },
+ {
+  "id": "lit-42817153",
+  "keep": false,
+  "reason": "Biomarker pilot; no service change"
+ },
+ {
+  "id": "lit-42725922",
+  "keep": false,
+  "reason": "Nursing home singing pilot, n=15; no actionable result"
+ },
+ {
+  "id": "lit-42691679",
+  "keep": false,
+  "reason": "Camp cyberbullying education, n=13; education-only"
+ },
+ {
+  "id": "lit-42632397",
+  "keep": false,
+  "reason": "Virtual drama therapy feasibility, non-significant outcomes"
+ },
+ {
+  "id": "lit-42558052",
+  "keep": false,
+  "reason": "Semaglutide and PHQ-9 in people with HIV; reassuring but not a service change and outside population"
+ },
+ {
+  "id": "lit-42467748",
+  "keep": false,
+  "reason": "Nursing student attitude education"
+ },
+ {
+  "id": "lit-42456217",
+  "keep": false,
+  "reason": "US Medicare wellness visits and MCI detection; US-specific funding structure"
+ },
+ {
+  "id": "lit-42413550",
+  "keep": false,
+  "reason": "Small ketamine cognition RCT, n=34; no practice change"
+ },
+ {
+  "id": "lit-42322664",
+  "keep": false,
+  "reason": "Uncontrolled pre-post of a 4-day family intervention; short-term only"
+ },
+ {
+  "id": "lit-42301315",
+  "keep": false,
+  "reason": "Postoperative delirium after prolapse surgery; surgical"
+ },
+ {
+  "id": "lit-42055951",
+  "keep": false,
+  "reason": "Deferred prosecution SUD group therapy; no change in substance use"
+ },
+ {
+  "id": "lit-41358477",
+  "keep": false,
+  "reason": "Qualitative process study of sudden gains; no service change"
+ },
+ {
+  "id": "lit-41356211",
+  "keep": false,
+  "reason": "Open-label single-arm memantine pilot, n=30; too weak to change practice"
+ },
+ {
+  "id": "lit-41186201",
+  "keep": false,
+  "reason": "Cross-sectional preconception symptom association; no service change"
+ },
+ {
+  "id": "lit-43064684",
+  "keep": false,
+  "reason": "Uncontrolled pre-post arts programme for older adults; large effect size without control, weak basis for change"
+ },
+ {
+  "id": "lit-43062038",
+  "keep": false,
+  "reason": "ICU delirium point prevalence survey"
+ },
+ {
+  "id": "lit-43055118",
+  "keep": false,
+  "reason": "Stroke cohort association between physical activity and depression; no service change"
+ },
+ {
+  "id": "lit-43039836",
+  "keep": false,
+  "reason": "Rat electroacupuncture study"
+ },
+ {
+  "id": "lit-43039833",
+  "keep": false,
+  "reason": "taVNS in Parkinson's with TCM syndrome selection; not transferable"
+ },
+ {
+  "id": "lit-43039153",
+  "keep": false,
+  "reason": "Imaging transcriptomics of uncontrolled taVNS"
+ },
+ {
+  "id": "lit-43024144",
+  "keep": false,
+  "reason": "Industry claims analysis of olanzapine/samidorphan, pre-post without control; US claims"
+ },
+ {
+  "id": "lit-43017859",
+  "keep": false,
+  "reason": "Therapy dog breaks for night nurses, n=8 feasibility"
+ },
+ {
+  "id": "lit-43016361",
+  "keep": false,
+  "reason": "E-learning evaluation measuring clinician self-efficacy only"
+ },
+ {
+  "id": "lit-43013861",
+  "keep": false,
+  "reason": "Seven-day VR intervention RCT with self-report outcomes on inpatient adolescents; small, not readily copyable"
+ },
+ {
+  "id": "lit-43007379",
+  "keep": false,
+  "reason": "Register cost-of-illness study; no service change"
+ },
+ {
+  "id": "lit-43004566",
+  "keep": false,
+  "reason": "Imaging study of anorexia weight restoration"
+ },
+ {
+  "id": "lit-43004475",
+  "keep": false,
+  "reason": "Research priority setting with a community; no outcome"
+ },
+ {
+  "id": "lit-43003321",
+  "keep": false,
+  "reason": "Paediatric migraine diary cohort"
+ },
+ {
+  "id": "lit-43001564",
+  "keep": false,
+  "reason": "US surveillance data-linkage commentary"
+ },
+ {
+  "id": "lit-42993278",
+  "keep": false,
+  "reason": "Postpartum symptom prevalence survey"
+ },
+ {
+  "id": "lit-42985745",
+  "keep": false,
+  "reason": "Open-label iTBS pilot in MS, n=21"
+ },
+ {
+  "id": "lit-42664889",
+  "keep": false,
+  "reason": "Neurophysiology of post-COVID fatigue"
  }
 ]
