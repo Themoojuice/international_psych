@@ -877,5 +877,127 @@
   "id": "lit-42664889",
   "keep": false,
   "reason": "Neurophysiology of post-COVID fatigue"
+ },
+ {
+  "id": "lit-42010139",
+  "keep": false,
+  "reason": "Victorian statewide psychotropic advice line evaluation; reports volume, response times and user perceptions only, no patient-level outcome"
+ },
+ {
+  "id": "lit-42010099",
+  "keep": false,
+  "reason": "Qualitative CVD lifestyle interviews in US veterans"
+ },
+ {
+  "id": "lit-41910683",
+  "keep": false,
+  "reason": "Screening uptake QI in a US HIV clinic; outside mental health services and no downstream outcome"
+ },
+ {
+  "id": "lit-41672136",
+  "keep": false,
+  "reason": "Editorial on the stepped-care trial; the trial itself is decided separately"
+ },
+ {
+  "id": "lit-41460706",
+  "keep": false,
+  "reason": "Childhood cancer survivor needs survey"
+ },
+ {
+  "id": "lit-41448486",
+  "keep": true,
+  "reason": "RCT of a copyable youth suicide-prevention model: risk-stratified stepped care with DBT-informed CBT halved total self-harm on top of Zero Suicide QI, though suicide attempts did not differ",
+  "type": "pearl",
+  "title": "Match youth self-harm treatment intensity to stratified risk to cut repeat self-harm",
+  "lesson": "In 301 young people aged 12-24 with recent suicidal behaviour or repeated self-harm plus depression, adding stratified stepped care (risk algorithm assigning care level, DBT-informed CBT, stepping up when risk rose) to health-system Zero Suicide QI did not change 12-month suicide attempts (8.1% vs 9.6%). It did roughly halve total self-harm (RR 0.46, NNT about 10) and reduced depression. Useful if a youth service is deciding how to allocate scarce DBT: lower and intermediate risk groups benefited most from lighter-intensity steps.",
+  "setting": "Integrated health system, California",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "suicide",
+   "psychotherapy",
+   "service"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Primary outcome negative",
+    "quote": "No significant between-group differences were found in 12-month SA rates (primary outcome) (SC-SP 8.09%; ZSQI 9.59%)."
+   },
+   {
+    "point": "Total self-harm halved",
+    "quote": "Compared to ZSQI, at 12 months SC-SP youths showed significantly less total self-harm (relative risk = 0.46, 95% CI = 0.26, 0.79, p = .006, number needed to treat = 10.2) and depression (secondary outcomes), and greater satisfaction with care."
+   }
+  ],
+  "qld_transferability": "US integrated system with Zero Suicide already in place; QLD CYMHS and headspace could approximate the stratification and stepped DBT-informed care, but the comparator was already a strong system, so local gains may differ.",
+  "cluster": "youth self-harm treatment",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-41384485",
+  "keep": false,
+  "reason": "Non-randomised military IOP pre-enrolment group comparison; US military"
+ },
+ {
+  "id": "lit-41077344",
+  "keep": false,
+  "reason": "Editorial on paediatric quality measurement"
+ },
+ {
+  "id": "lit-40890548",
+  "keep": false,
+  "reason": "US school policy commentary"
+ },
+ {
+  "id": "lit-38279909",
+  "keep": false,
+  "reason": "Interviews with eight staff about report readability; no outcome"
+ },
+ {
+  "id": "lit-42018305",
+  "keep": false,
+  "reason": "Qualitative VHA QI culture study"
+ },
+ {
+  "id": "lit-41992478",
+  "keep": false,
+  "reason": "Scoping review of perceived harms in EIP; no specific tested change"
+ },
+ {
+  "id": "lit-41700810",
+  "keep": false,
+  "reason": "Gynaecological surgery mobilisation protocol"
+ },
+ {
+  "id": "lit-42803528",
+  "keep": false,
+  "reason": "Computational learning-rate study; null, no service change"
+ },
+ {
+  "id": "lit-42762220",
+  "keep": false,
+  "reason": "Delirium screening adherence in a medical observation unit; general medical, process-only outcome"
+ },
+ {
+  "id": "lit-42750362",
+  "keep": false,
+  "reason": "GluCEST imaging study"
+ },
+ {
+  "id": "lit-42744627",
+  "keep": false,
+  "reason": "Moxibustion for cancer anorexia"
+ },
+ {
+  "id": "lit-42727965",
+  "keep": false,
+  "reason": "Incidence trend time-series; no service change"
  }
 ]

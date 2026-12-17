@@ -140,12 +140,12 @@
   {
    "file": "2026-12-18-0237.json",
    "date": "2026-12-18",
-   "decided": 82,
-   "kept": 14,
-   "accepted": 8,
+   "decided": 100,
+   "kept": 15,
+   "accepted": 9,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 34,
+   "quotes": 36,
    "quotes_failed": 0,
    "corroborated": 6
   }
@@ -529,6 +529,52 @@
    "year": "2024",
    "date": "2026-12-18",
    "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-41448486",
+   "id": "lit-41448486",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Match youth self-harm treatment intensity to stratified risk to cut repeat self-harm",
+   "lesson": "In 301 young people aged 12-24 with recent suicidal behaviour or repeated self-harm plus depression, adding stratified stepped care (risk algorithm assigning care level, DBT-informed CBT, stepping up when risk rose) to health-system Zero Suicide QI did not change 12-month suicide attempts (8.1% vs 9.6%). It did roughly halve total self-harm (RR 0.46, NNT about 10) and reduced depression. Useful if a youth service is deciding how to allocate scarce DBT: lower and intermediate risk groups benefited most from lighter-intensity steps.",
+   "setting": "Integrated health system, California",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "suicide",
+    "psychotherapy",
+    "service"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Primary outcome negative",
+     "quote": "No significant between-group differences were found in 12-month SA rates (primary outcome) (SC-SP 8.09%; ZSQI 9.59%)."
+    },
+    {
+     "point": "Total self-harm halved",
+     "quote": "Compared to ZSQI, at 12 months SC-SP youths showed significantly less total self-harm (relative risk = 0.46, 95% CI = 0.26, 0.79, p = .006, number needed to treat = 10.2) and depression (secondary outcomes), and greater satisfaction with care."
+    }
+   ],
+   "qld": "US integrated system with Zero Suicide already in place; QLD CYMHS and headspace could approximate the stratification and stepped DBT-informed care, but the comparator was already a strong system, so local gains may differ.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 3
+   },
+   "corroborating": [],
+   "cluster": "youth self-harm treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41448486/",
+   "doi": "10.1016/j.jaac.2025.12.008",
+   "source_title": "Stratified Stepped-Care for Reducing Suicide Attempts and Self-Harm in Youth: A Randomized Clinical Trial.",
+   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+   "year": "2026",
+   "date": "2026-12-18",
+   "score": 13,
    "seen_in": 1
   },
   {
@@ -19783,19 +19829,154 @@
    "date": "2026-12-18",
    "reason": "Neurophysiology of post-COVID fatigue",
    "outcome": "screened out"
+  },
+  {
+   "id": "lit-42010139",
+   "title": "Evaluating the Utility of a Statewide Pharmacist-Led Psychotropic Medicines Information Service: A Mixed-Methods Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42010139/",
+   "date": "2026-12-18",
+   "reason": "Victorian statewide psychotropic advice line evaluation; reports volume, response times and user perceptions only, no patient-level outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42010099",
+   "title": "\"It's Just a Matter of Doing It\": Women Veterans' Experiences with Changing Behavior for Cardiovascular Risk Reduction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42010099/",
+   "date": "2026-12-18",
+   "reason": "Qualitative CVD lifestyle interviews in US veterans",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41910683",
+   "title": "Evaluation of a Clinic-Level Intervention to Increase Anxiety and Depression Screening in an Urban HIV Clinic.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41910683/",
+   "date": "2026-12-18",
+   "reason": "Screening uptake QI in a US HIV clinic; outside mental health services and no downstream outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41672136",
+   "title": "Editorial: Stratified, Stepped Care for Youth at Risk for Suicidal Behavior.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41672136/",
+   "date": "2026-12-18",
+   "reason": "Editorial on the stepped-care trial; the trial itself is decided separately",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41460706",
+   "title": "Adult Survivors of Childhood Cancer Unmet Needs: A Quality Improvement Brief Report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41460706/",
+   "date": "2026-12-18",
+   "reason": "Childhood cancer survivor needs survey",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41448486",
+   "title": "Stratified Stepped-Care for Reducing Suicide Attempts and Self-Harm in Youth: A Randomized Clinical Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41448486/",
+   "date": "2026-12-18",
+   "reason": "RCT of a copyable youth suicide-prevention model: risk-stratified stepped care with DBT-informed CBT halved total self-harm on top of Zero Suicide QI, though suicide attempts did not differ",
+   "outcome": "accepted",
+   "cid": "LIT-41448486"
+  },
+  {
+   "id": "lit-41384485",
+   "title": "Clinical Quality Improvement through a Pre-enrollment Group for Active-duty Service Members in an Intensive Outpatient Program.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41384485/",
+   "date": "2026-12-18",
+   "reason": "Non-randomised military IOP pre-enrolment group comparison; US military",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41077344",
+   "title": "The Time has Come to Improve the Quality of Pediatric Behavioral Health Care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41077344/",
+   "date": "2026-12-18",
+   "reason": "Editorial on paediatric quality measurement",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-40890548",
+   "title": "Addressing Racial and Ethnic Disparities of Childhood Trauma, Grief, and Loss: Considerations for Mental Health and Educational Policy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40890548/",
+   "date": "2026-12-18",
+   "reason": "US school policy commentary",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-38279909",
+   "title": "Non-psychologist practitioners' views of cognitive assessment reports: An evaluation of a learning disability child and adolescent mental health service.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38279909/",
+   "date": "2026-12-18",
+   "reason": "Interviews with eight staff about report readability; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42018305",
+   "title": "Becoming a High Reliability Organization: Structural Limitations to Continuous Quality Improvement in a Large Health Care System.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42018305/",
+   "date": "2026-12-18",
+   "reason": "Qualitative VHA QI culture study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41992478",
+   "title": "A scoping review of service user experiences of potential harm in early intervention in psychosis services in the UK.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41992478/",
+   "date": "2026-12-18",
+   "reason": "Scoping review of perceived harms in EIP; no specific tested change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41700810",
+   "title": "Postoperative early mobilisation protocol for endometrial cancer patients: a retrospective study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41700810/",
+   "date": "2026-12-18",
+   "reason": "Gynaecological surgery mobilisation protocol",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42803528",
+   "title": "Limited evidence for reduced learning rate adaptation in anxious-depression, before or after treatment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42803528/",
+   "date": "2026-12-18",
+   "reason": "Computational learning-rate study; null, no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42762220",
+   "title": "Instituting Nurse-Led Delirium Screening in a Windowless Emergency Department-Adjacent Observation Unit: Findings From a Quality Improvement Project.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42762220/",
+   "date": "2026-12-18",
+   "reason": "Delirium screening adherence in a medical observation unit; general medical, process-only outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42750362",
+   "title": "Altered glutamate concentration in major depressive disorder during antidepressant treatment: A glutamate CEST MRI study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42750362/",
+   "date": "2026-12-18",
+   "reason": "GluCEST imaging study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42744627",
+   "title": "[Moxibustion combined with <i>Jianpi Wenshen</i> formula for cancer-related anorexia of spleen-kidney <i>yang</i> deficiency: a randomized controlled trial].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42744627/",
+   "date": "2026-12-18",
+   "reason": "Moxibustion for cancer anorexia",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42727965",
+   "title": "Incidence rates of diagnosed anxiety and depressive disorders in Québec, Canada: changes in trends after the COVID-19 pandemic using interrupted time series methods.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42727965/",
+   "date": "2026-12-18",
+   "reason": "Incidence trend time-series; no service change",
+   "outcome": "screened out"
   }
  ],
  "queue": [
-  {
-   "id": "lit-38279909",
-   "source": "lit",
-   "title": "Non-psychologist practitioners' views of cognitive assessment reports: An evaluation of a learning disability child and adolescent mental health service.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/38279909/",
-   "year": "2026",
-   "journal": "Journal of intellectual disabilities : JOID",
-   "preview": "This report details a service evaluation for a learning disability child and adolescent mental health service. The project aimed to explore nonpsychologist healthcare professionals' views of the accessibility and utility of cognitive assessment reports produced in the service. Semistructured interviews were conducted with eight healthcare professionals. Thematic analysis identified three themes: value of reports, readability, and acknowledging multiple audiences, each with supplementary subthemes. The following were recommended: shorter reports; simpler language; examples and recommendations pertinent and applicable to individual clients (supported by the case holder if the assessor is unfam",
-   "harvested": "2026-12-08"
-  },
   {
    "id": "lit-40439835",
    "source": "lit",
@@ -19867,16 +20048,6 @@
    "harvested": "2026-12-12"
   },
   {
-   "id": "lit-40890548",
-   "source": "lit",
-   "title": "Addressing Racial and Ethnic Disparities of Childhood Trauma, Grief, and Loss: Considerations for Mental Health and Educational Policy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40890548/",
-   "year": "2026",
-   "journal": "Journal of racial and ethnic health disparities",
-   "preview": "Racial and ethnic disparities of childhood trauma, grief, and loss exposure highlight the need to create equitable mental health services. The authors consider sociopolitical issues (i.e. US immigration, systemic anti-Blackness, and natural disasters) disproportionately impacting the mental health of racial and ethnic minoritized children and adolescents. Given the high rates of trauma and loss experienced among these school-age children, it is important that schools are adequately prepared to address these experiences. In order to achieve this goal, it is crucial to advocate for mental health and educational policies that can advance school mental health service delivery through equitable d",
-   "harvested": "2026-12-08"
-  },
-  {
    "id": "lit-41051840",
    "source": "lit",
    "title": "Provider perspectives on care for veterans with electronic health record flags for high suicide risk: A mixed methods study.",
@@ -19885,16 +20056,6 @@
    "journal": "Psychological services",
    "preview": "Electronic health record (EHR) flags alert staff within the Veteran Health Administration (VHA) to patients at high suicide risk for the purpose of enhancing their care. VHA implemented patient record flags category I-high risk for suicide (HRS-PRFs) in 2008, yet little is known about provider perceptions. In non-VHA settings, some EHR flags and alerts are perceived unfavorably by providers. This mixed methods quality improvement study examined perspectives of VHA mental health clinicians and suicide prevention coordinators (SPCs) regarding the perceived utility and drawbacks of HRS-PRFs. We conducted a national survey of SPCs ( N = 286; February-March 2022) and semistructured qualitative in",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-41077344",
-   "source": "lit",
-   "title": "The Time has Come to Improve the Quality of Pediatric Behavioral Health Care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41077344/",
-   "year": "2026",
-   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-   "preview": "In pursuit of improved health outcomes, health services researchers have long sought to monitor quality of care and drive continuous improvements in the health care system. 1-4 As defined by Donabedian in 1966, quality of care may be thought of as \"a reflection of values and goals current in the medical care system and in the larger society of which it is a part.\" 1 Although pediatric behavioral health (PBH; ie, psychiatry, psychology, behavioral pediatrics, developmental pediatrics, addiction) quality improvement has advanced considerably in the past few decades, 1-4 the PBH field lags far behind other specialties in terms of large-scale, coordinated efforts to monitor and improve quality o",
-   "harvested": "2026-12-08"
   },
   {
    "id": "lit-41170876",
@@ -19967,16 +20128,6 @@
    "harvested": "2026-12-14"
   },
   {
-   "id": "lit-41384485",
-   "source": "lit",
-   "title": "Clinical Quality Improvement through a Pre-enrollment Group for Active-duty Service Members in an Intensive Outpatient Program.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41384485/",
-   "year": "2026",
-   "journal": "Military medicine",
-   "preview": "Introduction Unavailability and delays to mental health care are a significant problem that can lead to worsening psychological symptoms and less effective treatments. Within the intensive outpatient setting, pre-enrollment care is recommended to address delays to care. Although pre-enrollment care is intended to support at-risk individuals awaiting program entry, there remains a lack of clarity regarding structure, implementation, and impact on clinical outcomes. This article examines the impact of a pre-enrollment group on the access to care and outcomes of participants in a Military Treatment Facility Intensive Outpatient Program (IOP). Materials and methods This retrospective Quality Imp",
-   "harvested": "2026-12-08"
-  },
-  {
    "id": "lit-41396526",
    "source": "lit",
    "title": "Treating posttraumatic stress disorder in Veterans Affairs Primary Care Mental Health Integration settings: What psychological interventions are being used in standard practice?",
@@ -20037,16 +20188,6 @@
    "harvested": "2026-12-10"
   },
   {
-   "id": "lit-41448486",
-   "source": "lit",
-   "title": "Stratified Stepped-Care for Reducing Suicide Attempts and Self-Harm in Youth: A Randomized Clinical Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41448486/",
-   "year": "2026",
-   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-   "preview": "Objective Identifying effective approaches for reducing suicide attempts and self-harm is critical for preventing suicide deaths and self-harm-related morbidity. This study evaluated whether suicide attempts (SAs), self-harm, and related suicide-risk indicators are reduced when a stratified stepped-care for suicide prevention (SC-SP) intervention is added to health system quality improvement. Method Youth selected for past-year suicidal behavior, active suicidal ideation, or previous suicide attempt and/or ≥3 non-suicidal self-injury (NSSI) episodes plus past-year depression (N = 301, ages 12-24 years) were randomized to one of the following: (1) health system Zero Suicide quality improvemen",
-   "harvested": "2026-12-08"
-  },
-  {
    "id": "lit-41455640",
    "source": "lit",
    "title": "Epidemiology and safety of spinal instrumentation surgery in Japan: A report from Japanese spinal instrumentation society- database (JSIS-DB).",
@@ -20065,16 +20206,6 @@
    "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
    "preview": "IntroductionConsultation liaison psychiatry (CLP) is a subspeciality of psychiatry that integrates mental health care into non-psychiatric departments of a general hospital. The Mackay Hospital and Health Service (MHHS) commenced CLP services in 2016, with referrals increasing annually. However, literature describing and evaluating regional CLP services remains scarce.AimThis study aimed to evaluate referrer satisfaction with the MHHS CLP service through a staff satisfaction survey, and to inform service improvement and development planning.MethodsA 14-question survey, based on the Service Model for CLP in Victoria, was distributed to relevant hospital departments from May to September 2022.",
    "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41460706",
-   "source": "lit",
-   "title": "Adult Survivors of Childhood Cancer Unmet Needs: A Quality Improvement Brief Report.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41460706/",
-   "year": "2026",
-   "journal": "Journal of adolescent and young adult oncology",
-   "preview": "Childhood cancer survivors (CCS) who completed treatment and are disease-free face long-term care transition challenges. This quality improvement (QI) study explored CCS needs and captured feedback for the Adult Survivors of Childhood Cancer Clinic (ASCC) program development. Participants were predominantly White and female; ages ranged from 1 to 17 years at diagnosis and 18 to 34 years at the time of the study. Surveys (n = 47) and interviews (n = 5) focused on the voice of the ASCC patient. REDCap facilitated descriptive survey analysis, while the rapid analysis of interviews identified high-level themes aligned with the survey findings. Nutrition and mental health needs were ranked equall",
-   "harvested": "2026-12-08"
   },
   {
    "id": "lit-41486428",
@@ -20147,26 +20278,6 @@
    "harvested": "2026-12-14"
   },
   {
-   "id": "lit-41672136",
-   "source": "lit",
-   "title": "Editorial: Stratified, Stepped Care for Youth at Risk for Suicidal Behavior.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41672136/",
-   "year": "2026",
-   "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-   "preview": "In this issue of JAACAP, Asarnow and colleagues report the results of their innovative, elegantly conducted clinical trial that assessed the added value of stratified, stepped care (SSC) for youth at risk for suicidal behavior in a health system that was already implementing a Zero Suicide quality improvement (ZSQI) program. 1 SSC is designed to match the intensity of intervention with the assessed suicidal risk. Although SSC + ZSQI did not differ from ZSQI alone on the study's primary outcome, namely, the 12-month incidence of suicide attempts (SAs), it did reduce the rate of all self-harm behavior, primarily driven by a reduction in non-suicidal self-injury (NSSI). This effect was most pro",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-41700810",
-   "source": "lit",
-   "title": "Postoperative early mobilisation protocol for endometrial cancer patients: a retrospective study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41700810/",
-   "year": "2026",
-   "journal": "Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology",
-   "preview": "Background Standardised early mobilisation within Enhanced Recovery After Surgery (ERAS) for endometrial cancer is lacking. This study developed and evaluated a protocol. Methods This retrospective study analysed outcomes of a clinical quality improvement initiative conducted at a tertiary care centre (February 2021-May 2022). Phase 1 : Protocol developed via evidence/expert consensus. Phase 2 : Retrospective analysis of 90 patients who received care in two units during the study period. Patients admitted to unit A ( n = 45) received a structured early mobilisation protocol implemented as part of routine clinical practice improvement, whilst patients admitted to unit B ( n = 45) received sta",
-   "harvested": "2026-12-07"
-  },
-  {
    "id": "lit-41701568",
    "source": "lit",
    "title": "Implementation of Screening, Brief Intervention, and Referral to Treatment in a Rural Outpatient Behavioral Health Clinic.",
@@ -20237,16 +20348,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41910683",
-   "source": "lit",
-   "title": "Evaluation of a Clinic-Level Intervention to Increase Anxiety and Depression Screening in an Urban HIV Clinic.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41910683/",
-   "year": "2026",
-   "journal": "AIDS and behavior",
-   "preview": "Anxiety and depression are common in people living with HIV and associated with low antiretroviral treatment adherence, elevated HIV viral load, and increased mortality. Yet, anxiety and depression are underdiagnosed and undertreated in this population. Implementing a system for routine anxiety and depression screening may overcome barriers to diagnosis. To improve the identification and management of anxiety and depression within an HIV clinic, we engaged HIV clinicians in the design of the workflow, created electronic health record reminders for screening, and trained medical assistants to deliver the screening questions at clinic visits. We evaluated this 24-month quality improvement proj",
-   "harvested": "2026-12-08"
-  },
-  {
    "id": "lit-41947295",
    "source": "lit",
    "title": "The Organizational Well-Being Inventory.",
@@ -20267,16 +20368,6 @@
    "harvested": "2026-12-14"
   },
   {
-   "id": "lit-41992478",
-   "source": "lit",
-   "title": "A scoping review of service user experiences of potential harm in early intervention in psychosis services in the UK.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41992478/",
-   "year": "2026",
-   "journal": "The British journal of clinical psychology",
-   "preview": "Objectives Early intervention in psychosis (EIP) services provide care for individuals experiencing first-episode psychosis and are considered both clinically and cost-effective. While many have positive experiences of EIP, there have also been reports of perceived harm. This scoping review synthesized qualitative evidence on service user perspectives of potential harm in EIP services in the UK, to consider how services may continue to improve practice to meet the needs of their service users. Methods We conducted a scoping review following a pre-registered protocol. Systematic searches were performed in PsycINFO, Web of Science Core Collection, Scopus, Embase, CINAHL Plus and Medline on 9th",
-   "harvested": "2026-12-07"
-  },
-  {
    "id": "lit-41999841",
    "source": "lit",
    "title": "Gender Equity in Women's Health and Sexual and Reproductive Health Services in Canada: Perspectives from Providers and Patients.",
@@ -20285,36 +20376,6 @@
    "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
    "preview": "Objectives This quality-improvement project explored perceptions and experiences of gender equity in sexual and reproductive health (SRH) services in Canada, aiming to understand experiences of access, quality of care, and issues related to gender equity from the perspectives of health care providers (HCPs) and patients. Methods The Society of Obstetricians and Gynaecologists of Canada and the Centre of Excellence for Women's Health developed bilingual surveys for patients and HCPs and conducted a virtual focus group. Surveys assessed experiences and viewpoints related to SRH services and gender equity in the delivery of obstetric, gynaecological, and SRH services. Data were analyzed using d",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42010099",
-   "source": "lit",
-   "title": "\"It's Just a Matter of Doing It\": Women Veterans' Experiences with Changing Behavior for Cardiovascular Risk Reduction.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42010099/",
-   "year": "2026",
-   "journal": "Journal of general internal medicine",
-   "preview": "Background Cardiovascular disease (CVD) is the leading cause of death among women in the U.S., and prevalence rates are even higher among women Veterans. While behavioral interventions, such as improving diet and increasing exercise, are widely recommended to reduce CVD risk, implementing and sustaining such lifestyle changes can be challenging. Objective We characterized women Veterans' experiences making lifestyle changes to reduce their CVD risk, including self-reported barriers and strategies that facilitated success. Design A quality improvement initiative to increase women Veterans' engagement and retention in evidence-based health care for CVD risk reduction (the CV Toolkit) was imple",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42010139",
-   "source": "lit",
-   "title": "Evaluating the Utility of a Statewide Pharmacist-Led Psychotropic Medicines Information Service: A Mixed-Methods Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42010139/",
-   "year": "2026",
-   "journal": "Community mental health journal",
-   "preview": "Psychotropic medicines are essential in managing mental illness but are associated with complex challenges, including off-label use, polypharmacy, drug interactions, adverse effects, and diverse safety profiles. Effective decision-making requires access to reliable, evidence-based, and context-specific medicines information. Medicines Information (MI) services, particularly those led by pharmacists, provide tailored, evidence-informed advice that supports safe prescribing and optimises patient outcomes.This study aimed to evaluate the Psychotropic Drug Advisory Service (PDAS) at Alfred Health, a statewide pharmacist-led clinical advisory service. The evaluation sought to (a) determine the im",
-   "harvested": "2026-12-08"
-  },
-  {
-   "id": "lit-42018305",
-   "source": "lit",
-   "title": "Becoming a High Reliability Organization: Structural Limitations to Continuous Quality Improvement in a Large Health Care System.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42018305/",
-   "year": "2026",
-   "journal": "Journal of patient safety",
-   "preview": "Objectives The Veterans Health Administration (VHA) aims to improve patient safety by becoming a high reliability organization (HRO), which requires a culture of continuous quality improvement (CQI). Despite national HRO emphasis, conditions supporting or hindering frontline staff engagement in CQI efforts, especially skill development, are not well understood. Methods We conducted semistructured interviews at VHA sites participating in one of 3 randomized trials to improve clinical outcomes by engaging staff in quality improvement (QI). We conducted interviews with primary care and mental health staff and leaders to assess local context, including barriers and facilitators to engaging in QI",
-   "harvested": "2026-12-07"
   },
   {
    "id": "lit-42035891",
@@ -20644,56 +20705,6 @@
    "year": "2026",
    "journal": "Medical science monitor : international medical journal of experimental and clinical research",
    "preview": "BACKGROUND Electroconvulsive therapy (ECT) is one of the most effective treatment for drug-resistant depression, but the search for reliable biological predictors of its efficacy remains in-conclusive. Glutathione and homocysteine have been proposed as potential markers of oxidative stress involvement in mood disorders. MATERIAL AND METHODS We retrospectively analyzed clinical data and collected serum samples from 54 patients with treatment-resistant depression (46.3% with major depressive disorder, 53.7% with bipolar disorder) who had undergone a series of bilateral ECT. Serum concentrations of glutathione and homocysteine were measured before and after treatment. Patients were anesthetized",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42727965",
-   "source": "lit",
-   "title": "Incidence rates of diagnosed anxiety and depressive disorders in Québec, Canada: changes in trends after the COVID-19 pandemic using interrupted time series methods.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42727965/",
-   "year": "2026",
-   "journal": "BMJ open",
-   "preview": "Objectives The COVID-19 pandemic had profound effects on mental health worldwide. Within Canada, the province of Québec experienced high increases in mental health distress and implemented particularly strict public health measures. These unique characteristics motivate the examination of the local experience of the COVID-19 pandemic. This study aimed to examine changes in incidence rates of diagnosed anxiety and depressive disorders in Québec, Canada before and after the COVID-19 pandemic. Design Analyses drew on administrative health records from the Québec Integrated Chronic Disease Surveillance System from January 2010 to March 2022 (147 months). Setting The setting for analyses was the ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42744627",
-   "source": "lit",
-   "title": "[Moxibustion combined with <i>Jianpi Wenshen</i> formula for cancer-related anorexia of spleen-kidney <i>yang</i> deficiency: a randomized controlled trial].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42744627/",
-   "year": "2026",
-   "journal": "Zhongguo zhen jiu = Chinese acupuncture & moxibustion",
-   "preview": "Objective To observe the clinical efficacy of moxibustion combined with Jianpi Wenshen formula in treating cancer-related anorexia of spleen-kidney yang deficiency. Methods A total of 80 patients with cancer-related anorexia of spleen-kidney yang deficiency were randomized into an observation group and a control group, with 40 cases in each group. Jianpi Wenshen formula was given orally in the control group. On the basis of the treatment in the control group, moxibustion was applied at bilateral Zusanli (ST36), Neiguan (PC6) and Zhongwan (CV12), Guanyuan (CV4), Mingmen (GV4) in the observation group, once daily for the first 15 days, then once every other day. Both groups were treated for 4 ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42750362",
-   "source": "lit",
-   "title": "Altered glutamate concentration in major depressive disorder during antidepressant treatment: A glutamate CEST MRI study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42750362/",
-   "year": "2026",
-   "journal": "Psychological medicine",
-   "preview": "Background Selective serotonin reuptake inhibitors (SSRIs) represent an effective treatment for major depressive disorder (MDD). This study employed glutamate chemical exchange saturation transfer (GluCEST) magnetic resonance imaging (MRI) to compare glutamate-sensitive signals in the prefrontal cortex and hippocampus of MDD patients before and after SSRI treatment. Methods The study included 35 unmedicated MDD patients and 39 healthy controls (HCs) who underwent baseline GluCEST imaging, using magnetization transfer ratio asymmetry (MTR asym ) values to reflect regional glutamate levels. Twenty MDD patients completed follow-up GluCEST imaging after 8 weeks of SSRI treatment. Depressive symp",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42762220",
-   "source": "lit",
-   "title": "Instituting Nurse-Led Delirium Screening in a Windowless Emergency Department-Adjacent Observation Unit: Findings From a Quality Improvement Project.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42762220/",
-   "year": "2026",
-   "journal": "Journal of emergency nursing",
-   "preview": "Introduction During the COVID‑19 pandemic, a 12‑bed windowless modular Medical Care Unit (MCU) was rapidly assembled to alleviate emergency department overcrowding, increase capacity for boarded patients, and improve patient throughput. As hospitals continue to face challenges associated with prolonged emergency department boarding, ensuring patient safety in alternative care settings remains a critical priority. Concerns were raised regarding the potential risk of delirium among patients cared for in this emergency-adjacent unit. Methods A nursing‑led quality improvement project was conducted using the Plan‑Do‑Study‑Act framework to implement delirium screening in the MCU. Nurses were train",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42803528",
-   "source": "lit",
-   "title": "Limited evidence for reduced learning rate adaptation in anxious-depression, before or after treatment.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42803528/",
-   "year": "2026",
-   "journal": "Psychological medicine",
-   "preview": "Background Prior research shows that humans adjust their learning rate based on environmental volatility. This adaptation has been shown to be reduced in individuals with high levels of anxious-depression, but past studies have been cross-sectional, making it unclear whether this adaptation is trait-like or responsive to treatment. There are also questions about the basic replicability of this effect with recent studies failing to find robust associations. Method In the Precision in Psychiatry study, we examined changes in learning rate adaptation in a points-loss task, following four weeks of treatment in two patient groups receiving either internet-based cognitive behavioral therapy ( n = ",
    "harvested": "2026-12-16"
   },
   {
