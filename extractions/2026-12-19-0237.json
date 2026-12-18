@@ -1,0 +1,1110 @@
+[
+ {
+  "id": "lit-43200745",
+  "keep": false,
+  "reason": "Cross-sectional mediation study in fibromyalgia; no service change"
+ },
+ {
+  "id": "lit-43199206",
+  "keep": false,
+  "reason": "Expert consensus on SLE with depression; not a service evaluation with outcome"
+ },
+ {
+  "id": "lit-43197206",
+  "keep": false,
+  "reason": "Narrative review of ocular disease consequences; not actionable"
+ },
+ {
+  "id": "lit-43184737",
+  "keep": false,
+  "reason": "Retrospective risk factors for coercion (involuntary admission, male sex, organic diagnosis); no intervention or change tested"
+ },
+ {
+  "id": "lit-43184422",
+  "keep": false,
+  "reason": "Prevalence survey of elder abuse; excluded type"
+ },
+ {
+  "id": "lit-42993248",
+  "keep": false,
+  "reason": "Descriptive profile of a carer support service; no outcome"
+ },
+ {
+  "id": "lit-42976888",
+  "keep": false,
+  "reason": "Post-COVID CBT programme description; not psychiatric service change with outcome"
+ },
+ {
+  "id": "lit-42973022",
+  "keep": false,
+  "reason": "Paediatric sleep apnoea consensus; outside scope"
+ },
+ {
+  "id": "lit-42918865",
+  "keep": false,
+  "reason": "Narrative review of AI for psychosis detection; no outcome"
+ },
+ {
+  "id": "lit-42886267",
+  "keep": false,
+  "reason": "Orthopaedic outcomes; outside scope"
+ },
+ {
+  "id": "lit-42869049",
+  "keep": false,
+  "reason": "Qualitative interviews on abortion indication; no actionable service change"
+ },
+ {
+  "id": "lit-42841968",
+  "keep": false,
+  "reason": "Rheumatology recommendations; outside scope"
+ },
+ {
+  "id": "lit-42763323",
+  "keep": false,
+  "reason": "Narrative review psychocardiology; not actionable"
+ },
+ {
+  "id": "lit-41893898",
+  "keep": false,
+  "reason": "Knee osteoarthritis pain; outside scope"
+ },
+ {
+  "id": "lit-41699293",
+  "keep": false,
+  "reason": "Survey of German prison psychiatric provision; descriptive, prison-only"
+ },
+ {
+  "id": "lit-41686246",
+  "keep": false,
+  "reason": "App satisfaction observation; satisfaction-only"
+ },
+ {
+  "id": "lit-39424138",
+  "keep": false,
+  "reason": "Canadian perinatal guideline; no service change with outcome, standard content"
+ },
+ {
+  "id": "lit-37644488",
+  "keep": false,
+  "reason": "Qualitative peer worker study; no outcome"
+ },
+ {
+  "id": "lit-37550650",
+  "keep": false,
+  "reason": "Scoping review of trauma-informed care; few trials, nothing new beyond 6CS items"
+ },
+ {
+  "id": "lit-35004940",
+  "keep": false,
+  "reason": "Conceptual essay on Open Dialogue"
+ },
+ {
+  "id": "lit-34352592",
+  "keep": false,
+  "reason": "Scoping review of group treatments; no actionable outcome"
+ },
+ {
+  "id": "lit-33771581",
+  "keep": false,
+  "reason": "Descriptive trends in paediatric ED pharmacological restraint; no intervention"
+ },
+ {
+  "id": "lit-32584707",
+  "keep": false,
+  "reason": "Small feasibility study of LGBT veteran education group; US-specific, weak outcome"
+ },
+ {
+  "id": "lit-32420832",
+  "keep": false,
+  "reason": "Qualitative peer worker perspectives"
+ },
+ {
+  "id": "lit-32150057",
+  "keep": false,
+  "reason": "Trial protocol without results"
+ },
+ {
+  "id": "lit-32036517",
+  "keep": false,
+  "reason": "Qualitative experiences of Parachute NYC"
+ },
+ {
+  "id": "lit-31538488",
+  "keep": false,
+  "reason": "Small feasibility study of antenatal peer support"
+ },
+ {
+  "id": "lit-31111648",
+  "keep": false,
+  "reason": "Qualitative study on staffing and restraint; no measured outcome"
+ },
+ {
+  "id": "lit-31009823",
+  "keep": true,
+  "same_as": "LIT-23771480",
+  "reason": "UK adaptation of Six Core Strategies with controlled comparison and restraint rates; corroborates the 6CS item",
+  "type": "pearl",
+  "title": "An adapted Six Core Strategies programme cut ward restraint by about a fifth",
+  "lesson": "REsTRAIN YOURSELF adapted the Six Core Strategies for 7 acute wards in North West England and compared them with 7 control wards. Restraint fell from 9.38 to 6.62 events per 1000 bed-days on intervention wards, an average 22% reduction, but ward-level effects ranged from 8% to 60%. Expect variable uptake and measure by ward.",
+  "setting": "Acute adult inpatient wards, North West England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "coercion",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Restraint rate fell on intervention wards",
+    "quote": "The restraint rate was significantly lower on the intervention wards in the adoption phase (6.62 events/1000 bed-days, 95% CI 5.53-7.72) compared to the baseline phase (9.38, 95% CI 8.19-10.55)."
+   },
+   {
+    "point": "Average 22% reduction, wide ward variation",
+    "quote": "Across all implementation wards there was an average reduction of restraint by 22%, with some wards showing a reduction of 60% and others less so (8%)."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD restrictive practice reduction under the Chief Psychiatrist policy; 6CS elements map onto existing QLD seclusion and restraint governance. Non-randomised, so treat the 22% as an upper-ish estimate.",
+  "cluster": "restrictive practice and sedation",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-30761976",
+  "keep": true,
+  "same_as": "LIT-27905909",
+  "reason": "Cluster RCT of fidelity-based CRT improvement; corroborates fidelity auditing item",
+  "type": "pearl",
+  "title": "A fidelity improvement programme for crisis teams reduced admissions but not dissatisfaction",
+  "lesson": "In the CORE cluster RCT, 15 English crisis resolution teams received a facilitator, online resources and regular fidelity reviews for a year. Satisfaction did not change, but fidelity rose and intervention teams had fewer admissions, lower bed use and better staff psychological health.",
+  "setting": "Crisis resolution teams, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Fewer admissions and better staff health",
+    "quote": "There were fewer in-patient admissions, lower in-patient bed use and better staff psychological health in intervention teams."
+   },
+   {
+    "point": "Fidelity improved",
+    "quote": "Model fidelity rose in most intervention teams and was significantly higher than in control teams at follow-up."
+   }
+  ],
+  "qld_transferability": "QLD acute care and home treatment teams vary widely in model; a fidelity review cycle is cheap to copy.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-29765339",
+  "keep": false,
+  "reason": "Mirror-image study of Berlin need-adapted care; total coercive interventions unchanged and design prone to regression to the mean"
+ },
+ {
+  "id": "lit-29334876",
+  "keep": false,
+  "reason": "Overview essay"
+ },
+ {
+  "id": "lit-29122001",
+  "keep": false,
+  "reason": "Intervention development, no outcome"
+ },
+ {
+  "id": "lit-28960739",
+  "keep": true,
+  "same_as": "LIT-26166187",
+  "reason": "Australian (Victorian) Safewards trial with comparison wards; strong local corroboration",
+  "type": "pearl",
+  "title": "Safewards cut seclusion 36% in Victorian wards at one year",
+  "lesson": "Thirteen Victorian wards implemented Safewards over 12 weeks; by 12-month follow-up seclusion fell 36% (IRR 0.64) while 31 comparison wards did not improve. Fidelity rose after the trial phase, and the effect extended beyond adult acute wards.",
+  "setting": "Inpatient mental health units, Victoria, Australia",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Australia",
+  "themes": [
+   "coercion",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "36% seclusion reduction vs no change in comparison wards",
+    "quote": "Seclusion rates were reduced by 36% in Safewards trial wards by the 12-month follow-up period (incidence rate ratios (IRR) = 0.64,) but in the comparison wards seclusion rates did not differ from baseline to post-trial (IRR = 1.17) or to follow-up period (IRR = 1.35)."
+   }
+  ],
+  "qld_transferability": "Closest jurisdiction to QLD with mandatory seclusion reporting; the result is directly applicable to QLD AMHUs.",
+  "cluster": "restrictive practice and sedation",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-28503194",
+  "keep": false,
+  "reason": "Realist review of TIC implementation in youth units; no outcome figures"
+ },
+ {
+  "id": "lit-27199281",
+  "keep": false,
+  "reason": "Case study of faith-based collaboration, India; no outcome"
+ },
+ {
+  "id": "lit-26148737",
+  "keep": false,
+  "reason": "Consumer perspectives in PICU; qualitative"
+ },
+ {
+  "id": "lit-26053530",
+  "keep": false,
+  "reason": "Helping behaviours and recovery; correlational"
+ },
+ {
+  "id": "lit-24292685",
+  "keep": true,
+  "same_as": "LIT-23771480",
+  "reason": "43-facility US multisite 6CS implementation with fidelity tracking; corroborates 6CS",
+  "type": "pearl",
+  "title": "Six Core Strategies cut seclusion and restraint across 43 US facilities when fidelity held",
+  "lesson": "In 43 US inpatient facilities, those that stabilised Six Core Strategies implementation reduced the proportion secluded by 17%, seclusion hours by 19% and the proportion restrained by 30%. Effects varied by facility and some rates rose, with a dose-effect for fidelity. Track fidelity, not just rollout.",
+  "setting": "Inpatient psychiatric facilities, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "coercion",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Reductions in stabilised implementers",
+    "quote": "Overall, the stabilized group reduced the percentage secluded by 17% (p=.002), seclusion hours by 19% (p=.001), and proportion restrained by 30% (p=.03)."
+   },
+   {
+    "point": "Facility variation",
+    "quote": "Individual facility effect sizes varied; some rates increased for some facilities."
+   }
+  ],
+  "qld_transferability": "Transferable model; US regulatory context differs but the fidelity-tracking lesson applies to any QLD unit implementing 6CS.",
+  "cluster": "restrictive practice and sedation",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-24010414",
+  "keep": false,
+  "reason": "Pain in colorectal cancer survivors; outside scope"
+ },
+ {
+  "id": "lit-23205206",
+  "keep": false,
+  "reason": "Museum reflection tour; outside scope"
+ },
+ {
+  "id": "lit-22592673",
+  "keep": true,
+  "same_as": "LIT-16103032",
+  "reason": "Cochrane review of crisis intervention vs standard care; corroborates home treatment averting admission",
+  "type": "pearl",
+  "title": "Mobile crisis home care reduces repeat admissions and family burden",
+  "lesson": "A Cochrane review of eight RCTs found crisis intervention, particularly mobile teams treating people at home, reduced repeat admissions after the index crisis, reduced family burden and dropout, and improved mental state at three months, with no difference in deaths.",
+  "setting": "Crisis intervention trials, multiple countries",
+  "countries": [],
+  "country_text": "Multinational",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Fewer repeat admissions, especially with mobile home teams",
+    "quote": "Crisis intervention appears to reduce repeat admissions to hospital after the initial 'index' crises investigated in the included studies, this was particularly so for mobile crisis teams supporting patients in their own homes."
+   },
+   {
+    "point": "Lower family burden and better mental state",
+    "quote": "Crisis intervention reduces the number of people leaving the study early, reduces family burden, is a more satisfactory form of care for both patients and families and at three months after crisis, mental state is superior to standard care."
+   }
+  ],
+  "qld_transferability": "Supports QLD acute care team home treatment; older trials, mostly pre-2010.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-22591851",
+  "keep": false,
+  "reason": "NCISH inpatient suicide trends; descriptive, no specific change to copy"
+ },
+ {
+  "id": "lit-22250959",
+  "keep": false,
+  "reason": "Narrative review of crisis resolution teams; covered by existing items"
+ },
+ {
+  "id": "lit-20650373",
+  "keep": false,
+  "reason": "Cross-sectional seclusion correlates; no intervention"
+ },
+ {
+  "id": "lit-19461516",
+  "keep": false,
+  "reason": "Narrative review of youth admission alternatives"
+ },
+ {
+  "id": "lit-19378700",
+  "keep": true,
+  "same_as": "LIT-16103032",
+  "reason": "RCT economic evaluation showing CRT cost-effective via fewer bed days; corroborates",
+  "type": "pearl",
+  "title": "A crisis resolution team was cost-saving once bed days were counted",
+  "lesson": "In a London RCT, crisis resolution team care cost more in community services but about 2,400 pounds less per patient over six months once inpatient costs were included, with 99.5% probability of cost-effectiveness at a modest value per bed day saved.",
+  "setting": "Crisis resolution team, London",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Lower total costs",
+    "quote": "With the inclusion of inpatient costs the costs for the CRT group were pounds sterling 2438 lower for the CRT group (90% CI, pounds sterling 937 to pounds sterling 3922)."
+   },
+   {
+    "point": "Cost-effective at modest bed-day values",
+    "quote": "This CRT was shown to be cost-effective for modest values placed on reductions in inpatient stays."
+   }
+  ],
+  "qld_transferability": "Useful for business cases for QLD home treatment teams; UK costs from 2000s.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-17910756",
+  "keep": false,
+  "reason": "Predictors of admission despite CRT; descriptive"
+ },
+ {
+  "id": "pfd-2024-0195",
+  "keep": false,
+  "reason": "Transition from CAMHS to adult services; concern is about national guidance, no specific action"
+ },
+ {
+  "id": "pfd-2024-0191",
+  "keep": true,
+  "reason": "Two concrete ward-practice lessons: staff did not understand the observation level, and observers did not carry ligature cutters on a ward with frequent ligature use",
+  "type": "pitfall",
+  "title": "Issue ligature cutters to every staff member doing observations on high-ligature wards",
+  "lesson": "A detained PICU patient who repeatedly tied ligatures died during a gap in intermittent observations. Staff, including a senior nurse, were unclear how often the observation level required checks, agency staff training was doubtful, and observers were not routinely carrying ligature cutters. Make the observation definition unambiguous for every shift including agency staff, and put a cutter on each observer.",
+  "setting": "Psychiatric intensive care unit, South West England",
+  "themes": [
+   "suicide",
+   "coercion",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Observers not routinely carrying ligature cutters",
+    "quote": "In a ward where self-harm including use of a ligature was not uncommon there was concern that members of staff and in particular those involved in carrying out observations on patients were not routinely supplied with ligature cutters."
+   },
+   {
+    "point": "Staff unclear about the observation policy",
+    "quote": "Some members of staff who gave evidence at the hearing and in particular one senior member of staff did not appear to have a clear understanding of the policy and there was concern that agency staff might not receive adequate training"
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD AMHUs and PICUs, which rely on agency and casual staff; check that cutters are carried, not just stored at the nurses' station.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0190",
+  "keep": true,
+  "same_as": "PFD-2025-0178",
+  "reason": "Executive capacity in alcohol dependence; corroborates assessing executive function in capacity",
+  "type": "pitfall",
+  "title": "Assess executive capacity in chronic alcohol dependence, not just understanding",
+  "lesson": "A woman with alcohol dependence and low mood died of hypothermia after an ED presentation. The court heard capacity assessments in chronic alcohol dependence are hard, especially the ability to carry decisions into effect, and practitioners lack guidance on the legal frameworks available.",
+  "setting": "Emergency department and community, North West England",
+  "themes": [
+   "substance",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Executive capacity is the hard part",
+    "quote": "This is particularly so when it involves a question around the individual's ability to put their decision into effect (the concept of executive capacity)."
+   }
+  ],
+  "qld_transferability": "Same issue under QLD Guardianship and Administration Act capacity assessments.",
+  "cluster": "capacity and executive dysfunction",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0189",
+  "keep": true,
+  "same_as": "PFD-2026-0156",
+  "reason": "Further propranolol overdose death; GPs and CMHT unaware of lethality",
+  "type": "pitfall",
+  "title": "Treat propranolol as high-lethality in patients at overdose risk",
+  "lesson": "A young man with prior attempts was prescribed propranolol by his GP for anxiety symptoms and died of overdose; neither the GP nor colleagues knew of its lethality, and a toxicologist reported many such deaths.",
+  "setting": "General practice and community mental health team, London",
+  "themes": [
+   "suicide",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Prescribers unaware of lethality",
+    "quote": "The evidence of the General Practitioner in this case was to the effect that prior to this death, neither he nor his colleagues were aware that Propranolol carried any significant risk of death through deliberate overdose."
+   }
+  ],
+  "qld_transferability": "Directly transferable; propranolol is widely prescribed for anxiety in QLD primary care.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0188",
+  "keep": true,
+  "reason": "Distinct risk-formulation lesson: prolonged food and fluid refusal in a detained patient as suicidal action raising risk of other methods",
+  "type": "pitfall",
+  "title": "Count prolonged food and fluid refusal as suicidal action, raising risk by any method",
+  "lesson": "A severely malnourished detained patient who had been refusing food and fluid died by asphyxiation on the ward. The jury found every assessment failed to see the refusal as action to end his life, and the trust argued that without other evidence of suicide risk, extra restriction would be a blanket restriction. When refusal to eat or drink is prolonged, formulate it as suicidal behaviour and re-rate risk of other methods, including ligature.",
+  "setting": "Acute inpatient unit, East of England",
+  "themes": [
+   "suicide",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Refusal should be recognised as suicidal action and raised risk",
+    "quote": "Action is needed to prevent future failure to recognise (a) when the prolonged choice of a patient detained under the Mental Health Act not to eat or drink should be regarded as an action to end their own life; and (b) when such a patient's prolonged choice not to eat or drink should be recognised as elevating that patient's suicide risk (including of suicide by means other than malnourishment)."
+   },
+   {
+    "point": "Recording intake is not the same as recognising risk",
+    "quote": "While improved discussions regarding food and fluid recording might conceivably trigger recognition of when a refusal to eat or drink indicates suicidal ideation and action, merely recording and discussing food and fluid intake does not necessarily entail recognising when refusal to eat or drink reflects greater suicide risk."
+   }
+  ],
+  "qld_transferability": "Applies to QLD inpatient units, especially with depressive stupor or psychotic refusal; complements the existing capacity-and-act item for refusal.",
+  "cluster": "physical health on mental health wards",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0184",
+  "keep": false,
+  "reason": "Process concerns about crisis referral downgrade policy and incident investigation; too non-specific"
+ },
+ {
+  "id": "pfd-2024-0183",
+  "keep": false,
+  "reason": "Local authority safeguarding and adult social care duties; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0174",
+  "keep": true,
+  "reason": "Clear, copyable lesson: staff had never done an unannounced simulated emergency on the ward and the response to a collapse was chaotic",
+  "type": "pitfall",
+  "title": "Run unannounced in-situ emergency simulations on mental health wards",
+  "lesson": "After a patient was found seriously assaulted in his room, the ward response before the crash team arrived was chaotic. Several staff had never been in a real or simulated ward emergency, one in 18 years on the ward, and none had since done unannounced simulation. Classroom life support training is not enough; run surprise in-situ drills on the ward.",
+  "setting": "Acute inpatient unit, London",
+  "themes": [
+   "clinical-skills",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Staff had never experienced a simulated emergency",
+    "quote": "The evidence was that various members of your staff had never previously been involved in a real or simulated emergency."
+   },
+   {
+    "point": "Still no unannounced simulation after the death",
+    "quote": "It was equally clear on the evidence that members of staff have still not undergone unexpected simulation training."
+   }
+  ],
+  "qld_transferability": "Directly transferable; QLD mental health units do BLS training but unannounced in-situ drills are uncommon.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0171",
+  "keep": false,
+  "reason": "Prison ACCT observation failures; prison-only"
+ },
+ {
+  "id": "pfd-2024-0170",
+  "keep": false,
+  "reason": "Generic discharge training concern; vague"
+ },
+ {
+  "id": "pfd-2024-0168",
+  "keep": false,
+  "reason": "Nursing home placement and capacity; general, no specific mental health action"
+ },
+ {
+  "id": "pfd-2024-0167",
+  "keep": false,
+  "reason": "Crisis team concerns largely training and capacity generalities; triage-to-assessment time slip is a known access issue"
+ },
+ {
+  "id": "pfd-2024-0163",
+  "keep": true,
+  "reason": "Specific system gap: risk-laden patient questionnaire after a cancelled appointment went unread; needs an alert route",
+  "type": "pitfall",
+  "title": "Route risk responses on pre-appointment questionnaires to a clinician the same day",
+  "lesson": "A patient cancelled her assessment, but the system still sent the automated pre-appointment questionnaire, which she completed with concerning answers. Because the appointment was days away, no clinician read it until after her death. Any service that collects questionnaires ahead of appointments needs a rule that flagged risk items alert a clinician promptly, regardless of the appointment date.",
+  "setting": "Community mental health assessment service, London",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No alert when the appointment is days away",
+    "quote": "However, there is no system or protocol to alert a clinician to review concerning responses and to consider appropriate next steps, where (outside the usual protocol and time frame of submission and review within 24 hours of the assessment appointment) the patient has completed the questionnaire, and for whatever reason, the assessment appointment with the clinician is not for a period of several days/weeks as was the case in Mrs Cobain's case."
+   },
+   {
+    "point": "Questionnaire still generated after cancellation",
+    "quote": "When Mrs Cobain cancelled her appointment scheduled for Monday 6 September 2021 by email on Saturday 4 September 2021, the system nevertheless generated an automatic questionnaire which is normally sent 24 hours prior to a scheduled assessment appointment."
+   }
+  ],
+  "qld_transferability": "Highly relevant as QLD services adopt e-forms and SMS-delivered outcome measures; build the alert before scaling automated questionnaires.",
+  "cluster": "measurement-based care",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0162",
+  "keep": false,
+  "reason": "Prison and GP IT interoperability; physical health and prison-only"
+ },
+ {
+  "id": "pfd-2024-0160",
+  "keep": false,
+  "reason": "Secure hospital to prison transfer, UK forensic structure; prison-specific"
+ },
+ {
+  "id": "pfd-2024-0155",
+  "keep": false,
+  "reason": "Workforce and bed shortages; not actionable by a service"
+ },
+ {
+  "id": "pfd-2024-0145",
+  "keep": false,
+  "reason": "Support worker supervision and homeless encampments; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0143",
+  "keep": false,
+  "reason": "Waiting lists and housing; national policy"
+ },
+ {
+  "id": "pfd-2024-0136",
+  "keep": false,
+  "reason": "Prison release information sharing; prison-specific"
+ },
+ {
+  "id": "pfd-2024-0133",
+  "keep": true,
+  "same_as": "PFD-2025-0542",
+  "reason": "Original-pack dispensing defeated weekly supply after prior overdoses; corroborates dispensing-interval item",
+  "type": "pitfall",
+  "title": "Check original-pack dispensing rules do not defeat weekly supply",
+  "lesson": "A patient on weekly dispensing because of past overdoses was given a full original pack of zuclopenthixol tablets because of the product's special container status, and overdosed on it. When you order staged supply, confirm the pharmacy can actually split the pack.",
+  "setting": "Community pharmacy, North East England",
+  "themes": [
+   "suicide",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Full pack dispensed despite weekly prescription",
+    "quote": "The pharmacy confirmed in evidence that this had been dispensed as a full pack in accordance with its special container status."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD staged supply and dose administration aids; original-pack rules apply to some products here too.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0130",
+  "keep": false,
+  "reason": "Informal bed shortage; not actionable at service level"
+ },
+ {
+  "id": "pfd-2024-0128",
+  "keep": true,
+  "reason": "Specific actionable gap: no follow-up when a remote therapy session in crisis was cut off; plus over-reliance on denial of intent",
+  "type": "pitfall",
+  "title": "Call back the same day when a remote therapy session is cut off in crisis",
+  "lesson": "A patient with personality disorder, depression and repeated attempts was in obvious crisis for weeks; assessment focused on his denial of active intent rather than impulsive risk, and when a remote therapy session was interrupted by police attending, nobody called back or assessed him. Have a rule for interrupted telehealth sessions, and formulate impulsive risk rather than rely on denied intent.",
+  "setting": "Primary care mental health and psychological therapy, London",
+  "themes": [
+   "suicide",
+   "psychotherapy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No follow-up after the session was cut off",
+    "quote": "That no follow-up call or assessment was made to Adrian when his treatment session was interrupted by police attendance, and the treatment call was cut off."
+   },
+   {
+    "point": "Assessment leaned on denial of intent",
+    "quote": "That insufficient consideration appeared to have been given to the risk of impulsive suicide, with instead assessment focusing on his denial of increased active suicidal intent."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD telehealth and community therapy; most services have no written rule for interrupted sessions.",
+  "cluster": "remote and telehealth contact safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0127",
+  "keep": false,
+  "reason": "Driving licence notification after mania; death was as a pedestrian and the lesson is regulatory, low transferability score"
+ },
+ {
+  "id": "pfd-2024-0126",
+  "keep": false,
+  "reason": "Prison medication compliance flagging; prison-only"
+ },
+ {
+  "id": "pfd-2024-0125",
+  "keep": false,
+  "reason": "Railway infrastructure; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2024-0123",
+  "keep": true,
+  "same_as": "PFD-2025-0225",
+  "reason": "Support worker not told risk or that discharge medicines were with the patient; corroborates telling accommodation staff what matters",
+  "type": "pitfall",
+  "title": "Tell support staff the risks and what medicines left hospital with the patient",
+  "lesson": "A patient with a history of overdose was discharged to supported accommodation with seven days of medication; the escorting carer and support worker were not told her risks or her supply, and she overdosed on it.",
+  "setting": "Acute hospital discharge to supported accommodation, South East England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Carers cannot manage risks they are not told",
+    "quote": "Even recognising medical confidentiality, those with a caring role who have not been provided with relevant information cannot meet the needs of the patient if they do not know what the risks are or know when it is appropriate to bring information to another professional"
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD supported accommodation and NDIS-funded support.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0118",
+  "keep": false,
+  "reason": "Private-public information sharing and police control room; vague or police-only"
+ },
+ {
+  "id": "pfd-2024-0117",
+  "keep": false,
+  "reason": "General family involvement and risk assessment concerns; vague, covered by existing items"
+ },
+ {
+  "id": "pfd-2024-0115",
+  "keep": false,
+  "reason": "Ward risk assessment culture; vague"
+ },
+ {
+  "id": "pfd-2024-0114",
+  "keep": false,
+  "reason": "Police bail procedure; police-only"
+ },
+ {
+  "id": "pfd-2024-0104",
+  "keep": false,
+  "reason": "Listed concerns without specifics"
+ },
+ {
+  "id": "pfd-2024-0102",
+  "keep": false,
+  "reason": "IPP sentence policy; UK justice-specific"
+ },
+ {
+  "id": "pfd-2024-0101",
+  "keep": true,
+  "same_as": "PFD-2025-0297",
+  "reason": "Disclosed method research was not explored at assessment; corroborates asking about means research",
+  "type": "pitfall",
+  "title": "Explore any disclosure of researching suicide methods",
+  "lesson": "At triage and assessment no risk assessment was completed and a man's statement that he was actively researching methods was not explored; he died weeks later.",
+  "setting": "Community mental health team, West Midlands",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Method research not explored",
+    "quote": "There was no exploration of his statement to the effect he was actively researching methods of taking his own life."
+   }
+  ],
+  "qld_transferability": "Directly transferable.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0100",
+  "keep": true,
+  "same_as": "PFD-2025-0571",
+  "reason": "Missed collateral from a partner while respecting non-consent; corroborates taking information without disclosing",
+  "type": "pitfall",
+  "title": "Take collateral from partners even when the patient declines consent to share",
+  "lesson": "Ward staff repeatedly spoke with an inpatient's partner but, because she had not consented to sharing, did not gather his collateral history, which could have been received without disclosing anything.",
+  "setting": "Acute inpatient unit, South East England",
+  "themes": [
+   "family",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Failure to think laterally about receiving collateral",
+    "quote": "It would seem that staff speaking with [REDACTED] on these occasions failed to think laterally or innovatively as to how to collect important, relevant collateral history whilst still respecting Ms. Woodman's wish that her condition not be discussed with [REDACTED]."
+   }
+  ],
+  "qld_transferability": "Directly transferable; QLD MHA 2016 and privacy law allow receiving information without disclosing.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0098",
+  "keep": true,
+  "same_as": "PFD-2024-0649",
+  "reason": "Choking death: doctor had to leave patient to phone 999 and paramedics could not find the ward; corroborates emergency call and route item",
+  "type": "pitfall",
+  "title": "Let staff call the ambulance from the patient's side and guide paramedics to the ward",
+  "lesson": "A detained patient with a prior choking incident choked on a sandwich. Risk assessments had not been updated after the first episode, the doctor had to leave her to phone for an ambulance, and the paramedic did not know which ward to go to.",
+  "setting": "Psychiatric care unit, South West England",
+  "themes": [
+   "physical",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Paramedic delayed finding the ward",
+    "quote": "A paramedic attending Wotton Lawn hospital was unsure which ward he should attend due to lack of guidance from staff at the hospital."
+   },
+   {
+    "point": "Risk not updated after the previous choking event",
+    "quote": "Staff needed to be aware of the need to update risk assessments and take appropriate action following a medical event that could be injurious to a patient."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD stand-alone and co-located mental health units.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England"
+ },
+ {
+  "id": "pfd-2024-0097",
+  "keep": false,
+  "reason": "Contact directories between neighbouring teams; low transferability given statewide QLD systems"
+ },
+ {
+  "id": "pfd-2024-0093",
+  "keep": false,
+  "reason": "University academic support; not mental health service"
+ },
+ {
+  "id": "pfd-2024-0091",
+  "keep": false,
+  "reason": "Physical history on admission; general and covered by physical health items"
+ },
+ {
+  "id": "pfd-2024-0088",
+  "keep": false,
+  "reason": "Restricted patient discharge by Ministry of Justice; UK forensic structure"
+ },
+ {
+  "id": "pfd-2024-0087",
+  "keep": false,
+  "reason": "Call handler identification practices and estate glazing; mixed, low transferability"
+ },
+ {
+  "id": "lit-43198960",
+  "keep": true,
+  "reason": "QI with numbers: automated pre-appointment distribution of PHQ-9/GAD-7 beat education alone",
+  "type": "pearl",
+  "title": "Send symptom scales automatically before appointments; education alone barely moves completion",
+  "lesson": "A Toronto medical psychiatry clinic raised GAD-7 completion at new assessments from 5% to 20% with clinician education, then to 51% once the scale was sent digitally before the appointment, with no rise in no-shows. The PHQ-9, held up by approvals, stayed around 17-21%. Automate delivery if you want measurement-based care to stick, and pair it with a rule for who reviews risk responses.",
+  "setting": "Outpatient medical psychiatry clinic, Toronto",
+  "countries": [
+   "CA"
+  ],
+  "country_text": "Canada",
+  "themes": [
+   "service",
+   "clinical-skills"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Low baseline",
+    "quote": "Baseline completion of GAD-7 and PHQ-9 scales (June-December 2023) was 5% (8/152) and 4% (6/152), respectively."
+   },
+   {
+    "point": "Education raised completion to about 20%",
+    "quote": "Clinician-reported barriers, identified through interviews, informed the development of educational interventions (PDSA 1, January-November 2024) which increased GAD-7 completion to 20% (74/368) and PHQ-9 completion to 21% (76/368)."
+   },
+   {
+    "point": "Automated digital distribution reached 51%",
+    "quote": "With digital scale distribution (PDSA 2, December 2024-May 2025), GAD-7 completion increased to 51% (104/202)."
+   }
+  ],
+  "qld_transferability": "Feasible in QLD outpatient and CL clinics with SMS/e-form tools; needs a process for clinicians to see flagged items before the appointment (see the PFD on unreviewed questionnaires).",
+  "cluster": "measurement-based care",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43194188",
+  "keep": false,
+  "reason": "Descriptive caseload trends after CAMHS intake platform; no outcome beyond activity"
+ },
+ {
+  "id": "lit-43192646",
+  "keep": false,
+  "reason": "Neuroimaging mechanism study"
+ },
+ {
+  "id": "lit-43132835",
+  "keep": true,
+  "reason": "Large real-world series: psychosis common on subcutaneous foslevodopa, strongly predicted by prior psychosis; actionable for CL and neuropsychiatry",
+  "type": "practice-point",
+  "title": "Expect psychosis in nearly 3 in 10 on subcutaneous foslevodopa, mostly with prior psychosis",
+  "lesson": "Across six Polish movement disorder centres, 28.8% of 198 patients on continuous subcutaneous foslevodopa/foscarbidopa developed delusions or formed hallucinations and 8.1% stopped treatment. The only independent predictor was psychosis at any earlier point in Parkinson's disease (OR 6.89). Rates exceed the trials; screen psychosis history before starting and monitor afterwards.",
+  "setting": "Tertiary movement disorder centres, Poland",
+  "countries": [
+   "PL"
+  ],
+  "country_text": "Poland",
+  "themes": [
+   "organic",
+   "psychopharm"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Psychosis frequency and discontinuation",
+    "quote": "Fifty-seven (28.8%) patients developed PS, leading to LDp/CDp treatment discontinuation in 16 (8.1%) patients."
+   },
+   {
+    "point": "Prior psychosis is the predictor",
+    "quote": "Regression analysis revealed that the only statistically significant factor associated with PS after LDp/CDp initiation was the presence of PS at any time during the PD course (OR 6.89; 95%CI 2.76-17.15; p < 0.001)."
+   }
+  ],
+  "qld_transferability": "Relevant to QLD CL and older adult psychiatrists as subcutaneous levodopa pumps spread; check local availability (recalled, not verified). Retrospective chart review, so the rate is approximate.",
+  "cluster": "neuropsychiatry of parkinson's treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-43058773",
+  "keep": false,
+  "reason": "Biomarker study"
+ },
+ {
+  "id": "lit-42983564",
+  "keep": false,
+  "reason": "Staff satisfaction survey of withdrawal unit; satisfaction-only"
+ },
+ {
+  "id": "lit-42934743",
+  "keep": false,
+  "reason": "Longitudinal cohort; no service change"
+ },
+ {
+  "id": "lit-42827105",
+  "keep": false,
+  "reason": "Neuroimaging after arts intervention"
+ },
+ {
+  "id": "lit-42815882",
+  "keep": false,
+  "reason": "LLM-assisted documentation auditing; not a clinical mental health lesson"
+ },
+ {
+  "id": "lit-42783211",
+  "keep": false,
+  "reason": "Observational population study around sporting event"
+ },
+ {
+  "id": "lit-42675468",
+  "keep": false,
+  "reason": "Mechanistic review"
+ },
+ {
+  "id": "lit-42651561",
+  "keep": false,
+  "reason": "Student attitude study"
+ }
+]

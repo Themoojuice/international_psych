@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:01+00:00",
+ "generated": "2026-12-18T16:41+00:00",
  "harvested": {
   "pfd": 520,
   "lit": 888
@@ -148,9 +148,341 @@
    "quotes": 36,
    "quotes_failed": 0,
    "corroborated": 6
+  },
+  {
+   "file": "2026-12-19-0237.json",
+   "date": "2026-12-19",
+   "decided": 100,
+   "kept": 20,
+   "accepted": 7,
+   "dropped_quotes": 0,
+   "dropped_other": 0,
+   "quotes": 34,
+   "quotes_failed": 0,
+   "corroborated": 13
   }
  ],
  "curated": [
+  {
+   "cid": "PFD-2024-0191",
+   "id": "pfd-2024-0191",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Issue ligature cutters to every staff member doing observations on high-ligature wards",
+   "lesson": "A detained PICU patient who repeatedly tied ligatures died during a gap in intermittent observations. Staff, including a senior nurse, were unclear how often the observation level required checks, agency staff training was doubtful, and observers were not routinely carrying ligature cutters. Make the observation definition unambiguous for every shift including agency staff, and put a cutter on each observer.",
+   "setting": "Psychiatric intensive care unit, South West England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "coercion",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Observers not routinely carrying ligature cutters",
+     "quote": "In a ward where self-harm including use of a ligature was not uncommon there was concern that members of staff and in particular those involved in carrying out observations on patients were not routinely supplied with ligature cutters."
+    },
+    {
+     "point": "Staff unclear about the observation policy",
+     "quote": "Some members of staff who gave evidence at the hearing and in particular one senior member of staff did not appear to have a clear understanding of the policy and there was concern that agency staff might not receive adequate training"
+    }
+   ],
+   "qld": "Directly transferable to QLD AMHUs and PICUs, which rely on agency and casual staff; check that cutters are carried, not just stored at the nurses' station.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "ward emergency response",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cariss-stone-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-19",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0174",
+   "id": "pfd-2024-0174",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Run unannounced in-situ emergency simulations on mental health wards",
+   "lesson": "After a patient was found seriously assaulted in his room, the ward response before the crash team arrived was chaotic. Several staff had never been in a real or simulated ward emergency, one in 18 years on the ward, and none had since done unannounced simulation. Classroom life support training is not enough; run surprise in-situ drills on the ward.",
+   "setting": "Acute inpatient unit, London",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "clinical-skills",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Staff had never experienced a simulated emergency",
+     "quote": "The evidence was that various members of your staff had never previously been involved in a real or simulated emergency."
+    },
+    {
+     "point": "Still no unannounced simulation after the death",
+     "quote": "It was equally clear on the evidence that members of staff have still not undergone unexpected simulation training."
+    }
+   ],
+   "qld": "Directly transferable; QLD mental health units do BLS training but unannounced in-situ drills are uncommon.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "ward emergency response",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-siirak-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-19",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0163",
+   "id": "pfd-2024-0163",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Route risk responses on pre-appointment questionnaires to a clinician the same day",
+   "lesson": "A patient cancelled her assessment, but the system still sent the automated pre-appointment questionnaire, which she completed with concerning answers. Because the appointment was days away, no clinician read it until after her death. Any service that collects questionnaires ahead of appointments needs a rule that flagged risk items alert a clinician promptly, regardless of the appointment date.",
+   "setting": "Community mental health assessment service, London",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "No alert when the appointment is days away",
+     "quote": "However, there is no system or protocol to alert a clinician to review concerning responses and to consider appropriate next steps, where (outside the usual protocol and time frame of submission and review within 24 hours of the assessment appointment) the patient has completed the questionnaire, and for whatever reason, the assessment appointment with the clinician is not for a period of several days/weeks as was the case in Mrs [name]'s case."
+    },
+    {
+     "point": "Questionnaire still generated after cancellation",
+     "quote": "When Mrs [name] cancelled her appointment scheduled for Monday [date] by email on Saturday [date], the system nevertheless generated an automatic questionnaire which is normally sent 24 hours prior to a scheduled assessment appointment."
+    }
+   ],
+   "qld": "Highly relevant as QLD services adopt e-forms and SMS-delivered outcome measures; build the alert before scaling automated questionnaires.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "measurement-based care",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-cobain-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-19",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0188",
+   "id": "pfd-2024-0188",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Count prolonged food and fluid refusal as suicidal action, raising risk by any method",
+   "lesson": "A severely malnourished detained patient who had been refusing food and fluid died by asphyxiation on the ward. The jury found every assessment failed to see the refusal as action to end his life, and the trust argued that without other evidence of suicide risk, extra restriction would be a blanket restriction. When refusal to eat or drink is prolonged, formulate it as suicidal behaviour and re-rate risk of other methods, including ligature.",
+   "setting": "Acute inpatient unit, East of England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "physical"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Refusal should be recognised as suicidal action and raised risk",
+     "quote": "Action is needed to prevent future failure to recognise (a) when the prolonged choice of a patient detained under the Mental Health Act not to eat or drink should be regarded as an action to end their own life; and (b) when such a patient's prolonged choice not to eat or drink should be recognised as elevating that patient's suicide risk (including of suicide by means other than malnourishment)."
+    },
+    {
+     "point": "Recording intake is not the same as recognising risk",
+     "quote": "While improved discussions regarding food and fluid recording might conceivably trigger recognition of when a refusal to eat or drink indicates suicidal ideation and action, merely recording and discussing food and fluid intake does not necessarily entail recognising when refusal to eat or drink reflects greater suicide risk."
+    }
+   ],
+   "qld": "Applies to QLD inpatient units, especially with depressive stupor or psychotic refusal; complements the existing capacity-and-act item for refusal.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "physical health on mental health wards",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-templeton-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-19",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-43132835",
+   "id": "lit-43132835",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Expect psychosis in nearly 3 in 10 on subcutaneous foslevodopa, mostly with prior psychosis",
+   "lesson": "Across six Polish movement disorder centres, 28.8% of 198 patients on continuous subcutaneous foslevodopa/foscarbidopa developed delusions or formed hallucinations and 8.1% stopped treatment. The only independent predictor was psychosis at any earlier point in Parkinson's disease (OR 6.89). Rates exceed the trials; screen psychosis history before starting and monitor afterwards.",
+   "setting": "Tertiary movement disorder centres, Poland",
+   "countries": [
+    "PL"
+   ],
+   "country_text": "Poland",
+   "themes": [
+    "organic",
+    "psychopharm"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "Psychosis frequency and discontinuation",
+     "quote": "Fifty-seven (28.8%) patients developed PS, leading to LDp/CDp treatment discontinuation in 16 (8.1%) patients."
+    },
+    {
+     "point": "Prior psychosis is the predictor",
+     "quote": "Regression analysis revealed that the only statistically significant factor associated with PS after LDp/CDp initiation was the presence of PS at any time during the PD course (OR 6.89; 95%CI 2.76-17.15; p < 0.001)."
+    }
+   ],
+   "qld": "Relevant to QLD CL and older adult psychiatrists as subcutaneous levodopa pumps spread; check local availability (recalled, not verified). Retrospective chart review, so the rate is approximate.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "neuropsychiatry of parkinson's treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132835/",
+   "doi": "10.1038/s41531-026-01546-x",
+   "source_title": "The psychotic complications of subcutaneous foslevodopa/foscarbidopa infusions - retrospective observational real-world data study including 198 patients.",
+   "journal": "NPJ Parkinson's disease",
+   "year": "2026",
+   "date": "2026-12-19",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2024-0128",
+   "id": "pfd-2024-0128",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Call back the same day when a remote therapy session is cut off in crisis",
+   "lesson": "A patient with personality disorder, depression and repeated attempts was in obvious crisis for weeks; assessment focused on his denial of active intent rather than impulsive risk, and when a remote therapy session was interrupted by police attending, nobody called back or assessed him. Have a rule for interrupted telehealth sessions, and formulate impulsive risk rather than rely on denied intent.",
+   "setting": "Primary care mental health and psychological therapy, London",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "England",
+   "themes": [
+    "suicide",
+    "psychotherapy"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "No follow-up after the session was cut off",
+     "quote": "That no follow-up call or assessment was made to [name] when his treatment session was interrupted by police attendance, and the treatment call was cut off."
+    },
+    {
+     "point": "Assessment leaned on denial of intent",
+     "quote": "That insufficient consideration appeared to have been given to the risk of impulsive suicide, with instead assessment focusing on his denial of increased active suicidal intent."
+    }
+   ],
+   "qld": "Transferable to QLD telehealth and community therapy; most services have no written rule for interrupted sessions.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "remote and telehealth contact safety",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/adrian-james-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2024",
+   "date": "2026-12-19",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-43198960",
+   "id": "lit-43198960",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Send symptom scales automatically before appointments; education alone barely moves completion",
+   "lesson": "A Toronto medical psychiatry clinic raised GAD-7 completion at new assessments from 5% to 20% with clinician education, then to 51% once the scale was sent digitally before the appointment, with no rise in no-shows. The PHQ-9, held up by approvals, stayed around 17-21%. Automate delivery if you want measurement-based care to stick, and pair it with a rule for who reviews risk responses.",
+   "setting": "Outpatient medical psychiatry clinic, Toronto",
+   "countries": [
+    "CA"
+   ],
+   "country_text": "Canada",
+   "themes": [
+    "service",
+    "clinical-skills"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Low baseline",
+     "quote": "Baseline completion of GAD-7 and PHQ-9 scales (June-[date]) was 5% (8/152) and 4% (6/152), respectively."
+    },
+    {
+     "point": "Education raised completion to about 20%",
+     "quote": "Clinician-reported barriers, identified through interviews, informed the development of educational interventions (PDSA 1, January-[date]) which increased GAD-7 completion to 20% (74/368) and PHQ-9 completion to 21% (76/368)."
+    },
+    {
+     "point": "Automated digital distribution reached 51%",
+     "quote": "With digital scale distribution (PDSA 2, [date]-[date]), GAD-7 completion increased to 51% (104/202)."
+    }
+   ],
+   "qld": "Feasible in QLD outpatient and CL clinics with SMS/e-form tools; needs a process for clinicians to see flagged items before the appointment (see the PFD on unreviewed questionnaires).",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "measurement-based care",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198960/",
+   "doi": "10.1136/bmjoq-2025-003966",
+   "source_title": "Improving symptom scale completion in medical psychiatry: a quality improvement approach to automated pre-appointment dissemination.",
+   "journal": "BMJ open quality",
+   "year": "2026",
+   "date": "2026-12-19",
+   "score": 14,
+   "seen_in": 1
+  },
   {
    "cid": "PFD-2024-0277",
    "id": "pfd-2024-0277",
@@ -1871,6 +2203,13 @@
      "title": "Prevention of Future Deaths report 2024-0444 (London Inner North)",
      "date": "2026-12-16",
      "quote": "In total, [name] had been on the floor and unresponsive for over half an hour before an ambulance was called."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/severine-kelly-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0098",
+     "title": "Prevention of Future Deaths report 2024-0098 (Gloucestershire)",
+     "date": "2026-12-19",
+     "quote": "A paramedic attending Wotton Lawn hospital was unsure which ward he should attend due to lack of guidance from staff at the hospital."
     }
    ],
    "cluster": "ward emergency response",
@@ -1881,7 +2220,7 @@
    "year": "2024",
    "date": "2026-12-15",
    "score": 15,
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2024-0572",
@@ -2274,7 +2613,15 @@
     "surprising": 3,
     "transferable": 3
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30761976/",
+     "id": "lit-30761976",
+     "title": "The CORE service improvement programme for mental health crisis resolution teams: results from a cluster-randomised trial.",
+     "date": "2026-12-19",
+     "quote": "There were fewer in-patient admissions, lower in-patient bed use and better staff psychological health in intervention teams."
+    }
+   ],
    "cluster": "crisis home treatment",
    "url": "https://pubmed.ncbi.nlm.nih.gov/27905909/",
    "doi": "10.1186/s12888-016-1139-4",
@@ -2283,7 +2630,7 @@
    "year": "2016",
    "date": "2026-12-15",
    "score": 13,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "LIT-21292926",
@@ -3979,6 +4326,13 @@
      "title": "Prevention of Future Deaths report 2025-0119 (Birmingham and Solihull)",
      "date": "2026-12-14",
      "quote": "The inquest heard evidence that landlords have to rely on the information given to them by the residents and do not have access to other key information held by other agencies."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-keen-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0123",
+     "title": "Prevention of Future Deaths report 2024-0123 (Kent and Medway)",
+     "date": "2026-12-19",
+     "quote": "Even recognising medical confidentiality, those with a caring role who have not been provided with relevant information cannot meet the needs of the patient if they do not know what the risks are or know when it is appropriate to bring information to another professional"
     }
    ],
    "cluster": "unescorted leave decisions",
@@ -3992,7 +4346,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2025-0156",
@@ -4073,7 +4427,15 @@
     "surprising": 4,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carole-mather-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0190",
+     "title": "Prevention of Future Deaths report 2024-0190 (Manchester North)",
+     "date": "2026-12-19",
+     "quote": "This is particularly so when it involves a question around the individual's ability to put their decision into effect (the concept of executive capacity)."
+    }
+   ],
    "cluster": "capacity and executive dysfunction",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/loraine-cheesman-prevention-of-future-deaths-report/",
    "doi": null,
@@ -4085,7 +4447,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2025-0314",
@@ -4184,6 +4546,13 @@
      "title": "Prevention of Future Deaths report 2024-0484 (Yorkshire West Eastern)",
      "date": "2026-12-16",
      "quote": "Despite the seriousness of the 19.4.23 incident, no searches were carried out in her room or the hospital grounds in the period following her return."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jamie-pilkington-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0101",
+     "title": "Prevention of Future Deaths report 2024-0101 (Staffordshire and Stoke-on-Trent)",
+     "date": "2026-12-19",
+     "quote": "There was no exploration of his statement to the effect he was actively researching methods of taking his own life."
     }
    ],
    "cluster": "ward environmental safety",
@@ -4197,7 +4566,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2025-0278",
@@ -5019,6 +5388,13 @@
      "title": "Prevention of Future Deaths report 2024-0232 (Berkshire)",
      "date": "2026-12-18",
      "quote": "4. Absence of a clear route for family to report concerns, even where a patient does not wish confidential information to be given to their family."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barbara-woodman-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0100",
+     "title": "Prevention of Future Deaths report 2024-0100 (Surrey)",
+     "date": "2026-12-19",
+     "quote": "It would seem that staff speaking with [REDACTED] on these occasions failed to think laterally or innovatively as to how to collect important, relevant collateral history whilst still respecting [name] wish that her condition not be discussed with [REDACTED]."
     }
    ],
    "cluster": "family collateral and information sharing",
@@ -5032,7 +5408,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 3
+   "seen_in": 4
   },
   {
    "cid": "PFD-2025-0556",
@@ -5624,6 +6000,13 @@
      "title": "Prevention of Future Deaths report 2024-0220 (Suffolk)",
      "date": "2026-12-18",
      "quote": "It is therefore a concern that according to [name]'s notes that on the day of her discharge she was supplied with 14 days of medication."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-brown-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0133",
+     "title": "Prevention of Future Deaths report 2024-0133 (Sunderland)",
+     "date": "2026-12-19",
+     "quote": "The pharmacy confirmed in evidence that this had been dispensed as a full pack in accordance with its special container status."
     }
    ],
    "cluster": "means restriction in prescribing",
@@ -5637,7 +6020,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 4
+   "seen_in": 5
   },
   {
    "cid": "LIT-42238971",
@@ -5721,7 +6104,15 @@
     "surprising": 2,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28960739/",
+     "id": "lit-28960739",
+     "title": "Outcomes of the Victorian Safewards trial in 13 wards: Impact on seclusion rates and fidelity measurement.",
+     "date": "2026-12-19",
+     "quote": "Seclusion rates were reduced by 36% in Safewards trial wards by the 12-month follow-up period (incidence rate ratios (IRR) = 0.64,) but in the comparison wards seclusion rates did not differ from baseline to post-trial (IRR = 1.17) or to follow-up period (IRR = 1.35)."
+    }
+   ],
    "cluster": "restrictive practice and sedation",
    "url": "https://pubmed.ncbi.nlm.nih.gov/26166187/",
    "doi": "10.1016/j.ijnurstu.2015.05.001",
@@ -5733,7 +6124,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "LIT-23771480",
@@ -5775,6 +6166,20 @@
      "title": "Effectiveness of six core strategies based on trauma informed care in reducing seclusions and restraints at a child and adolescent psychiatric hospital.",
      "date": "2026-12-11",
      "quote": "Comparatively, in final six months of study following the training program, there were 31 episodes (6 seclusions/25 restraints) involving 11 children and adolescents (females 7/males 4)."
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31009823/",
+     "id": "lit-31009823",
+     "title": "Minimising the use of physical restraint in acute mental health services: The outcome of a restraint reduction programme ('REsTRAIN YOURSELF').",
+     "date": "2026-12-19",
+     "quote": "The restraint rate was significantly lower on the intervention wards in the adoption phase (6.62 events/1000 bed-days, 95% CI 5.53-7.72) compared to the baseline phase (9.38, 95% CI 8.19-10.55)."
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24292685/",
+     "id": "lit-24292685",
+     "title": "Multisite study of an evidence-based practice to reduce seclusion and restraint in psychiatric inpatient facilities.",
+     "date": "2026-12-19",
+     "quote": "Overall, the stabilized group reduced the percentage secluded by 17% (p=.002), seclusion hours by 19% (p=.001), and proportion restrained by 30% (p=.03)."
     }
    ],
    "cluster": "restrictive practice and sedation",
@@ -5788,7 +6193,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 2
+   "seen_in": 4
   },
   {
    "cid": "LIT-16103032",
@@ -5827,6 +6232,20 @@
      "title": "Crisis resolution/home treatment teams and psychiatric admission rates in England.",
      "date": "2026-12-11",
      "quote": "By the end of the study admissions had fallen by 10% more in the 34 areas with crisis resolution teams in place since 2001, and by 23% more in the 12 of these on call around the clock than in the 130 areas without such teams by 2003/4."
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22592673/",
+     "id": "lit-22592673",
+     "title": "Crisis intervention for people with severe mental illnesses.",
+     "date": "2026-12-19",
+     "quote": "Crisis intervention appears to reduce repeat admissions to hospital after the initial 'index' crises investigated in the included studies, this was particularly so for mobile crisis teams supporting patients in their own homes."
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19378700/",
+     "id": "lit-19378700",
+     "title": "Economic evaluation of a crisis resolution service: a randomised controlled trial.",
+     "date": "2026-12-19",
+     "quote": "With the inclusion of inpatient costs the costs for the CRT group were pounds sterling 2438 lower for the CRT group (90% CI, pounds sterling 937 to pounds sterling 3922)."
     }
    ],
    "cluster": "crisis home treatment",
@@ -5840,7 +6259,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 2
+   "seen_in": 4
   },
   {
    "cid": "PFD-2025-0522",
@@ -7994,6 +8413,13 @@
      "title": "Prevention of Future Deaths report 2024-0620 (Blackpool and Fylde)",
      "date": "2026-12-15",
      "quote": "My concern is that propranolol continues to be a drug which is widely prescribed, and often to young people reporting symptoms of anxiety, but that there continues to be an under-appreciation of the level of risk posed by an elevated level of propranolol medication can be."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-delaney-prevention-of-future-deaths-report/",
+     "id": "pfd-2024-0189",
+     "title": "Prevention of Future Deaths report 2024-0189 (London Inner South)",
+     "date": "2026-12-19",
+     "quote": "The evidence of the General Practitioner in this case was to the effect that prior to this death, neither he nor his colleagues were aware that Propranolol carried any significant risk of death through deliberate overdose."
     }
    ],
    "cluster": "means restriction in prescribing",
@@ -8007,7 +8433,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2026-0153",
@@ -19974,319 +20400,829 @@
    "date": "2026-12-18",
    "reason": "Incidence trend time-series; no service change",
    "outcome": "screened out"
-  }
- ],
- "queue": [
-  {
-   "id": "lit-17910756",
-   "source": "lit",
-   "title": "An investigation of factors associated with psychiatric hospital admission despite the presence of crisis resolution teams.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/17910756/",
-   "year": "2007",
-   "journal": "BMC psychiatry",
-   "preview": "Background Crisis resolution teams (CRTs) provide a community alternative to psychiatric hospital admission for patients presenting in crisis. Little is known about the characteristics of patients admitted despite the availability of such teams. Methods Data were drawn from three investigations of the outcomes of CRTs in inner London. A literature review was used to identify candidate explanatory variables that may be associated with admission despite the availability of intensive home treatment. The main outcome variable was admission to hospital within 8 weeks of the initial crisis. Associations between this outcome and the candidate explanatory variables were tested using first univariate",
-   "harvested": "2026-12-17"
   },
   {
-   "id": "lit-19378700",
-   "source": "lit",
-   "title": "Economic evaluation of a crisis resolution service: a randomised controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19378700/",
-   "year": "2009",
-   "journal": "Epidemiologia e psichiatria sociale",
-   "preview": "Aims The use of specialised services to avoid admission to hospital for people experiencing mental health crises is seen as an integral part of psychiatric services in some countries. The aim of this paper is to assess the impact on costs and cost-effectiveness of a crisis resolution team (CRT). Methods Patients who were experiencing mental health crises sufficient for admission to be considered were randomised to either care provided by a CRT or standard services. The primary outcome measure was inpatient days over a six-month follow-up period. Service use was measured, costs calculated and cost-effectiveness assessed. Results Patients receiving care from the CRT had non-inpatient costs pou",
-   "harvested": "2026-12-17"
+   "id": "lit-43200745",
+   "title": "[Negative impact of sleep disturbance on physical and mental health in patients with fibromyalgia syndrome: Mediating role of perceived stress and fatigue].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200745/",
+   "date": "2026-12-19",
+   "reason": "Cross-sectional mediation study in fibromyalgia; no service change",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-19461516",
-   "source": "lit",
-   "title": "Alternatives to admission for children and adolescents: providing intensive mental healthcare services at home and in communities: what works?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/19461516/",
-   "year": "2009",
-   "journal": "Current opinion in psychiatry",
-   "preview": "Purpose of review To review the evidence on alternatives to inpatient mental healthcare for children and adolescents requiring intensive treatment for severe and complex mental health problems. Recent findings Systematic reviews of intensive case management in adult mental healthcare conclude that intensive treatment models such as assertive community treatment and crisis resolution teams improve patient satisfaction and reduce hospital use in some circumstances. The relatively few studies on children suggest that intensive community-based services can be as effective as inpatient care for certain groups. However, the mental health needs of the young people involved in the studies, their soc",
-   "harvested": "2026-12-17"
+   "id": "lit-43199206",
+   "title": "[Expert consensus on the diagnosis and treatment of systemic lupus erythematosus comorbid with depressive disorder (2026)].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199206/",
+   "date": "2026-12-19",
+   "reason": "Expert consensus on SLE with depression; not a service evaluation with outcome",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-20650373",
-   "source": "lit",
-   "title": "The practice of seclusion and time-out on English acute psychiatric wards: the City-128 Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/20650373/",
-   "year": "2010",
-   "journal": "Archives of psychiatric nursing",
-   "preview": "Background Seclusion is widely used internationally to manage disturbed behavior by psychiatric patients, although many countries are seeking to reduce or eliminate this practice. Time-out has been little described and almost completely unstudied. Aim and method To assess the relationship of seclusion and time-out to conflict behaviors, the use of containment methods, service environment, physical environment, patient routines, staff characteristics, and staff group variables. Data from a multivariate cross-sectional study of 136 acute psychiatric wards in England were used to conduct this analysis. Results Seclusion is used infrequently on English acute psychiatric wards (0.05 incidents per",
-   "harvested": "2026-12-17"
+   "id": "lit-43197206",
+   "title": "[Physical and psychosocial consequences of chronic ocular disorders in adulthood].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43197206/",
+   "date": "2026-12-19",
+   "reason": "Narrative review of ocular disease consequences; not actionable",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-22250959",
-   "source": "lit",
-   "title": "Crisis resolution teams in the UK and elsewhere.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22250959/",
-   "year": "2012",
-   "journal": "Journal of mental health (Abingdon, England)",
-   "preview": "Background Crisis resolution and home treatment teams (CRTs) and home treatment teams have been established nationwide in the UK to reduce admissions to psychiatric hospitals. However, the evidence for CRTs was limited at the time of their introduction. Aims Review of the literature accumulated since the national rollout of CRTs in 2000. Method Systematic narrative literature review utilising British Nursing Index, Cinahl, Embase, Medline and PsyINFO. Results The search revealed one randomised controlled trial and a number of naturalistic studies. The balance of evidence suggests that CRTs can reduce hospital beds and costs with similar symptomatic outcome and service user satisfaction, but ",
-   "harvested": "2026-12-17"
+   "id": "lit-43184737",
+   "title": "[Identification of risk factors for the use of coercive measures in psychiatric hospitals].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43184737/",
+   "date": "2026-12-19",
+   "reason": "Retrospective risk factors for coercion (involuntary admission, male sex, organic diagnosis); no intervention or change tested",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-22591851",
-   "source": "lit",
-   "title": "Psychiatric in-patient care and suicide in England, 1997 to 2008: a longitudinal study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22591851/",
-   "year": "2013",
-   "journal": "Psychological medicine",
-   "preview": "Background Psychiatric in-patients are at high risk of suicide. Recent reductions in bed numbers in many countries may have affected this risk but few studies have specifically investigated temporal trends. We aimed to explore trends in psychiatric in-patient suicide over time. Method A prospective study of all patients admitted to National Health Service (NHS) in-patient psychiatric care in England (1997-2008). Suicide rates were determined using National Confidential Inquiry and Hospital Episode Statistics (HES) data. Results Over the study period there were 1942 psychiatric in-patient suicides. Between the first 2 years of the study (1997, 1998) and the last 2 years (2007, 2008) the rate ",
-   "harvested": "2026-12-17"
+   "id": "lit-43184422",
+   "title": "Elder Abuse and Psychological Distress among Older Adults in the Rural Field Practice Area of a Tertiary Care Hospital in Chengalpattu, Tamil Nadu: A Community-based Cross-sectional Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43184422/",
+   "date": "2026-12-19",
+   "reason": "Prevalence survey of elder abuse; excluded type",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-22592673",
-   "source": "lit",
-   "title": "Crisis intervention for people with severe mental illnesses.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/22592673/",
-   "year": "2012",
-   "journal": "The Cochrane database of systematic reviews",
-   "preview": "Background A particularly difficult challenge for community treatment of people with serious mental illnesses is the delivery of an acceptable level of care during the acute phases of severe mental illness. Crisis intervention models of care were developed as a possible solution. Objectives To review the effects of crisis intervention models for anyone with serious mental illness experiencing an acute episode, compared with 'standard care'. Search methods We updated the 1998, 2003 and 2006 searches with a search of the Cochrane Schizophrenia Group's Register of trials (2010) which is based on regular searches of CINAHL, EMBASE, MEDLINE, and PsycINFO. Selection criteria We included all random",
-   "harvested": "2026-12-17"
+   "id": "lit-42993248",
+   "title": "[Profile of everyday companionship : Everyday companionship as a support service for family caregivers: characteristics and activities of everyday companions in Bavaria].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42993248/",
+   "date": "2026-12-19",
+   "reason": "Descriptive profile of a carer support service; no outcome",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-23205206",
-   "source": "lit",
-   "title": "Reflection in a museum setting: the personal responses tour.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23205206/",
-   "year": "2011",
-   "journal": "Journal of graduate medical education",
-   "preview": "Introduction We describe an educational innovation piloted by the director of education at a university art museum and a physician-educator using the museum holdings as reflective triggers for medical learners. This innovation is distinct from the emerging trend of using art to build observation skills, enhance pattern recognition, and improve diagnostic acumen. Our intervention is specifically designed to promote individual reflection, foster empathy, increase appreciation for the psychosocial context of patient experience, and create a safe haven for learners to deepen their relationships with one another. Methods Individuals randomly selected a question from a set prepared by the authors ",
-   "harvested": "2026-12-17"
+   "id": "lit-42976888",
+   "title": "[A brief cognitive-behavioral intervention program for telemedical application in Post-COVID-19 syndrome].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42976888/",
+   "date": "2026-12-19",
+   "reason": "Post-COVID CBT programme description; not psychiatric service change with outcome",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-24010414",
-   "source": "lit",
-   "title": "Frequency, characteristics, and correlates of pain in a pilot study of colorectal cancer survivors 1-10 years post-treatment.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24010414/",
-   "year": "2013",
-   "journal": "Pain medicine (Malden, Mass.)",
-   "preview": "Objective The long-term effects of disease and treatment in colorectal cancer (CRC) survivors are poorly understood. This study examined the prevalence and characteristics of pain in a sample of CRC survivors up to 10 years post-treatment. Design One hundred cancer-free CRC survivors were randomly chosen from an institutional database and completed a telephone survey using the Brief Pain Inventory, Neuropathic Pain Questionnaire-Short Form, Quality of Life Cancer Survivor Summary, Brief Zung Self-Rating Depression Scale, Zung Self-Rating Anxiety Scale, and Fear of Recurrence Questionnaire. Results Participants were primarily Caucasian (90%) married (69%) males (53.5%) with a mean age of 64.7",
-   "harvested": "2026-12-17"
+   "id": "lit-42973022",
+   "title": "[Expert consensus on multidisciplinary sequential diagnosis and treatment of sleep-disordered breathing in children].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42973022/",
+   "date": "2026-12-19",
+   "reason": "Paediatric sleep apnoea consensus; outside scope",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-24292685",
-   "source": "lit",
-   "title": "Multisite study of an evidence-based practice to reduce seclusion and restraint in psychiatric inpatient facilities.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24292685/",
-   "year": "2014",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "Objective This federally funded study examined implementation and outcomes of the Six Core Strategies for Reduction of Seclusion and Restraint (6CS) in 43 inpatient psychiatric facilities. Methods A prototype Inventory of Seclusion and Restraint Reduction Interventions (ISRRI) tracked fidelity over time. Outcome measures--seclusion and restraint events as percentages of total inpatient population and seclusion and restraint hours as percentages of total inpatient hours--conformed to licensed Behavioral Health Performance Measurement System specifications. Independent variables were facility and patient characteristics. Facilities were classified into five implementation types based on ISRRI ",
-   "harvested": "2026-12-17"
+   "id": "lit-42918865",
+   "title": "[Artificial intelligence in the early detection of psychotic disorders: opportunities and limitations of clinical implementation].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42918865/",
+   "date": "2026-12-19",
+   "reason": "Narrative review of AI for psychosis detection; no outcome",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-26053530",
-   "source": "lit",
-   "title": "Self-initiated helping behaviors and recovery in severe mental illness: Implications for work, volunteerism, and peer support.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26053530/",
-   "year": "2015",
-   "journal": "Psychiatric rehabilitation journal",
-   "preview": "Objective Despite recent interest in peer support workers in recovery-oriented services, little is known about how helping behaviors may affect recovery from severe mental illness outside of formal peer support roles. The current study is a mixed-methods approach to understanding naturalistic helping behaviors and their relationship with recovery outcomes among persons with serious mental illness. Methods Forty-six participants with schizophrenia-spectrum disorders completed a narrative interview and standardized measures of recovery, symptoms, hope, patient activation, quality of life, medication adherence, insight, and illness management. Interviews were coded using emergent, thematic anal",
-   "harvested": "2026-12-17"
+   "id": "lit-42886267",
+   "title": "[Long-term outcomes after ankle fracture-Where do we stand?]",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42886267/",
+   "date": "2026-12-19",
+   "reason": "Orthopaedic outcomes; outside scope",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-26148737",
-   "source": "lit",
-   "title": "Recovery-based services in a psychiatric intensive care unit - the consumer perspective.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26148737/",
-   "year": "2015",
-   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-   "preview": "Objective To describe the implementation of recovery-based practice into a psychiatric intensive care unit, and report change in seclusion rates over the period when these changes were introduced (2011-2013). Method Recovery-based practices including collaborative care, safety care plans, a comfort room, and debriefing after coercive interventions were introduced. A carer consultant was employed. A restraint and seclusion review committee, chaired by a peer worker, was established. A consumer exit interview was introduced and these data were collected, reviewed by staff and the peer worker and used to improve the ward environment. Rates of seclusion were measured during the period when recov",
-   "harvested": "2026-12-17"
+   "id": "lit-42869049",
+   "title": "[Medical indication for abortion based on psychological distress - Gaps in professional expertise and healthcare provision: A qualitative interview study with physicians].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42869049/",
+   "date": "2026-12-19",
+   "reason": "Qualitative interviews on abortion indication; no actionable service change",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-27199281",
-   "source": "lit",
-   "title": "How can mental health and faith-based practitioners work together? A case study of collaborative mental health in Gujarat, India.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27199281/",
-   "year": "2016",
-   "journal": "Transcultural psychiatry",
-   "preview": "Despite the knowledge that people with mental illness often seek care from multiple healing systems, there is limited collaboration between these systems. Greater collaboration with existing community resources could narrow the treatment gap and reduce fragmentation by encouraging more integrated care. This paper explores the origins, use, and outcomes of a collaborative programme between faith-based and allopathic mental health practitioners in India. We conducted 16 interviews with key stakeholders and examined demographic and clinical characteristics of the user population. Consistent with previous research, we found that collaboration is challenging and requires trust, rapport-building, ",
-   "harvested": "2026-12-17"
+   "id": "lit-42841968",
+   "title": "[Mental health-An underestimated problem? : Psychological burden in transitional care: recommendations for rheumatological practice].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42841968/",
+   "date": "2026-12-19",
+   "reason": "Rheumatology recommendations; outside scope",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-28503194",
-   "source": "lit",
-   "title": "What are effective strategies for implementing trauma-informed care in youth inpatient psychiatric and residential treatment settings? A realist systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28503194/",
-   "year": "2017",
-   "journal": "International journal of mental health systems",
-   "preview": "Background Many young people who receive psychiatric care in inpatient or residential settings in North America have experienced various forms of emotional trauma. Moreover, these settings can exacerbate trauma sequelae. Common practices, such as seclusion and restraint, put young people at risk of retraumatization, development of comorbid psychopathology, injury, and even death. In response, psychiatric and residential facilities have embraced trauma-informed care (TIC), an organizational change strategy which aligns service delivery with treatment principles and discrete interventions designed to reduce rates of retraumatization through responsive and non-coercive staff-client interactions",
-   "harvested": "2026-12-17"
+   "id": "lit-42763323",
+   "title": "[Psychocardiology-When cardiac rhythm meets psychological experience : Why cardiac arrhythmias elicit a psychological response].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42763323/",
+   "date": "2026-12-19",
+   "reason": "Narrative review psychocardiology; not actionable",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-28960739",
-   "source": "lit",
-   "title": "Outcomes of the Victorian Safewards trial in 13 wards: Impact on seclusion rates and fidelity measurement.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/28960739/",
-   "year": "2017",
-   "journal": "International journal of mental health nursing",
-   "preview": "Restrictive practices are used in response to conflict and aggression in psychiatric inpatient settings. Reducing such practices is the focus internationally of policy and legislative change, many initiatives, and a growing body of research. Safewards is a model and a set of 10 interventions designed to reduce conflict and containment in inpatient services. In the current study, we aimed to assess the impact of implementing Safewards on seclusion in Victorian inpatient mental health services in Australia. The study used a before-and-after design, with a comparison group matched for service type. Thirteen wards opted into a 12-week trial to implement Safewards and 1-year follow up. The compar",
-   "harvested": "2026-12-17"
+   "id": "lit-41893898",
+   "title": "[Prognostic value of pressure pain thresholds for the therapeutic success of a combined strength endurance training in patients with knee osteoarthritis].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41893898/",
+   "date": "2026-12-19",
+   "reason": "Knee osteoarthritis pain; outside scope",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-29122001",
-   "source": "lit",
-   "title": "Development of a peer-supported, self-management intervention for people following mental health crisis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29122001/",
-   "year": "2017",
-   "journal": "BMC research notes",
-   "preview": "Background A documented gap in support exists for service users following discharge from acute mental health services, and structured interventions to reduce relapse are rarely provided. Peer-facilitated self-management interventions have potential to meet this need, but evidence for their effectiveness is limited. This paper describes the development of a peer-provided self-management intervention for mental health service users following discharge from crisis resolution teams (CRTs). Methods A five-stage iterative mixed-methods approach of sequential data collection and intervention development was adopted, following the development and piloting stages of the MRC framework for developing a",
-   "harvested": "2026-12-17"
+   "id": "lit-41699293",
+   "title": "[The psychiatric care situation of mentally ill offenders in prison-Results of a survey of the DGPPN].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41699293/",
+   "date": "2026-12-19",
+   "reason": "Survey of German prison psychiatric provision; descriptive, prison-only",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-29334876",
-   "source": "lit",
-   "title": "Three Nontraditional Approaches to Improving the Capacity, Accessibility, and Quality of Mental Health Services: An Overview.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29334876/",
-   "year": "2018",
-   "journal": "Psychiatric services (Washington, D.C.)",
-   "preview": "To provide evidence for wider use of peer workers and other nonprofessionals, the authors examined three approaches to mental health service provision-peer support worker (PSW) programs, task shifting, and mental health first-aid and community advocacy organizations-summarizing their effectiveness, identifying similarities and differences, and highlighting opportunities for integration. Relevant articles obtained from PubMed, MEDLINE, and Google Scholar searches are discussed. Studies indicate that PSWs can achieve outcomes equal to or better than those achieved by nonpeer mental health professionals. PSWs can be particularly effective in reducing hospital admissions and inpatient days and e",
-   "harvested": "2026-12-17"
+   "id": "lit-41686246",
+   "title": "[de:)press®: How expectations shape treatment satisfaction? : Observation of an app-based cognitive control training as an add-on therapy for people with depression].",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41686246/",
+   "date": "2026-12-19",
+   "reason": "App satisfaction observation; satisfaction-only",
+   "outcome": "screened out"
   },
   {
-   "id": "lit-29765339",
-   "source": "lit",
-   "title": "Can \"Model Projects of Need-Adapted Care\" Reduce Involuntary Hospital Treatment and the Use of Coercive Measures?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/29765339/",
-   "year": "2018",
-   "journal": "Frontiers in psychiatry",
-   "preview": "Intensive outpatient models of need-adapted psychiatric care have been shown to reduce the length of hospital stays and to improve retention in care for people with severe mental illnesses. In contrast, evidence regarding the impact of such models on involuntary hospital treatment and other coercive measures in inpatient settings is still sparse, although these represent important indicators of the patients' wellbeing. In Germany, intensive models of care still have not been routinely implemented, and their effectiveness within the German psychiatric system is only studied in a few pioneering regions. An innovative model of flexible, assertive, need-adapted care established in Berlin, German",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-30761976",
-   "source": "lit",
-   "title": "The CORE service improvement programme for mental health crisis resolution teams: results from a cluster-randomised trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/30761976/",
-   "year": "2020",
-   "journal": "The British journal of psychiatry : the journal of mental science",
-   "preview": "Background Crisis resolution teams (CRTs) offer brief, intensive home treatment for people experiencing mental health crisis. CRT implementation is highly variable; positive trial outcomes have not been reproduced in scaled-up CRT care. Aims To evaluate a 1-year programme to improve CRTs' model fidelity in a non-masked, cluster-randomised trial (part of the Crisis team Optimisation and RElapse prevention (CORE) research programme, trial registration number: ISRCTN47185233). Method Fifteen CRTs in England received an intervention, informed by the US Implementing Evidence-Based Practice project, involving support from a CRT facilitator, online implementation resources and regular team fidelity",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-31009823",
-   "source": "lit",
-   "title": "Minimising the use of physical restraint in acute mental health services: The outcome of a restraint reduction programme ('REsTRAIN YOURSELF').",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31009823/",
-   "year": "2019",
-   "journal": "International journal of nursing studies",
-   "preview": "Background Physical restraint is a coercive intervention used to prevent individuals from harming themselves or others. However, serious adverse effects have been reported. Minimising the use of restraint requires a multimodal approach to target both organisational and individual factors. The 'Six Core Strategies' developed in America, underpinned by prevention and trauma informed principles, is one such approach. Objective An adapted version of the Six Core Strategies was developed and its impact upon physical restraint usage in mental health Trusts in the United Kingdom evaluated. This became known as 'REsTRAIN YOURSELF. The hypothesis was that restraint would be reduced by 40% on the impl",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-31111648",
-   "source": "lit",
-   "title": "\"Catching your tail and firefighting\": The impact of staffing levels on restraint minimization efforts.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31111648/",
-   "year": "2019",
-   "journal": "Journal of psychiatric and mental health nursing",
-   "preview": "WHAT IS KNOWN ON THE SUBJECT?: Mental health nursing in the UK and other countries faces an acute workforce crisis. Safe staffing levels are called for, and in some jurisdictions have been legislated for. The evidence base linking staffing levels and patient outcomes is limited. Staffing levels are implicated in adverse experiences of service users and staff within mental health ward settings, and they might contribute to levels of violence and aggression and the application of restrictive practices, such as physical restraint but there is limited research evidence to support this. Programmes such as Safewards, No Force First, the Engagement Model and the Six Core Strategies can reduce the u",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-31538488",
-   "source": "lit",
-   "title": "Effectiveness of a peer support intervention for antenatal depression: a feasibility study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31538488/",
-   "year": "2020",
-   "journal": "Journal of reproductive and infant psychology",
-   "preview": "Objective A feasibility study for a randomised controlled trial to assess the acceptability, recruitment, feasibility and effectiveness of a peer support intervention for women with antenatal depression. The key premise of peer support is based upon the trust and empathetic understanding engendered by common experiences. Method Twenty pregnant women were recruited by their community midwife using the Whooley questionnaire at between 28-30 weeks' gestation to ascertain their level of mood and general mental health. Women identified as having potential antenatal depression were randomly assigned into a control group (routine care alone which includes contact with a midwife and in some case an ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-32036517",
-   "source": "lit",
-   "title": "Experiences of Parachute NYC: An Integration of Open Dialogue and Intentional Peer Support.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32036517/",
-   "year": "2020",
-   "journal": "Community mental health journal",
-   "preview": "Guided by the principles of Open Dialogue and Intentional Peer Support (IPS), Parachute NYC was designed to provide a \"soft landing\" for people experiencing psychiatric crisis. From 2012 to 2018, Parachute's teams of clinicians and peer specialists provided home-based mental health care to enrollees and their networks (family, friends), seeking to engage and improve their natural support networks. This qualitative study examined the experiences of enrollees and network members who participated in Parachute. Participants reported that they valued the accessibility and flexibility of Parachute as well as their relationships with, and the lack of hierarchy within, the Parachute team. Responses ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-32150057",
-   "source": "lit",
-   "title": "Peer support for discharge from inpatient to community mental health services: Study protocol clinical trial (SPIRIT Compliant).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32150057/",
-   "year": "2020",
-   "journal": "Medicine",
-   "preview": "Introduction In the period shortly after discharge from inpatient to community mental health care, people are at increased risk of self-harm, suicide, and readmission to hospital. Discharge interventions including peer support have shown potential, and there is some evidence that community-based peer support reduces readmissions. However, systematic reviews of peer support in mental health services indicate poor trial quality and a lack of reporting of how peer support is distinctive from other mental health support. This study is designed to establish the clinical and cost effectiveness of a peer worker intervention to support discharge from inpatient to community mental health care, and to",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-32420832",
-   "source": "lit",
-   "title": "Peer Worker Perspectives on Their Potential Role in the Success of Implementing Recovery-Oriented Practice in a Clinical Mental Health Setting.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32420832/",
-   "year": "2020",
-   "journal": "Journal of evidence-based social work (2019)",
-   "preview": "Purpose : Recovery-oriented practice (ROP) is growing internationally in mental health services. The study aimed to examine the perspectives of peer workers about ROP pre-implementation within one service. This is important to improve clinicians' understandings of how service users feel and experience the organization's culture, thereby improving recovery focus. Method : A focus group using semi-structured questions. The research design was a social constructivist exploratory study, utilizing a narrative approach. The data collected were qualitative, and analyzed for meaning units and categories in the data. Results : Eight participants were service user and carer peer workers. Peer workers ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-32584707",
-   "source": "lit",
-   "title": "Pride in all Who Served: Development, Feasibility, and Initial Efficacy of a Health Education Group For LGBT Veterans.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/32584707/",
-   "year": "2020",
-   "journal": "Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD)",
-   "preview": "Many of the more than 1 million military veterans who identify as lesbian, gay, bisexual, and/or transgender (LGBT) have encountered \"rejecting experiences in the military\" and stigma from prior \"Don't Ask Don't Tell\" policies. Associated minority stress and social isolation have been linked to a disproportionate risk for depression and suicide, as well as a reluctance to seek medical care at Veterans Health Administration (VHA) facilities. This paper describes feasibility and preliminary outcomes of the newly developed, Pride in All Who Served Health Education Group created to meet the unique needs of sexual and gender minority veterans. The 10-week, closed, health education group (e.g., co",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-33771581",
-   "source": "lit",
-   "title": "Pharmacologic Restraint Use During Mental Health Visits in Pediatric Emergency Departments.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33771581/",
-   "year": "2021",
-   "journal": "The Journal of pediatrics",
-   "preview": "Objectives To evaluate the trends and hospital variation in the use of pharmacologic restraint among pediatric mental health visits in the emergency department (ED). Study design We examined ED visits with a mental health diagnosis in patients aged 3-21 years at children's hospital EDs from 2009 to 2019. We calculated the frequency of pharmacologic restraint use and determined visit characteristics associated with restraint use. We calculated cumulative percent change for visits with restraints and for all mental health visits. We used logistic regression to test trends over time and evaluate hospital variation in the frequency of restraint use. Results We identified 389 885 mental health ED",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-34352592",
-   "source": "lit",
-   "title": "Group treatments for individuals at risk for suicide: A PRISMA scoping review (ScR).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34352592/",
-   "year": "2021",
-   "journal": "Psychiatry research",
-   "preview": "Background This PRISMA scoping review explored worldwide research of interventions for suicide prevention delivered within a group setting. Research on group treatments underscores the importance of peer connection in diminishing social isolation and increasing social support. Additional benefits of group treatment include cost efficiency and maximization of staff time. However, the clinical outcomes of group treatments with individuals at risk for suicide are less understood and under researched. Aim This scoping review had two objectives: 1) To identify existing group treatments where suicidal thoughts and behaviors are openly discussed; 2) To examine the outcomes of these identified treat",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-35004940",
-   "source": "lit",
-   "title": "Dialogue as a Response to the Psychiatrization of Society? Potentials of the Open Dialogue Approach.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/35004940/",
-   "year": "2021",
-   "journal": "Frontiers in sociology",
-   "preview": "In recent decades, the use of psychosocial and psychiatric care systems has increased worldwide. A recent article proposed the concept of psychiatrization as an explanatory framework, describing multiple processes responsible for the spread of psychiatric concepts and forms of treatment. This article aims to explore the potentials of the Open Dialogue (OD) approach for engaging in less psychiatrizing forms of psychosocial support. While OD may not be an all-encompassing solution to de-psychiatrization, this paper refers to previous research showing that OD has the potential to 1) limit the use of neuroleptics, 2), reduce the incidences of mental health problems and 3) decrease the use of psy",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-37550650",
-   "source": "lit",
-   "title": "A scoping review of trauma informed approaches in acute, crisis, emergency, and residential mental health care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37550650/",
-   "year": "2023",
-   "journal": "BMC psychiatry",
-   "preview": "Experiences of trauma in childhood and adulthood are highly prevalent among service users accessing acute, crisis, emergency, and residential mental health services. These settings, and restraint and seclusion practices used, can be extremely traumatic, leading to a growing awareness for the need for trauma informed care (TIC). The aim of TIC is to acknowledge the prevalence and impact of trauma and create a safe environment to prevent re-traumatisation. This scoping review maps the TIC approaches delivered in these settings and reports related service user and staff experiences and attitudes, staff wellbeing, and service use outcomes.We searched seven databases (EMBASE; PsycINFO; MEDLINE; W",
-   "harvested": "2026-12-17"
+   "id": "lit-39424138",
+   "title": "Guideline No. 454: Identification and Treatment of Perinatal Mood and Anxiety Disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39424138/",
+   "date": "2026-12-19",
+   "reason": "Canadian perinatal guideline; no service change with outcome, standard content",
+   "outcome": "screened out"
   },
   {
    "id": "lit-37644488",
-   "source": "lit",
    "title": "\"A peer support worker can really be there supporting the youth throughout the whole process\": a qualitative study exploring the role of peer support in providing substance use services to youth.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/37644488/",
-   "year": "2023",
-   "journal": "Harm reduction journal",
-   "preview": "Background Youth (ages 12-24) rarely access services and supports to address substance use concerns. Peer support can facilitate service engagement and has been associated with positive substance use recovery outcomes in adults, yet few studies have examined this role among youth specifically. As such, this qualitative study explored the role of peer support in providing substance use services to youth in British Columbia and how best to support them in their role. Methods Participatory action research methods were used by partnering with youth who had lived/living experience of substance use, including peer support workers, to co-design the research protocol and materials. An initial focus ",
-   "harvested": "2026-12-17"
+   "date": "2026-12-19",
+   "reason": "Qualitative peer worker study; no outcome",
+   "outcome": "screened out"
   },
+  {
+   "id": "lit-37550650",
+   "title": "A scoping review of trauma informed approaches in acute, crisis, emergency, and residential mental health care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37550650/",
+   "date": "2026-12-19",
+   "reason": "Scoping review of trauma-informed care; few trials, nothing new beyond 6CS items",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-35004940",
+   "title": "Dialogue as a Response to the Psychiatrization of Society? Potentials of the Open Dialogue Approach.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35004940/",
+   "date": "2026-12-19",
+   "reason": "Conceptual essay on Open Dialogue",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-34352592",
+   "title": "Group treatments for individuals at risk for suicide: A PRISMA scoping review (ScR).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34352592/",
+   "date": "2026-12-19",
+   "reason": "Scoping review of group treatments; no actionable outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-33771581",
+   "title": "Pharmacologic Restraint Use During Mental Health Visits in Pediatric Emergency Departments.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33771581/",
+   "date": "2026-12-19",
+   "reason": "Descriptive trends in paediatric ED pharmacological restraint; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32584707",
+   "title": "Pride in all Who Served: Development, Feasibility, and Initial Efficacy of a Health Education Group For LGBT Veterans.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32584707/",
+   "date": "2026-12-19",
+   "reason": "Small feasibility study of LGBT veteran education group; US-specific, weak outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32420832",
+   "title": "Peer Worker Perspectives on Their Potential Role in the Success of Implementing Recovery-Oriented Practice in a Clinical Mental Health Setting.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32420832/",
+   "date": "2026-12-19",
+   "reason": "Qualitative peer worker perspectives",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32150057",
+   "title": "Peer support for discharge from inpatient to community mental health services: Study protocol clinical trial (SPIRIT Compliant).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32150057/",
+   "date": "2026-12-19",
+   "reason": "Trial protocol without results",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-32036517",
+   "title": "Experiences of Parachute NYC: An Integration of Open Dialogue and Intentional Peer Support.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32036517/",
+   "date": "2026-12-19",
+   "reason": "Qualitative experiences of Parachute NYC",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31538488",
+   "title": "Effectiveness of a peer support intervention for antenatal depression: a feasibility study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31538488/",
+   "date": "2026-12-19",
+   "reason": "Small feasibility study of antenatal peer support",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31111648",
+   "title": "\"Catching your tail and firefighting\": The impact of staffing levels on restraint minimization efforts.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31111648/",
+   "date": "2026-12-19",
+   "reason": "Qualitative study on staffing and restraint; no measured outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-31009823",
+   "title": "Minimising the use of physical restraint in acute mental health services: The outcome of a restraint reduction programme ('REsTRAIN YOURSELF').",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31009823/",
+   "date": "2026-12-19",
+   "reason": "UK adaptation of Six Core Strategies with controlled comparison and restraint rates; corroborates the 6CS item",
+   "outcome": "merged: same lesson as LIT-23771480",
+   "cid": "LIT-23771480"
+  },
+  {
+   "id": "lit-30761976",
+   "title": "The CORE service improvement programme for mental health crisis resolution teams: results from a cluster-randomised trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30761976/",
+   "date": "2026-12-19",
+   "reason": "Cluster RCT of fidelity-based CRT improvement; corroborates fidelity auditing item",
+   "outcome": "merged: same lesson as LIT-27905909",
+   "cid": "LIT-27905909"
+  },
+  {
+   "id": "lit-29765339",
+   "title": "Can \"Model Projects of Need-Adapted Care\" Reduce Involuntary Hospital Treatment and the Use of Coercive Measures?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29765339/",
+   "date": "2026-12-19",
+   "reason": "Mirror-image study of Berlin need-adapted care; total coercive interventions unchanged and design prone to regression to the mean",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29334876",
+   "title": "Three Nontraditional Approaches to Improving the Capacity, Accessibility, and Quality of Mental Health Services: An Overview.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29334876/",
+   "date": "2026-12-19",
+   "reason": "Overview essay",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-29122001",
+   "title": "Development of a peer-supported, self-management intervention for people following mental health crisis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29122001/",
+   "date": "2026-12-19",
+   "reason": "Intervention development, no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-28960739",
+   "title": "Outcomes of the Victorian Safewards trial in 13 wards: Impact on seclusion rates and fidelity measurement.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28960739/",
+   "date": "2026-12-19",
+   "reason": "Australian (Victorian) Safewards trial with comparison wards; strong local corroboration",
+   "outcome": "merged: same lesson as LIT-26166187",
+   "cid": "LIT-26166187"
+  },
+  {
+   "id": "lit-28503194",
+   "title": "What are effective strategies for implementing trauma-informed care in youth inpatient psychiatric and residential treatment settings? A realist systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28503194/",
+   "date": "2026-12-19",
+   "reason": "Realist review of TIC implementation in youth units; no outcome figures",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-27199281",
+   "title": "How can mental health and faith-based practitioners work together? A case study of collaborative mental health in Gujarat, India.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27199281/",
+   "date": "2026-12-19",
+   "reason": "Case study of faith-based collaboration, India; no outcome",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26148737",
+   "title": "Recovery-based services in a psychiatric intensive care unit - the consumer perspective.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26148737/",
+   "date": "2026-12-19",
+   "reason": "Consumer perspectives in PICU; qualitative",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-26053530",
+   "title": "Self-initiated helping behaviors and recovery in severe mental illness: Implications for work, volunteerism, and peer support.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26053530/",
+   "date": "2026-12-19",
+   "reason": "Helping behaviours and recovery; correlational",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-24292685",
+   "title": "Multisite study of an evidence-based practice to reduce seclusion and restraint in psychiatric inpatient facilities.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24292685/",
+   "date": "2026-12-19",
+   "reason": "43-facility US multisite 6CS implementation with fidelity tracking; corroborates 6CS",
+   "outcome": "merged: same lesson as LIT-23771480",
+   "cid": "LIT-23771480"
+  },
+  {
+   "id": "lit-24010414",
+   "title": "Frequency, characteristics, and correlates of pain in a pilot study of colorectal cancer survivors 1-10 years post-treatment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24010414/",
+   "date": "2026-12-19",
+   "reason": "Pain in colorectal cancer survivors; outside scope",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-23205206",
+   "title": "Reflection in a museum setting: the personal responses tour.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23205206/",
+   "date": "2026-12-19",
+   "reason": "Museum reflection tour; outside scope",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22592673",
+   "title": "Crisis intervention for people with severe mental illnesses.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22592673/",
+   "date": "2026-12-19",
+   "reason": "Cochrane review of crisis intervention vs standard care; corroborates home treatment averting admission",
+   "outcome": "merged: same lesson as LIT-16103032",
+   "cid": "LIT-16103032"
+  },
+  {
+   "id": "lit-22591851",
+   "title": "Psychiatric in-patient care and suicide in England, 1997 to 2008: a longitudinal study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22591851/",
+   "date": "2026-12-19",
+   "reason": "NCISH inpatient suicide trends; descriptive, no specific change to copy",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-22250959",
+   "title": "Crisis resolution teams in the UK and elsewhere.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22250959/",
+   "date": "2026-12-19",
+   "reason": "Narrative review of crisis resolution teams; covered by existing items",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-20650373",
+   "title": "The practice of seclusion and time-out on English acute psychiatric wards: the City-128 Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20650373/",
+   "date": "2026-12-19",
+   "reason": "Cross-sectional seclusion correlates; no intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19461516",
+   "title": "Alternatives to admission for children and adolescents: providing intensive mental healthcare services at home and in communities: what works?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19461516/",
+   "date": "2026-12-19",
+   "reason": "Narrative review of youth admission alternatives",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-19378700",
+   "title": "Economic evaluation of a crisis resolution service: a randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19378700/",
+   "date": "2026-12-19",
+   "reason": "RCT economic evaluation showing CRT cost-effective via fewer bed days; corroborates",
+   "outcome": "merged: same lesson as LIT-16103032",
+   "cid": "LIT-16103032"
+  },
+  {
+   "id": "lit-17910756",
+   "title": "An investigation of factors associated with psychiatric hospital admission despite the presence of crisis resolution teams.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17910756/",
+   "date": "2026-12-19",
+   "reason": "Predictors of admission despite CRT; descriptive",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0195",
+   "title": "Prevention of Future Deaths report 2024-0195 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/axel-price-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Transition from CAMHS to adult services; concern is about national guidance, no specific action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0191",
+   "title": "Prevention of Future Deaths report 2024-0191 (Somerset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cariss-stone-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Two concrete ward-practice lessons: staff did not understand the observation level, and observers did not carry ligature cutters on a ward with frequent ligature use",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0191"
+  },
+  {
+   "id": "pfd-2024-0190",
+   "title": "Prevention of Future Deaths report 2024-0190 (Manchester North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carole-mather-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Executive capacity in alcohol dependence; corroborates assessing executive function in capacity",
+   "outcome": "merged: same lesson as PFD-2025-0178",
+   "cid": "PFD-2025-0178"
+  },
+  {
+   "id": "pfd-2024-0189",
+   "title": "Prevention of Future Deaths report 2024-0189 (London Inner South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-delaney-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Further propranolol overdose death; GPs and CMHT unaware of lethality",
+   "outcome": "merged: same lesson as PFD-2026-0156",
+   "cid": "PFD-2026-0156"
+  },
+  {
+   "id": "pfd-2024-0188",
+   "title": "Prevention of Future Deaths report 2024-0188 (Suffolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-templeton-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Distinct risk-formulation lesson: prolonged food and fluid refusal in a detained patient as suicidal action raising risk of other methods",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0188"
+  },
+  {
+   "id": "pfd-2024-0184",
+   "title": "Prevention of Future Deaths report 2024-0184 (Suffolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ellen-woolnough-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Process concerns about crisis referral downgrade policy and incident investigation; too non-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0183",
+   "title": "Prevention of Future Deaths report 2024-0183 (Cornwall and the Isles of Scilly)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michaela-hall-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Local authority safeguarding and adult social care duties; not a mental health service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0174",
+   "title": "Prevention of Future Deaths report 2024-0174 (London West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-siirak-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Clear, copyable lesson: staff had never done an unannounced simulated emergency on the ward and the response to a collapse was chaotic",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0174"
+  },
+  {
+   "id": "pfd-2024-0171",
+   "title": "Prevention of Future Deaths report 2024-0171 (Shropshire, Telford and Wrekin)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martin-willis-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Prison ACCT observation failures; prison-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0170",
+   "title": "Prevention of Future Deaths report 2024-0170 (Berkshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-adams-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Generic discharge training concern; vague",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0168",
+   "title": "Prevention of Future Deaths report 2024-0168 (London East)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-kinzley-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Nursing home placement and capacity; general, no specific mental health action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0167",
+   "title": "Prevention of Future Deaths report 2024-0167 (Norfolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-sidle-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Crisis team concerns largely training and capacity generalities; triage-to-assessment time slip is a known access issue",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0163",
+   "title": "Prevention of Future Deaths report 2024-0163 (London Inner South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-cobain-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Specific system gap: risk-laden patient questionnaire after a cancelled appointment went unread; needs an alert route",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0163"
+  },
+  {
+   "id": "pfd-2024-0162",
+   "title": "Prevention of Future Deaths report 2024-0162 (East Sussex)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/finlay-finlayson-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Prison and GP IT interoperability; physical health and prison-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0160",
+   "title": "Prevention of Future Deaths report 2024-0160 (South Wales Central)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alan-davies-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Secure hospital to prison transfer, UK forensic structure; prison-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0155",
+   "title": "Prevention of Future Deaths report 2024-0155 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-harris-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Workforce and bed shortages; not actionable by a service",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0145",
+   "title": "Prevention of Future Deaths report 2024-0145 (London East)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sydney-piper-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Support worker supervision and homeless encampments; not a mental health service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0143",
+   "title": "Prevention of Future Deaths report 2024-0143 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tobias-mannering-jones-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Waiting lists and housing; national policy",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0136",
+   "title": "Prevention of Future Deaths report 2024-0136 (Birmingham and Solihull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacob-billington-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Prison release information sharing; prison-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0133",
+   "title": "Prevention of Future Deaths report 2024-0133 (Sunderland)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-brown-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Original-pack dispensing defeated weekly supply after prior overdoses; corroborates dispensing-interval item",
+   "outcome": "merged: same lesson as PFD-2025-0542",
+   "cid": "PFD-2025-0542"
+  },
+  {
+   "id": "pfd-2024-0130",
+   "title": "Prevention of Future Deaths report 2024-0130 (Suffolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-rayner-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Informal bed shortage; not actionable at service level",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0128",
+   "title": "Prevention of Future Deaths report 2024-0128 (London Inner West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/adrian-james-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Specific actionable gap: no follow-up when a remote therapy session in crisis was cut off; plus over-reliance on denial of intent",
+   "outcome": "accepted",
+   "cid": "PFD-2024-0128"
+  },
+  {
+   "id": "pfd-2024-0127",
+   "title": "Prevention of Future Deaths report 2024-0127 (Dorset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-collins-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Driving licence notification after mania; death was as a pedestrian and the lesson is regulatory, low transferability score",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0126",
+   "title": "Prevention of Future Deaths report 2024-0126 (Cheshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-singleton-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Prison medication compliance flagging; prison-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0125",
+   "title": "Prevention of Future Deaths report 2024-0125 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/vanessa-ford-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Railway infrastructure; not a mental health service lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0123",
+   "title": "Prevention of Future Deaths report 2024-0123 (Kent and Medway)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-keen-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Support worker not told risk or that discharge medicines were with the patient; corroborates telling accommodation staff what matters",
+   "outcome": "merged: same lesson as PFD-2025-0225",
+   "cid": "PFD-2025-0225"
+  },
+  {
+   "id": "pfd-2024-0118",
+   "title": "Prevention of Future Deaths report 2024-0118 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/meghan-chrismas-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Private-public information sharing and police control room; vague or police-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0117",
+   "title": "Prevention of Future Deaths report 2024-0117 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kenneth-baylis-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "General family involvement and risk assessment concerns; vague, covered by existing items",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0115",
+   "title": "Prevention of Future Deaths report 2024-0115 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniel-tucker-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Ward risk assessment culture; vague",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0114",
+   "title": "Prevention of Future Deaths report 2024-0114 (Bedfordshire and Luton)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sylvia-crowther-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Police bail procedure; police-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0104",
+   "title": "Prevention of Future Deaths report 2024-0104 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/larry-spriggs-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Listed concerns without specifics",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0102",
+   "title": "Prevention of Future Deaths report 2024-0102 (Yorkshire West Eastern)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-price-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "IPP sentence policy; UK justice-specific",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0101",
+   "title": "Prevention of Future Deaths report 2024-0101 (Staffordshire and Stoke-on-Trent)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jamie-pilkington-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Disclosed method research was not explored at assessment; corroborates asking about means research",
+   "outcome": "merged: same lesson as PFD-2025-0297",
+   "cid": "PFD-2025-0297"
+  },
+  {
+   "id": "pfd-2024-0100",
+   "title": "Prevention of Future Deaths report 2024-0100 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barbara-woodman-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Missed collateral from a partner while respecting non-consent; corroborates taking information without disclosing",
+   "outcome": "merged: same lesson as PFD-2025-0571",
+   "cid": "PFD-2025-0571"
+  },
+  {
+   "id": "pfd-2024-0098",
+   "title": "Prevention of Future Deaths report 2024-0098 (Gloucestershire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/severine-kelly-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Choking death: doctor had to leave patient to phone 999 and paramedics could not find the ward; corroborates emergency call and route item",
+   "outcome": "merged: same lesson as PFD-2024-0649",
+   "cid": "PFD-2024-0649"
+  },
+  {
+   "id": "pfd-2024-0097",
+   "title": "Prevention of Future Deaths report 2024-0097 (London Inner South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oliver-beswetherick-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Contact directories between neighbouring teams; low transferability given statewide QLD systems",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0093",
+   "title": "Prevention of Future Deaths report 2024-0093 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniel-bowen-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "University academic support; not mental health service",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0091",
+   "title": "Prevention of Future Deaths report 2024-0091 (West Sussex, Brighton and Hove)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-curry-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Physical history on admission; general and covered by physical health items",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0088",
+   "title": "Prevention of Future Deaths report 2024-0088 (Derby and Derbyshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sobhia-khan-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Restricted patient discharge by Ministry of Justice; UK forensic structure",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2024-0087",
+   "title": "Prevention of Future Deaths report 2024-0087 (London Inner West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/roberto-bettello-prevention-of-future-deaths-report/",
+   "date": "2026-12-19",
+   "reason": "Call handler identification practices and estate glazing; mixed, low transferability",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43198960",
+   "title": "Improving symptom scale completion in medical psychiatry: a quality improvement approach to automated pre-appointment dissemination.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198960/",
+   "date": "2026-12-19",
+   "reason": "QI with numbers: automated pre-appointment distribution of PHQ-9/GAD-7 beat education alone",
+   "outcome": "accepted",
+   "cid": "LIT-43198960"
+  },
+  {
+   "id": "lit-43194188",
+   "title": "Increase in active caseload following the implementation of a centralized demand-management platform in child and adolescent public mental health services in a French metropolitan area.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194188/",
+   "date": "2026-12-19",
+   "reason": "Descriptive caseload trends after CAMHS intake platform; no outcome beyond activity",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43192646",
+   "title": "Neural mechanisms underlying the therapeutic effects of right DLPFC-targeted cTBS in major depressive disorder: An exploratory resting-state fMRI study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192646/",
+   "date": "2026-12-19",
+   "reason": "Neuroimaging mechanism study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-43132835",
+   "title": "The psychotic complications of subcutaneous foslevodopa/foscarbidopa infusions - retrospective observational real-world data study including 198 patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132835/",
+   "date": "2026-12-19",
+   "reason": "Large real-world series: psychosis common on subcutaneous foslevodopa, strongly predicted by prior psychosis; actionable for CL and neuropsychiatry",
+   "outcome": "accepted",
+   "cid": "LIT-43132835"
+  },
+  {
+   "id": "lit-43058773",
+   "title": "Surface protein dynamics of neuron-derived extracellular vesicles track electroconvulsive therapy response in schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43058773/",
+   "date": "2026-12-19",
+   "reason": "Biomarker study",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42983564",
+   "title": "Implementing a new model of substance use care in British Columbia: healthcare staff experiences from the road to recovery initiative.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42983564/",
+   "date": "2026-12-19",
+   "reason": "Staff satisfaction survey of withdrawal unit; satisfaction-only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42934743",
+   "title": "Depressive symptoms worsen before combined vision and hearing impairment is first observed: a longitudinal trajectory study using CHARLS.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42934743/",
+   "date": "2026-12-19",
+   "reason": "Longitudinal cohort; no service change",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42827105",
+   "title": "Changes in resting-state functional connectivity between large-scale brain networks after an intensive arts intervention for adolescents with depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42827105/",
+   "date": "2026-12-19",
+   "reason": "Neuroimaging after arts intervention",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42815882",
+   "title": "The Effects of Artificial Intelligence in Quality Assessment of Outpatient Mental Health Services on Human Auditors.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42815882/",
+   "date": "2026-12-19",
+   "reason": "LLM-assisted documentation auditing; not a clinical mental health lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42783211",
+   "title": "Mental Health and Health-Related Behavioral Patterns Surrounding a Major International Sporting Event: An Observational Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42783211/",
+   "date": "2026-12-19",
+   "reason": "Observational population study around sporting event",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42675468",
+   "title": "Inhibitory neurotransmission in frontostriatal circuitry: implications for psychomotor and vegetative symptoms in depressive episodes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42675468/",
+   "date": "2026-12-19",
+   "reason": "Mechanistic review",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42651561",
+   "title": "Reappraisal of Mental Illness-Related Beliefs During Psychiatric Clinical Exposure: Perceived Dangerousness, Ruminative Thought Style, and Cognitive-Metacognitive Characteristics.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42651561/",
+   "date": "2026-12-19",
+   "reason": "Student attitude study",
+   "outcome": "screened out"
+  }
+ ],
+ "queue": [
   {
    "id": "lit-39262089",
    "source": "lit",
@@ -20295,16 +21231,6 @@
    "year": "2026",
    "journal": "Omega",
    "preview": "This study aims to explore the differences in prolonged grief (PDG), posttraumatic stress (PTSD), and depression symptoms (MDD) following the loss of a loved one before and after the COVID-19 pandemic. Using a cross-sectional design, 888 bereaved individuals were classified on different groups according to the cause of death. Results indicate that participants who experienced a loss during the pandemic, regardless of the cause, presented higher levels of prolonged grief, posttraumatic stress and depression when compared to those who lost a loved one before the pandemic. This study sheds light on the environmental influences (ex: the COVID-19 pandemic) on the grieving process, emphasizing the",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-39424138",
-   "source": "lit",
-   "title": "Guideline No. 454: Identification and Treatment of Perinatal Mood and Anxiety Disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/39424138/",
-   "year": "2024",
-   "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
-   "preview": "Objective To help perinatal health care providers identify and assist pregnant and postpartum patients with perinatal mental illness, specifically perinatal mood and anxiety disorders. Areas of focus include risk factors and identification, screening, treatment, and referral. Target population All individuals who are pregnant or in the first year postpartum. Outcomes Open dialogue and evidence-informed care for perinatal mood and anxiety disorders, including competency for identification, screening, treatment, and referral, which will lead to improvements in patient care. Benefits, harms, and costs Pregnant and postpartum individuals with untreated perinatal mental illness, including mood an",
    "harvested": "2026-12-17"
   },
   {
@@ -20638,16 +21564,6 @@
    "harvested": "2026-12-14"
   },
   {
-   "id": "lit-41686246",
-   "source": "lit",
-   "title": "[de:)press®: How expectations shape treatment satisfaction? : Observation of an app-based cognitive control training as an add-on therapy for people with depression].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41686246/",
-   "year": "2026",
-   "journal": "Der Nervenarzt",
-   "preview": "Background Digital interventions such as de:)press®, a cognitive control training, increasingly supplement standard depression treatment. Psychological factors, such as treatment expectation (TE), gain importance as they can influence user satisfaction (US). Method In a randomized controlled trial, the relationship between TE and US was examined in 58 individuals with unipolar depression. The intervention group used de:)press® for 6 weeks. The factors TE (T1), US and usage frequency (UF; T2) were assessed via questionnaires and app data. Mediation and moderation analyses were conducted. Results The TE had a significant direct effect on US, which was not mediated by UF. No moderating effect o",
-   "harvested": "2026-12-17"
-  },
-  {
    "id": "lit-41690355",
    "source": "lit",
    "title": "A Common Network of Emotional Processing Recovery Across Four Psychiatric Disorders.",
@@ -20655,16 +21571,6 @@
    "year": "2026",
    "journal": "Biological psychiatry",
    "preview": "Background Abnormal emotional processing serves as a common deficit across psychiatric disorders and is a primary target of pharmacotherapy. However, the neuroimaging findings underlying emotion processing recovery (EPR) are heterogeneous, hampering the development of new therapies. Methods Here, we reviewed neuroimaging studies of pharmacotherapy in psychiatric disorders, focusing on brain activation associated with pharmacotherapy-induced EPR. Using a novel therapeutic network mapping approach with a functional connectome dataset (N = 652), we tested whether the identified brain activations could be reconciled into a common brain network. We also collected longitudinal functional magnetic ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-41699293",
-   "source": "lit",
-   "title": "[The psychiatric care situation of mentally ill offenders in prison-Results of a survey of the DGPPN].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41699293/",
-   "year": "2026",
-   "journal": "Der Nervenarzt",
-   "preview": "Background and objective In 2023 a total of 57,776 people were imprisoned in German correctional facilities (JVA). According to international studies 50-75% of prison inmates suffer from mental disorders; however, so far there are no well-founded data on the psychiatric psychotherapeutic care situation in German prisons. The survey of the German Society of Psychiatry and Psychotherapy, Psychosomatics and Neurology (DGPPN) is intended to provide an initial insight into the specific service provision. Material and methods The online survey was designed as a unique cross-sectional survey. A task force (TF) of the DGPPN developed a questionnaire with 12 topics and 85 items. To reflect the situat",
    "harvested": "2026-12-17"
   },
   {
@@ -20716,16 +21622,6 @@
    "journal": "Health information science and systems",
    "preview": "Depression is a mental disorder that negatively affects many people worldwide. The traditional method to help diagnose depression is through questionnaires, and better diagnoses can be obtained by consulting psychiatrists. Because the methods are time-consuming, researchers search for a way to efficiently and effectively diagnose depression before it is too late. Social media data is then utilized for detecting depression since people tend to express their feelings on social media. Different deep learning methods have been proposed for detecting depression on social media. However, the explainability regarding the classification result is limited to identifying negative emotions from the wor",
    "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-41893898",
-   "source": "lit",
-   "title": "[Prognostic value of pressure pain thresholds for the therapeutic success of a combined strength endurance training in patients with knee osteoarthritis].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41893898/",
-   "year": "2026",
-   "journal": "Schmerz (Berlin, Germany)",
-   "preview": "Physical training is one of the noninvasive cornerstones of symptomatic treatment for knee osteoarthritis recognized by many medical societies; however, there are also patients who do not benefit from it or whose condition worsens. In recent years, quantitative sensory testing (QST) has come into focus as a prognostic factor for determining the best treatment method for each individual. In the present study, the pressure pain threshold and the conditioned pressure pain modulation were measured before and after an 8‑week training intervention in 72 patients (43 women, 29 men; age: 61.7 ± 8.9 years, height 172 ± 9.7 cm, weight: 93.2 ± 19.3 kg, body mass index, BMI: 31.5 + 6.2 kg × m -2 ) with ",
-   "harvested": "2026-12-17"
   },
   {
    "id": "lit-41902362",
@@ -21278,16 +22174,6 @@
    "harvested": "2026-12-17"
   },
   {
-   "id": "lit-42651561",
-   "source": "lit",
-   "title": "Reappraisal of Mental Illness-Related Beliefs During Psychiatric Clinical Exposure: Perceived Dangerousness, Ruminative Thought Style, and Cognitive-Metacognitive Characteristics.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42651561/",
-   "year": "2026",
-   "journal": "Behavioral sciences (Basel, Switzerland)",
-   "preview": "Stigma-related beliefs toward mental illness may change during psychiatric clinical exposure, but individual differences in this process remain insufficiently understood. This single-center observational pre-post study examined observed changes in mental illness-related beliefs among 185 medical interns who completed an approximately 30-day psychiatry clerkship between May 2025 and May 2026, with perceived dangerousness defined as the primary outcome. Beliefs were assessed before and after the exposure period using the Beliefs Toward Mental Illness Scale. Associations between baseline cognitive-metacognitive characteristics and observed change were evaluated using paired comparisons, linear ",
-   "harvested": "2026-12-17"
-  },
-  {
    "id": "lit-42658127",
    "source": "lit",
    "title": "Intraoperative Dexmedetomidine Administration to Reduce Emergence Delirium and Narcotic Use in Pediatric Dental Patients.",
@@ -21296,16 +22182,6 @@
    "journal": "Journal of perianesthesia nursing : official journal of the American Society of PeriAnesthesia Nurses",
    "preview": "Purpose This article describes methods of reducing emergence delirium, and subsequently narcotic administration, in the post-anesthesia care unit (PACU) using an intraoperative dexmedetomidine bolus and evidence-based education bundles. Design Quality improvement (QI) project including retrospective data analysis and evidence-based education bundle intervention. Methods Compared the administration of narcotics to pediatric dental patients pre- and post-intervention of intraoperative dexmedetomidine bolus and presentation of evidence-based education bundles to PACU nurses and certified registered nurse anesthetists (CRNAs). Findings The intervention of evidence-based education bundles and int",
    "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42675468",
-   "source": "lit",
-   "title": "Inhibitory neurotransmission in frontostriatal circuitry: implications for psychomotor and vegetative symptoms in depressive episodes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42675468/",
-   "year": "2026",
-   "journal": "BMC psychiatry",
-   "preview": "Background Gamma-aminobutyric acid (GABA) dysfunction has been implicated in depression, although research findings remain inconsistent. This may indicate that distinct biological mechanisms underlie different symptom profiles in depressive episodes. Altered GABA function might be especially relevant in cases characterised by psychomotor retardation and vegetative symptoms, which are prominent in melancholia. This study aimed to investigate if such melancholic features are related to GABA levels or GABA A -receptor availability. Methods This was a secondary analysis of data obtained from a randomised controlled trial. Forty-two patients with either bipolar or unipolar depression were assesse",
-   "harvested": "2026-12-17"
   },
   {
    "id": "lit-42686996",
@@ -21358,86 +22234,6 @@
    "harvested": "2026-12-16"
   },
   {
-   "id": "lit-42763323",
-   "source": "lit",
-   "title": "[Psychocardiology-When cardiac rhythm meets psychological experience : Why cardiac arrhythmias elicit a psychological response].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42763323/",
-   "year": "2026",
-   "journal": "Herzschrittmachertherapie & Elektrophysiologie",
-   "preview": "Psychocardiology connects the biological reality of cardiovacular diseases with the subjective experience of the patient. In cases of cardiac arrhythmias, this relationship is particularly evident: cardiac arrhythmias are measurable electrophysiological events but they are also subjectively perceived, emotionally evaluated and embedded in a patient's biography. The objective burden of arrhythmia does not always correlate with the degree of subjective suffering. Although modern electrophysiology provides highly differentiated diagnostic and interventional treatment options, the question of the individual experience of illness often remains secondary. This article discusses cardiac arrhythmias",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42783211",
-   "source": "lit",
-   "title": "Mental Health and Health-Related Behavioral Patterns Surrounding a Major International Sporting Event: An Observational Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42783211/",
-   "year": "2026",
-   "journal": "Diseases (Basel, Switzerland)",
-   "preview": "Background/objectives Acute collective emotional events may coincide with variation across multiple dimensions of mental health and health-related behaviors. This study compared mental health outcomes and recent alcohol consumption between assessments conducted before and after a major international sporting event and explored factors associated with psychological and behavioral outcomes among young adults. Methods An observational study was conducted among 146 adult students in western Mexico who participated in assessments surrounding the 2026 FIFA World Cup match between Mexico and England. Assessments were conducted approximately 10 h before kick-off and 11 h after completion of the matc",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42815882",
-   "source": "lit",
-   "title": "The Effects of Artificial Intelligence in Quality Assessment of Outpatient Mental Health Services on Human Auditors.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42815882/",
-   "year": "2026",
-   "journal": "Applied clinical informatics",
-   "preview": "Background The use of large language model (LLM)-based artificial intelligence (AI) to assess the quality of outpatient mental health documentation represents an understudied application. Critical questions remain about the effects of exposing human auditors to AI-generated recommendations on auditor efficiency, agreement, and patterns of decision-making. Objectives The objective of this study is to examine how exposure to LLM-generated quality assessments influences auditor performance during reviews of documents of outpatient mental health intake sessions. Methods We conducted a pre-post observational evaluation of 10 trained human auditors who reviewed outpatient mental health intake note",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42827105",
-   "source": "lit",
-   "title": "Changes in resting-state functional connectivity between large-scale brain networks after an intensive arts intervention for adolescents with depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42827105/",
-   "year": "2026",
-   "journal": "Translational psychiatry",
-   "preview": "Emerging data support the benefits of creative arts interventions for addressing depression in adolescents, but the neural mechanisms are poorly understood. This study examined changes in connectivity among large-scale brain networks implicated in both depression and creativity, before and after an arts intervention for adolescents with depression. Thirty-nine adolescents with depression completed resting-state functional magnetic resonance imaging scans before and after completing a two-week arts intervention called Creativity Camp. To approximate a \"waitlist\" control, half the sample also completed scanning 2 weeks before camp. Using a graph theory approach, we calculated the strength of c",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42841968",
-   "source": "lit",
-   "title": "[Mental health-An underestimated problem? : Psychological burden in transitional care: recommendations for rheumatological practice].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42841968/",
-   "year": "2026",
-   "journal": "Zeitschrift fur Rheumatologie",
-   "preview": "Background The transition of patients from pediatric to adult rheumatology represents a psychosocial process that extends beyond a mere transfer of care. Adolescents and young adults are in a particularly vulnerable developmental phase characterized by substantial disease-related and developmental challenges. Mental health has a major impact on disease outcomes, treatment adherence, self-management, and the overall success of transition. At the same time, this life stage is associated with an increased risk of psychological distress and mental disorders. Objective This article aims to highlight the importance of mental health in rheumatological transitional care and to derive practical recom",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42869049",
-   "source": "lit",
-   "title": "[Medical indication for abortion based on psychological distress - Gaps in professional expertise and healthcare provision: A qualitative interview study with physicians].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42869049/",
-   "year": "2026",
-   "journal": "Psychiatrische Praxis",
-   "preview": "Aim In Germany, abortion after 12 weeks is only permissible based on a medical indication. The study explores how physicians evaluate this indication in cases of psychological distress without foetal diagnoses. Method 17 semi-structured interviews with physicians were conducted and analysed using qualitative content analysis. Results Participants reported psychological distress due to unintended pregnancies in the context of mental illness, social difficulties, and sexualised violence. They described substantial legal and clinical uncertainties regarding the medical indication, as well as unclear responsibilities between gynaecology and psychiatry. Considerable access barriers were reported.",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42886267",
-   "source": "lit",
-   "title": "[Long-term outcomes after ankle fracture-Where do we stand?]",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42886267/",
-   "year": "2026",
-   "journal": "Unfallchirurgie (Heidelberg, Germany)",
-   "preview": "With an incidence of approximately 74 per 100,000 people per year, ankle fractures are among the most frequent fractures in adults and are considered a major cause of posttraumatic ankle osteoarthritis. Reliable long-term data (≥ 10 years) are scarce. The aim of this study was to review the existing literature regarding long-term treatment outcomes following surgical management of ankle fractures. A narrative literature review was conducted. Studies were identified that reported on the treatment outcomes of surgically managed ankle fractures with a follow-up period of at least 10 years. A total of 20 studies with a mean follow-up period of 12.9 years were identified. On average the long-term",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42918865",
-   "source": "lit",
-   "title": "[Artificial intelligence in the early detection of psychotic disorders: opportunities and limitations of clinical implementation].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42918865/",
-   "year": "2026",
-   "journal": "Der Nervenarzt",
-   "preview": "Early detection of psychotic disorders is complicated by nonspecific symptoms, heterogeneous trajectories and the limited ability of established clinical instruments to generate accurate individual-level predictions. Data-driven artificial intelligence can integrate complex clinical and biological data and achieves moderate to good predictive performance, which often declines on external validation. Despite substantial methodological advances, a marked translational gap between model development and clinical application persists, mainly due to limited generalizability as well as practical, ethical and regulatory requirements. Artificial intelligence can complement clinical expertise and faci",
-   "harvested": "2026-12-17"
-  },
-  {
    "id": "lit-42928679",
    "source": "lit",
    "title": "Effects of Information-Motivation-Behavioural Skills Model-Based Exercise and Mindfulness-Based Stress Reduction on Chronic Obstructive Pulmonary Disease with Anxiety and Depression.",
@@ -21468,16 +22264,6 @@
    "harvested": "2026-12-13"
   },
   {
-   "id": "lit-42934743",
-   "source": "lit",
-   "title": "Depressive symptoms worsen before combined vision and hearing impairment is first observed: a longitudinal trajectory study using CHARLS.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42934743/",
-   "year": "2026",
-   "journal": "BMC psychology",
-   "preview": "Background Combined vision and hearing impairment, referred to as dual sensory impairment (DSI), has been associated with depressive symptoms, but it remains unclear whether depressive symptoms worsen mainly after DSI is first observed or whether worsening is already evident beforehand. Methods We used data from the China Health and Retirement Longitudinal Study (CHARLS) from 2011 to 2020. A total of 5,210 middle-aged and older adults who were free of DSI and significant depressive symptoms at baseline were included. Depressive symptoms were assessed using the 10-item Center for Epidemiologic Studies Depression Scale (CESD-10). Piecewise linear mixed-effects models were used to examine depre",
-   "harvested": "2026-12-17"
-  },
-  {
    "id": "lit-42947462",
    "source": "lit",
    "title": "Mental health service utilisation following reform among Arab, Ultra-Orthodox Jewish and general populations in Israel.",
@@ -21486,546 +22272,6 @@
    "journal": "BJPsych open",
    "preview": "Background Israel's 2015 mental health reform transferred responsibility for mental health services from the government to community health maintenance organisations (HMOs), aiming to improve accessibility and equity and reduce stigma. However, its implications for different populations remain significantly underresearched. Aims To examine trends in mental health service utilisation and psychiatric medication issue rates among Arab and Ultra-Orthodox Jewish populations before and after the 2015 mental health reform. Method A retrospective cohort study using data from Israel's four HMOs (2012-2019), including all individuals with mental/behavioural disorder diagnosis, psychiatric medication o",
    "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42973022",
-   "source": "lit",
-   "title": "[Expert consensus on multidisciplinary sequential diagnosis and treatment of sleep-disordered breathing in children].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42973022/",
-   "year": "2026",
-   "journal": "Lin chuang er bi yan hou tou jing wai ke za zhi = Journal of clinical otorhinolaryngology head and neck surgery",
-   "preview": "Sleep-disordered breathing（SDB） has a relatively high prevalence in children, and its pathogenesis is complex, involving interdisciplinary issues. Among its subtypes, obstructive sleep apnea （OSA） is the most common, accounting for approximately 90% of cases. Untreated SDB can impair growth and development, cognitive function, and cardiovascular health in affected children. At present, its diagnosis and treatment remain constrained by inadequate multidisciplinary collaboration, single-dimensional assessment, fragmented care, and the lack of a sequential care concept. This consensus was jointly developed by a multidisciplinary panel of experts in otorhinolaryngology-head and neck surgery, ort",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42976888",
-   "source": "lit",
-   "title": "[A brief cognitive-behavioral intervention program for telemedical application in Post-COVID-19 syndrome].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42976888/",
-   "year": "2026",
-   "journal": "Psychotherapie, Psychosomatik, medizinische Psychologie",
-   "preview": "Abstract Due to the high prevalence of psychiatric symptoms among post-COVID patients, there is a clear need for low-threshold psychiatric differential diagnostics and co-treatment. Based on clinical experience with day-clinic and inpatient Post-COVID patients presenting with relevant psychiatric symptoms - such as depressive or anxious affect - Jena University Hospital developed a short-term behavioral therapy intervention for individual settings. This program focuses on psychoeducation, improving coping strategies, and enhancing resource management. The psychotherapeutic manual developed for this purpose is currently being implemented and evaluated via video consultations as part of a thre",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42983564",
-   "source": "lit",
-   "title": "Implementing a new model of substance use care in British Columbia: healthcare staff experiences from the road to recovery initiative.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42983564/",
-   "year": "2026",
-   "journal": "Addiction science & clinical practice",
-   "preview": "Background To address the increasingly potent unregulated drug supply and the complex withdrawal syndromes that accompany it, a hospital-based withdrawal management unit was launched in September 2023 as part of Vancouver, Canada's Road to Recovery (R2R) initiative. This study explores healthcare staff experiences working within the new unit to identify opportunities to improve clinical service delivery and working conditions. Methods This study employed a mixed method design. Between May and July 2024, R2R healthcare staff were invited to complete a cross-sectional survey to characterize their experiences working in a new hospital-based withdrawal management unit. A purposive sample of heal",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42993248",
-   "source": "lit",
-   "title": "[Profile of everyday companionship : Everyday companionship as a support service for family caregivers: characteristics and activities of everyday companions in Bavaria].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42993248/",
-   "year": "2026",
-   "journal": "Zeitschrift fur Gerontologie und Geriatrie",
-   "preview": "Background In Germany, most care-dependent older adults (PB) receive care at home. Low-threshold services supporting them and the family caregivers can be funded as everyday support services (Alltagsunterstützende Angebote, AUA) under the German Social Code XI (SGB XI). Everyday companionship is one form of AUA aimed at maintaining independence among PB and reducing social isolation. Despite its growing relevance in home-based care, little is known about the characteristics of everyday companions (AB) and the activities they undertake. Objective To explore the characteristics of AB and describe the activities they undertake as part of everyday companionship. Methods An online survey was cond",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43058773",
-   "source": "lit",
-   "title": "Surface protein dynamics of neuron-derived extracellular vesicles track electroconvulsive therapy response in schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43058773/",
-   "year": "2026",
-   "journal": "BMC medicine",
-   "preview": "Background Electroconvulsive therapy (ECT) is effective for treatment-resistant schizophrenia (SCZ), but its neurobiological mechanism remains unclear. We profiled plasma extracellular vesicles (EVs) and L1CAM⁺ EVs in schizophrenia patients and controls before and after ECT to identify EV signatures of ECT response. Methods In a discovery cohort (30 SCZ, 15 controls), we used single-EV proximity barcoding assays to profile EV surface proteins at baseline and after 6 ECT sessions. A validation cohort (50 SCZ, 50 controls) was analyzed by EV-Array, and protein changes were correlated with clinical response (PANSS). Results Baseline total EV (tEV) counts were higher in patients than controls, a",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43132835",
-   "source": "lit",
-   "title": "The psychotic complications of subcutaneous foslevodopa/foscarbidopa infusions - retrospective observational real-world data study including 198 patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43132835/",
-   "year": "2026",
-   "journal": "NPJ Parkinson's disease",
-   "preview": "Continuous foslevodopa/foscarbidopa subcutaneous infusion (LDp/CDp) is a new therapeutic option for advanced Parkinson's disease (PD). The treatment is effective, but might be associated with psychotic symptoms (PS). The aim of the study was to assess the prevalence and factors associated with PS during LDp/CDp therapy, defined as delusions and formed hallucinations with or without preserved insight. A retrospective chart review was performed in 6 tertiary movement disorders centers in Poland, and 198 patients were included. Demographic data, PD course, MDS-UPDRS p.III OFF, and treatment before and after LDp/CDp initiation were recorded. Fifty-seven (28.8%) patients developed PS, leading to ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43184422",
-   "source": "lit",
-   "title": "Elder Abuse and Psychological Distress among Older Adults in the Rural Field Practice Area of a Tertiary Care Hospital in Chengalpattu, Tamil Nadu: A Community-based Cross-sectional Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43184422/",
-   "year": "2026",
-   "journal": "Annals of African medicine",
-   "preview": "Background Elder abuse is increasingly recognized as a major public health issue affecting the health and well-being of older adults. In India, demographic changes, increased life expectancy, and shifting family structures have increased vulnerability among older adults, particularly in rural areas. Elder abuse is closely linked with adverse health outcomes and psychological distress. Objectives The objective of this study was to assess the association between elder abuse and psychological distress among older adults in the rural field practice area of a tertiary care hospital in Chengalpattu, Tamil Nadu. Methods A community-based cross-sectional study was conducted among 308 elderly individ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43184737",
-   "source": "lit",
-   "title": "[Identification of risk factors for the use of coercive measures in psychiatric hospitals].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43184737/",
-   "year": "2026",
-   "journal": "Der Nervenarzt",
-   "preview": "Background In psychiatric treatment hospitals the majority of patients are voluntarily treated; however, for patients with self-endangerment or danger to others involuntary forms of treatment and sometimes also the use of coercive measures are necessary. The aim of this study was to investigate if risk factors for the use of coercive measures can be identified in order to further reduce the use of coercive measures. Methods A total of 93,372 treatment cases from the years 2020-2023 were retrospectively evaluated. Treatment cases with at least one coercive measure were classified into quintiles according to the frequency to examine differences in sociodemographic and clinical characteristics.",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43192646",
-   "source": "lit",
-   "title": "Neural mechanisms underlying the therapeutic effects of right DLPFC-targeted cTBS in major depressive disorder: An exploratory resting-state fMRI study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43192646/",
-   "year": "2026",
-   "journal": "Journal of affective disorders",
-   "preview": "The therapeutic mechanisms of transcranial magnetic stimulation in major depressive disorder (MDD) remain largely elusive, particularly for right dorsolateral prefrontal cortex (DLPFC) targeting. This exploratory analysis within a randomized sham-controlled trial addressed this gap. Seventy MDD patients received active or sham continuous theta burst stimulation (cTBS) over the right DLPFC for two weeks. Resting-state fMRI and Hamilton Depression Rating Scale (HAMD) assessments were acquired before and after treatment. Finally, 59 patients were analyzed. Amplitude of low frequency fluctuations (ALFF) maps were computed, and ΔALFF was derived to capture treatment-related changes. A regression ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43194188",
-   "source": "lit",
-   "title": "Increase in active caseload following the implementation of a centralized demand-management platform in child and adolescent public mental health services in a French metropolitan area.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43194188/",
-   "year": "2026",
-   "journal": "Child and adolescent psychiatry and mental health",
-   "preview": "Background Child and adolescent psychiatry faces persistent challenges in meeting demand and providing timely access to care. Following the COVID-19 pandemic, many health systems sought to reorganize the management of increasing first referrals to child and adolescent mental health services (CAMHS). In this context, a centralized intake platform (POP) was implemented in one of the largest French metropolitan areas. This study describes the development and functioning of POP and presents preliminary findings on trends in annual active caseloads following its implementation. Methods The study consisted of two components: (1) the iterative development of the POP logic model and (2) a descriptiv",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43197206",
-   "source": "lit",
-   "title": "[Physical and psychosocial consequences of chronic ocular disorders in adulthood].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43197206/",
-   "year": "2026",
-   "journal": "Die Ophthalmologie",
-   "preview": "Chronic eye disorders are associated with a severe and permanent burden for patients, their caregivers and society extending far beyond ophthalmological diagnostics and treatment. Evaluation of the necessity of a multidisciplinary treatment approach for chronic eye disorders. A literature search on the chronic eye disorders strabismus, amblyopia, essential blepharospasm, thyroid eye disease, dry eye disease, corneal dystrophy, open-angle glaucoma, uveitis, age-related macular degeneration, diabetic retinopathy and hereditary retinal dystrophy was performed with a focus on quality of life, physical and psychosocial impact. Chronic eye disorders are associated with multiple physical and psycho",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43198960",
-   "source": "lit",
-   "title": "Improving symptom scale completion in medical psychiatry: a quality improvement approach to automated pre-appointment dissemination.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43198960/",
-   "year": "2026",
-   "journal": "BMJ open quality",
-   "preview": "A multidisciplinary medical psychiatry clinic is applying a quality improvement approach to implement the Patient Health Questionnaire-9 (PHQ-9) and the Generalised Anxiety Disorder 7-item (GAD-7) to assess for depressive and anxiety symptoms. We aimed to achieve 50% completion among all new patients assessed within 18 months. Phase 1 comprised a chart review (June 2023-February 2024) and semi-structured interviews with psychiatrists, nursing, social work and administrative staff (n=11). These informed two Plan Do Study Act (PDSA) cycles (Phase 2) focusing on clinician education (PDSA 1) and automated digital distribution (PDSA 2). The primary outcome measure was monthly completion of scales",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43199206",
-   "source": "lit",
-   "title": "[Expert consensus on the diagnosis and treatment of systemic lupus erythematosus comorbid with depressive disorder (2026)].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43199206/",
-   "year": "2026",
-   "journal": "Zhonghua nei ke za zhi",
-   "preview": "Systemic lupus erythematosus (SLE) co-occurring with depressive disorder is highly prevalent. This comorbidity can exacerbate SLE disease activity, diminish treatment adherence, increase management complexity, and severely compromise patients'quality of life and prognosis. The Neuropsychiatric disorders in Rheumatic Diseases Study Group, Committee of Rheumatology and Immunology, Cross-Straits Medicine Exchange Association and The Brain-Computer Integration Group on Rheumatic and Immunologic Diseases, Rheumatology and Immunology Physicians Branch of the Chinese Medical Doctor Association convened experts in rheumatology and immunology, psychiatry, neurology, and methodology to improve the dia",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-43200745",
-   "source": "lit",
-   "title": "[Negative impact of sleep disturbance on physical and mental health in patients with fibromyalgia syndrome: Mediating role of perceived stress and fatigue].",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43200745/",
-   "year": "2026",
-   "journal": "Beijing da xue xue bao. Yi xue ban = Journal of Peking University. Health sciences",
-   "preview": "To explore the interrelationships among core non-pain symptoms (sleep distur-bance, high perceived stress, and fatigue) in patients with fibromyalgia syndrome (FMS) and their effects on patients' physical and mental health, and to identify key functional links to guide treatment strategies. A cross-sectional survey research method was employed to assess sleep disturbance, perceived stress, fatigue, pain intensity, mental health, and physical health in 322 FMS patients using the Pittsburgh Sleep Quality Index (PSQI), Perceived Stress Scale (PSS), Multidimensional Fatigue Inventory (MFI), Visual Analog Scale (VAS) for pain, and the 36 item short-form health survey (SF-36). After adjusting for ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0087",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0087 (London Inner West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/roberto-bettello-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. That CNWL failed in its duty of candour in relation to provision of evidence in this case.\n\n2. That the evidence given by the SPA witnesses was at times not credible.\n\n3. That SPA call handlers were not sufficiently trained in how to identify patients by using computer searches and by not seeking information appropriately for example by using the international phonetic alphabet and using the word for the month in a person’s date of birth.\n\n4. That police officers may need reminding to use the phonetic alphabet and using the word for the month in a person’s date of birth.\n\n5. That CNWL were and may still be unaware that CNWL staff operate outside policy.\n\n6. That the psychiatric liaison nu",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0088",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0088 (Derby and Derbyshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sobhia-khan-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "a. Scrutiny of s.41 MHA 1983 cases by the Mental Health Tribunal. In this case [REDACTED] was discharged by the Ministry of Justice (MoJ) following the receipt of reports from Cygnet Hospital which were inadequate and misrepresented the progress he had made and the risk that he posed. Nonetheless there were indicators which should have led the MoJ to question whether this case should have been referred to a Mental Health Tribunal, such as [REDACTED] minimising his culpability for his previous offending. The offences against his former wife were of the utmost gravity, particularly in the context of his behaviour during the marriage that she later disclosed. This indicated a risk of such a lev",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0091",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0091 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-curry-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) It is nationally acknowledged that there are a growing number of patients in both acute and psychiatric hospitals and prisoners who have substantial mental health and physical problems. This is particularly the case in view of the ageing hospital and prison population. It is therefore incumbent upon those caring for such people to ensure that they have full mental and physical past medical histories.\n\nIn this particular case at inquest, I accepted that the deceased’s sister had informed the triaging and admitting staff at the psychiatric hospital of the fact that he was being seen by the cardiologist and was suffering with heart problems (i.e. palpitations). No note was made of this in M",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0093",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0093 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniel-bowen-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) Academic advisor – Better use should be made of the person in this post for each school. There was a wasted opportunity for the academic advisor to be involved in face to face meetings with [name] and help him when he was struggling to get his work in on time and to deal with his academic pressures. In the circumstances I heard that if work was late a penalty would be imposed. This seems ridiculous; why hit a man when he is already down?\n(2) With regard to communication – this appeared to be deeply flawed amongst the huge number of university departments and units. The health clinic incorporating amongst other things a pharmacy and the counselling service, was excellent offering free acc",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0097",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0097 (London Inner South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oliver-beswetherick-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) It became evidence during the inquest that CMHT/ Crisis teams do not have contact details of:\n(i) Psychiatric liaison nurse services in neighbouring (out of their locality) boroughs based in Accident & Emergency departments, or details of\n(ii) CMHT/ crisis teams in neighbouring boroughs.\n\nSuch contact could provide for direct referral, contact and passing on of knowledge of cases between neighbouring organisations, especially when individuals have already been assessed and asked to attend for a face-to-face consultation. Otherwise, those individuals who seek help, may have to revisit the same process of being interviewed on multiple occasions with a sense of déjà vu and anxiety that they",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0098",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0098 (Gloucestershire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/severine-kelly-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The medical training of certain “bank” staff, at the hospital on [date], was not up to date.\n\nStaff needed to be aware of the need to update risk assessments and take appropriate action following a medical event that could be injurious to a patient. Specifically, [name] suffered a similar choking incident in 2021.\n\nA doctor, attempting to assist [name] and speak to the 999-emergency service was obliged to leave the patient to use a mobile phone. He did not have the facility of a portable landline telephone which would have meant that he could have spoken to the service without leaving the patient.\n\nA paramedic attending Wotton Lawn hospital was unsure which ward he should attend ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0100",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0100 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barbara-woodman-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "a. [REDACTED] evidence is that on several occasions during [name]’s inpatient admission to Spenser Ward he was in communication with her and of which treating clinicians were aware. On at least one of those occasions [REDACTED] spoke with Spenser Ward staff. I noted that [name] had not given consent for staff to contact [REDACTED] concerning her treatment. Notwithstanding this, I found that there were missed opportunities to gather important collateral history from [REDACTED]; [name]’s partner and who knew her well in the lead up to her admission.\n\nIt would seem that staff speaking with [REDACTED] on these occasions failed to think laterally or innovatively as to how to collec",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0101",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0101 (Staffordshire and Stoke-on-Trent)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jamie-pilkington-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "During a Mental Health triage with the Mental Health and Social Inclusion Hub on [date] there was a failure to complete the Risk Assessment in relation to his risk of suicide.\n\nWhen referred to and assessed by the Integrated Mental Health Team on [date] again there was a failure to complete a Risk Assessment as to his risk of suicide.\n\nFurthermore, in an appointment on [date]\n\n1. Suicidal/self-harm thoughts not explored in detail.\n2. There was no exploration of his statement to the effect he was actively researching methods of taking his own life.\n3. There was no exploration regarding efficacy/concordance with medication.\n4. There was no discussion around distraction tec",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0102",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0102 (Yorkshire West Eastern)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-price-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "It was apparent from the evidence that I heard and read at the inquest that there are serious concerns about the welfare of individuals who remain subject to IPP sentences.\n\nFor example, the Independent Monitoring Boards (‘IMB’) completed a report with key findings entitled ‘The impact of IPP sentences on prisoners’ wellbeing’ in 5 2023. This report was written following the rejection by the government of the recent Justice Select Committee’s recommendation for a re-sentencing exercise to take place for anyone serving an IPP sentence.\n\nWhilst the key findings of the IMB report are focused upon the impact upon serving prisoners and the prevention of recall, I was deeply concerned about the ev",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0104",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0104 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/larry-spriggs-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "a. The adequacy of arrangements in place at Farnham Road Hospital to assess and manage inpatients risk.\n\nb. Use (or non-use) of anti-anxiety medication in relation to the support of Mr. [name]' symptoms.\n\nc. Passage of information between staff concerning patients care and treatment.\n\nd. The adequacy of arrangements to manage and implement the intermittent observation regime at Farnham Road Hospital.\n\ne. Processes for the management of incidents at Farnham Road Hospital such as those on [date] when Mr. [name] fell from the window of his room.\n\nEvidence of the cultural change in the delivery of care and treatment of patients, accepted by the Trust as required, was not provided to the c",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0114",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0114 (Bedfordshire and Luton)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sylvia-crowther-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Although the Domestic Homicide Review (DHR) carried out in this case has already recommended a number of issues for agencies to consider, additional matters have been observed by the Court in relation to Police action:\n\n(i) Whilst some officers carried out their tasks effectively and appropriately, overall important steps in the Deceased’s husband’s arrest and subsequent conditional pre-charge bail did not appear to have been followed.\n\n(ii) In particular, S47ZZA PACE 1984 requires the investigating officer to seek the views of the alleged victim on whether relevant conditions should be imposed on the person’s bail and then to inform the custody officer of these views but this was not done i",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0115",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0115 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniel-tucker-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The following matters of concern are directed to NHCT for response -\n\n1. A continuing practice/culture of minimising the importance of a ward specific risk assessment and care plan\n\nI am concerned that, notwithstanding the existence of a clear, appropriate policy and significant commendable actions by the Trust since [name]’s death to address this issue, there remain clinical and nursing staff who do not fully recognise or accept the importance of completing and utilising the required risk assessment and care plan. This suggests there may be a persisting training or cultural issue.\n\nThe inquest heard evidence that there was (and remains) a clear and robust policy in place which most staff we",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0117",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0117 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kenneth-baylis-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Family are not routinely or regularly involved in a patient's risk assessment, care plan and safety planning.\n\n2. Inadequate suicidal risk assessment and suicide mitigation\n\n3. Lack of compliance with the Trust's Planned Leave policy.\n\n4. Inadequate review and incident investigation following a serious suicide attempt or a death\n\nI am not reassured that necessary actions to address these serious issues identified are in place.",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0118",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0118 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/meghan-chrismas-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "a. Passage of information between NHS and private healthcare providers. At a time where pressures on the NHS exist, particularly for mental health services, it is of concern that measures which could alleviate this pressure (where someone sources private care) do not exist. There is little or no policy, guidance or other effective arrangements to share important clinical information about patients between private and public healthcare sectors.\n\nb. The handling of the incident involving Mrs. [name] in Hampshire Constabulary’s Force Control Room which resulted in a hour delay in determining that an important communication (being a request for assistance) had not been received by a neighbouri",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0123",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0123 (Kent and Medway)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-keen-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) The enhanced carer had not been told the reason that she was providing one to one care for [name], was not aware of any issues in relation to mental health, the fact of the deprivation of liberty order, or that [name] was a risk of deliberate self harm including by overdosing on prescribed medications. She was not aware that [name] had been discharged with seven days of medication or that her medication was being held on her behalf by another in the community. Although it was unusual for her to accompany a person with capacity to their address it was not unusual for her to accompany those without capacity. As a consequence the support worker who was on duty at the time that [name] returned t",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0125",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0125 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/vanessa-ford-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "To Network Rail, in particular:\n\n(1) I was provided with evidence that there have been three (non-fatal) incidents in the vicinity of the Hackney Central/Dalston Kingsland areas of the rail network in the 12 months prior to this incident on [date] (British Transport Police Post Incident Site Report DOCU Reference: DOCU 2023 1576 refers). [REDACTED] [REDACTED] [REDACTED]. The concern here is that there is evidence to suggest that access to the railway tracks by members of the public may be a frequent issue in this vicinity.\n\n(2) Evidence provided from CCTV footage and photographic evidence taken by the British Transport Police demonstrated that the particular piece of wall, which w",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0126",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0126 (Cheshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-singleton-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "During the inquest it came to light that [name] was prescribed medications for depression and epilepsy whilst incarcerated. His compliance with medications was found to be sporadic and as a result he failed to collect a number of prescriptions to enable continuity of his medication. Some of the reasons around this were anxiety in attending to collect his medications and also periods of self-isolation. Whilst Healthcare at the prison were aware of some of the periods of non-compliance and in fact a GP referral and action was taken to enable [name] to have weekly in-possession medication to support his compliance, other periods were not flagged or identified and it became clear that monitoring tho",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0127",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0127 (Dorset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-collins-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. During the inquest evidence was heard that:\n\ni. There is a legal duty upon a driving licence holder to inform the DVLA of any illness or injury, both physical and mental, that would have a likely impact on safe driving ability. In addition to this, as detailed at page 9 of the DVLA Assessing fitness to drive – a guide for medical professionals Assessing fitness to drive: a guide for medical professionals - GOV.UK (www.gov.uk), doctors and other healthcare professionals should:\n\n• advise the individual on the impact of their medical condition for safe driving ability\n• advise the individual on their legal requirement to notify DVLA of any relevant condition\n• notify DVLA directly of an ind",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0128",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0128 (London Inner West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/adrian-james-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. That [name], despite being a complex patient with multiple psychiatric diagnoses and at high risk of impulsive behaviour and suicide, was not seen nor assessed by a consultant either prior to starting psychological therapy or when he deteriorated.\n\n2. That no proactive care was considered for [name] whilst he was in obvious mental health crisis in the last 17 days of his life.\n\n3. That insufficient consideration appeared to have been given to the risk of impulsive suicide, with instead assessment focusing on his denial of increased active suicidal intent.\n\n4. That no follow-up call or assessment was made to [name] when his treatment session was interrupted by police attendance, and the tr",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0130",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0130 (Suffolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-rayner-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Had an informal Mental Health bed been available on [date], and [name] had been admitted as both she and her psychiatrist had wished, her death would not have occurred.\n\nI am therefore concerned in relation to the overall bed capacity for those patients like [name] seeking informal inpatient admission.\n\n[name]’s case is not an isolated one.\n\nEvidence was heard from the Norfolk and Suffolk Foundation Trust, that on the day of the inquest itself ([date]), the availability of bed provision for informal Mental Health patients had failed to improve at all.\n\nThe court heard that on [date], the Operational Pressure Escalation Level was at its highest level (Four Black) and ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0133",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0133 (Sunderland)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-brown-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "At the Inquest I heard evidence that prior to his death on [date], [name] [name] received from the pharmacy his prescribed medication in a form of a full pack of [REDACTED] tablets of Zuclopenthixol dihydrochloride (clopixol). The pharmacy confirmed in evidence that this had been dispensed as a full pack in accordance with its special container status. [name] was prescribed his medication in weekly doses due to a history which included previous attempts to take an overdose of his medication. [name] received this full pack of [REDACTED] tablets only 17 days before taking an overdose of this medication on [date]. The pharmacy also confirmed that another patient at the practice ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0136",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0136 (Birmingham and Solihull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacob-billington-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Management of release and lack of interagency working. The management of the perpetrator's release was not coordinated and there was inadequate communication between relevant agencies. In effect agencies worked in silos. Critical information is not being shared and agencies work in different IT systems meaning there is no one place where information is collated and hence a comprehensive account of matters known to each agency is not easily available to those professionals who may need to know a high-risk prisoner’s whereabouts on release. This concern was reinforced by evidence heard during the inquest that changes made since [name]’s death did not include resettlement information being gi",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0143",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0143 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tobias-mannering-jones-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. The inquest was told that [name] had sought and had been referred for mental health support however due to the high demand and long waiting lists he was still on a waiting list at the time of his death. The evidence before the inquest was that long delays were still an issue and were not restricted to Tameside but were part of a national picture of delays and long waiting lists for those seeking help with their mental health.\n\n2. The inquest also heard evidence of the impact of homelessness and consequential vulnerability on a young person like [name] and that the demands on local authorities meant that even where vulnerability was recognised there were not resources to offer sustained su",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0145",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0145 (London East)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sydney-piper-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. The support worker who accompanied Mr [name] on the day of his disappearance claimed that she did not constantly supervise Mr [name] as alternatively; she did not wish to crowd him, she was allergic to cigarette smoke, and finally that she needed to rest her legs. The witness accepted that she had neither read Mr [name]’s support plan, nor the relevant policies and procedures relevant to her duties that day.\n\nI am concerned that there is no clear evidence before me that the risk of a similar incident of inadequate supervision of a vulnerable person has been effectively mitigated.\n\n2. Mr [name]’s death was the latest in a series of deaths investigated by this court in which homeless persons ha",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0155",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0155 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-harris-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The court heard that a consultant psychiatrist post in the community mental health team that treated [name] has been vacant with no suitable applicants since [date]. The court heard that this is in the context of a national shortage of suitably qualified psychiatrists.\n\nThe court also heard that there is an ongoing shortage of available inpatient psychiatric beds in Surrey and that this is in the context of a national shortage of inpatient psychiatric beds.\n\nThe court is concerned that both of these matters present a risk of future deaths.",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0160",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0160 (South Wales Central)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alan-davies-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) There was limited communication between the Caswell Clinic and HMP Cardiff following the s 117 meeting until Mr [name]’ discharge. In particular, information that Mr [name] had commenced food refusal following the s 117 meeting and that it had not been possible to assess him physically prior to transfer was not clearly communicated to HMP Cardiff before the transfer occurred\n\n(2) Discharge information and assessment was not provided to HMP Cardiff in a clear and easily understandable format to manage the known risks associated with the transfer of Mr [name] to prison\n\n(3) Mr [name] was transferred to prison without being accompanied by a member of Caswell Clinic staff. Agency staff did n",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0162",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0162 (East Sussex)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/finlay-finlayson-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "During the course of the Inquest the jury heard evidence about the difficulty in information being transferred over from Mr [name]’s GP surgery system, which uses SystmOne to the prison system (also SystmOne). The evidence was that information was not able to be freely shared between the two and it meant that there was a delay in healthcare staff in the prison accessing relevant information about Mr [name]’s long term health issues as well as contact with his GP as recent as a week before going in to prison.\n\nMr [name] sadly died in 2019 and I have heard evidence that the functioning of SystmOne has improved since his death. I was told, however, that there remains an issue with the ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0163",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0163 (London Inner South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-cobain-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. When Mrs [name] cancelled her appointment scheduled for Monday [date] by email on Saturday [date], the system nevertheless generated an automatic questionnaire which is normally sent 24 hours prior to a scheduled assessment appointment. The system had not recognised that Mrs [name] had cancelled her appointment. She completed the questionnaire.\n2. Mrs [name]’s responses to the questionnaire contained what were accepted to be concerning responses.\n3. Due to the cancellation the questionnaire was not reviewed by a clinician until after Mrs [name]’s sad death.\n4. Changes have been made to the protocols around cancellation, and language has been added to the assessment tem",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0167",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0167 (Norfolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-sidle-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. Despite additional face to face training being made available to the CRHTT, witness evidence was heard which does not reflect the findings of the investigation and does not recognise the need for a full and proper assessment and the need not to accept a service user’s response to questions raised.\n2. There remains a lack of understanding amongst the CRHTT with regard to the scope and limitations of other services available within the community team.\n3. There remains a lack of understanding with regard to assessing a person’s mental capacity to make decisions and to fully and properly record the rationale for making decisions.\n4. Support provided by FACT is usually carried out by telephone",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0168",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0168 (London East)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-kinzley-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. I have doubts that the location of Mr [name]’s care was appropriate. Mr [name] was a socially isolated adult suffering from a profound neurological disorder and mental illness.\n2. No formal assessment of Mr [name]’s capacity was undertaken whilst a resident at the nursing home. Such an assessment may have resulted in an advocate acting as his voice in his best interests.\n3. During the same period, Mr [name] was not referred for a mental health assessment despite.\n   a. His history of mental illness.\n   b. His history of deliberate self-harm.\n   c. His history of accidental self-harm when agitated.\n   d. His deteriorating mental state during the month prior to his death.",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0170",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0170 (Berkshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-adams-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "That clinicians and other hospital, mental health Trust and Social Care practitioners involved in the discharge of patients from in-patient mental health admissions are not trained in the discharge process generally and specifically the issues which may arise in respect of out of area admissions",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0171",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0171 (Shropshire, Telford and Wrekin)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martin-willis-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. The ACCT procedure was not properly implemented, complied with or supervised. A scheduled observation at 8 am did not take place and a false entry was entered at 7:30 am and later deleted. The last correct entry was at 7 am with earlier omissions.\n\n2. The prison service has taken action to address the issues relating to the ACCT procedure and will be kept under review.\n\n3. Overriding issues remain as to whether or not the late Mr [name] was on the correct levels of observation up to constant watch and whether he should have been transferred out on psychiatric grounds for treatment at another prison establishment with a hospital wing.\n\n4. Whilst the prison service and the mental health pro",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0174",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0174 (London West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-siirak-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Mr [name] was discovered in his room, having been assaulted, at 1647 hours on [date]. The crash team, led by [REDACTED], arrived at 1703 hours. The evidence was that between those times (until [REDACTED] took charge at 1703) the response of ward staff to the incident was \"chaotic\" and \"panicking\" (as was acknowledged by the staff).\n\nThe evidence was that various members of your staff had never previously been involved in a real or simulated emergency. By \"simulated emergency\", I mean an unexpected dummy run on the ward, as opposed to training in the calm confines of a planned day.\n\nOne member of staff told the court that she had never been involved in an unexpected simulated emergency ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0183",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0183 (Cornwall and the Isles of Scilly)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michaela-hall-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "Do not delineate rigidly between adults and children but consider the family as a whole. Where appropriate and permitted in law, share information between services;\n\nRecord in writing a rationale for reaching a view that there are no eligible care and support needs;\n\nRecord in writing why a safeguarding (s42) enquiry may not be progressed on a statutory footing but on a non-statutory basis instead;\n\nWhen considering a victim of domestic abuse, complete a needs assessment even when consent is not forthcoming;\n\nIf no eligible care and support needs are identified, take a step back and consider the exercise of discretion;\n\nWhen relevant information is shared from a family member or health-relat",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0184",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0184 (Suffolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ellen-woolnough-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "1. The adequacy of Norfolk and Suffolk NHS Foundation Trust’s (NSFT) Integrated Delivery Team (IDT) decision making concerning the discharge of a patient from mental health services in circumstances where a failed engagement has occurred.\n\n2. The adequacy of NSFT’s Crisis Rehabilitation Home Treatment Team (CRHTT) response to an urgent referral, in particular; risk assessment, safety planning and decision making concerning the downgrading of referrals.\n\n3. Adequacy of the NHS England Patient Safety Incident Response Framework (PSIRF) to address serious incidents concerning patients and the implementation of this framework by NSFT.\n\nI received evidence from NSFT concerning the measures which ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0188",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0188 (Suffolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-templeton-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "In the words of the Jury: “Initial and all subsequent assessments seriously fail to recognise that [name]’s prolonged choice not to eat or drink were in fact indications of ‘action’ to end his own life and therefore he should have been considered as a suicide risk.” Action is needed to prevent future failure to recognise (a) when the prolonged choice of a patient detained under the Mental Health Act not to eat or drink should be regarded as an action to end their own life; and (b) when such a patient’s prolonged choice not to eat or drink should be recognised as elevating that patient’s suicide risk (including of suicide by means other than malnourishment).\n\nAt the conclusion of the Inquest, a",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0189",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0189 (London Inner South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-delaney-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The evidence of the General Practitioner in this case was to the effect that prior to this death, neither he nor his colleagues were aware that Propranolol carried any significant risk of death through deliberate overdose. The evidence of the doctor in question was that because of this specific incident, there has been a change in their approach to prescribing of Propranolol at his GP surgery, with smaller quantities prescribed to patients who might be at risk of taking an overdose. Shortly after this incident ([date]) there was, coincidentally, an article in the British Medical Journal in respect of Propranolol, (“Doctors and paramedics must be better prepared to deal with propran",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0190",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0190 (Manchester North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carole-mather-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "The Court heard that the assessment of mental capacity in those with a chronic dependence on alcohol is often complex and challenging. This is particularly so when it involves a question around the individual’s ability to put their decision into effect (the concept of executive capacity). The decisions can often involve behaviours which give rise to a risk of the individual’s death.\n\nIt was against this background that the Court heard of the lack of overarching guidance for health and social care practitioners which specifically addresses the application of legal frameworks available to manage and protect those with a chronic dependence on alcohol. Such guidance would be of benefit to health",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0191",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0191 (Somerset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cariss-stone-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "(1) The Trust’s current policy for level two observations requires staff to observe a patient not less than five times an hour at random intervals which shall not be more than 15 minutes apart. A possible training issue was revealed during the inquest. Some members of staff who gave evidence at the hearing and in particular one senior member of staff did not appear to have a clear understanding of the policy and there was concern that agency staff might not receive adequate training\n\n(2) In a ward where self-harm including use of a ligature was not uncommon there was concern that members of staff and in particular those involved in carrying out observations on patients were not routinely sup",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "pfd-2024-0195",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2024-0195 (West Sussex, Brighton and Hove)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/axel-price-prevention-of-future-deaths-report/",
-   "year": "2024",
-   "journal": null,
-   "preview": "This case identified that there is a lack of clear understanding of the risk or accountability between the agencies when a young person transitions from CAMBS services at the age of 18 to adult services. The expert who provided evidence in this case said that this was a well-recognised problem and whilst services across the country had tried to address this, there was a lack of national guidance and provision.\n\nIn this particular case [name] was particularly vulnerable. He was born Yasmin [name] but identified as a male from a young age. He had struggled emotionally during his teens and had indulged with alcohol and drugs. He had been detained on a number of occasions due to his mental health.\n",
-   "harvested": "2026-12-17"
   }
  ]
 }
