@@ -1,0 +1,20 @@
+{
+ "id": "lit-41881116",
+ "source": "lit",
+ "url": "https://pubmed.ncbi.nlm.nih.gov/41881116/",
+ "doi": "10.1016/j.jad.2026.121666",
+ "title": "Longitudinal observation of functional connectivity in the insular subregions, as a characteristic change for bipolar disorder.",
+ "journal": "Journal of affective disorders",
+ "year": "2026",
+ "affiliations": [
+  "Department of Psychiatry, National Clinical Research Center for Mental Disorders, and National Center for Mental Disorders, The Second Xiangya Hospital of Central South University, Changsha, 410011, Hunan, China.",
+  "Department of Psychiatry, National Clinical Research Center for Mental Disorders, and National Center for Mental Disorders, The Second Xiangya Hospital of Central South University, Changsha, 410011, Hunan, China.",
+  "Department of Psychiatry, The Third People's Hospital of Foshan, Foshan, Guangdong, 528000, China."
+ ],
+ "text": "TITLE: Longitudinal observation of functional connectivity in the insular subregions, as a characteristic change for bipolar disorder.\n\nABSTRACT: Background The structural changes of the insula have been confirmed to be a stable and characteristic change in bipolar disorder (BD). Moreover, the different insular subregions involve distinct functional activity patterns. Previous studies observing the insula as a whole region may obscure its subtle alterations. Therefore, a longitudinal investigation of functional connectivity (FC) changes in insular subregions may provide a new perspective for BD imaging alteration. Method The Human Brainnetome Atlas was used to segment the insula into 12 subregions in 82 BD patients (43 finished follow-up) and 88 healthy controls (HCs). Whole-brain voxel-based FC analysis was performed to investigate the FC of the insular subregions in BD patients before and after three-month treatment. The insular subregion FC was then used to train support vector machine (SVM) models for patient identification. Results At baseline, six insular subregions showed abnormal FC with the dorsolateral prefrontal cortex, orbitofrontal cortex, thalamus, and brain regions in the default mode network (DMN) and visual network (VN). The follow-up study found partially normalized FC between the insula and the superior frontal gyrus, further increased insular FC with the DMN and VN, as well as novel increased FC with the superior temporal gyrus. The SVM module exhibited 73.75% classification accuracy. Conclusion This study indicates that the insula subregions FC may serve as characteristic changes in BD patients and are sensitive to treatment.",
+ "preview": "Background The structural changes of the insula have been confirmed to be a stable and characteristic change in bipolar disorder (BD). Moreover, the different insular subregions involve distinct functional activity patterns. Previous studies observing the insula as a whole region may obscure its subtle alterations. Therefore, a longitudinal investigation of functional connectivity (FC) changes in insular subregions may provide a new perspective for BD imaging alteration. Method The Human Brainnetome Atlas was used to segment the insula into 12 subregions in 82 BD patients (43 finished follow-up) and 88 healthy controls (HCs). Whole-brain voxel-based FC analysis was performed to investigate t",
+ "harvested": "2026-12-18",
+ "priority": 1,
+ "topic": null,
+ "language": "eng"
+}

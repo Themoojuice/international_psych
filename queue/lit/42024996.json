@@ -1,0 +1,20 @@
+{
+ "id": "lit-42024996",
+ "source": "lit",
+ "url": "https://pubmed.ncbi.nlm.nih.gov/42024996/",
+ "doi": "10.1016/j.schres.2026.04.014",
+ "title": "A multimodal fNIRS-based machine learning model for symptom assessment and treatment response prediction in schizophrenia.",
+ "journal": "Schizophrenia research",
+ "year": "2026",
+ "affiliations": [
+  "Department of Psychiatry, Henan Mental Hospital, the Second Affiliated Hospital of Henan Medical University, Xinxiang, China.",
+  "Department of Psychiatry, Henan Mental Hospital, the Second Affiliated Hospital of Henan Medical University, Xinxiang, China.",
+  "Department of Psychiatry, Henan Mental Hospital, the Second Affiliated Hospital of Henan Medical University, Xinxiang, China."
+ ],
+ "text": "TITLE: A multimodal fNIRS-based machine learning model for symptom assessment and treatment response prediction in schizophrenia.\n\nABSTRACT: Objective Predicting early symptom severity and treatment response in schizophrenia is crucial for selecting optimal therapeutic strategies. This study aimed to develop machine learning (ML) models utilizing functional near-infrared spectroscopy (fNIRS) to predict clinical symptoms, cognitive function, and treatment responses. Methods We enrolled 139 acutely ill schizophrenia patients and collected fNIRS data alongside clinical measures before and after a 4-week course of antipsychotic treatment. Based on the connectome-based predictive modeling (CPM) framework, regression models were constructed to predict symptom severity and cognitive function, while classification models were built to distinguish treatment response. All models were evaluated using a leave-one-out cross-validation. Results The models demonstrated significant predictive power for clinical symptoms, cognitive function, and improvement (p 84%). The Support Vector Machine achieved an accuracy of 77.5%, and the Random Forest model achieved an area under the curve of 0.914. Conclusion This study indicates that integrating fNIRS with ML not only deepens our understanding of the heterogeneity of schizophrenia but also enhances the accuracy of predicting disease severity and treatment outcomes. This provides a potential objective and reliable clinical tool for precision medicine in schizophrenia.",
+ "preview": "Objective Predicting early symptom severity and treatment response in schizophrenia is crucial for selecting optimal therapeutic strategies. This study aimed to develop machine learning (ML) models utilizing functional near-infrared spectroscopy (fNIRS) to predict clinical symptoms, cognitive function, and treatment responses. Methods We enrolled 139 acutely ill schizophrenia patients and collected fNIRS data alongside clinical measures before and after a 4-week course of antipsychotic treatment. Based on the connectome-based predictive modeling (CPM) framework, regression models were constructed to predict symptom severity and cognitive function, while classification models were built to di",
+ "harvested": "2026-12-18",
+ "priority": 1,
+ "topic": null,
+ "language": "eng"
+}
