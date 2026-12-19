@@ -1,0 +1,1064 @@
+[
+ {
+  "id": "lit-36793249",
+  "keep": true,
+  "type": "pearl",
+  "title": "Expect clozapine dose needs to fall by half from age 20 to 80, and adjust for smoking and sex",
+  "lesson": "A population pharmacokinetic model built on 17,787 TDM samples from 5,960 patients estimated the dose needed for a predose clozapine level of 0.35 mg/L. Clearance fell from 20.2 to 12.0 L/h between ages 20 and 80, so predicted dose fell by 56% across that span; smokers needed about 30% more, women 18% less, and Asian patients 14% less than otherwise similar White men. Use these as starting adjustments, then confirm with levels.",
+  "setting": "National clozapine TDM service, United Kingdom",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clozapine",
+   "psychopharm"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Clearance and dose fall steeply with age",
+    "quote": "The estimated clozapine plasma clearance was reduced from 20.2 to 12.0 L h -1 between 20 and 80 years."
+   },
+   {
+    "point": "Adjustments for smoking, sex and ancestry",
+    "quote": "The corresponding predicted dose was increased by 30% in smokers, decreased by 18% in females, and was 10% higher and 14% lower in otherwise analogous Afro-Caribbean and Asian patients, respectively."
+   }
+  ],
+  "qld_transferability": "Directly usable in QLD clozapine prescribing and when patients stop smoking on admission to smoke-free units. No outcome data, and over-65 targets remain uncertain, so it guides starting doses rather than replacing levels.",
+  "cluster": "clozapine dosing and levels",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "reason": "Large TDM dataset giving concrete dose adjustments by age, sex, smoking and ancestry"
+ },
+ {
+  "id": "lit-38697177",
+  "keep": true,
+  "type": "pearl",
+  "title": "Clozapine agranulocytosis risk falls steeply but persists past four years",
+  "lesson": "In all people with schizophrenia in Finland over 22 years, cumulative agranulocytosis incidence was 1.37% on clozapine versus 0.13% on other antipsychotics. The adjusted odds fell from 36 in the first 6 months to 4.4 after 54 months or more, and only one of 3,559 starters died of agranulocytosis. Use this to counsel patients and to frame debate on relaxing long-term monitoring: the excess risk is real but small against clozapine's mortality benefit.",
+  "setting": "National registry, Finland",
+  "countries": [
+   "FI"
+  ],
+  "country_text": "Finland",
+  "themes": [
+   "clozapine",
+   "psychopharm"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Risk falls steeply over time but stays above other antipsychotics",
+    "quote": "In the case (n=398) versus control (n=1987) model, the risk of clozapine-induced agranulocytosis decreased steeply over time from an aOR of 36·01 (95% CI 16·79-77·22) for less than 6 months on clozapine to 4·38 (1·86-10·34) for clozapine use of 54 months or more."
+   },
+   {
+    "point": "Deaths from agranulocytosis were very rare",
+    "quote": "Only one of 3559 individuals starting clozapine died because of clozapine-induced agranulocytosis."
+   }
+  ],
+  "qld_transferability": "QLD follows TGA-mandated monitoring, which this does not change; it gives concrete numbers for consent conversations and for patients refusing ongoing bloods. Registry diagnosis coding may undercount mild neutropenia.",
+  "cluster": "clozapine monitoring",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Whole-population registry with time-stratified risk; useful numbers for consent and monitoring debate"
+ },
+ {
+  "id": "lit-26400457",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Look for subclinical cardiomyopathy on clozapine, and watch SSRI co-prescription",
+  "lesson": "In 129 patients started on clozapine at a regional Queensland service over 11 years, myocarditis occurred in 3.88% and cardiomyopathy in 4.65%, most cardiomyopathy being subclinical with no symptoms. Myocarditis was associated with concomitant SSRI use. Echocardiographic surveillance beyond the initiation period, and caution with SSRI co-prescribing during titration, are worth building into local protocols.",
+  "setting": "Regional public mental health service, Queensland",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Australia (Queensland)",
+  "themes": [
+   "clozapine",
+   "physical"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "High incidence of myocarditis and cardiomyopathy",
+    "quote": "The incidence of clozapine-induced myocarditis and cardiomyopathy was 3.88% and 4.65% (or 2.26 per 100 patient years), respectively."
+   },
+   {
+    "point": "SSRI association and silent cardiomyopathy",
+    "quote": "A significant association was identified between clozapine-induced myocarditis and SSRI use (p = 0.043). Subclinical cardiomyopathy was identified in the absence of symptoms in the majority of cases."
+   }
+  ],
+  "qld_transferability": "Local QLD data, so directly applicable. Small cohort and a marginal SSRI p-value: treat the SSRI signal as hypothesis, the subclinical cardiomyopathy finding as the actionable part.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "reason": "QLD-local cohort; subclinical cardiomyopathy and SSRI association are actionable for monitoring protocols"
+ },
+ {
+  "id": "lit-39052292",
+  "keep": true,
+  "same_as": "LIT-28865389",
+  "type": "pearl",
+  "title": "Anticonvulsants during ECT shorten seizures and lower remission",
+  "lesson": "In 6,998 patients with unipolar depression treated with unilateral ECT in the Swedish ECT register, 39.3% remitted. Seizures of 60-69 seconds had about twice the odds of remission of seizures under 20 seconds, and anticonvulsant use was associated with shorter seizures and lower remission. Review anticonvulsants before a course.",
+  "setting": "National ECT quality register, Sweden",
+  "countries": [
+   "SE"
+  ],
+  "country_text": "Sweden",
+  "themes": [
+   "mood",
+   "psychopharm"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Anticonvulsants linked to shorter seizures and lower remission",
+    "quote": "Use of anticonvulsant medication during ECT was associated with shorter seizure duration and lower remission rates after ECT."
+   },
+   {
+    "point": "Longer seizures had higher remission",
+    "quote": "Patients with EEG seizure duration of 60 to 69 seconds had the highest remission rates compared with patients with seizure duration of less than 20 seconds (OR, 2.17; 95% CI, 1.63-2.88; P Conclusions and relevance This study found an association between seizure length and remission from MDD."
+   }
+  ],
+  "qld_transferability": "Directly applicable to QLD ECT suites; observational, so seizure length may be a marker rather than a target.",
+  "cluster": "ect technique and cognition",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "reason": "Large register corroborating the existing item on reviewing anticonvulsants before ECT"
+ },
+ {
+  "id": "lit-21501875",
+  "keep": true,
+  "same_as": "LIT-26892939",
+  "type": "pearl",
+  "title": "Twice-weekly ECT matches thrice-weekly efficacy",
+  "lesson": "A meta-analysis of 8 datasets (214 patients) found twice-weekly ECT gave similar depression improvement to thrice-weekly, with possibly fewer treatments but about 5-6 more days of course duration. Once weekly was clearly inferior. Supports twice weekly as the default acute schedule.",
+  "setting": "Systematic review, international",
+  "countries": [],
+  "country_text": "International",
+  "themes": [
+   "mood"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Similar efficacy, slightly longer course",
+    "quote": "Twice weekly ECT is associated with similar efficacy to thrice weekly ECT, may require fewer treatments and may be associated with longer treatment duration when compared to thrice weekly."
+   }
+  ],
+  "qld_transferability": "Matches common QLD practice; useful when speed matters, since thrice weekly finishes about a week sooner.",
+  "cluster": "ect technique and cognition",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "reason": "Corroborates existing twice-weekly ECT item with meta-analytic evidence"
+ },
+ {
+  "id": "pfd-2024-0084",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Do not normalise severely restricted eating in autistic children; assess for ARFID and nutritional risk",
+  "lesson": "An autistic child died of malnutrition after years of an increasingly restricted diet that health, school and social care each saw but never pieced together. Professionals compared his eating with other autistic children instead of assessing its nutritional risk, dietitian input was rare, and ED and paediatric staff were less aware of medical emergencies in eating disorders than psychiatrists. Screen restricted eating in autistic young people as possible ARFID, involve a dietitian, and share one picture across agencies.",
+  "setting": "Child development and education services, North West England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "physical",
+   "diagnosis",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Restricted eating normalised as part of autism",
+    "quote": "A feature of the evidence before the inquest was a normalisation of poor and restricted eating by children with autism. This meant that the impact on their overall health and wellbeing was not considered."
+   },
+   {
+    "point": "ARFID poorly understood across professions",
+    "quote": "The inquest heard evidence that Avoidant Restrictive Food Intake Disorder (ARFID) was not widely understood by those involved with children and adults who may be impacted by it."
+   },
+   {
+    "point": "MEED guidance not known outside psychiatry",
+    "quote": "In particular the inquest was told that MEED needed to be far better understood by medical professionals in acute settings such as Emergency Departments and Paediatrics to avoid a situation where the impact of ARFID and the medical risk it posed was not understood until it was too late."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD CYMHS, paediatrics and NDIS-supported autistic children; QLD eating disorder services (QuEDS) could lead cross-agency awareness. The EHCP structure is UK-specific.",
+  "cluster": "eating disorder medical risk",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Clear transferable lesson on ARFID in autism and normalised restriction"
+ },
+ {
+  "id": "pfd-2024-0059",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Write family-held medication agreements into the discharge plan, and act when they break down",
+  "lesson": "A detained patient repeatedly returned from leave intoxicated, with alcohol known to raise her self-harm risk and to interact dangerously with her medication. These episodes were not all recorded, the interaction was never explained to her or her family, and an agreed plan for family to hold her medication was left out of the discharge care plan. When she took back her medication and family rang with concerns, nothing was done. Record alcohol on leave, explain interaction risks, and put family-held medication plans and a response to their breakdown in writing.",
+  "setting": "Acute inpatient and home treatment, East of England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "family",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Family medication plan not in the discharge care plan",
+    "quote": "had agreed to mitigations of medication management by her family that were not recorded on the care plan on discharge on 2 September."
+   },
+   {
+    "point": "Alcohol-medication risk not discussed; leave intoxication under-recorded",
+    "quote": "This risk of consuming alcohol with her specific medication was not discussed with Ms Dehaney-Perkins or family."
+   },
+   {
+    "point": "Family's evening call not acted on",
+    "quote": "No action was taken following a call raising some queries and concerns from family that evening that Ms Dehaney-Perkins had left her home with her medication."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QLD acute units and acute care teams; family-held medication is a common informal means-restriction plan that rarely appears in discharge documentation.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Specific, actionable lesson on documenting family-held medication and responding when it fails"
+ },
+ {
+  "id": "pfd-2024-0051",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Set written information-sharing standards with every out-of-area or private unit you place patients in",
+  "lesson": "A patient placed in a private psychiatric unit because no local bed was free was discharged without joint planning. The medication chart arrived two days and the discharge summary three days after discharge; the home treatment team learned of the discharge from the patient's wife and did not request the summary despite a dose change. There was no written agreement on what the placing service and private unit share, how, or when. The placing service stays responsible, so it should set minimum standards and chase the discharge information.",
+  "setting": "Health board and private psychiatric hospital, North Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "Wales",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No joint discharge planning",
+    "quote": "There was no joined up planning or joint meeting between the Health Board and Ty Grosvenor prior to the deceased’s discharge."
+   },
+   {
+    "point": "No written minimum standards",
+    "quote": "There was no evidence at inquest of any written agreement or standard operating procedure or similar between the Health Board and private facility as to minimum standard requirements or expectations between both organisations e.g. what documentation should be shared, how it is to be shared, when documentation should be shared, the timeliness of sharing documentation etc."
+   }
+  ],
+  "qld_transferability": "Applies where QLD HHSs use private beds, interstate or out-of-HHS placements; the placing HHS's acute care team should own the handover.",
+  "cluster": "private hospital discharge",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 3
+  },
+  "reason": "Concrete lesson on information-sharing standards for out-of-area/private placements"
+ },
+ {
+  "id": "pfd-2024-0036",
+  "keep": true,
+  "same_as": "PFD-2026-0020",
+  "type": "pitfall",
+  "title": "Tell worried families what to do and who to call, and escalate on their concern",
+  "lesson": "After an overdose and attempted hanging, a woman's family called services repeatedly with concerns but were given no advice on their options or any service they could ring about her mental state. When the planned crisis service was unavailable, no alternative was considered.",
+  "setting": "Home treatment team, Yorkshire",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Family given no options",
+    "quote": "Following concerned calls by family no advice was provided on what options were available to them if they were concerned for their family member's safety and no provision of services that could be called to discuss her mental state."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD acute care teams and 1300 MH CALL; give families the number and an explicit escalation route.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "reason": "Corroborates existing item on escalating on family concern"
+ },
+ {
+  "id": "pfd-2024-0017",
+  "keep": true,
+  "same_as": "PFD-2026-0267",
+  "type": "pitfall",
+  "title": "Have a foreign-body ingestion policy covering risk items and suspected ingestion",
+  "lesson": "A woman in a high secure unit with known repeated ingestion of objects swallowed a long crayon and died of bowel perforation after deterioration was not recognised. NEWS2 practice was unclear and the ingestion policy did not say who assesses access to risk items, what to do when ingestion is suspected, or who calls a medical emergency.",
+  "setting": "High secure women's service, East Midlands",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "physical",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Ingestion policy must cover access, suspicion and medical management",
+    "quote": "The policy needs to cover the assessment of risk when access is permitted to risk items, where such a risk assessment is stored and who is responsible for its review of content, what to do when ingestion is suspected including how this should be managed medically and what security measures need to be taken to locate the item."
+   },
+   {
+    "point": "Deteriorating patient not recognised",
+    "quote": "Tammy’s death demonstrates a further example of a failure by medical staff to recognise a deteriorating patient and a subsequent delay in escalating for acute secondary care intervention."
+   }
+  ],
+  "qld_transferability": "Applies to QLD secure and forensic units and AMHUs; pairs with Q-ADDS escalation.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "reason": "Corroborates existing swallowable-items item with policy content"
+ },
+ {
+  "id": "pfd-2024-0014",
+  "keep": true,
+  "same_as": "PFD-2026-0270",
+  "type": "pitfall",
+  "title": "Do not delegate family collateral to the most junior team member",
+  "lesson": "After a liaison assessment of a suicidal man, no discharge letter was sent and collateral from the family was delegated to a very junior trainee. The coroner asked whether this task should be delegated at all, and if so what should be sought and how it is used.",
+  "setting": "Liaison psychiatry, London",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Collateral delegated to a junior trainee",
+    "quote": "It was acknowledged that obtaining collateral information from the family is vital, but in this case was delegated to a very junior member of the team who was in the early stages of her training."
+   },
+   {
+    "point": "No discharge letter sent",
+    "quote": "No letter of discharge was sent at the time Tom was seen by the liaison psychiatry team, and a letter was only generated in response to investigations taking place after the death."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD CL and ED MH teams.",
+  "cluster": "risk assessment ownership",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "reason": "Corroborates assessor-owns-collateral item"
+ },
+ {
+  "id": "pfd-2024-0012",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Check for a staged-supply regime before discharging anyone from ED or a ward with medication",
+  "lesson": "A woman whose GP had restricted her to weekly prescriptions because of hoarding and overdose risk was discharged from hospital twice in under 48 hours with 14 days' supply each time, 28 days in all. ED staff had no way to see her dispensing regime or why it was in place. Hospital discharge supply should be checked against any community dispensing restriction.",
+  "setting": "Acute hospital and general practice, East of England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Hospital supply overrode weekly dispensing",
+    "quote": "This occurred at a time when, due to concerns about Ms. Mitchell hoarding medication and taking an overdose, she was receiving weekly medication prescriptions from her GP to control this risk."
+   },
+   {
+    "point": "ED could not see the regime",
+    "quote": "The evidence heard at inquest indicated that there was no process in place whereby accident and emergency staff could access Ms. Mitchell’s medical records detailing the medication she was receiving and the rationale behind the dispensing regime in place."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD EDs and wards: The Viewer and My Health Record show dispensing, and QScript shows monitored medicines, but staged-supply rationale usually sits only in GP or MH notes. Flag it in the MH alert.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Specific, common failure where hospital discharge supply defeats community means restriction"
+ },
+ {
+  "id": "pfd-2024-0005",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Trigger a psychosocial assessment for disclosed self-harm whatever the presenting complaint",
+  "lesson": "A man attended ED with chest pain, a fresh self-harm wound needing dressing and openly expressed suicidal thoughts, yet no mental health referral was made because the recorded presenting complaint was chest pain. Staff dressed the wound and heard his statements. Any self-harm or suicidal disclosure in ED should trigger assessment, independent of the triage category.",
+  "setting": "Emergency department, South East England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Disclosures heard but no referral",
+    "quote": "Police officers stated that Mr. EVANS was open with hospital staff about his feelings of self-harm depression, and thoughts of ending his own life."
+   },
+   {
+    "point": "Presenting complaint used to justify no assessment",
+    "quote": "An emergency department consultant at Frimley Park gave evidence which suggested that no mental health assessment was or would have been necessary where Ryan’s presenting complaint was recorded as chest pains rather than of self-harm and/or suicidal ideation."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD EDs; worth building an EDIS or triage prompt so self-harm noted anywhere in the episode generates a MH referral.",
+  "cluster": "police and ed interface",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Clear ED pitfall: triage category suppressing self-harm assessment"
+ },
+ {
+  "id": "pfd-2024-0001",
+  "keep": true,
+  "same_as": "PFD-2025-0184",
+  "type": "pitfall",
+  "title": "Give callers an alternative contact when a care coordinator is absent",
+  "lesson": "Family rang a care coordinator about deteriorating mental state on the morning of a death; the coordinator was on sick leave, the family were not told, and no one called back.",
+  "setting": "Community mental health team, East Midlands",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Absence not communicated, no call back",
+    "quote": "The care coordinator was on sick leave, however this information was not reported to the family and therefore no return call was made to them."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD CMHTs; voicemail and email out-of-office messages plus duty redirect.",
+  "cluster": "care coordinator absence cover",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "reason": "Corroborates existing care coordinator absence item"
+ },
+ {
+  "id": "pfd-2023-0548",
+  "keep": true,
+  "same_as": "PFD-2026-0052",
+  "type": "pitfall",
+  "title": "Read the full police referral, not its summary, and ask police for the detail",
+  "lesson": "Police referred an older woman after she jumped onto tracks and was saved only because the train stopped; the referral summary said she changed her mind. The team relied on the summary, never read the detail or contacted police, rated her risk lower, and did not refer to home treatment or for detention assessment.",
+  "setting": "Older adult CMHT, London",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Team relied on the incomplete summary",
+    "quote": "The Trust staff relied on the summary of the incident, both at the triage stage and subsequently during the psychiatric reviews."
+   },
+   {
+    "point": "No follow-up with police",
+    "quote": "The Trust staff did not contact British Transport Police again to establish any information about the incident (for example the CCTV was not viewed nor a summary of the footage requested, nor were any meetings convened or discussions held between the Trust and British Transport Police)."
+   }
+  ],
+  "qld_transferability": "Directly transferable to QPS referrals and EEA forms in QLD.",
+  "cluster": "collateral from first responders",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "reason": "Strong corroboration of reading first-responder records in full"
+ },
+ {
+  "id": "pfd-2023-0535",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Read the whole chronological record across teams before a risk decision, not your team's tab",
+  "lesson": "A note by a commissioned partner service recording a specific, imminent intent to die was never seen by the treating team, because the electronic record displayed entries by theme or team rather than as one running chronology. Clinicians also relied on judgement alone without the structured risk tools. Before any risk decision, review all recent entries across services, and configure the record to show a combined timeline.",
+  "setting": "Community mental health team, East of England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Critical entry missed because of thematic view",
+    "quote": "This was almost certainly because the clinical record does not present on computer screens as a continuous chronological running record, but is instead viewed thematically."
+   },
+   {
+    "point": "Risk that others' information goes unseen",
+    "quote": "There is an obvious risk that critical and important information garnered by others and put into the medical records will not be seen, and that those making clinical decisions on risk management will thus be unaware of potentially very significant information."
+   }
+  ],
+  "qld_transferability": "Highly relevant to QLD, where CIMHA, ieMR and NGO partner notes sit in separate views; a deliberate cross-system chronology check before reviews is cheap.",
+  "cluster": "clinical record visibility",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  },
+  "reason": "Novel, specific EMR design pitfall that recurs in QLD's split record systems"
+ },
+ {
+  "id": "pfd-2023-0521",
+  "keep": true,
+  "same_as": "PFD-2025-0262",
+  "type": "pitfall",
+  "title": "Try to persuade a suicidal patient to let you involve family",
+  "lesson": "After a half-hour ED assessment of a man repeatedly going to a railway station, he was discharged to wait at least a week for a CMHT appointment, without crisis team referral. He declined family contact and the assessing nurse made no attempt to explore or persuade; the family learned of his illness only after his death.",
+  "setting": "Emergency department liaison, London",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No attempt to persuade family involvement",
+    "quote": "Despite her awareness of the multiple therapeutic benefits of the input of a patient’s loved ones, the assessing nurse did not in any way try to persuade Michael to allow her to do this."
+   },
+   {
+    "point": "Recurring theme at inquests",
+    "quote": "Families very often complain to me at inquest that mental health services have not done enough to try to bring them in to a patient’s care."
+   }
+  ],
+  "qld_transferability": "Transferable to QLD; MHA 2016 and the Hospital and Health Boards Act allow disclosure to support persons in some circumstances, but the persuasion conversation comes first.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 5
+  },
+  "reason": "Corroborates existing item on exploring refusal to involve family"
+ },
+ {
+  "id": "pfd-2023-0516",
+  "keep": true,
+  "type": "pitfall",
+  "title": "Ask about cyclizine misuse in eating disorder and complex nutrition patients",
+  "lesson": "A woman with anorexia and factitious disorder died with cyclizine dependence that few of the professionals involved had encountered. Cyclizine is not on routine toxicology screens, oral forms are bought over the counter, and the eating disorder service had not considered it. Ask about over-the-counter antiemetic use in complex eating disorder and nutrition patients and consider pharmacy alerts.",
+  "setting": "Eating disorder service, North West England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "substance",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Not on routine toxicology, so prevalence unknown",
+    "quote": "In considering these it is important to note that cyclizine is not tested for in routine toxicology testing so the prevalence of cyclizine abuse is not well understood."
+   },
+   {
+    "point": "Not previously considered by the ED service",
+    "quote": "Whilst it is acknowledged that this is one study and as stated cyclizine addiction is rare, it was not something which had been considered before Charlene’s addiction by the Eating Disorder Service."
+   }
+  ],
+  "qld_transferability": "Cyclizine is available in Australia as a pharmacist-only medicine, so the OTC route applies; QScript does not monitor it. Rare, but easy to ask.",
+  "cluster": "eating disorder medical risk",
+  "scores": {
+   "actionable": 3,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 4
+  },
+  "reason": "Surprising, rare but actionable substance pitfall in eating disorder care"
+ },
+ {
+  "id": "lit-39788917",
+  "keep": false,
+  "reason": "Expert opinion statement without new data; the Finnish registry record carries the evidence"
+ },
+ {
+  "id": "lit-37842767",
+  "keep": false,
+  "reason": "CRP monitoring in early clozapine already standard in Australian practice"
+ },
+ {
+  "id": "lit-36804072",
+  "keep": false,
+  "reason": "Pharmacogenomic GWAS; ancestry metabolism point covered better by the pop-PK dosing item"
+ },
+ {
+  "id": "lit-36786152",
+  "keep": false,
+  "reason": "ECT response in TRD is useful context but not a change of practice"
+ },
+ {
+  "id": "lit-35022081",
+  "keep": false,
+  "reason": "Implementation framework review; no actionable change"
+ },
+ {
+  "id": "lit-32125885",
+  "keep": false,
+  "reason": "Small retrospective adolescent ECT series"
+ },
+ {
+  "id": "lit-31041554",
+  "keep": false,
+  "reason": "Narrative review of task sharing; no outcome"
+ },
+ {
+  "id": "lit-30473365",
+  "keep": false,
+  "reason": "School climate intervention in India; not actionable for QLD MH services"
+ },
+ {
+  "id": "lit-30322824",
+  "keep": false,
+  "reason": "Negative minocycline RCT; drug trial, not a service lesson"
+ },
+ {
+  "id": "lit-29419559",
+  "keep": false,
+  "reason": "Consensus abstract contains no recommendations to extract"
+ },
+ {
+  "id": "lit-27988144",
+  "keep": false,
+  "reason": "Lay counsellor alcohol RCT in India; lay-worker cluster already covered, low QLD fit"
+ },
+ {
+  "id": "lit-27930429",
+  "keep": false,
+  "reason": "Subjective memory after ECT; descriptive, modest action"
+ },
+ {
+  "id": "lit-27615026",
+  "keep": false,
+  "reason": "Viral hepatitis care continuum; not mental health"
+ },
+ {
+  "id": "lit-27363511",
+  "keep": false,
+  "reason": "Risk calculator validation; research tool"
+ },
+ {
+  "id": "lit-27209149",
+  "keep": false,
+  "reason": "Treatment gap overview in India and China"
+ },
+ {
+  "id": "lit-26695495",
+  "keep": false,
+  "reason": "US state EBT funding trends"
+ },
+ {
+  "id": "lit-25548103",
+  "keep": false,
+  "reason": "Capillary WBC sampling preference; satisfaction outcome only"
+ },
+ {
+  "id": "lit-25477781",
+  "keep": false,
+  "reason": "Basic science"
+ },
+ {
+  "id": "lit-25358524",
+  "keep": false,
+  "reason": "Conceptual essay"
+ },
+ {
+  "id": "lit-25157724",
+  "keep": false,
+  "reason": "Small adolescent collaborative care RCT; well-known model"
+ },
+ {
+  "id": "lit-25065653",
+  "keep": false,
+  "reason": "Stepped care meta-analysis with modest, inconclusive effect"
+ },
+ {
+  "id": "lit-25065017",
+  "keep": false,
+  "reason": "US at-risk psychosis FACT trial; non-randomised, well-trodden"
+ },
+ {
+  "id": "lit-23889926",
+  "keep": false,
+  "reason": "rTMS vs ECT parameter meta-analysis; no service change"
+ },
+ {
+  "id": "lit-23414600",
+  "keep": false,
+  "reason": "Conceptual review"
+ },
+ {
+  "id": "lit-23298853",
+  "keep": false,
+  "reason": "Neurodevelopmental review"
+ },
+ {
+  "id": "lit-23174515",
+  "keep": false,
+  "reason": "OPUS cost-effectiveness; early psychosis services already funded in QLD"
+ },
+ {
+  "id": "lit-22130747",
+  "keep": false,
+  "reason": "MANAS lay counsellor trial; low QLD transferability"
+ },
+ {
+  "id": "lit-21854682",
+  "keep": false,
+  "reason": "Prognostic cohort; no specific service change"
+ },
+ {
+  "id": "lit-20633742",
+  "keep": false,
+  "reason": "Depression in diabetes meta-analysis; generic"
+ },
+ {
+  "id": "lit-20386003",
+  "keep": false,
+  "reason": "Depression after ACS RCT; primary outcome satisfaction"
+ },
+ {
+  "id": "lit-20162837",
+  "keep": false,
+  "reason": "Opinion piece"
+ },
+ {
+  "id": "lit-19635660",
+  "keep": false,
+  "reason": "Descriptive gender differences in FEP"
+ },
+ {
+  "id": "lit-19528195",
+  "keep": false,
+  "reason": "PROSPECT collaborative care; well known, primary care"
+ },
+ {
+  "id": "lit-17696663",
+  "keep": false,
+  "reason": "Housing review; well known"
+ },
+ {
+  "id": "lit-17592778",
+  "keep": false,
+  "reason": "Housing First fidelity; well known"
+ },
+ {
+  "id": "lit-17580003",
+  "keep": false,
+  "reason": "Small rTMS vs ECT RCT"
+ },
+ {
+  "id": "lit-17492326",
+  "keep": false,
+  "reason": "US VA telemedicine collaborative care; well known"
+ },
+ {
+  "id": "lit-16452695",
+  "keep": false,
+  "reason": "ACT vs case management for dual diagnosis; null difference"
+ },
+ {
+  "id": "lit-16428253",
+  "keep": false,
+  "reason": "IMPACT long-term; well known"
+ },
+ {
+  "id": "lit-16388068",
+  "keep": false,
+  "reason": "LEO early psychosis RCT; already standard"
+ },
+ {
+  "id": "lit-16122909",
+  "keep": false,
+  "reason": "OPUS symptom outcomes; already standard"
+ },
+ {
+  "id": "lit-16055815",
+  "keep": false,
+  "reason": "OPUS family burden; already standard"
+ },
+ {
+  "id": "lit-16005612",
+  "keep": false,
+  "reason": "DUP prognosis; well established"
+ },
+ {
+  "id": "pfd-2024-0086",
+  "keep": false,
+  "reason": "Administrative letters after death; no clinical lesson beyond notification process"
+ },
+ {
+  "id": "pfd-2024-0080",
+  "keep": false,
+  "reason": "Welfare agency communication; outside health services"
+ },
+ {
+  "id": "pfd-2024-0066",
+  "keep": false,
+  "reason": "Prison transfer bed shortage; systemic, not actionable locally"
+ },
+ {
+  "id": "pfd-2024-0061",
+  "keep": false,
+  "reason": "Veteran support patchy; vague"
+ },
+ {
+  "id": "pfd-2024-0060",
+  "keep": false,
+  "reason": "Conflicting ED observation documents; local policy inconsistency, covered by supervision cluster"
+ },
+ {
+  "id": "pfd-2024-0056",
+  "keep": false,
+  "reason": "Prison GP record access; prison-only"
+ },
+ {
+  "id": "pfd-2024-0047",
+  "keep": false,
+  "reason": "Suicide method website; regulatory"
+ },
+ {
+  "id": "pfd-2024-0046",
+  "keep": false,
+  "reason": "Out-of-area bed shortage; overlaps the information-sharing item kept tonight"
+ },
+ {
+  "id": "pfd-2024-0045",
+  "keep": false,
+  "reason": "Staffing and bed shortages; UK nearest relative rights"
+ },
+ {
+  "id": "pfd-2024-0033",
+  "keep": false,
+  "reason": "University staff training"
+ },
+ {
+  "id": "pfd-2024-0026",
+  "keep": false,
+  "reason": "Specialist autism bed shortage; systemic"
+ },
+ {
+  "id": "pfd-2024-0024",
+  "keep": false,
+  "reason": "Generic care planning and record quality concerns"
+ },
+ {
+  "id": "pfd-2024-0010",
+  "keep": false,
+  "reason": "Suicide method publication; regulatory"
+ },
+ {
+  "id": "pfd-2024-0002",
+  "keep": false,
+  "reason": "Primary care opioid and gabapentinoid prescribing; outside MH services"
+ },
+ {
+  "id": "pfd-2023-0550",
+  "keep": false,
+  "reason": "Surgical referral pathway in ED; physical health only"
+ },
+ {
+  "id": "pfd-2023-0547",
+  "keep": false,
+  "reason": "Prison cell ligature mapping; prison-only"
+ },
+ {
+  "id": "pfd-2023-0545",
+  "keep": false,
+  "reason": "Section 12 doctor record access; UK-specific structure"
+ },
+ {
+  "id": "pfd-2023-0540",
+  "keep": false,
+  "reason": "Observation falsification and investigation quality; observation-audit cluster excluded by reviewer"
+ },
+ {
+  "id": "pfd-2023-0539",
+  "keep": false,
+  "reason": "Ambulance demand; not actionable by MH services"
+ },
+ {
+  "id": "pfd-2023-0534",
+  "keep": false,
+  "reason": "Online suicide forum regulation"
+ },
+ {
+  "id": "pfd-2023-0533",
+  "keep": false,
+  "reason": "Delayed serious incident investigations; governance only"
+ },
+ {
+  "id": "pfd-2023-0528",
+  "keep": false,
+  "reason": "GP antidepressant counselling; primary care"
+ },
+ {
+  "id": "pfd-2023-0524",
+  "keep": false,
+  "reason": "School inspection regime"
+ },
+ {
+  "id": "pfd-2023-0522",
+  "keep": false,
+  "reason": "Observation charting; observation-audit cluster excluded by reviewer"
+ },
+ {
+  "id": "pfd-2023-0520",
+  "keep": false,
+  "reason": "Autism community provision shortage; systemic"
+ },
+ {
+  "id": "pfd-2023-0518",
+  "keep": false,
+  "reason": "Gender clinic waits; systemic, UK-specific"
+ },
+ {
+  "id": "pfd-2023-0517",
+  "keep": false,
+  "reason": "Generic discharge report and risk assessment update concerns"
+ },
+ {
+  "id": "lit-42707674",
+  "keep": false,
+  "reason": "Prevalence after PAH diagnosis"
+ },
+ {
+  "id": "lit-42928132",
+  "keep": false,
+  "reason": "Live-in dementia care scoping review"
+ },
+ {
+  "id": "lit-43204765",
+  "keep": false,
+  "reason": "Education programme evaluation"
+ },
+ {
+  "id": "lit-42589993",
+  "keep": false,
+  "reason": "Very small ECT case series"
+ },
+ {
+  "id": "lit-43202279",
+  "keep": false,
+  "reason": "Education-only pre/post knowledge"
+ },
+ {
+  "id": "lit-43205956",
+  "keep": false,
+  "reason": "Protocol without results"
+ },
+ {
+  "id": "lit-42902195",
+  "keep": false,
+  "reason": "Descriptive ED presentation trends"
+ },
+ {
+  "id": "lit-42734577",
+  "keep": false,
+  "reason": "Perinatal SUD bundle; weak outcomes (7 naloxone kits), US obstetric setting"
+ },
+ {
+  "id": "lit-43069982",
+  "keep": false,
+  "reason": "Caregiver burden online psychoeducation; small, Iran, low actionability"
+ },
+ {
+  "id": "lit-43206664",
+  "keep": false,
+  "reason": "Social media experiment; no service change"
+ },
+ {
+  "id": "lit-42902268",
+  "keep": false,
+  "reason": "Biomarker study"
+ },
+ {
+  "id": "lit-42894249",
+  "keep": false,
+  "reason": "Standardised meal plan; non-significant changes"
+ }
+]
