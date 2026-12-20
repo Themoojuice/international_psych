@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:41+00:00",
+ "generated": "2026-12-20T16:39+00:00",
  "harvested": {
   "pfd": 560,
   "lit": 976
@@ -172,9 +172,250 @@
    "quotes": 35,
    "quotes_failed": 0,
    "corroborated": 8
+  },
+  {
+   "file": "2026-12-21-0238.json",
+   "date": "2026-12-21",
+   "decided": 100,
+   "kept": 6,
+   "accepted": 5,
+   "dropped_quotes": 0,
+   "dropped_other": 0,
+   "quotes": 13,
+   "quotes_failed": 0,
+   "corroborated": 1
   }
  ],
  "curated": [
+  {
+   "cid": "LIT-42201793",
+   "id": "lit-42201793",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Expect clozapine levels to rise when a smoker switches entirely to vaping",
+   "lesson": "Tobacco smoke, not nicotine, induces CYP1A2, so a clozapine patient who swaps cigarettes for e-cigarettes loses the induction just as if they had quit. In all five published cases, complete switching raised the concentration-dose ratio and plasma clozapine level, by variable amounts, with constipation, fatigue and visual changes the commonest reported symptoms. Treat a switch to vaping as smoking cessation: check a level and plan a dose reduction.",
+   "setting": "Systematic review of case reports, international",
+   "countries": [],
+   "country_text": "International (case reports)",
+   "themes": [
+    "clozapine",
+    "psychopharm",
+    "substance"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Switching to vaping raised clozapine levels in every reported case",
+     "quote": "Switching resulted in increased C/D ratios and plasma clozapine concentrations, although the magnitude of this increase varied among individuals."
+    },
+    {
+     "point": "Clinical signs after the switch",
+     "quote": "The most commonly reported symptoms after switching from smoking to vaping are constipation, fatigue, and visual changes."
+    },
+    {
+     "point": "Same effect as quitting",
+     "quote": "Conclusions Based on the small number of case reports, complete switching from tobacco smoking to e-cigarette vaping may have a similar effect on clozapine plasma concentrations and C/D ratios as smoking cessation without vaping."
+    }
+   ],
+   "qld": "Highly relevant in QLD, where smoke-free wards push patients onto nicotine products and vapes are now pharmacy-supplied. The evidence is five case reports, but the pharmacology is sound; add 'started vaping' to the smoking-status question at every clozapine review.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 2,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "clozapine dosing and levels",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42201793/",
+   "doi": "10.1097/ftd.0000000000001476",
+   "source_title": "Effects of Switching From Smoking to Vaping on Clozapine Concentration-Dose Ratios and Plasma Clozapine Concentrations: A Systematic Review of Case Reports.",
+   "journal": "Therapeutic drug monitoring",
+   "year": "2026",
+   "date": "2026-12-21",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-42627679",
+   "id": "lit-42627679",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Send daily supportive text messages after psychiatric discharge to cut six-month costs",
+   "lesson": "In a pragmatic stepped-wedge cluster trial in Alberta, adults discharged from acute psychiatric units who received supportive text messages had lower hospital costs over the next 6 months than treatment as usual (mean difference-in-differences -$7,147 CAD), and total health costs fell by $8,160. Adding peer support to the texts gave no extra saving, and differences were gone by 12 months, so this targets the early post-discharge window.",
+   "setting": "Acute psychiatric inpatient discharge, Alberta, Canada",
+   "countries": [
+    "CA"
+   ],
+   "country_text": "Canada",
+   "themes": [
+    "service",
+    "suicide"
+   ],
+   "evidence": "rct",
+   "points": [
+    {
+     "point": "Lower hospital costs at 6 months with SMS",
+     "quote": "Results At 6 months post discharge, the period of greatest new costs, participants receiving SMS experienced a significant reduction in hospital care costs compared with TAU (mean difference-in-differences -$7147; 95% CI -$12,388 to -$1906; P =.01)."
+    },
+    {
+     "point": "Peer support added no saving",
+     "quote": "The addition of peer support did not result in incremental cost savings at either time point."
+    }
+   ],
+   "qld": "A cheap, automatable add-on to existing post-discharge follow-up in QLD services. This is a secondary economic analysis, so treat it as supporting evidence for a text programme rather than proof of clinical benefit; it complements, not replaces, the 7-day face-to-face follow-up.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "post-discharge follow-up",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42627679/",
+   "doi": "10.2196/93954",
+   "source_title": "Association of Supportive Text Messaging With Health Service Utilization Costs Following Psychiatric Admission: Secondary Economic Analysis of a Stepped-Wedge Cluster Randomized Trial.",
+   "journal": "JMIR mental health",
+   "year": "2026",
+   "date": "2026-12-21",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-42000905",
+   "id": "lit-42000905",
+   "source": "lit",
+   "type": "pearl",
+   "title": "Do not withhold GLP-1 agonists over suicide concerns; Danish data show no increase",
+   "lesson": "After EMA and FDA signals, a Danish nationwide study compared new GLP-1 receptor agonist users with SGLT-2 (about 83,000 vs 78,000) and DPP-4 inhibitor users. There was no excess suicide or attempt risk versus SGLT-2 inhibitors (HR 0.93), lower risk versus DPP-4 inhibitors (HR 0.58), and lower rates in the year after starting than before in a self-controlled design. This supports using GLP-1 agonists for antipsychotic-related metabolic disease in people with psychiatric illness.",
+   "setting": "Nationwide registers, Denmark",
+   "countries": [
+    "DK"
+   ],
+   "country_text": "Denmark",
+   "themes": [
+    "psychopharm",
+    "physical",
+    "suicide"
+   ],
+   "evidence": "registry",
+   "points": [
+    {
+     "point": "No excess risk vs SGLT-2, lower vs DPP-4",
+     "quote": "In the cohort analyses patients who initiated GLP-1 RAs did not differ in the hazard ratio (HR) for suicide or suicide attempts from SGLT-2 inhibitor users (HR: 0.93; 95% CI: 0.57-1.52), and GLP-1 RA users had a lower risk of suicide or suicide attempts compared with DPP-4 inhibitor users (HR: 0.58; 95% CI: 0.37-0.91)."
+    },
+    {
+     "point": "Overall conclusion",
+     "quote": "This study showed that use of GLP-1 RAs was not associated with increased incidence of suicide or suicide attempts in either the active comparator new-user design or in the self-controlled case series design."
+    }
+   ],
+   "qld": "Directly relevant to QLD psychiatrists co-prescribing semaglutide or dulaglutide for antipsychotic weight gain. The population was people with type 2 diabetes, not psychiatric cohorts, so it reassures rather than settles the question for people with active suicidality.",
+   "scores": {
+    "actionable": 3,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "antipsychotic metabolic management",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42000905/",
+   "doi": "10.1038/s41380-026-03619-y",
+   "source_title": "GLP-1 receptor agonists and risk of suicide or suicide attempts - A nationwide cohort and self-controlled case series study.",
+   "journal": "Molecular psychiatry",
+   "year": "2026",
+   "date": "2026-12-21",
+   "score": 14,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-41081613",
+   "id": "lit-41081613",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Run binge eating disorder DBT as a 10-week virtual group",
+   "lesson": "An NHS eating disorder service ran a therapist-led 10-week virtual DBT group for binge eating disorder (8 groups, 2020-22). 71% of starters completed, 64.7% were binge-abstinent by the end, and gains in eating and mood pathology held at 1 month. Uptake was the weak point: only 47% of the 108 offered a place began, so plan for engagement before the group.",
+   "setting": "Community eating disorder service, Hampshire, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "psychotherapy",
+    "service"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Uptake and completion",
+     "quote": "Forty-seven percent of those offered the group began treatment; of that group 71% completed treatment."
+    },
+    {
+     "point": "Binge abstinence at end of treatment",
+     "quote": "Binge abstinence rates of 64.71% were achieved by end of treatment."
+    }
+   ],
+   "qld": "Telehealth group delivery suits QLD's dispersed population and thin adult eating disorder capacity outside Brisbane. Uncontrolled routine evaluation with short follow-up.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "eating disorder service models",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41081613/",
+   "doi": "10.1080/16506073.2025.2571633",
+   "source_title": "Virtual group Dialectical Behavior Therapy for Binge Eating Disorder: acceptability and preliminary clinical outcomes from a routine service evaluation.",
+   "journal": "Cognitive behaviour therapy",
+   "year": "2026",
+   "date": "2026-12-21",
+   "score": 13,
+   "seen_in": 1
+  },
+  {
+   "cid": "LIT-41739876",
+   "id": "lit-41739876",
+   "source": "lit",
+   "type": "practice-point",
+   "title": "Embed mental health clinicians in the sexual assault advocacy centre to double uptake",
+   "lesson": "An academic early-intervention programme for recent sexual assault moved its clinicians into the community advocacy centre for outreach. Referrals stayed flat (about 8.7 vs 8.2 a month), but the share of referred survivors who actually used the service rose from 28% to 58% over 18 months before and after. The gain came from being on site where survivors already are, not from more referrals.",
+   "setting": "Early intervention programme after sexual assault, South Carolina, USA",
+   "countries": [
+    "US"
+   ],
+   "country_text": "United States",
+   "themes": [
+    "service",
+    "community"
+   ],
+   "evidence": "evaluation",
+   "points": [
+    {
+     "point": "Clinicians began outreach inside the advocacy centre",
+     "quote": "Methods In [date], mental health clinicians from the early intervention program, which is housed within an academic medical center, began providing outreach within the community's SA advocacy center."
+    },
+    {
+     "point": "Service utilisation doubled with no change in referrals",
+     "quote": "Results Independent samples t -tests indicated that while monthly average program referrals did not change (8.67 [ SD =4.49] vs. 8.22 [ SD =3.37], p =0.74), the monthly average service utilization rates were higher (58% [ SD =23%] vs. 28% [ SD =22%]"
+    }
+   ],
+   "qld": "Maps onto QLD sexual assault response teams and hospital-based forensic services; a mental health clinician sessionally co-located there is a modest change. Single-site before/after with small monthly numbers, so expect a smaller effect.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 2,
+    "surprising": 3,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "sexual assault mental health aftercare",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41739876/",
+   "doi": "10.1097/jfn.0000000000000598",
+   "source_title": "From Referral to Service: Initial Outcomes of a Mental Health Outreach Program for Sexual Assault Survivors.",
+   "journal": "Journal of forensic nursing",
+   "year": "2026",
+   "date": "2026-12-21",
+   "score": 13,
+   "seen_in": 1
+  },
   {
    "cid": "PFD-2023-0535",
    "id": "pfd-2023-0535",
@@ -6560,7 +6801,15 @@
     "surprising": 4,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41975205/",
+     "id": "lit-41975205",
+     "title": "Building a program to improve postpartum depression screening, triage, and referrals at a large birthing hospital.",
+     "date": "2026-12-21",
+     "quote": "Through clinical service foundation, nursing workflow adaptation, and automatic notification of elevated screening responses, the team was able to significantly improve evaluation frequency."
+    }
+   ],
    "cluster": "screening without follow-through",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42238971/",
    "doi": "10.1097/pr9.0000000000001453",
@@ -6572,7 +6821,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "LIT-26166187",
@@ -22571,29 +22820,815 @@
    "date": "2026-12-20",
    "reason": "Standardised meal plan; non-significant changes",
    "outcome": "screened out"
-  }
- ],
- "queue": [
+  },
+  {
+   "id": "lit-42527932",
+   "title": "Maternal mental health and child development before and after an extreme cyclone in Malawi.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42527932/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42527316",
+   "title": "Structural Inequities in Dental Care Use Across Dementia Progression: The Roles of Race/Ethnicity and Education.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42527316/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42525413",
+   "title": "Social Vulnerability, Wildfire Exposure, and Mental Health.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42525413/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42516522",
+   "title": "Heterogeneous responses to risk-adjustment reform: evidence from dementia diagnosis in Medicare Advantage.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42516522/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42512187",
+   "title": "Indigenization, Personalization, and Intersections: A Qualitative Study to Identify Essential Components for Developing an Indigenous-Centered Dementia Care Model in Alberta.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42512187/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42509971",
+   "title": "The Association of Receiving a Diagnosis of Idiopathic Scoliosis with the Self-Esteem and Mental Health of Pediatric Patients: A Cohort Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42509971/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42506890",
+   "title": "Antidepressant use at the threshold: people prescribed antidepressants around the time of a dementia diagnosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42506890/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42493792",
+   "title": "Access to outpatient psychotherapy and utilisation of services after structural reform in Germany: analysis of administrative claims data for people with depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42493792/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42475672",
+   "title": "Body Image and Eating Disorder Education Chatbot, JEM, in Australia and Canada: First 6-Month Real-World Survey Evaluation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42475672/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42296748",
+   "title": "Change of self-schemas following mindfulness-based compassionate living for recurrent depression: A qualitative study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42296748/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42295201",
+   "title": "Endometriosis and the mental health burden: a registry-based study of redeemed prescriptions and psychiatric hospital contacts before and after diagnosis of endometriosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42295201/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42235095",
+   "title": "The effect of vaginal tamoxifen on symptoms of anxiety, depression, and health-related quality of life in postmenopausal women with and without breast cancer.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42235095/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42162374",
+   "title": "Recovery-Oriented Education: The Impact of Visiting a Clubhouse on Psychiatry Residents.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42162374/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42156296",
+   "title": "Psychotropic Medication Trends Before and After Suicide Attempt Among Mid-to Late Life U.S. Veterans With Bipolar Affective Disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42156296/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42128035",
+   "title": "Cheek acupuncture can improve the depressive and anxious symptoms of patients with moderate depression disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42128035/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42118282",
+   "title": "Evolution of Paris' public hospital psychiatrics outpatients from 2019 to 2023: a retrospective cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42118282/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42024996",
+   "title": "A multimodal fNIRS-based machine learning model for symptom assessment and treatment response prediction in schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42024996/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41975205",
+   "title": "Building a program to improve postpartum depression screening, triage, and referrals at a large birthing hospital.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41975205/",
+   "date": "2026-12-21",
+   "reason": "Corroborates screening-without-follow-through with a concrete fix and figures",
+   "outcome": "merged: same lesson as LIT-42238971",
+   "cid": "LIT-42238971"
+  },
+  {
+   "id": "lit-41974356",
+   "title": "Community singing intervention reduces maternal salivary cytokines and enhances maternal-infant cortisol synchrony in postnatal depression: biological findings from the SHAPER-PND trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41974356/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41942176",
+   "title": "Educational Differences in Treatment of Individuals Diagnosed With Major Depression: A Register-Based Cohort Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41942176/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41935823",
+   "title": "Risk Factors for Delirium after Abdominal Aortic Aneurysm Repair.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41935823/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41927768",
+   "title": "Optimized multichannel 4 mA vs conventional transcranial direct current stimulation for major depressive disorder: A randomized sham-controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41927768/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41905614",
+   "title": "Microbiota-immune crosstalk underlying cancer-induced depression in patients with breast cancer.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41905614/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41905134",
+   "title": "Selective reinforcement learning deficits in antipsychotic-naïve patients with first-episode schizophrenia-spectrum disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41905134/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41881116",
+   "title": "Longitudinal observation of functional connectivity in the insular subregions, as a characteristic change for bipolar disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41881116/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41881110",
+   "title": "Addressing mental health with daily-life ecological momentary interventions (ALERT) in people at increased risk for mental disorders: A micro-randomized trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41881110/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41862058",
+   "title": "Inflammatory markers and electroconvulsive therapy-related cognitive outcomes in Depressive Disorders: A systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41862058/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-40570139",
+   "title": "Candidate Targets for Resilience Training to Reduce Transdiagnostic Risk for Mental Illness.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40570139/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42651345",
+   "title": "Association of Baseline Depressive Tendency with Post-Counseling Clinical Status in Patients with Thymoma-Associated Myasthenia Gravis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42651345/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42642820",
+   "title": "Changes in Mental Health Networks Among High-Risk Suicide Groups in Korea Before and After the COVID-19 Pandemic.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42642820/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42641108",
+   "title": "Immediate and Sustained Improvements in Mood and Stress Associated With Yuna, an AI-Powered Digital Mental Health Intervention: Real-World Retrospective Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42641108/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42634392",
+   "title": "Dissecting the Impact of Substance Use on Trauma: High Morbidity Does Not Uniformly Dictate Increased Mortality.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42634392/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42627775",
+   "title": "Contemporary Sedation Strategies for Mechanical Ventilation: Balancing Patient Outcomes, Delirium Prevention, and Early Recovery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42627775/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42627679",
+   "title": "Association of Supportive Text Messaging With Health Service Utilization Costs Following Psychiatric Admission: Secondary Economic Analysis of a Stepped-Wedge Cluster Randomized Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42627679/",
+   "date": "2026-12-21",
+   "reason": "Trial-based cost evidence for a scalable post-discharge intervention, distinct from caring contacts after suicidal crisis",
+   "outcome": "accepted",
+   "cid": "LIT-42627679"
+  },
+  {
+   "id": "lit-42616312",
+   "title": "Spinal Manipulation Therapy Remodels CA1-Centered Default Mode Network to Alleviate Comorbid Low Back Pain and Depression-Like Behaviors in Rats.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42616312/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42615085",
+   "title": "A Random Forest Analysis of Risk Factors and Trends in Substance Use Treatment Among Those Who Use Cannabis and Alcohol Together Before and After the COVID-19 Pandemic.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42615085/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42612911",
+   "title": "Benzodiazepine Prescribing in Delirium Diagnosis: National Data on Clinical Practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42612911/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42595040",
+   "title": "Multimodal neuroimaging changes and their behavioral, genetic, and neurotransmitter correlates in electroconvulsive therapy for major depressive disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42595040/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42561410",
+   "title": "Experiences of Social Media Platforms' Policies and Restrictions Related to Self-Harm Content: Mixed Methods Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42561410/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42560850",
+   "title": "Implementing a conversation-starter tool to empower people with dementia and carers to have medicine conversations: a pilot and feasibility study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42560850/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42557392",
+   "title": "Accelerated DMN-targeted cTBS improves processing speed deficits in schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42557392/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42545973",
+   "title": "Trajectories of physical function, depressive symptoms, and cognitive performance before and after falls in older adults: A matched multicohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42545973/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42456101",
+   "title": "Medicaid Expansion and Firearm Suicide Mortality Among Black and White Men: A State-Level Retrospective Study, United States, 2000-2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42456101/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42421597",
+   "title": "The Effect of Music During Chemotherapy Treatment on Depression, Anxiety, Stress Levels and Chemotherapy Symptoms: A Randomized Controlled Trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42421597/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42415720",
+   "title": "Sugar restriction during the first 1000 days after conception and its association with decreased risk of anxiety and depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42415720/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42410751",
+   "title": "The COPE Intervention for War-Affected Adolescents: A Brief Cognitive-Behavioral Skills-Building Program to Enhance Quality of Life and Mental Health.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42410751/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42402911",
+   "title": "Young onset dementia: enhancing the diagnostic process and post-diagnosis support.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42402911/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42327611",
+   "title": "Targeted Delirium Screening in At-risk Older Adults in the Emergency Department Improves Screening Rates.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42327611/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42068053",
+   "title": "The Effects of Recent Polarized Elections on Mental Health.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42068053/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42000905",
+   "title": "GLP-1 receptor agonists and risk of suicide or suicide attempts - A nationwide cohort and self-controlled case series study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42000905/",
+   "date": "2026-12-21",
+   "reason": "Large active-comparator registry answering a live prescribing worry",
+   "outcome": "accepted",
+   "cid": "LIT-42000905"
+  },
+  {
+   "id": "lit-41964330",
+   "title": "Effect of a group-based acceptance and commitment therapy intervention on cognitive emotion regulation and psychological flexibility in patients with bipolar disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41964330/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41690355",
+   "title": "A Common Network of Emotional Processing Recovery Across Four Psychiatric Disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41690355/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41308055",
+   "title": "Oral Methods of Microbiota Manipulation for Depression Symptoms: A Systematic Review: Méthodes orales de manipulation du microbiote pour traiter les symptômes de dépression : Une revue systématique.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41308055/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41081613",
+   "title": "Virtual group Dialectical Behavior Therapy for Binge Eating Disorder: acceptability and preliminary clinical outcomes from a routine service evaluation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41081613/",
+   "date": "2026-12-21",
+   "reason": "Copyable virtual group model with abstinence and completion figures",
+   "outcome": "accepted",
+   "cid": "LIT-41081613"
+  },
+  {
+   "id": "lit-40788560",
+   "title": "Return to Work or Not: The Paths to Psychiatric Disability and Back.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40788560/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
   {
    "id": "lit-39262089",
-   "source": "lit",
    "title": "Prolonged Grief, Posttraumatic Stress and Depression Symptoms Before and After COVID-19 in Brazil.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/39262089/",
-   "year": "2026",
-   "journal": "Omega",
-   "preview": "This study aims to explore the differences in prolonged grief (PDG), posttraumatic stress (PTSD), and depression symptoms (MDD) following the loss of a loved one before and after the COVID-19 pandemic. Using a cross-sectional design, 888 bereaved individuals were classified on different groups according to the cause of death. Results indicate that participants who experienced a loss during the pandemic, regardless of the cause, presented higher levels of prolonged grief, posttraumatic stress and depression when compared to those who lost a loved one before the pandemic. This study sheds light on the environmental influences (ex: the COVID-19 pandemic) on the grieving process, emphasizing the",
-   "harvested": "2026-12-17"
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42721112",
+   "title": "Changes in Glutathione and Homocysteine Concentrations in Treatment-Resistant Depression After Electroconvulsive Therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42721112/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42698845",
+   "title": "Effectiveness of Cognitive Behavioural Therapy in Reducing Depression and Anxiety Among University Students: An Experimental Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42698845/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42695967",
+   "title": "Depressive Symptoms Trajectories Across the Transition to Cardiovascular Disease in Middle-Aged and Older Adults: A Multicohort Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42695967/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42689213",
+   "title": "Effectiveness of Oketani Breast Massage for Reducing Pain and Depression in Perimenopausal Women with Cyclical Mastalgia: A One-group Pre-test and Post-test Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42689213/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42686996",
+   "title": "Neurophysiological signatures of Stanford Neuromodulation Therapy in treatment resistant depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42686996/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42638277",
+   "title": "The Effect of Digital Psychoeducation and ICU Delirium Care Bundle Programmes on Nurses' Competency, Confidence and Care-Related Strain: A Systematic Review and Narrative Synthesis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42638277/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42604817",
+   "title": "Efficacy and Safety of Electroconvulsive Therapy for Dementia With Lewy Bodies, Its Prodromal Phase, and Parkinson's Disease Dementia: Eight Cases Encountered at Our Institution.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42604817/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42602586",
+   "title": "Effectiveness of psychological therapies for depression and anxiety in adults with and without ADHD in England: a retrospective cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42602586/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42569487",
+   "title": "Working-memory effects of prefrontal tDCS across baseline cognitive-severity groups in schizophrenia: A secondary analysis of a randomized double-blind sham-controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42569487/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42533223",
+   "title": "PDE10A Inhibition in Schizophrenia: A Randomised, Placebo-Controlled Phase 2 Study of Alofropodect (CPL'36) in Patients Experiencing Acute Schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42533223/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42517781",
+   "title": "Global trends in Alzheimer's and dementia research (2019-2024): A machine learning-based bibliometric analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42517781/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42476425",
+   "title": "Smoking cessation and depression risk in newly diagnosed COPD patients: A nationwide cohort study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42476425/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42440455",
+   "title": "Impact of pre-operative dementia or cognitive impairment on outcomes after elective primary total shoulder arthroplasty.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42440455/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42385405",
+   "title": "The impact of drug decriminalization policy on mental health- and substance-related service utilization among people who use drugs with prior care in British Columbia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42385405/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42349163",
+   "title": "Reduced synaptic plasticity and E/I imbalance drive peripersonal space boundaries expansion in schizophrenia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42349163/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42301925",
+   "title": "Occupational distress factors associated with suicidal ideation among physicians and comparison with other US workers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42301925/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42276355",
+   "title": "Perioperative delirium in older adult patients undergoing colectomy: Are we screening enough?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42276355/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42086176",
+   "title": "Auditory mismatch-negativity predicts response to dorsomedial prefrontal intermittent theta-burst stimulation in major depressive disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42086176/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41424076",
+   "title": "Implementing care for physical and sexual health for youth accessing mental health services.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41424076/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41175051",
+   "title": "Magnitude and temporal dynamics of dementia risk before and after stroke diagnosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41175051/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-40760220",
+   "title": "Examining Racial and Ethnic Disparities in the Effectiveness of Question, Persuade, Refer (QPR) Suicide Prevention Training among Black, Hispanic, and White Community Helpers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40760220/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
   },
   {
    "id": "lit-40439835",
-   "source": "lit",
    "title": "Glucagon-Like Peptide-1 Use and Healthcare Resource Utilization for Depression and Anxiety Among Adults with Type 2 Diabetes: 2019 to 2023.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/40439835/",
-   "year": "2026",
-   "journal": "The journal of behavioral health services & research",
-   "preview": "Mental health disorders, including depression and anxiety, are common comorbidities in individuals with type 2 diabetes mellitus (T2DM), contributing to increased healthcare resource utilization (HCRU) and the financial burden of the disease. Glucagon-like peptide-1 receptor agonists (GLP-1RAs) are commonly used for T2DM management, and emerging evidence suggests they may help alleviate mental health symptoms. This study examined the association between GLP-1RA (versus DPP-4 inhibitor [DPP-4i]) initiation and mental health-related HCRU in T2DM patients. Using data from the Komodo Healthcare Map, a national database of pharmacy and medical claims, this study conducted a retrospective cohort a",
-   "harvested": "2026-12-16"
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
   },
+  {
+   "id": "lit-42150987",
+   "title": "First lessons from the evaluation of CoFoR, an adaptation of the recovery college model in France for mental health promotion, peer support, and recovery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42150987/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42036938",
+   "title": "A multicomponent unit-based approach for hospital care of older adults with behavioral and psychological symptoms of dementia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42036938/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41957979",
+   "title": "Comparison of clinical outcomes of delirium with and without consultation liaison psychiatry services: Case-controlled retrospective study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41957979/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41862222",
+   "title": "Post-Traumatic Stress Disorder, Anxiety, and Depression in Patients after Undergoing Cesarean Hysterectomy for Placenta Accreta Spectrum Disorder.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41862222/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41739876",
+   "title": "From Referral to Service: Initial Outcomes of a Mental Health Outreach Program for Sexual Assault Survivors.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41739876/",
+   "date": "2026-12-21",
+   "reason": "Simple co-location change with a doubled engagement rate",
+   "outcome": "accepted",
+   "cid": "LIT-41739876"
+  },
+  {
+   "id": "lit-41666254",
+   "title": "Rehabilitation through yoga: Mental health and the right to dignity in prison.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41666254/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41631792",
+   "title": "Changes in Attitudes After Suicide Prevention Media Campaigns in Three Norwegian Regions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41631792/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41530516",
+   "title": "Characteristics of participants and nonparticipants in a population based diagnostic survey of mental and substance use disorders. A follow-up study of the Trøndelag Health Study (HUNT).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41530516/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-41380164",
+   "title": "Changing Advanced Practice Nursing Students' Attitudes, Perceptions, and Stigma Through Substance Use Enhanced Core Courses: An Exploratory Descriptive Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41380164/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42947462",
+   "title": "Mental health service utilisation following reform among Arab, Ultra-Orthodox Jewish and general populations in Israel.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42947462/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42929344",
+   "title": "Suicidal Behavior Before and After Hurricanes Irma and Maria in Puerto Rico: A Descriptive Analysis of Crisis Hotline (Línea PAS) Calls, 2015-2021.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42929344/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42928690",
+   "title": "Effects of Psychological Counselling Combined With Tolvaptan on Depression, Anxiety, and Quality of Life in Patients With Traumatic Brain Injury and Hyponatremia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42928690/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42928679",
+   "title": "Effects of Information-Motivation-Behavioural Skills Model-Based Exercise and Mindfulness-Based Stress Reduction on Chronic Obstructive Pulmonary Disease with Anxiety and Depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42928679/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42658127",
+   "title": "Intraoperative Dexmedetomidine Administration to Reduce Emergence Delirium and Narcotic Use in Pediatric Dental Patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42658127/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42639964",
+   "title": "Evaluation of an online training program for better use of internet to learn about depression and anxiety (BUILDA).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42639964/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42556683",
+   "title": "Psychiatric Disorders Before and After Inflammatory Bowel Disease Diagnosis: A Nationwide Cohort Study in Sweden 2007 to 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42556683/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42544909",
+   "title": "Importance of psychiatric evaluation and long-term outcomes of delirium in lung transplant recipients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42544909/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42532412",
+   "title": "Brain Age Is Associated With Cognitive Improvement Following Repetitive Transcranial Magnetic Stimulation in Late-Life Depression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42532412/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42532380",
+   "title": "Who leaves satisfied? Exploring individual factors associated with substance use disorder service satisfaction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42532380/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42484879",
+   "title": "Effectiveness of a mental health literacy intervention for high school adolescents: a before-and-after study in a school-based setting in France.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42484879/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  },
+  {
+   "id": "lit-42201793",
+   "title": "Effects of Switching From Smoking to Vaping on Clozapine Concentration-Dose Ratios and Plasma Clozapine Concentrations: A Systematic Review of Case Reports.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42201793/",
+   "date": "2026-12-21",
+   "reason": "Concrete, under-appreciated clozapine interaction with clear action; weak but consistent evidence",
+   "outcome": "accepted",
+   "cid": "LIT-42201793"
+  },
+  {
+   "id": "lit-41883984",
+   "title": "Enhancing explainability and performance of the depression detection model on social media utilizing feature engineering and LLMs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41883984/",
+   "date": "2026-12-21",
+   "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)",
+   "outcome": "screened out"
+  }
+ ],
+ "queue": [
   {
    "id": "lit-40441481",
    "source": "lit",
@@ -22615,16 +23650,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-40570139",
-   "source": "lit",
-   "title": "Candidate Targets for Resilience Training to Reduce Transdiagnostic Risk for Mental Illness.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40570139/",
-   "year": "2026",
-   "journal": "Schizophrenia bulletin",
-   "preview": "Background and hypothesis Stress sensitivity may represent an important target for resilience-promoting, preventive interventions. Resilience Training (RT) is a 4-session, group-based behavioral intervention, focusing on mindfulness-based skills, that leads to reductions in psychopathology. To investigate the mechanisms of RT, the current study tested whether acquiring the skills taught in RT leads to decreases in psychopathology via reductions in one manifestation of stress sensitivity, emotion reactivity, and associated changes in hippocampal-frontal connectivity. Study design An open trial of RT was conducted in 103 non-help-seeking young adults with mild-to-moderate psychotic experiences",
-   "harvested": "2026-12-18"
-  },
-  {
    "id": "lit-40591923",
    "source": "lit",
    "title": "Exploring parents' and professionals' perspectives of a parent-infant psychotherapy approach in the North East of England.",
@@ -22633,26 +23658,6 @@
    "journal": "Journal of child and adolescent mental health",
    "preview": "Background: Parent-infant psychotherapy is a therapeutic intervention intended to address problems in the parent-infant relationship. In Newcastle Upon Tyne, a family-centred charity, Children North East, began delivering parent-infant psychotherapy in 2017, to support parents and infant relationships by addressing unconscious elements of behaviour which can create relational trauma. Objective: A formative service evaluation explored parents' experiences of the Newcastle-Upon-Tyne Parent-Infant Partnership service, alongside wider healthcare professionals' perspectives of service delivery and impact on the parents and relationship with their babies. Methods: Interviews were undertaken with p",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-40760220",
-   "source": "lit",
-   "title": "Examining Racial and Ethnic Disparities in the Effectiveness of Question, Persuade, Refer (QPR) Suicide Prevention Training among Black, Hispanic, and White Community Helpers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40760220/",
-   "year": "2026",
-   "journal": "Journal of racial and ethnic health disparities",
-   "preview": "Objective The study examined racial and ethnic training outcome disparities in the effectiveness of Question, Persuade, and Refer (QPR), a widely disseminated suicide prevention program designed to equip community members with skills to identify and respond to individuals at risk for suicide. Methods A longitudinal study design was used to evaluate the effectiveness of QPR among a diverse sample of community helpers in one southeastern state in the U.S. 1,027 participants were surveyed immediately before and after the training, and 506 completed a 3-month follow-up. Training outcomes were evaluated using Theory of Planned Behavior constructs (suicide prevention attitudes, subjective norms, p",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-40788560",
-   "source": "lit",
-   "title": "Return to Work or Not: The Paths to Psychiatric Disability and Back.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40788560/",
-   "year": "2026",
-   "journal": "Journal of occupational rehabilitation",
-   "preview": "Objectives Mental health-related work disability has increased in Europe, despite efforts to promote individuals´ work ability. We examined individuals´ occupational status before and after a psychiatric disability pension (DP). Methods The study comprises individuals granted a DP for the first time between 2010 and 2012 in Finland (N = 18,373). We used modern methods to cluster the sequences of individuals´ occupational status before and after temporary (n = 8615) or permanent (n = 9758) psychiatric DP. We compared socioeconomic, illness and health care system-related factors between nine groups, formed by sequence analysis utilizing multinominal regression analysis. Results The analysis id",
-   "harvested": "2026-12-17"
   },
   {
    "id": "lit-40789197",
@@ -22685,16 +23690,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41081613",
-   "source": "lit",
-   "title": "Virtual group Dialectical Behavior Therapy for Binge Eating Disorder: acceptability and preliminary clinical outcomes from a routine service evaluation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41081613/",
-   "year": "2026",
-   "journal": "Cognitive behaviour therapy",
-   "preview": "Whilst there is evidence supporting the effectiveness of Dialectical Behavior Therapy (DBT) for the treatment of Binge Eating Disorder (BED), it remains unclear whether this can be delivered virtually without loss of clinical effect. This study aims to explore the acceptability and preliminary clinical effectiveness of a virtual therapist-led DBT group for BED. Of 108 adults with BED who were offered a virtual 10-week DBT group between 2020 and 2022, 51 commenced treatment; 8 groups were conducted. Patients completed measures of eating disorder pathology, mood and anxiety at start, end of treatment, and 1-month follow-up. Binge abstinence rates were recorded weekly. Forty-seven percent of th",
-   "harvested": "2026-12-17"
-  },
-  {
    "id": "lit-41170876",
    "source": "lit",
    "title": "Provider Perceptions of Perinatal Mental Healthcare Access.",
@@ -22703,16 +23698,6 @@
    "journal": "Birth (Berkeley, Calif.)",
    "preview": "Background The consequences of untreated perinatal mental health conditions are well-established, yet fewer than one in five women experiencing perinatal mental health distress receive treatment. Although recommendations for evidence-based treatment are increasingly widespread, patients and providers still face substantial hurdles to accessing needed services. This study sought to update the literature with a report on providers' perceptions of the demand for and accessibility of mental health services for women in the perinatal period with the goal of pinpointing areas where quality improvement should be implemented. Methods An eight-item, mixed-methods (i.e., open choice, multiple choice, ",
    "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41175051",
-   "source": "lit",
-   "title": "Magnitude and temporal dynamics of dementia risk before and after stroke diagnosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41175051/",
-   "year": "2026",
-   "journal": "International journal of stroke : official journal of the International Stroke Society",
-   "preview": "Background Stroke is associated with an increased risk of dementia, but the temporal dynamics of dementia risk before and after stroke diagnosis remain uncertain. This study aimed to examine the risk of dementia from 10 years before through 30 years after stroke diagnosis, compared with non-stroke individuals. Methods We performed a case-control study using the UK Biobank data. We identified all participants diagnosed with stroke who had disease occurrence data available in the database. Controls were matched 3:1 for year of birth, sex, and education level. Conditional logistic regression was applied to estimate odds ratios (ORs) for incident dementia across different time windows before and",
-   "harvested": "2026-12-16"
   },
   {
    "id": "lit-41205092",
@@ -22745,16 +23730,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41308055",
-   "source": "lit",
-   "title": "Oral Methods of Microbiota Manipulation for Depression Symptoms: A Systematic Review: Méthodes orales de manipulation du microbiote pour traiter les symptômes de dépression : Une revue systématique.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41308055/",
-   "year": "2026",
-   "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-   "preview": "ObjectiveThe effectiveness of current treatment options for depressive symptoms has been widely investigated with acknowledgment that some patients were either not adequately responding to treatment, finding the existing treatment intolerable, or otherwise prefer alternative options. There is increasing interest in microbiota modulation as an alternate form of depression treatment, with a growing number of trials and reviews on the subject published in the last five years. This systematic review aimed to analyze all completed randomized control trials (RCTs) that assessed depression symptoms in adults not using antidepressants, before and after oral methods of microbiota manipulation.MethodA",
-   "harvested": "2026-12-17"
-  },
-  {
    "id": "lit-41353633",
    "source": "lit",
    "title": "Service Evaluation of a Central and North West London Adolescent Home Treatment Team: A Five-Year Review.",
@@ -22763,16 +23738,6 @@
    "journal": "Clinical child psychology and psychiatry",
    "preview": "This service evaluation reviews the first five years of the Adolescent Community Treatment Service (ACTS), an intensive community treatment team developed by Central and North West London (CNWL) NHS Foundation Trust to support children and young people (CYP) aged 13-17 in mental health crisis. Between July 2019 and July 2024, ACTS worked with 163 CYP. The service aimed to prevent psychiatric admissions and facilitate early discharge from inpatient units. ACTS avoided psychiatric inpatient admission for 58.2% of referrals to inpatient hospitals and supported 43 discharges of CYP from inpatient settings. Post-intervention, significant clinical improvements were observed, including reduced symp",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-41380164",
-   "source": "lit",
-   "title": "Changing Advanced Practice Nursing Students' Attitudes, Perceptions, and Stigma Through Substance Use Enhanced Core Courses: An Exploratory Descriptive Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41380164/",
-   "year": "2026",
-   "journal": "International journal of addiction nursing",
-   "preview": "Background Stigma is a key barrier to accessing or receiving substance use services. Those with substance use disorders (SUD) who seek health care services experience stigmatizing attitudes and behaviors from health care providers, including nurses. Integrating substance use-related content into core courses for advanced practice nursing students may help reduce stigma and prepare them to assist patients with SUDs across various specialties where advanced practice nurses work. This exploratory descriptive study assessed advanced practice nursing students' attitudes and stigma perceptions related to caring for people with alcohol and drug use. Method An online survey was used to obtain demogr",
-   "harvested": "2026-12-14"
   },
   {
    "id": "lit-41396526",
@@ -22813,16 +23778,6 @@
    "journal": "Journal of the American Association of Nurse Practitioners",
    "preview": "Background Phenylketonuria is a rare inherited metabolic disease associated with cognitive and psychological complications. Despite global recommendations for routine mental health screening, implementation in metabolic care settings remains inconsistent. Screening barriers include time constraints, reimbursement concerns, and infrastructure for follow-up care. Local problem Mental health conditions often go undiagnosed by phenylketonuria clinical teams; the staff of a United States metabolic disorder clinic lacked a formal screening process to identify depression and anxiety in this high-risk population. Methods Following a structured quality-improvement framework, the nurse practitioner-le",
    "harvested": "2026-12-10"
-  },
-  {
-   "id": "lit-41424076",
-   "source": "lit",
-   "title": "Implementing care for physical and sexual health for youth accessing mental health services.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41424076/",
-   "year": "2026",
-   "journal": "Irish journal of psychological medicine",
-   "preview": "Individuals with mental health difficulties (MHD) have a substantial reduction in life expectancy compared to the general population. It is increasingly recognised that mental health services need to improve physical healthcare as a priority. Sexual health, including consideration of high-risk sexual behaviours, medication side effects, and challenges in romantic relationships, is a further important but under-recognised aspect of overall health. We discuss some of the current issues relating to physical and sexual health, with a particular focus on youth with MHD and how we might implement holistic care in Ireland. Prioritising the resourcing of these issues could facilitate the implementat",
-   "harvested": "2026-12-16"
   },
   {
    "id": "lit-41441598",
@@ -22885,26 +23840,6 @@
    "harvested": "2026-12-10"
   },
   {
-   "id": "lit-41530516",
-   "source": "lit",
-   "title": "Characteristics of participants and nonparticipants in a population based diagnostic survey of mental and substance use disorders. A follow-up study of the Trøndelag Health Study (HUNT).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41530516/",
-   "year": "2026",
-   "journal": "Social psychiatry and psychiatric epidemiology",
-   "preview": "Purpose Participation rates in population-based health surveys have been declining for decades, with nonresponse bias being a serious threat to the validity and generalizability of results. The aim of the study was to examine differences between participants and nonparticipants invited to a psychiatric diagnostic interview survey in terms of sociodemographic and health characteristics, and use of health services for mental health problems, including diagnoses. Methods The study sample for the follow-up psychiatric diagnostic interview was recruited among participants in the fourth survey of the Trøndelag Health Study (HUNT4) in Norway. Information about sociodemographic and health characteri",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-41631792",
-   "source": "lit",
-   "title": "Changes in Attitudes After Suicide Prevention Media Campaigns in Three Norwegian Regions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41631792/",
-   "year": "2026",
-   "journal": "Archives of suicide research : official journal of the International Academy for Suicide Research",
-   "preview": "Background In a recent Norwegian regional suicide prevention media campaign, we found small and inconclusive results regarding changes in attitudes to suicide and help-seeking. In this exploratory study we add the data from two other Norwegian regional campaigns, aiming to generate clearer results through a larger sample. Methods We compared the attitudes to suicide, mental illness and help-seeking before and after a media campaign carried out in the three regions of Mid-, West-, and South-Norway at different time periods in 2022 and 2023. In total, 3234 adults sampled from the general population and stratified according to sex, age, and geographical location participated in two surveys befo",
-   "harvested": "2026-12-14"
-  },
-  {
    "id": "lit-41632715",
    "source": "lit",
    "title": "Feasibility of a Multicomponent Protocol to Promote Dreaming during Surgical Anesthesia.",
@@ -22913,26 +23848,6 @@
    "journal": "Anesthesiology",
    "preview": "Background Dreaming during anesthesia is common and may have mental health benefits. However, systematic research on its incidence and outcomes in clinical settings remains limited. This study implemented a standardized propofol-based, electroencephalography (EEG)-guided emergence bundle to facilitate a preemergence state conducive to dreaming, integrating it into routine care to assess adherence, dream recall, patient experience, and safety. Methods In this prospective quality improvement feasibility study, 474 patients undergoing elective surgeries were anesthetized according to a five-element protocol: (1) preinduction verbal priming about dreaming; (2) propofol as emergence anesthetic; (",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-41666254",
-   "source": "lit",
-   "title": "Rehabilitation through yoga: Mental health and the right to dignity in prison.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41666254/",
-   "year": "2026",
-   "journal": "Medicine, science, and the law",
-   "preview": "Prison environments in Latin America are overpopulated, and current policies restrict more interns' rights, which in turn leads to high rates of violence and mental health issues. All this goes against social justice in terms of equal rights, equal opportunity, and equal treatment. Following the trend of a more positive criminology, a yoga program was designed for prisoners in a penitentiary center in Valparaiso, Chile. Results of the program were measured before and after the workshop in terms of mental health and aggression. Despite no significant differences being observed in the analysis, a trend was identified in terms of stress, anxiety and aggression reduction. To conclude, longer pro",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-41690355",
-   "source": "lit",
-   "title": "A Common Network of Emotional Processing Recovery Across Four Psychiatric Disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41690355/",
-   "year": "2026",
-   "journal": "Biological psychiatry",
-   "preview": "Background Abnormal emotional processing serves as a common deficit across psychiatric disorders and is a primary target of pharmacotherapy. However, the neuroimaging findings underlying emotion processing recovery (EPR) are heterogeneous, hampering the development of new therapies. Methods Here, we reviewed neuroimaging studies of pharmacotherapy in psychiatric disorders, focusing on brain activation associated with pharmacotherapy-induced EPR. Using a novel therapeutic network mapping approach with a functional connectome dataset (N = 652), we tested whether the identified brain activations could be reconciled into a common brain network. We also collected longitudinal functional magnetic ",
-   "harvested": "2026-12-17"
   },
   {
    "id": "lit-41701568",
@@ -22955,66 +23870,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41739876",
-   "source": "lit",
-   "title": "From Referral to Service: Initial Outcomes of a Mental Health Outreach Program for Sexual Assault Survivors.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41739876/",
-   "year": "2026",
-   "journal": "Journal of forensic nursing",
-   "preview": "Aims To examine data from an early intervention program for mental health following recent sexual assault (SA) to compare referral and service utilization rates before and after a community-based outreach model was implemented. Methods In July 2022, mental health clinicians from the early intervention program, which is housed within an academic medical center, began providing outreach within the community's SA advocacy center. Analyses compared differences in average monthly program referrals and service utilization rates 18 months before and after the outreach model. Results Independent samples t -tests indicated that while monthly average program referrals did not change (8.67 [ SD =4.49] ",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-41862058",
-   "source": "lit",
-   "title": "Inflammatory markers and electroconvulsive therapy-related cognitive outcomes in Depressive Disorders: A systematic review.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41862058/",
-   "year": "2026",
-   "journal": "Journal of affective disorders",
-   "preview": "Background Electroconvulsive therapy (ECT) is an effective treatment for severe mood disorders. However, its cognitive side effects limit the widespread use. This systematic review evaluates the role of inflammatory markers in ECT-induced cognitive changes and identifies potential predictors of cognitive outcomes. Methods A comprehensive search was conducted in four databases (ISI Web of Science, Scopus, PubMed, and Embase), following PRISMA guidelines. We included studies investigating the association between inflammatory biomarkers and cognitive performance before and after ECT in unipolar or bipolar depression, as well as animal models. Results Eight studies met the inclusion criteria, co",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41862222",
-   "source": "lit",
-   "title": "Post-Traumatic Stress Disorder, Anxiety, and Depression in Patients after Undergoing Cesarean Hysterectomy for Placenta Accreta Spectrum Disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41862222/",
-   "year": "2026",
-   "journal": "American journal of perinatology",
-   "preview": "Objective Medically complicated pregnancies and deliveries can lead to adverse mental health outcomes, including post-traumatic stress disorder (PTSD). However, few studies have examined mental health outcomes after surgery for placenta accreta spectrum (PAS). Our aim was to identify prevalence of PTSD, anxiety, and depression in patients who underwent hysterectomy for PAS. We sought to understand whether more complex or emergent surgery was associated with a higher prevalence of PTSD and whether physical symptoms such as pelvic pain were correlated with patients' mental health outcomes. Study design This was a cross-sectional study of patients who underwent a cesarean hysterectomy for PAS b",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-41881110",
-   "source": "lit",
-   "title": "Addressing mental health with daily-life ecological momentary interventions (ALERT) in people at increased risk for mental disorders: A micro-randomized trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41881110/",
-   "year": "2026",
-   "journal": "Journal of affective disorders",
-   "preview": "Background Elevated levels of mental distress are associated with increased risk for developing mental disorders. Ecological momentary interventions (EMIs) constitute a scalable, low-barrier approach for early intervention. We conducted a micro-randomized trial to investigate the proximal (short-term) and distal (longer-term) effects of EMIs based on gratitude, savoring, cognitive restructuring, and acceptance. Methods 72 participants at-risk for developing mental disorders (mean age = 22.9, 67.6% female) completed a 16-day intervention phase during which they received four ecological momentary assessments (EMA) at semi-random moments each day assessing proximal outcomes negative (NA) and po",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41881116",
-   "source": "lit",
-   "title": "Longitudinal observation of functional connectivity in the insular subregions, as a characteristic change for bipolar disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41881116/",
-   "year": "2026",
-   "journal": "Journal of affective disorders",
-   "preview": "Background The structural changes of the insula have been confirmed to be a stable and characteristic change in bipolar disorder (BD). Moreover, the different insular subregions involve distinct functional activity patterns. Previous studies observing the insula as a whole region may obscure its subtle alterations. Therefore, a longitudinal investigation of functional connectivity (FC) changes in insular subregions may provide a new perspective for BD imaging alteration. Method The Human Brainnetome Atlas was used to segment the insula into 12 subregions in 82 BD patients (43 finished follow-up) and 88 healthy controls (HCs). Whole-brain voxel-based FC analysis was performed to investigate t",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41883984",
-   "source": "lit",
-   "title": "Enhancing explainability and performance of the depression detection model on social media utilizing feature engineering and LLMs.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41883984/",
-   "year": "2026",
-   "journal": "Health information science and systems",
-   "preview": "Depression is a mental disorder that negatively affects many people worldwide. The traditional method to help diagnose depression is through questionnaires, and better diagnoses can be obtained by consulting psychiatrists. Because the methods are time-consuming, researchers search for a way to efficiently and effectively diagnose depression before it is too late. Social media data is then utilized for detecting depression since people tend to express their feelings on social media. Different deep learning methods have been proposed for detecting depression on social media. However, the explainability regarding the classification result is limited to identifying negative emotions from the wor",
-   "harvested": "2026-12-12"
-  },
-  {
    "id": "lit-41902362",
    "source": "lit",
    "title": "Effectiveness of a Psychiatrist-Led Clinic for Metabolic Health in Severe Mental Illness: A Retrospective Chart Review Study.",
@@ -23035,56 +23890,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41905134",
-   "source": "lit",
-   "title": "Selective reinforcement learning deficits in antipsychotic-naïve patients with first-episode schizophrenia-spectrum disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41905134/",
-   "year": "2026",
-   "journal": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
-   "preview": "There is a paucity of research examining reinforcement learning (RL) in first-episode schizophrenia-spectrum disorder (FES), particularly among antipsychotic-naïve patients. To date, no study has examined \"Go-response bias\" among antipsychotic-naïve FES patients. This study investigated 34 antipsychotic-naïve FES patients and 41 demographically-matched healthy-controls (HCs) using two well-validated computerized RL paradigms [Go/NoGo (GNG) and Gain-vs-Loss-Avoidance (GLA)] on win-stay and lose-shift rates (trial-by-trial measures of reward- and punishment-driven RL), procedural RL, value-guided decision-making, and Go-response bias as primary outcomes. Correlations between RL measures, and s",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41905614",
-   "source": "lit",
-   "title": "Microbiota-immune crosstalk underlying cancer-induced depression in patients with breast cancer.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41905614/",
-   "year": "2026",
-   "journal": "Journal of affective disorders",
-   "preview": "Background Cancer-induced depression (CID) is frequent in breast cancer (BC), yet its biological basis is poorly understood. We examined CID-related gut microbiota changes and their associations with immune and mood alterations. Methods A total of 49 female BC patients were enrolled, of whom 17 developed CID during treatment. Prior to the onset of depressive symptoms at baseline, gut microbiota composition, diversity, and functional potential were analyzed, while serum cytokines and changes in depressive symptoms (ΔBDI) before and after intervention were measured, and their interrelationships were explored. Results CID patients showed increased baseline immune activation, with higher IFN-α, ",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41927768",
-   "source": "lit",
-   "title": "Optimized multichannel 4 mA vs conventional transcranial direct current stimulation for major depressive disorder: A randomized sham-controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41927768/",
-   "year": "2026",
-   "journal": "Molecular psychiatry",
-   "preview": "Major depressive disorder is a prevalent mental condition and the second most disabling disease. Transcranial direct current stimulation (tDCS), with advantages such as affordability, home-use application, and mild side effects, has been proposed for treating depression. Yet, its clinical efficacy is not established. Optimizing tDCS interventions for more effective and feasible clinical application is a need and topic of ongoing research. This randomized, sham‑controlled trial compares the efficacy of computationally optimized multichannel tDCS (4 mA), a less source-demanding alternative for personalized tDCS, vs conventional tDCS (2 mA) for treating unipolar depression. Seventy-one patients",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41935823",
-   "source": "lit",
-   "title": "Risk Factors for Delirium after Abdominal Aortic Aneurysm Repair.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41935823/",
-   "year": "2026",
-   "journal": "Annals of vascular surgery",
-   "preview": "Background Delirium after abdominal aortic aneurysm (AAA) repair is an underreported complication that adversely impacts postoperative recovery. This study aims to characterize risk factors for delirium after AAA repair in older adults using the American College of Surgeons National Surgical Quality Improvement Program (ACS-NSQIP) database. Methods The ACS-NSQIP database was queried for intact AAA repairs and linked to the Geriatric Surgery and AAA repair modules. The primary outcome was postoperative delirium, determined by a standardized chart-based assessment. Demographics, clinical characteristics, and postoperative outcomes were compared between patients with and without delirium. Backw",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41942176",
-   "source": "lit",
-   "title": "Educational Differences in Treatment of Individuals Diagnosed With Major Depression: A Register-Based Cohort Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41942176/",
-   "year": "2026",
-   "journal": "Acta psychiatrica Scandinavica",
-   "preview": "Background In individuals with depression, lower socioeconomic position is associated with poorer prognostic outcomes, which may be attributed to inequitable care. We investigated educational differences in treatment of individuals diagnosed with depression at a psychiatric hospital. Methods This nationwide register-based cohort study included 156,922 Danish citizens with a first-time psychiatric hospital diagnosis of depression (ICD-10: F32-F33) between 2000 and 2022. Highest attained educational level was categorized as short, medium, or long. Treatment data included antidepressant prescriptions, electroconvulsive therapy (ECT), and contacts with private practicing psychiatrists or psychol",
-   "harvested": "2026-12-18"
-  },
-  {
    "id": "lit-41947295",
    "source": "lit",
    "title": "The Organizational Well-Being Inventory.",
@@ -23095,46 +23900,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-41957979",
-   "source": "lit",
-   "title": "Comparison of clinical outcomes of delirium with and without consultation liaison psychiatry services: Case-controlled retrospective study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41957979/",
-   "year": "2026",
-   "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-   "preview": "BackgroundDelirium is a common neuropsychiatric syndrome associated with significant morbidity and healthcare burden. Consultation-liaison psychiatry (CLP) is frequently involved in delirium management, though evidence regarding outcomes of CLP referral remains limited.MethodsThis retrospective case-control study examined delirium outcomes over 6 months. Delirium patients referred to CLP were matched by age and gender with those not referred to CLP. Outcomes included length-of-stay (LoS), psychotropics prescribed (PP), mechanical restraint (MR), and Code Greys (CG). Within-group comparisons before and after CLP were also conducted.ResultsOf 1365 delirium cases, 20 CLP referrals were found an",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-41964330",
-   "source": "lit",
-   "title": "Effect of a group-based acceptance and commitment therapy intervention on cognitive emotion regulation and psychological flexibility in patients with bipolar disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41964330/",
-   "year": "2026",
-   "journal": "Psychology and psychotherapy",
-   "preview": "Objective This study examined the efficacy of group-based acceptance and commitment therapy (ACT) in improving cognitive emotion regulation (CER) and psychological flexibility (PF) in patients with bipolar disorder (BD). Methods Fifty-five Chinese patients with BD type I or II from the inpatient psychiatric unit of a Grade-A tertiary psychiatric hospital in China participated in the intervention. Twenty-eight patients were randomized to the ACT+ treatment as usual (TAU) group (10 group sessions) and 27 to TAU alone. The Young Mania Rating Scale (YMRS), Self-rating Depression Scale (SDS), Cognitive Emotion Regulation Questionnaire (CERQ), Cognitive Fusion Questionnaire-Fusion (CFQ-F) and Acce",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-41974356",
-   "source": "lit",
-   "title": "Community singing intervention reduces maternal salivary cytokines and enhances maternal-infant cortisol synchrony in postnatal depression: biological findings from the SHAPER-PND trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41974356/",
-   "year": "2026",
-   "journal": "Brain, behavior, and immunity",
-   "preview": "The arts, specifically music interventions, have emerged as a promising therapeutic strategy for postnatal depression (PND). The Scaling-up Health-Arts Programmes: Implementation and Effectiveness Research-Postnatal Depression (SHAPER-PND) randomized controlled trial showed that Breathe Melodies for Mums (M4M), a 10-week community singing program for PND developed by the not-for-profit Breathe Arts Health Research, is both effective and feasible compared with an active control of community-based, non-musical mother-baby activities. To validate its scientific basis and refine its application, it is important to examine the biological mechanisms underlying these effects. This study investigate",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-41975205",
-   "source": "lit",
-   "title": "Building a program to improve postpartum depression screening, triage, and referrals at a large birthing hospital.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41975205/",
-   "year": "2026",
-   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
-   "preview": "Mental health conditions are a leading cause of maternal mortality. Although guidance exists for perinatal mental health screening frequency, the implementation of these guidelines can vary significantly for patients. Inpatient admissions represent an opportunity for screening that benefits both patients and hospital metrics. A quality improvement team of clinical and administrative personnel implemented a process improvement approach to improve frequency of behavioral health evaluations prior to hospital discharge following elevated depression screening response. Through clinical service foundation, nursing workflow adaptation, and automatic notification of elevated screening responses, the",
-   "harvested": "2026-12-18"
-  },
-  {
    "id": "lit-41999841",
    "source": "lit",
    "title": "Gender Equity in Women's Health and Sexual and Reproductive Health Services in Canada: Perspectives from Providers and Patients.",
@@ -23143,26 +23908,6 @@
    "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
    "preview": "Objectives This quality-improvement project explored perceptions and experiences of gender equity in sexual and reproductive health (SRH) services in Canada, aiming to understand experiences of access, quality of care, and issues related to gender equity from the perspectives of health care providers (HCPs) and patients. Methods The Society of Obstetricians and Gynaecologists of Canada and the Centre of Excellence for Women's Health developed bilingual surveys for patients and HCPs and conducted a virtual focus group. Surveys assessed experiences and viewpoints related to SRH services and gender equity in the delivery of obstetric, gynaecological, and SRH services. Data were analyzed using d",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42000905",
-   "source": "lit",
-   "title": "GLP-1 receptor agonists and risk of suicide or suicide attempts - A nationwide cohort and self-controlled case series study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42000905/",
-   "year": "2026",
-   "journal": "Molecular psychiatry",
-   "preview": "The European Medicines Agency (EMA) and the U.S. Food and Drug Administration (FDA) have raised concerns about a potential link between glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and suicide or suicide attempts. We conducted two new-user, active comparator cohort studies. The GLP1-RAs vs sodium-glucose cotransporter-2 (SGLT-2) inhibitors cohort included new users of GLP-1 RAs (n = 83,464) or SGLT-2 inhibitors (n = 78,366), and the GLP1-RAs vs dipeptidyl peptidase-4 (DPP-4) inhibitors cohort included new users of GLP-1 RAs (n = 108,322) or DPP-4 inhibitors (n = 55,411). We also employed a self-controlled case series design to compare suicide, or suicide attempts before and after GL",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42024996",
-   "source": "lit",
-   "title": "A multimodal fNIRS-based machine learning model for symptom assessment and treatment response prediction in schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42024996/",
-   "year": "2026",
-   "journal": "Schizophrenia research",
-   "preview": "Objective Predicting early symptom severity and treatment response in schizophrenia is crucial for selecting optimal therapeutic strategies. This study aimed to develop machine learning (ML) models utilizing functional near-infrared spectroscopy (fNIRS) to predict clinical symptoms, cognitive function, and treatment responses. Methods We enrolled 139 acutely ill schizophrenia patients and collected fNIRS data alongside clinical measures before and after a 4-week course of antipsychotic treatment. Based on the connectome-based predictive modeling (CPM) framework, regression models were constructed to predict symptom severity and cognitive function, while classification models were built to di",
-   "harvested": "2026-12-18"
   },
   {
    "id": "lit-42035891",
@@ -23185,16 +23930,6 @@
    "harvested": "2026-12-08"
   },
   {
-   "id": "lit-42036938",
-   "source": "lit",
-   "title": "A multicomponent unit-based approach for hospital care of older adults with behavioral and psychological symptoms of dementia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42036938/",
-   "year": "2026",
-   "journal": "Journal of hospital medicine",
-   "preview": "Background Persons with Alzheimer's disease and related dementias (ADRD) are more frequently hospitalized and often experience behavioral and psychological symptoms of dementia (BPSD). This study describes a dementia-focused medical unit that aims to improve the management of BPSD in hospitalized patients with ADRD. Objectives The objective of the present paper is to: (1) describe the dementia-focused medical unit; (2) describe the population admitted to the dementia-focused medical unit; (3) present management strategies of BPSD prior to and post unit transfer; and (4) describe patient (e.g., mobility, goals-of-care, mortality) and hospital metrics (e.g., LOS, 30-day hospital readmission) f",
-   "harvested": "2026-12-14"
-  },
-  {
    "id": "lit-42044294",
    "source": "lit",
    "title": "The Comparative Effectiveness of a Group Therapy for Overcontrol (Group Radical Openness) When Delivered In-Person vs. Remotely: Findings from a Retrospective Naturalistic Service Evaluation.",
@@ -23215,16 +23950,6 @@
    "harvested": "2026-12-09"
   },
   {
-   "id": "lit-42068053",
-   "source": "lit",
-   "title": "The Effects of Recent Polarized Elections on Mental Health.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42068053/",
-   "year": "2026",
-   "journal": "The Milbank quarterly",
-   "preview": "Policy Points Researchers investigate how recent elections in the United States have influenced mental health, especially among political- and policy-based election losers. The previous two presidential elections worsened the self-reported mental health of Americans on average. Likely partisan election losers and those who had the most to lose in terms of health policy were even more likely to have their mental health affected by the results of elections. As American politics has become increasingly polarized and the perceived stakes of elections have loomed larger in recent years, elections have become a source of worsening mental health for Americans. Context Politics is increasingly impor",
-   "harvested": "2026-12-17"
-  },
-  {
    "id": "lit-42085801",
    "source": "lit",
    "title": "A continuity of midwifery care research strategy - the voices of Scottish childbearing women.",
@@ -23233,676 +23958,6 @@
    "journal": "Midwifery",
    "preview": "Background/problem Scotland has a strong policy foundation for continuity of midwifery care; however, there is no research strategy informed by the perceptions of consumers of maternity services. Aim To develop a Scottish research mission, vision, and agenda for continuity of midwifery care informed by women's perspectives. Methods An exploratory survey was conducted, using an online questionnaire. Structural text reduction, interquartile ranking, and prioritisation were used to develop and validate the mission and vision statements. Factors informing the relationship between the strategy and its implementation were mapped using the Tailored Implementation for Chronic Diseases framework. Par",
    "harvested": "2026-12-09"
-  },
-  {
-   "id": "lit-42086176",
-   "source": "lit",
-   "title": "Auditory mismatch-negativity predicts response to dorsomedial prefrontal intermittent theta-burst stimulation in major depressive disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42086176/",
-   "year": "2026",
-   "journal": "Journal of affective disorders",
-   "preview": "Background Impaired plasticity has been implicated in major depressive disorder (MDD), which is reflected in impaired automatic sensory detection as measured using mismatch negativity (MMN). Intermittent theta-burst stimulation (iTBS) is used to treat MDD and its mechanism of action has been suggested to be plasticity dependent. Thus, we aimed at evaluating MMN as a MDD biomarker and predictor of antidepressant effect of iTBS. Methods This study comprised 46 patients with MDD and 64 healthy controls. The participants completed an auditory duration deviant MMN paradigm. In patients, MMN was recorded before and after a two-week intervention of twice-daily stimulation with a prolonged iTBS prot",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42118282",
-   "source": "lit",
-   "title": "Evolution of Paris' public hospital psychiatrics outpatients from 2019 to 2023: a retrospective cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42118282/",
-   "year": "2026",
-   "journal": "European archives of psychiatry and clinical neuroscience",
-   "preview": "Introduction The COVID-19 pandemic increased the prevalence of psychiatric disorders, especially in young people. The University Hospital Group Paris Psychiatry and Neurosciences (also known as the Paris Psychiatry Hospital Group, PPHG) provides psychiatric care for 2.2 million Parisians. We aimed to study the evolution of the psychiatric outpatients' characteristics in the PPHG between 2019 and 2023. Materials and methods We used data from the PPHG's electronic health record database. We assessed the trend in the number of patients per year between 2019 and 2023 and the number of newly admitted outpatients. We conducted both analyses by sex, age group and clinical diagnoses. Results The num",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42128035",
-   "source": "lit",
-   "title": "Cheek acupuncture can improve the depressive and anxious symptoms of patients with moderate depression disorders.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42128035/",
-   "year": "2026",
-   "journal": "Complementary therapies in medicine",
-   "preview": "Objective Through a randomized controlled clinical trial, the clinical efficacy of cheek acupuncture therapy in treating patients with moderate depressive disorder and explored its neuroimaging mechanisms was evaluated. Patients and methods This clinical study recruited participants with moderate depressive disorder who met the inclusion criteria and did not meet the exclusion criteria, admitted to the outpatient clinics of Zhejiang Provincial Hospital of Traditional Chinese Medicine's Acupuncture and Mental Health Departments (September 2022 - May 2025). Participants were systematically randomized into three groups: cheek acupuncture (AC), sham-cheek acupuncture (SAC), and medication contro",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42150987",
-   "source": "lit",
-   "title": "First lessons from the evaluation of CoFoR, an adaptation of the recovery college model in France for mental health promotion, peer support, and recovery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42150987/",
-   "year": "2026",
-   "journal": "L'Encephale",
-   "preview": "Introduction Recovery Colleges (RCs) are innovative educational programs based on peer-support and the promotion of mental health to support persons affected by mental disorders in their personal recovery journey. In France, the Accompagnement à l'Autonomie en Santé (Support for Health Autonomy) initiative led to the emergence of the first RC: the CoFoR, whose preliminary evaluation results are reported in this article. Methods The evaluation was based on data collected from CoFoR participants, referred to as students, over four academic terms between 2018 and 2020, using a mixed-methods approach: (1) A quantitative study using self-reported questionnaires before and after one term of traini",
-   "harvested": "2026-12-14"
-  },
-  {
-   "id": "lit-42156296",
-   "source": "lit",
-   "title": "Psychotropic Medication Trends Before and After Suicide Attempt Among Mid-to Late Life U.S. Veterans With Bipolar Affective Disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42156296/",
-   "year": "2026",
-   "journal": "The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry",
-   "preview": "Objectives Characterize psychotropic medication use before and after attempted suicide among individuals with bipolar disorder (BD). Design Retrospective cohort study. Setting U.S. Veterans Health Administration. Participants Patients with BD aged 50 years and older without prior known suicide attempt. We matched patients who attempted suicide between October 2011 and December 2019 to similar patients who did not attempt suicide in a 1:1 ratio. Measurements Psychotropic medication use, overall and by therapeutic class (antidepressants, antiepileptics, antipsychotics, benzodiazepines, lithium, opioids, and sedative-hypnotics), and polypharmacy. Results Our final sample included 4,747 individu",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42162374",
-   "source": "lit",
-   "title": "Recovery-Oriented Education: The Impact of Visiting a Clubhouse on Psychiatry Residents.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42162374/",
-   "year": "2026",
-   "journal": "Academic psychiatry : the journal of the American Association of Directors of Psychiatric Residency Training and the Association for Academic Psychiatry",
-   "preview": "Objective Recovery‑oriented care emphasizes supporting individuals with serious mental illness in building meaningful, self-directed lives. This brief report describes a 4‑h, community‑based didactic held at a local clubhouse and evaluates its impact on psychiatry residents' perceptions of recovery‑oriented care. Methods Fifty-nine postgraduate year-2 psychiatry residents participated in a 4‑h didactic at a community clubhouse across two training years. Residents completed a 12-item survey assessing perceived importance of, training in, and comfort with recovery‑oriented care immediately before and after the session. An open-ended question gathered post-session feedback. Results Residents' a",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42201793",
-   "source": "lit",
-   "title": "Effects of Switching From Smoking to Vaping on Clozapine Concentration-Dose Ratios and Plasma Clozapine Concentrations: A Systematic Review of Case Reports.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42201793/",
-   "year": "2026",
-   "journal": "Therapeutic drug monitoring",
-   "preview": "Introduction Smoking tobacco cigarettes affects the metabolism of several antipsychotic medications by inducing CYP1A2 enzymes. Clozapine is particularly sensitive to this effect, as CYP1A2 induction increases the plasma clearance of the drug, resulting in lower clozapine plasma concentrations and a reduced clozapine concentration-dose (C/D) ratio than that in nonsmokers. Although the increase in clozapine concentrations and C/D ratios after smoking cessation is well-established, the effects of switching to e-cigarettes (electronic cigarettes or vapes) or initiating vaping without prior smoking is not well-understood. This review aimed to address these gaps. Methods The literature was search",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42235095",
-   "source": "lit",
-   "title": "The effect of vaginal tamoxifen on symptoms of anxiety, depression, and health-related quality of life in postmenopausal women with and without breast cancer.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42235095/",
-   "year": "2026",
-   "journal": "Maturitas",
-   "preview": "Objectives Genitourinary syndrome of menopause is a common condition among postmenopausal women. Although estrogen therapy is considered an effective treatment, some women are hesitant to use it; others are advised against it medically. We previously showed that vaginal tamoxifen effectively treats genitourinary syndrome of menopause. However, because vaginal tamoxifen may have systemic effects and its impact on mental health and health-related quality of life has not been previously evaluated, we focused on anxiety, depression, and quality of life in this study, extending our earlier findings. Study design In this double-blind, randomized, placebo-controlled trial, postmenopausal women with",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42276355",
-   "source": "lit",
-   "title": "Perioperative delirium in older adult patients undergoing colectomy: Are we screening enough?",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42276355/",
-   "year": "2026",
-   "journal": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract",
-   "preview": "Background Postoperative delirium is a common complication among older adults undergoing surgery and is associated with increased morbidity, mortality, and healthcare utilization. Although routine screening is recommended for patients at a high risk, screening practices after colectomy remain poorly characterized. Methods We performed a retrospective cohort study using 2024 American College of Surgeons National Surgical Quality Improvement Program data. Adults aged 75 years and older who were undergoing inpatient colectomy were included. Primary outcomes were postoperative delirium screening and positive screening results. Multivariable logistic regression was used to identify factors associ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42295201",
-   "source": "lit",
-   "title": "Endometriosis and the mental health burden: a registry-based study of redeemed prescriptions and psychiatric hospital contacts before and after diagnosis of endometriosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42295201/",
-   "year": "2026",
-   "journal": "Human reproduction (Oxford, England)",
-   "preview": "Study question Do women with endometriosis have a higher use of antidepressants and anxiolytics, and more frequent psychiatric hospital contacts due to depression or anxiety, before and after receiving their endometriosis diagnosis, compared with women without endometriosis? Summary answer Women with an endometriosis diagnosis redeemed more prescriptions for antidepressants and anxiolytics and had more psychiatric hospital contacts due to depression or anxiety both before and after endometriosis diagnosis compared with women without endometriosis. What is known already Endometriosis is associated with an increased risk of anxiety and depression, but evidence on patterns before and after diag",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42296748",
-   "source": "lit",
-   "title": "Change of self-schemas following mindfulness-based compassionate living for recurrent depression: A qualitative study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42296748/",
-   "year": "2026",
-   "journal": "Acta psychologica",
-   "preview": "Objectives Compassion-based interventions, like Mindfulness-Based Compassionate Living (MBCL), are increasingly recognized as treatments for depression. This study explores the impact of MBCL on self-schemas. Methods As part of an RCT on MBCL for depression, self-description interviews of approximately 3 min in duration were conducted with 24 patients before and after MBCL and were analyzed using mixed methods. Qualitative analysis used both a deductive approach (based on the Five Factor Model) to identify themes and an inductive approach to explore subthemes within those themes. Additionally, Linguistic Inquiry and Word Count (LIWC) software analyzed words in psychologically relevant catego",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42301925",
-   "source": "lit",
-   "title": "Occupational distress factors associated with suicidal ideation among physicians and comparison with other US workers.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42301925/",
-   "year": "2026",
-   "journal": "Academic medicine : journal of the Association of American Medical Colleges",
-   "preview": "Purpose This study evaluates associations with suicidal ideation (SI) of impact of work on personal relationships (IWPR), self-valuation (SV), and imposter phenomenon and compares the SI point prevalence in physicians vs other workers. Method This study used American Medical Association Physician Professional Data to sample US physicians across different specialties between November 2020-March 2021. Of 7360 survey respondents, 6497 (88.3%) completed the SI question. A probability-based sample included 2508 nonphysician individuals from the US population employed at the time of survey administration, with 2501 workers (99.7%) completing the SI item. Logistic regression was used to evaluate th",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42327611",
-   "source": "lit",
-   "title": "Targeted Delirium Screening in At-risk Older Adults in the Emergency Department Improves Screening Rates.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42327611/",
-   "year": "2026",
-   "journal": "Journal of the American College of Emergency Physicians open",
-   "preview": "Objectives Delirium is prevalent yet underrecognized in the emergency department (ED). Timely identification of delirium is a priority, but results from systematic implementation of targeted delirium screening in the ED are limited. Methods This study analyzes delirium screening rates, positivity rates, and distribution of screening scores before and after implementation of an electronic medical record (EMR)-based risk stratification at ED triage. In the baseline period, delirium screening was based on age (65+ years) and clinical concern for altered mental status (AMS). In the intervention period, eligibility for delirium screening was based on an automated EMR-based risk stratification. Th",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42349163",
-   "source": "lit",
-   "title": "Reduced synaptic plasticity and E/I imbalance drive peripersonal space boundaries expansion in schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42349163/",
-   "year": "2026",
-   "journal": "Schizophrenia research",
-   "preview": "Abnormal encoding of peripersonal space (PPS) is believed to affect bodily self disruptions in schizophrenia (SCZ). Empirical studies show that SCZ patients exhibit a narrower PPS than controls but maintain its plasticity. Computational research links this smaller PPS to increased excitation of sensory neurons and reduced feedforward synaptic density. However, it is unclear how such differences influence learning during the expansion of PPS boundaries. We hypothesise that Hebbian plasticity can account for PPS expansion after active tool use training. To explore the effect of such mechanisms on PPS plasticity, we developed a SCZ network model which was fit to behavioural data before and afte",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42385405",
-   "source": "lit",
-   "title": "The impact of drug decriminalization policy on mental health- and substance-related service utilization among people who use drugs with prior care in British Columbia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42385405/",
-   "year": "2026",
-   "journal": "The International journal on drug policy",
-   "preview": "Background In 2023, British Columbia implemented a pilot illicit drug decriminalization policy aimed at addressing the high burden of illicit drug toxicity deaths, creating a need to examine its health system impacts. Although research on decriminalization has largely focused only on substance-related outcomes, broader mental health service utilization, including substance-related mental health care, among people who use drugs remains an insufficiently studied domain that this study seeks to address. Methods In this single interrupted time series analysis of prevalent people who use drugs with prior care (PWUD-PC) in BC, we examined the proportion of people who accessed mental health and sub",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42402911",
-   "source": "lit",
-   "title": "Young onset dementia: enhancing the diagnostic process and post-diagnosis support.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42402911/",
-   "year": "2026",
-   "journal": "Nursing standard (Royal College of Nursing (Great Britain) : 1987)",
-   "preview": "Young onset dementia, which comprises a group of neurodegenerative conditions, affects adults aged under 65 years and has significant adverse effects on their lives and those of their families. Early recognition of symptoms and diagnosis can facilitate timely access to treatment and support. However, younger adults typically experience a significantly longer wait for a dementia diagnosis than older adults, in part due to a lack of recognition of symptoms and initial misdiagnosis. This article provides an overview of young onset dementia, discusses some of the barriers to timely diagnosis and describes the associated signs and symptoms in younger adults. The author discusses ways in which the",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42410751",
-   "source": "lit",
-   "title": "The COPE Intervention for War-Affected Adolescents: A Brief Cognitive-Behavioral Skills-Building Program to Enhance Quality of Life and Mental Health.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42410751/",
-   "year": "2026",
-   "journal": "Worldviews on evidence-based nursing",
-   "preview": "Background In the past five years alone, Lebanon has endured a series of unprecedented collective traumas culminating in direct military assaults. Purpose This study examines the feasibility and acceptability of a cognitive-behavioral skills-building intervention called Creating Opportunities for Personal Empowerment (COPE) in alleviating trauma and mental distress in a sample of 14 to 17 year-old adolescents. Methods A mixed-method one-group pretest-posttest design was used. A total of 76 adolescent participants were enrolled for 7 sessions. Symptoms of trauma (PCL-S), depression (PHQ-9), anxiety (GAD-7), quality of life (QOL Pediatric Quality of Life Inventory), body image dissatisfaction ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42415720",
-   "source": "lit",
-   "title": "Sugar restriction during the first 1000 days after conception and its association with decreased risk of anxiety and depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42415720/",
-   "year": "2026",
-   "journal": "General psychiatry",
-   "preview": "Background Depression and anxiety pose a major challenge to global public mental health, and early life exposures are known to exert substantial long-term effects. However, evidence on the long-term effect of sugar restriction during the first 1000 days after conception on mental health remains limited, and it is still unclear whether such restriction reduces the subsequent risk of anxiety and depression in later life. Aims To examine whether sugar restriction during the first 1000 days after conception is associated with a reduced risk of anxiety and depression in later life, compared with no sugar restriction. Methods We leveraged a natural experiment created by the cessation of the United",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42421597",
-   "source": "lit",
-   "title": "The Effect of Music During Chemotherapy Treatment on Depression, Anxiety, Stress Levels and Chemotherapy Symptoms: A Randomized Controlled Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42421597/",
-   "year": "2026",
-   "journal": "International journal of nursing practice",
-   "preview": "Aim This study aimed to determine the effect of listening to music during chemotherapy sessions on depression, anxiety, stress, and treatment-related symptoms. Methods A randomised controlled trial was conducted between June and September 2023 with stable, non-metastatic patients receiving outpatient chemotherapy at a university hospital oncology unit. Sixty-three eligible patients were randomised to the intervention or control group, and 49 participants completed the study (intervention n = 24; control n = 25). Both groups received routine care, while the intervention group additionally listened to music during chemotherapy sessions for 4 weeks. Depression, anxiety, stress, and chemotherapy",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42440455",
-   "source": "lit",
-   "title": "Impact of pre-operative dementia or cognitive impairment on outcomes after elective primary total shoulder arthroplasty.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42440455/",
-   "year": "2026",
-   "journal": "Journal of shoulder and elbow arthroplasty",
-   "preview": "Background Cognitive impairment or dementia has been linked to adverse outcomes in orthopedic surgery. However, studies evaluating its impact on perioperative outcomes after total shoulder arthroplasty (TSA) have been limited. The aim of this study is to examine the association between pre-operative dementia and short-term outcomes following TSA. Methods Patients undergoing elective primary TSA over 2021-2023 were retrospectively identified and analyzed in the National Surgical Quality Improvement Program database. Patients with and without dementia were matched based on patient demographics and comorbidities. Thirty-day post-operative outcomes such as length of stay and complications were a",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42456101",
-   "source": "lit",
-   "title": "Medicaid Expansion and Firearm Suicide Mortality Among Black and White Men: A State-Level Retrospective Study, United States, 2000-2023.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42456101/",
-   "year": "2026",
-   "journal": "American journal of public health",
-   "preview": "Objectives. To examine whether the Affordable Care Act's Medicaid expansion was associated with changes in firearm suicide among Black and White men, recognizing that masculine norms such as self-reliance and reluctance to seek mental health care may shape how policy interventions influence men's health. Methods. We conducted a retrospective state-level analysis of firearm suicide mortality from 2000 to 2023 among US men aged 18 to 64 years. Difference-in-differences (DID) and synthetic DID models estimated changes in firearm suicide rates before and after Medicaid expansion after adjustment for sociodemographic and policy covariates. Results. Medicaid expansion was associated with a reducti",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42475672",
-   "source": "lit",
-   "title": "Body Image and Eating Disorder Education Chatbot, JEM, in Australia and Canada: First 6-Month Real-World Survey Evaluation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42475672/",
-   "year": "2026",
-   "journal": "JMIR human factors",
-   "preview": "Background Body image dissatisfaction, disordered eating, and eating disorders represent significant public health concerns; however, many affected individuals never access evidence-based support. We co-designed and developed a rule-based chatbot, JEM, which conducts conversations addressing evidence-based psychoeducation and psychotherapeutic microinterventions. We previously demonstrated the feasibility, acceptability, and preliminary satisfaction of the JEM chatbot in a research setting. However, broader satisfaction, experiences, and user-reported outcomes in real-world settings have not yet been investigated. Objective This study aims to conduct a real-world evaluation of the JEM chatbo",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42476425",
-   "source": "lit",
-   "title": "Smoking cessation and depression risk in newly diagnosed COPD patients: A nationwide cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42476425/",
-   "year": "2026",
-   "journal": "Respiratory medicine",
-   "preview": "Background Depression is a common and clinically significant comorbidity in chronic obstructive pulmonary disease (COPD), adversely influencing prognosis and survival. Although smoking cessation improves mental health in the general population, its effect on depression risk after a new COPD diagnosis remains uncertain. Methods Using the National Health Insurance Service-National Health Screening Cohort, we conducted a nationwide population based cohort study of 5671 adults newly diagnosed with COPD between 2003 and 2014. Smoking status before and after diagnosis was classified as continual smokers, short term quitters ( Results Over 48,621 person years of follow up, 603 incident depression c",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42484879",
-   "source": "lit",
-   "title": "Effectiveness of a mental health literacy intervention for high school adolescents: a before-and-after study in a school-based setting in France.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42484879/",
-   "year": "2026",
-   "journal": "European child & adolescent psychiatry",
-   "preview": "Adolescents are at increased risk of developing mental health disorders, making mental health literacy a key component of early prevention and recognition. Although school-based interventions are considered effective, they remain insufficiently implemented within the French education system. This study assessed the impact of a universal school-based mental health literacy intervention, IDEO (Inform, Destigmatize, Evaluate, and Orient), on adolescents' knowledge of mental health and support services. A pre-post comparative study was conducted in all high schools of the Aube department (France) between January 2023 and December 2024. The IDEO intervention was delivered by mental health profess",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42493792",
-   "source": "lit",
-   "title": "Access to outpatient psychotherapy and utilisation of services after structural reform in Germany: analysis of administrative claims data for people with depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42493792/",
-   "year": "2026",
-   "journal": "BMC health services research",
-   "preview": "Background Early initiation of therapy can be crucial for the course of mental health problems. Among other new care elements, the structural reform of the outpatient psychotherapy system in Germany introduced psychotherapeutic consultations to enable early low-threshold access to psychotherapists. This study aims to compare access to outpatient psychotherapeutic care for patients diagnosed with a first-time diagnosis of depression before and after the reform, and to analyse the utilisation of other relevant health services. Methods A retrospective cohort-based analysis was conducted using anonymised administrative claims data to examine the initial contact to the outpatient psychotherapeuti",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42506890",
-   "source": "lit",
-   "title": "Antidepressant use at the threshold: people prescribed antidepressants around the time of a dementia diagnosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42506890/",
-   "year": "2026",
-   "journal": "Age and ageing",
-   "preview": "Background Antidepressant use is common in people with dementia, and many start around the time of diagnosis. We hypothesised that those who commenced antidepressants at dementia diagnosis started for dementia-related symptoms, distinct from those with longstanding prescriptions, resulting in different characteristics in electronic records. Methods We carried out a retrospective cohort study using linked primary care (Lambeth DataNet) and mental health (Clinical Record Interactive Search) data for patients with dementia in south London, UK in 2009-22. Antidepressant prescription starting within one year before or after dementia diagnosis identified as 'new'. Dementia and anxiety were describ",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42509971",
-   "source": "lit",
-   "title": "The Association of Receiving a Diagnosis of Idiopathic Scoliosis with the Self-Esteem and Mental Health of Pediatric Patients: A Cohort Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42509971/",
-   "year": "2026",
-   "journal": "Children (Basel, Switzerland)",
-   "preview": "Background/objectives Patients with adolescent idiopathic scoliosis (AIS) are at increased risk of emotional distress, yet little is known about the immediate psychological impact of receiving the diagnosis itself. This study aimed to evaluate short-term changes in self-esteem, anxiety, depression, and stress before and after AIS diagnosis, and in the early post-diagnostic period. Methods In this cohort study, 179 adolescents (10-18 years) referred for suspected AIS completed the Rosenberg self-esteem scale (RSES) and Depression, Anxiety and Stress Scale (DASS 21) before clinical and radiographic assessment (T1). Based on clinical findings and Cobb angle measurements, participants were class",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42512187",
-   "source": "lit",
-   "title": "Indigenization, Personalization, and Intersections: A Qualitative Study to Identify Essential Components for Developing an Indigenous-Centered Dementia Care Model in Alberta.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42512187/",
-   "year": "2026",
-   "journal": "International journal of environmental research and public health",
-   "preview": "Current models of dementia care often perpetuate the legacies of colonization, which highlights the need for a culturally congruent approach. This research describes the necessary components to co-develop a freely available Indigenous-centered dementia model of care in partnership with Indigenous individuals living with dementia, their families, and communities. To prioritize ethical and decolonial research approaches, sequential focus groups were used alongside Keeoukaywin (The Visiting Way)-an Indigenous methodology deeply rooted in Métis and Cree ways of knowing-guided by a group of advisors and Elders. The data were co-analyzed using reflexive thematic analysis guided by Indigenous princ",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42516522",
-   "source": "lit",
-   "title": "Heterogeneous responses to risk-adjustment reform: evidence from dementia diagnosis in Medicare Advantage.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42516522/",
-   "year": "2026",
-   "journal": "Health affairs scholar",
-   "preview": "Introduction In 2020, Alzheimer's disease and related dementias (ADRD) diagnoses were reintroduced into the Medicare Advantage (MA) risk-adjustment model creating financial incentives that may increase diagnostic coding and plan payments. This effect may vary across plans depending on provider integration, administrative capacity, and geographic context, with implications for payments and potential \"upcoding.\" Methods Using 100% Medicare data from 2016-2021, we estimated event study and difference-in-differences models comparing adjusted trends in incident ADRD diagnoses in MA relative to traditional Medicare before and after the policy change. Results Incident dementia diagnoses increased i",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42517781",
-   "source": "lit",
-   "title": "Global trends in Alzheimer's and dementia research (2019-2024): A machine learning-based bibliometric analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42517781/",
-   "year": "2026",
-   "journal": "Journal of Alzheimer's disease : JAD",
-   "preview": "BackgroundDementia, including Alzheimer's disease, represents one of the fastest-growing global health challenges. To coordinate research priorities, the World Health Organization (WHO) introduced the Blueprint for Dementia Research in 2022. This framework outlines six research themes spanning disease mechanisms, diagnosis, treatment development, risk reduction, epidemiology and health economics, and care and support. However, empirical evidence assessing whether global research activity aligns with these priorities remains limited.ObjectiveTo analyse global trends in dementia and Alzheimer's disease research and examine how research output is distributed across the thematic priorities defin",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42525413",
-   "source": "lit",
-   "title": "Social Vulnerability, Wildfire Exposure, and Mental Health.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42525413/",
-   "year": "2026",
-   "journal": "JAMA network open",
-   "preview": "Importance Wildfires are projected to increase in frequency and severity, yet their mental health consequences, particularly the social factors associated with vulnerability, are not well understood. Objectives To estimate the association between wildfire exposure and psychological distress and to assess the social factors that modify this association. Design, setting, and participants In this longitudinal survey study, a probability-based internet panel of Los Angeles County residents in California was surveyed monthly, before and after the January 2025 wildfires, generating prefire measures of social vulnerability, postfire measures of wildfire impact, and prefire and postfire mental healt",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42527316",
-   "source": "lit",
-   "title": "Structural Inequities in Dental Care Use Across Dementia Progression: The Roles of Race/Ethnicity and Education.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42527316/",
-   "year": "2026",
-   "journal": "Research on aging",
-   "preview": "Dental care utilization in later life may reflect changing health needs, access to healthcare, and social inequalities that persist across the aging process. We examined trajectories of dental care utilization before and after dementia diagnosis and evaluated whether these patterns differed by race/ethnicity and educational attainment. We linked Health and Retirement Study data with Medicare claims (1992-2020) among 2,838 dentate adults aged 65 years and older with incident dementia. Mixed-effects logistic regression models estimated changes in dental care utilization relative to the year of dementia diagnosis. Dental care utilization declined in the years preceding dementia diagnosis, incre",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42527932",
-   "source": "lit",
-   "title": "Maternal mental health and child development before and after an extreme cyclone in Malawi.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42527932/",
-   "year": "2026",
-   "journal": "BMC global and public health",
-   "preview": "Background Climate change is increasing the frequency and severity of cyclones and hurricanes, with the most severe impact occurring in low-resource settings. Women and children are among the most vulnerable to adverse health impacts of these severe weather events. Despite this, there is limited data on how cyclones and hurricanes impact maternal mental health or child development in low-resource settings. Methods We recruited pregnant women and their newborns into a prospective cohort study between 2018 and 2022 in Blantyre, Malawi and assessed maternal mental health, child development, and growth repeatedly from one to five years of age. Tropical Cyclone Freddy hit Blantyre on March 11, 20",
-   "harvested": "2026-12-18"
-  },
-  {
-   "id": "lit-42532380",
-   "source": "lit",
-   "title": "Who leaves satisfied? Exploring individual factors associated with substance use disorder service satisfaction.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42532380/",
-   "year": "2026",
-   "journal": "Journal of substance use and addiction treatment",
-   "preview": "Introduction Parental substance use disorders (SUD) are common and treatable, with approximately 1 in 4 U.S. children living with at least one parent with a SUD. Although parents frequently engage in services, little is known about how individual characteristics, such as substance use severity and psychopathology, shape service satisfaction, a key indicator of engagement and recovery. Understanding parent perspectives is essential to supporting parents both as caregivers and clients. Methods This mixed-methods cross-sectional study examined associations between substance use severity, psychopathology, and self-reported service satisfaction among parents accessing SUD services in the Pacific ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42532412",
-   "source": "lit",
-   "title": "Brain Age Is Associated With Cognitive Improvement Following Repetitive Transcranial Magnetic Stimulation in Late-Life Depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42532412/",
-   "year": "2026",
-   "journal": "Biological psychiatry. Cognitive neuroscience and neuroimaging",
-   "preview": "Background Late-life depression (LLD) is commonly accompanied by cognitive impairment and poor response to first-line antidepressants. Repetitive transcranial magnetic stimulation (rTMS) is an effective treatment for treatment-resistant LLD, but neurobiological predictors of cognitive and clinical outcomes remain unclear. Brain aging, quantified via magnetic resonance imaging (MRI)-derived centile scores from normative brain charts, may capture individual variability in neurostructural aging that is relevant to rTMS treatment response. Methods We examined relationships between centile scores, cognition, and antidepressant outcomes in older adults with LLD (n = 112) and healthy controls (HCs)",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42533223",
-   "source": "lit",
-   "title": "PDE10A Inhibition in Schizophrenia: A Randomised, Placebo-Controlled Phase 2 Study of Alofropodect (CPL'36) in Patients Experiencing Acute Schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42533223/",
-   "year": "2026",
-   "journal": "CNS drugs",
-   "preview": "Background Drugs that inhibit phosphodiesterase 10A (PDE10A) activity have shown efficacy in animal models. However, clinical trials of PDE10A inhibitors in patients with schizophrenia have failed to provide clinically significant results up to this point. Our study investigated whether alofropodect (previously referred to as CPL'36 or CPL500036), a PDE10A inhibitor with an improved pharmacological profile compared with other PDE10A inhibitors, including a fast dissociation rate and high activity, could improve symptoms of acute schizophrenia. Methods In this phase 2, randomised, double-blind, placebo-controlled, parallel-group trial (11 centres, three countries), investigators randomly assi",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42544909",
-   "source": "lit",
-   "title": "Importance of psychiatric evaluation and long-term outcomes of delirium in lung transplant recipients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42544909/",
-   "year": "2026",
-   "journal": "Annals of medicine",
-   "preview": "Objective Lung transplantation (LT) is the only definitive treatment for end-stage lung diseases; however, patients often experience psychiatric problems that can affect post-transplant recovery. Although postoperative delirium frequently occurs, its risk factors and influence on mortality are not well established. This study aimed to evaluate the incidence of LT-associated psychiatric issues and analyse the association of delirium with mortality. Design Retrospective cohort study. Subjects/patients Patients who underwent LT between January 2013 and March 2023. Methods We reviewed the incidence of psychiatric conditions before and after LT. Logistic regression analysis identified risk factor",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42545973",
-   "source": "lit",
-   "title": "Trajectories of physical function, depressive symptoms, and cognitive performance before and after falls in older adults: A matched multicohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42545973/",
-   "year": "2026",
-   "journal": "PLoS medicine",
-   "preview": "Background Impairments in physical, psychological, and cognitive functioning are associated with an increased risk of falls. However, how these functional domains change longitudinally before and after fall events remains unclear. We examined individual and joint trajectories of these outcomes preceding and following falls. Methods and findings Using data collected between 2010 and 2021 from three national cohorts in China, the UK, and the USA, we included 28,773 adults aged ≥60 years and performed 1:1 matching between participants who reported falls during follow-up and those who did not. Physical function, depressive symptoms, and cognitive performance were assessed repeatedly using measur",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42556683",
-   "source": "lit",
-   "title": "Psychiatric Disorders Before and After Inflammatory Bowel Disease Diagnosis: A Nationwide Cohort Study in Sweden 2007 to 2023.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42556683/",
-   "year": "2026",
-   "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
-   "preview": "Background & aims Evidence suggests that patients with inflammatory bowel disease are at higher risk of psychiatric disorders, yet temporal pattern of risk elevation before/after inflammatory bowel disease diagnosis and role of familial factors remain unclear. Methods Swedish patients with inflammatory bowel disease diagnosed between 2007 and 2023 were compared with reference individuals in a matched population-based cohort and compared with inflammatory bowel disease-free full siblings in a sibling-controlled cohort. Primary outcome was any psychiatric disorder, whereas secondary outcomes included psychotic disorders, mood disorders, anxiety disorders, eating disorders, substance misuse, pe",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42557392",
-   "source": "lit",
-   "title": "Accelerated DMN-targeted cTBS improves processing speed deficits in schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42557392/",
-   "year": "2026",
-   "journal": "Molecular psychiatry",
-   "preview": "Cognitive deficits are a leading cause of disability in schizophrenia and are linked to poor functional outcomes. There are no first line treatments for these deficits, and their neural basis is poorly understood. While schizophrenia is associated with widespread cognitive deficits, information processing speed is most profoundly impaired. Processing speed deficits have been associated with hyperconnectivity in the Default Mode Network (DMN). We therefore tested if modulating DMN connectivity with single or multiple sessions of transcranial magnetic stimulation (TMS) applied to an individualized DMN target would affect processing speed. In the first study, 10 individuals with schizophrenia r",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42560850",
-   "source": "lit",
-   "title": "Implementing a conversation-starter tool to empower people with dementia and carers to have medicine conversations: a pilot and feasibility study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42560850/",
-   "year": "2026",
-   "journal": "The Gerontologist",
-   "preview": "Background and objectives The PRIME (PReparing people living with dementia and carers to Initiate conversations about MEdicines) tool empowers consumers (people living with dementia or mild cognitive impairment and their carers) to start conversations about their medicines with their clinicians. This study aimed to test the implementation (feasibility, acceptability, and adoption) of the PRIME tool amongst people with memory problems and their carers (consumers) attending a geriatric medicine clinic. Research design and methods This is a before and after (pre-post) interventional Hybrid Type 3 pilot and feasibility study using a mixed-methods approach. Consumers and clinicians were recruited",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42561410",
-   "source": "lit",
-   "title": "Experiences of Social Media Platforms' Policies and Restrictions Related to Self-Harm Content: Mixed Methods Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42561410/",
-   "year": "2026",
-   "journal": "Journal of medical Internet research",
-   "preview": "Background Many features of social media platforms can influence safety in relation to self-harm/suicide-related content. In 2019, platforms including Meta updated their policies regarding self-harm/suicide content. This included community guidelines, content restrictions, and signposting. The impact of these safety measures has yet to be fully evaluated. Objective This study aimed to better understand the perspectives of social media users on safety measures related to self-harm/suicide content, including perspectives of those with a history of self-harm. Methods This was a cross-sectional mixed methods study. Participants were recruited through convenience sampling. Quantitative data were ",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42569487",
-   "source": "lit",
-   "title": "Working-memory effects of prefrontal tDCS across baseline cognitive-severity groups in schizophrenia: A secondary analysis of a randomized double-blind sham-controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42569487/",
-   "year": "2026",
-   "journal": "Schizophrenia research. Cognition",
-   "preview": "Background Cognitive impairment is common in schizophrenia and remains poorly responsive to pharmacological treatment. We examined working-memory change after prefrontal transcranial direct current stimulation (tDCS) across baseline cognitive-severity groups and tested whether baseline severity modified response. Methods This complete-case secondary analysis included 120 of 173 randomized participants (62 active tDCS, 58 sham) who completed the MATRICS Consensus Cognitive Battery before and after 10 bifrontal tDCS sessions. K-means clustering of seven baseline domain T-scores identified cognitive-severity groups. Treatment effects were assessed using descriptive comparisons and adjusted mixe",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42595040",
-   "source": "lit",
-   "title": "Multimodal neuroimaging changes and their behavioral, genetic, and neurotransmitter correlates in electroconvulsive therapy for major depressive disorder.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42595040/",
-   "year": "2026",
-   "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
-   "preview": "Electroconvulsive therapy (ECT) is an effective treatment for major depressive disorder (MDD), yet its underlying mechanisms remain unclear. This study investigated the antidepressant effects of ECT through a multimodal neuroimage meta-analysis combined with functional, genetic, and neurotransmitter assessments. Resting-state functional magnetic resonance imaging (fMRI) and voxel-based morphometry (VBM) data were analyzed using seed-based d mapping with permutation of subject images (SDM-PSI) to identify changes in spontaneous brain activity and gray matter volume (GMV) before and after ECT. Further analysis of regions with altered activation and GMV was conducted using Neurosynth, postmorte",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42602586",
-   "source": "lit",
-   "title": "Effectiveness of psychological therapies for depression and anxiety in adults with and without ADHD in England: a retrospective cohort study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42602586/",
-   "year": "2026",
-   "journal": "The Lancet regional health. Europe",
-   "preview": "Background People with ADHD disproportionately experience depression and anxiety across the lifespan than people without. To date interventions have focused on managing ADHD. This study aimed to evaluate the effectiveness of therapies designed to alleviate depression and anxiety. Methods We used linked electronic healthcare records of over 3 million adults over 18 years old who received a course of therapy in NHS Talking Therapies for depression and anxiety in England between 2012 and 2022. We identified a cohort of N = 13,693 adults with diagnosed ADHD and calculated pre-post effect sizes (Cohen's d av ). We then identified a propensity-matched comparison group of N = 13,693 adults without ",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42604817",
-   "source": "lit",
-   "title": "Efficacy and Safety of Electroconvulsive Therapy for Dementia With Lewy Bodies, Its Prodromal Phase, and Parkinson's Disease Dementia: Eight Cases Encountered at Our Institution.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42604817/",
-   "year": "2026",
-   "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
-   "preview": "Purpose This study aimed to assess the efficacy and safety of electroconvulsive therapy (ECT) for treating psychiatric symptoms and parkinsonism in patients affected by dementia with Lewy bodies (DLB), its prodromal phase, and Parkinson's disease dementia (PDD). Methods We retrospectively reviewed eight patients (four males, four females; mean age 71.5 ± 8.9 years) diagnosed with probable DLB or its prodromal phase, based on diagnostic criteria, who underwent ECT between January 2020 and December 2025. The efficacy and safety of ECT for psychiatric symptoms was evaluated using the Brief Psychiatric Rating Scale (BPRS) before and after treatment, and parkinsonism was assessed based on pre- an",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42612911",
-   "source": "lit",
-   "title": "Benzodiazepine Prescribing in Delirium Diagnosis: National Data on Clinical Practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42612911/",
-   "year": "2026",
-   "journal": "Journal of the Academy of Consultation-Liaison Psychiatry",
-   "preview": "Background Delirium is a common and serious neuropsychiatric condition, yet current patterns of benzodiazepine use around delirium diagnoses across various clinical settings remain poorly delineated. This retrospective cohort study aims to characterize clinicians' benzodiazepine prescribing patterns in chart-based delirium diagnosis in various clinical settings within a large national health record network, focusing on medication types, other psychotropic use, and temporal trends. Objective Using a large health database to assess benzodiazepine prescribing in delirium. Methods Data were obtained from the TriNetX US Collaborative Network (132 million patients across 72 health care organizatio",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42615085",
-   "source": "lit",
-   "title": "A Random Forest Analysis of Risk Factors and Trends in Substance Use Treatment Among Those Who Use Cannabis and Alcohol Together Before and After the COVID-19 Pandemic.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42615085/",
-   "year": "2026",
-   "journal": "Substance use & misuse",
-   "preview": "Background The harms of using combined cannabis and alcohol include injuries, social problems, and exacerbating existing conditions. No studies have compared substance use risk factors pre and post pandemic in a large national sample among those who use these substances together. The goal of our study was to determine the relationship between the pandemic and shifts in substance use among those who use cannabis and alcohol together. Methods This was a review of data collected by the National Survey of Drug Use and Health for the time frames (2015-2019 [pre-COVID], 2023 [post-COVID]). We analyzed data pertaining to whether respondents used cannabis during their last alcohol use. We analyzed d",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42616312",
-   "source": "lit",
-   "title": "Spinal Manipulation Therapy Remodels CA1-Centered Default Mode Network to Alleviate Comorbid Low Back Pain and Depression-Like Behaviors in Rats.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42616312/",
-   "year": "2026",
-   "journal": "Chinese journal of integrative medicine",
-   "preview": "Objective To explore neuroimaging biomarkers associated with alleviation of both pain and negative emotions among rats with low back pain (LBP) that received spinal manipulation therapy (SMT). Methods Forty Sprague-Dawley rats were randomly allocated to the control, model, SMT, and sham-SMT groups, with 10 rats in each group. A LBP rat model was established by chronically compression of dorsal root ganglion. The rats underwent 7.0 T magnetic resonance imaging (MRI) scans before and after SMT. Pain and negative emotions were also measured. Structural and functional MRI data were analyzed using network-based statistic (NBS) correction to identify regions of interest (ROIs) with significant dif",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42627679",
-   "source": "lit",
-   "title": "Association of Supportive Text Messaging With Health Service Utilization Costs Following Psychiatric Admission: Secondary Economic Analysis of a Stepped-Wedge Cluster Randomized Trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42627679/",
-   "year": "2026",
-   "journal": "JMIR mental health",
-   "preview": "Background Psychiatric hospitalizations are a major driver of mental health-related health care costs, with readmission risk and service utilization being highest in the months following discharge. Scalable, low-cost postdischarge interventions that reduce inpatient utilization are therefore of high policy relevance. Objective This secondary exploratory economic study used linked administrative health care utilization data to evaluate the economic impact of supportive text messaging (SMS), alone and in combination with peer support services (PSS), following discharge from acute psychiatric care. Methods This secondary exploratory economic evaluation was conducted alongside a pragmatic steppe",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42627775",
-   "source": "lit",
-   "title": "Contemporary Sedation Strategies for Mechanical Ventilation: Balancing Patient Outcomes, Delirium Prevention, and Early Recovery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42627775/",
-   "year": "2026",
-   "journal": "Respiration; international review of thoracic diseases",
-   "preview": "Background The traditional deep sedation approach has been linked to prolonged ventilation, increased delirium incidence, and long-term cognitive impairment. Modern evidence now supports lighter sedation protocols with daily interruptions and spontaneous breathing trials. Summary The authors explore the pathophysiology of sedation-related complications including delirium, ventilator-induced diaphragmatic dysfunction, and ICU-acquired weakness. They analyze clinical assessment tools ranging from validated scales to emerging objective monitoring technologies (processed electroencephalography, automated pupillometry). The pharmacological discussion contrasts traditional benzodiazepines with new",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42634392",
-   "source": "lit",
-   "title": "Dissecting the Impact of Substance Use on Trauma: High Morbidity Does Not Uniformly Dictate Increased Mortality.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42634392/",
-   "year": "2026",
-   "journal": "The American surgeon",
-   "preview": "IntroductionSubstance use is a known risk factor for traumatic injury. While prior studies have evaluated outcomes associated with individual substances, there is a paucity of literature comparing outcomes across multiple drug classes. This study aimed to compare 30-day mortality and in-hospital complications among trauma patients with positive vs negative urine drug screens (UDS).MethodsWe conducted a retrospective study using the American College of Surgeons Trauma Quality Improvement Program (TQIP) database from 2013 to 2021. Adult patients aged 18-90 years with a recorded UDS were included, and those with polysubstance use were excluded. Positive UDS was defined as detection of amphetami",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42638277",
-   "source": "lit",
-   "title": "The Effect of Digital Psychoeducation and ICU Delirium Care Bundle Programmes on Nurses' Competency, Confidence and Care-Related Strain: A Systematic Review and Narrative Synthesis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42638277/",
-   "year": "2026",
-   "journal": "Nursing in critical care",
-   "preview": "Background Delirium is a common and serious complication among critically ill patients, affecting approximately 20%-80% of ICU populations and contributing to increased mortality, prolonged mechanical ventilation, extended hospital stays, cognitive impairment and higher healthcare costs. Nurses play a central role in delirium prevention, assessment and management; however, deficiencies in delirium-related knowledge, confidence and assessment practices remain widespread. Digital psychoeducation and delirium care bundle interventions have been increasingly implemented to address these gaps. Aim To systematically review and narratively synthesize evidence regarding the effects of digital psycho",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42639964",
-   "source": "lit",
-   "title": "Evaluation of an online training program for better use of internet to learn about depression and anxiety (BUILDA).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42639964/",
-   "year": "2026",
-   "journal": "Journal of American college health : J of ACH",
-   "preview": "Objective: A web-based short training program with four modules aimed to improve mental health literacy and digital health literacy for Better Use of Internet to Learn about Depression and Anxiety (BUILDA). This paper reports on the evaluation of the BUILDA training effects in a multi-site controlled before-and-after study. Participants: 435 students at three US universities participated in this study. Methods: Student knowledge on depression and anxiety, their self-rated digital health literacy, and their ability to search and use Internet information on mental health topics were assessed in pre- and post- tests. Descriptive analyses and multiple regression tests were used. Results: BUILDA ",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42641108",
-   "source": "lit",
-   "title": "Immediate and Sustained Improvements in Mood and Stress Associated With Yuna, an AI-Powered Digital Mental Health Intervention: Real-World Retrospective Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42641108/",
-   "year": "2026",
-   "journal": "JMIR mHealth and uHealth",
-   "preview": "Background AI-powered digital mental health interventions (DMHIs) are a promising approach to address barriers to traditional mental health care. However, real-world evidence of their immediate and sustained benefits remains limited. Objective The purpose of this real-world, retrospective study is to explore patterns of perceived mood and stress change associated with the use of Yuna, an AI-powered DMHI. We aimed to (1) describe user demographics and session characteristics, (2) quantify the magnitude of mood and stress change within sessions and over time with continued Yuna use, and (3) identify session-level factors associated with changes in mood and stress. Methods Adult Yuna users (age",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42642820",
-   "source": "lit",
-   "title": "Changes in Mental Health Networks Among High-Risk Suicide Groups in Korea Before and After the COVID-19 Pandemic.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42642820/",
-   "year": "2026",
-   "journal": "Journal of Korean medical science",
-   "preview": "Background Suicide remains a critical global public health issue, and the coronavirus disease 2019 (COVID-19) pandemic has intensified mental health challenges, potentially increasing suicide risk. This study aimed to analyze the changes in mental health networks of high-risk suicide groups in Korea before and after the COVID-19 pandemic. Methods Using data from the Korean Cohort for the Model Predicting Suicide and Suicide-Related Behavior, we analyzed 1,179 participants, including individuals with recent suicide attempts and those experiencing suicidal ideation. Network analysis was conducted using EBICglasso algorithms separately for men and women before and after the COVID-19 pandemic, t",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42651345",
-   "source": "lit",
-   "title": "Association of Baseline Depressive Tendency with Post-Counseling Clinical Status in Patients with Thymoma-Associated Myasthenia Gravis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42651345/",
-   "year": "2026",
-   "journal": "Healthcare (Basel, Switzerland)",
-   "preview": "Background: Depressive symptoms are highly prevalent among patients with thymoma-associated myasthenia gravis (MG) and are associated with poorer clinical status and quality of life. However, their relationship with psychological counseling outcomes remains insufficiently investigated. Objectives : This study aimed to examine the association between baseline depressive tendency, baseline clinical status, and post-counseling clinical outcomes in patients with thymoma-associated MG. Methods : This single-group pre-post exploratory pilot study enrolled 17 patients with thymoma-associated MG who received eight sessions of Gestalt-oriented psychological counseling. A depressive tendency was defin",
-   "harvested": "2026-12-17"
-  },
-  {
-   "id": "lit-42658127",
-   "source": "lit",
-   "title": "Intraoperative Dexmedetomidine Administration to Reduce Emergence Delirium and Narcotic Use in Pediatric Dental Patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42658127/",
-   "year": "2026",
-   "journal": "Journal of perianesthesia nursing : official journal of the American Society of PeriAnesthesia Nurses",
-   "preview": "Purpose This article describes methods of reducing emergence delirium, and subsequently narcotic administration, in the post-anesthesia care unit (PACU) using an intraoperative dexmedetomidine bolus and evidence-based education bundles. Design Quality improvement (QI) project including retrospective data analysis and evidence-based education bundle intervention. Methods Compared the administration of narcotics to pediatric dental patients pre- and post-intervention of intraoperative dexmedetomidine bolus and presentation of evidence-based education bundles to PACU nurses and certified registered nurse anesthetists (CRNAs). Findings The intervention of evidence-based education bundles and int",
-   "harvested": "2026-12-12"
-  },
-  {
-   "id": "lit-42686996",
-   "source": "lit",
-   "title": "Neurophysiological signatures of Stanford Neuromodulation Therapy in treatment resistant depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42686996/",
-   "year": "2026",
-   "journal": "Molecular psychiatry",
-   "preview": "Treatment-resistant depression (TRD) affects approximately 30% of patients with major depressive disorder. Stanford Neuromodulation Therapy (SNT), a high-dose intermittent theta-burst transcranial magnetic stimulation protocol, produces rapid antidepressant effects, but its neurophysiological mechanisms remain unclear. Here, we used longitudinal TMS-EEG to characterize the progressive neurophysiological changes induced by SNT, assess their site-specificity, and explore whether baseline neural markers are associated with clinical response. We conducted a double-blind, randomized, sham-controlled trial at Stanford University (2017-2018; analysis August 2024-October 2025) in 24 TMS-naïve partic",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42689213",
-   "source": "lit",
-   "title": "Effectiveness of Oketani Breast Massage for Reducing Pain and Depression in Perimenopausal Women with Cyclical Mastalgia: A One-group Pre-test and Post-test Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42689213/",
-   "year": "2026",
-   "journal": "International journal of therapeutic massage & bodywork",
-   "preview": "Background Cyclical mastalgia is common among perimenopausal women and often coexists with depressive symptoms, significantly impairing quality of life. Pharmacological treatments offer limited relief and may cause side effects. Oketani breast massage (OBM), a non-invasive technique targeting retro-mammary tissues, has shown benefits in lactating women but remains unexplored in perimenopausal women with cyclical mastalgia. This study aimed to assess its effectiveness in reducing breast pain and depressive symptoms. Materials and methods A single-group pre-test and post-test quasi-experimental design was used. Thirty-eight perimenopausal women aged 45-55 years with cyclical mastalgia were rec",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42695967",
-   "source": "lit",
-   "title": "Depressive Symptoms Trajectories Across the Transition to Cardiovascular Disease in Middle-Aged and Older Adults: A Multicohort Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42695967/",
-   "year": "2026",
-   "journal": "European journal of preventive cardiology",
-   "preview": "Aims The long-term depressive symptoms trajectories across the transition to diagnosed cardiovascular disease (CVD) remain poorly characterized. We aimed to investigate trajectories of depressive symptoms before and after incident CVD in multinational aging populations. Methods and results In this multicohort study, we analyzed longitudinal data from the Health and Retirement Study (HRS, 2002-2018), English Longitudinal Study of Ageing (ELSA, 2002-2019), and China Health and Retirement Longitudinal Study (CHARLS, 2011-2018). Depressive symptoms were measured biennially by the 8-item (HRS and ELSA) and 10-item (CHARLS) Centre for Epidemiological Studies Depression scale and standardized to Z-",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42698845",
-   "source": "lit",
-   "title": "Effectiveness of Cognitive Behavioural Therapy in Reducing Depression and Anxiety Among University Students: An Experimental Study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42698845/",
-   "year": "2026",
-   "journal": "Annals of neurosciences",
-   "preview": "Background Depression and anxiety are among the most prevalent mental health problems affecting university students and are associated with impaired academic performance, emotional distress and reduced quality of life. Cognitive behavioural therapy (CBT) is an evidence-based intervention that has demonstrated effectiveness in reducing symptoms of depression and anxiety; however, intervention-based studies among Indian university students remain limited. Purpose The present study aimed to evaluate the effectiveness of CBT in reducing symptoms of depression and anxiety among university students from medical, paramedical and non-medical academic streams. Methods A total of 600 university studen",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42721112",
-   "source": "lit",
-   "title": "Changes in Glutathione and Homocysteine Concentrations in Treatment-Resistant Depression After Electroconvulsive Therapy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42721112/",
-   "year": "2026",
-   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
-   "preview": "BACKGROUND Electroconvulsive therapy (ECT) is one of the most effective treatment for drug-resistant depression, but the search for reliable biological predictors of its efficacy remains in-conclusive. Glutathione and homocysteine have been proposed as potential markers of oxidative stress involvement in mood disorders. MATERIAL AND METHODS We retrospectively analyzed clinical data and collected serum samples from 54 patients with treatment-resistant depression (46.3% with major depressive disorder, 53.7% with bipolar disorder) who had undergone a series of bilateral ECT. Serum concentrations of glutathione and homocysteine were measured before and after treatment. Patients were anesthetized",
-   "harvested": "2026-12-16"
-  },
-  {
-   "id": "lit-42928679",
-   "source": "lit",
-   "title": "Effects of Information-Motivation-Behavioural Skills Model-Based Exercise and Mindfulness-Based Stress Reduction on Chronic Obstructive Pulmonary Disease with Anxiety and Depression.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42928679/",
-   "year": "2026",
-   "journal": "Actas espanolas de psiquiatria",
-   "preview": "Background This study aims to evaluate the effects of an information motivation behavioral skills (IMB) model-based exercise combined with mindfulness-based stress reduction (MBSR) on patients with chronic obstructive pulmonary disease (COPD) and comorbid anxiety and depression. Methods This retrospective study included 168 patients with COPD and comorbid anxiety and depression who visited the Department of Respiratory Medicine of The Second Affiliated Hospital of Dalian Medical University between January 2023 and December 2024. Patients were divided into a routine care group (n = 84) and a combined treatment group (n = 84, receiving 12-week IMB model-based exercise rehabilitation combined w",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42928690",
-   "source": "lit",
-   "title": "Effects of Psychological Counselling Combined With Tolvaptan on Depression, Anxiety, and Quality of Life in Patients With Traumatic Brain Injury and Hyponatremia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42928690/",
-   "year": "2026",
-   "journal": "Actas espanolas de psiquiatria",
-   "preview": "Background To explore the effects of psychological counselling model combined with tolvaptan on depression, anxiety, and quality of life in patients with traumatic brain injury (TBI) and hyponatremia. Methods This retrospective study included 150 patients with TBI complicated by hyponatremia admitted to the First Affiliated Hospital of Wannan Medical College between May 2022 and May 2024. Based on the treatment methods provided in their medical records, the patients were divided into a combined treatment group (n = 75), receiving psychological counselling combined with tolvaptan, and a traditional treatment group (n = 75), receiving tolvaptan alone. Serum sodium levels, depression and anxiet",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42929344",
-   "source": "lit",
-   "title": "Suicidal Behavior Before and After Hurricanes Irma and Maria in Puerto Rico: A Descriptive Analysis of Crisis Hotline (Línea PAS) Calls, 2015-2021.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42929344/",
-   "year": "2026",
-   "journal": "Disaster medicine and public health preparedness",
-   "preview": "Objective Natural disasters can increase the risk of suicidal behavior, particularly in resource-limited settings. We characterized suicidal ideation and attempts before and after Hurricanes Irma and Maria (September 2017) in Puerto Rico using crisis-hotline surveillance data. Methods We conducted a retrospective descriptive analysis of suicide-related calls to Línea PAS , Puerto Rico's 24/7 government crisis hotline, from January 2015 through December 2021 (84 months). Monthly counts of suicidal-ideation and suicide-attempt calls were aggregated, stratified by sex and age group, and displayed as a time series with September 2017 as the index event, with exact Poisson and Wilson 95% confiden",
-   "harvested": "2026-12-13"
-  },
-  {
-   "id": "lit-42947462",
-   "source": "lit",
-   "title": "Mental health service utilisation following reform among Arab, Ultra-Orthodox Jewish and general populations in Israel.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42947462/",
-   "year": "2026",
-   "journal": "BJPsych open",
-   "preview": "Background Israel's 2015 mental health reform transferred responsibility for mental health services from the government to community health maintenance organisations (HMOs), aiming to improve accessibility and equity and reduce stigma. However, its implications for different populations remain significantly underresearched. Aims To examine trends in mental health service utilisation and psychiatric medication issue rates among Arab and Ultra-Orthodox Jewish populations before and after the 2015 mental health reform. Method A retrospective cohort study using data from Israel's four HMOs (2012-2019), including all individuals with mental/behavioural disorder diagnosis, psychiatric medication o",
-   "harvested": "2026-12-13"
   }
  ]
 }

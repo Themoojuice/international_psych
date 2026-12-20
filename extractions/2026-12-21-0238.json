@@ -1,0 +1,693 @@
+[
+ {
+  "id": "lit-42527932",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42527316",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42525413",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42516522",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42512187",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42509971",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42506890",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42493792",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42475672",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42296748",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42295201",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42235095",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42162374",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42156296",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42128035",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42118282",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42024996",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41975205",
+  "keep": true,
+  "type": "practice-point",
+  "title": "Auto-notify a mental health clinician of every positive postnatal depression screen before discharge",
+  "lesson": "A US birthing hospital QI team found only about 20% of women with an elevated inpatient depression screen were evaluated before discharge. Establishing a behavioural health service, adapting nursing workflow and adding automatic notification of elevated scores raised that to over 80%. Screening only works when a positive result automatically reaches someone who acts.",
+  "setting": "Postpartum wards of a large birthing hospital, Colorado, USA",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "service",
+   "mood"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "The changes made",
+    "quote": "Through clinical service foundation, nursing workflow adaptation, and automatic notification of elevated screening responses, the team was able to significantly improve evaluation frequency."
+   },
+   {
+    "point": "Evaluation after a positive screen rose from 20% to over 80%",
+    "quote": "The proportion of patients evaluated after an elevated screening increased from ~20% prior to interventions to >80% by conclusion of process improvement project."
+   }
+  ],
+  "qld_transferability": "QLD maternity units already screen with the EPDS; the gap is follow-through before discharge. An eMR alert to perinatal or CL mental health is a small change. Single-site QI report without patient outcomes.",
+  "cluster": "screening without follow-through",
+  "same_as": "LIT-42238971",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Corroborates screening-without-follow-through with a concrete fix and figures"
+ },
+ {
+  "id": "lit-41974356",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41942176",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41935823",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41927768",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41905614",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41905134",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41881116",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41881110",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41862058",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-40570139",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42651345",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42642820",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42641108",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42634392",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42627775",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42627679",
+  "keep": true,
+  "type": "practice-point",
+  "title": "Send daily supportive text messages after psychiatric discharge to cut six-month costs",
+  "lesson": "In a pragmatic stepped-wedge cluster trial in Alberta, adults discharged from acute psychiatric units who received supportive text messages had lower hospital costs over the next 6 months than treatment as usual (mean difference-in-differences -$7,147 CAD), and total health costs fell by $8,160. Adding peer support to the texts gave no extra saving, and differences were gone by 12 months, so this targets the early post-discharge window.",
+  "setting": "Acute psychiatric inpatient discharge, Alberta, Canada",
+  "countries": [
+   "CA"
+  ],
+  "country_text": "Canada",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Lower hospital costs at 6 months with SMS",
+    "quote": "Results At 6 months post discharge, the period of greatest new costs, participants receiving SMS experienced a significant reduction in hospital care costs compared with TAU (mean difference-in-differences -$7147; 95% CI -$12,388 to -$1906; P =.01)."
+   },
+   {
+    "point": "Peer support added no saving",
+    "quote": "The addition of peer support did not result in incremental cost savings at either time point."
+   }
+  ],
+  "qld_transferability": "A cheap, automatable add-on to existing post-discharge follow-up in QLD services. This is a secondary economic analysis, so treat it as supporting evidence for a text programme rather than proof of clinical benefit; it complements, not replaces, the 7-day face-to-face follow-up.",
+  "cluster": "post-discharge follow-up",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Trial-based cost evidence for a scalable post-discharge intervention, distinct from caring contacts after suicidal crisis"
+ },
+ {
+  "id": "lit-42616312",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42615085",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42612911",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42595040",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42561410",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42560850",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42557392",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42545973",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42456101",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42421597",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42415720",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42410751",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42402911",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42327611",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42068053",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42000905",
+  "keep": true,
+  "type": "pearl",
+  "title": "Do not withhold GLP-1 agonists over suicide concerns; Danish data show no increase",
+  "lesson": "After EMA and FDA signals, a Danish nationwide study compared new GLP-1 receptor agonist users with SGLT-2 (about 83,000 vs 78,000) and DPP-4 inhibitor users. There was no excess suicide or attempt risk versus SGLT-2 inhibitors (HR 0.93), lower risk versus DPP-4 inhibitors (HR 0.58), and lower rates in the year after starting than before in a self-controlled design. This supports using GLP-1 agonists for antipsychotic-related metabolic disease in people with psychiatric illness.",
+  "setting": "Nationwide registers, Denmark",
+  "countries": [
+   "DK"
+  ],
+  "country_text": "Denmark",
+  "themes": [
+   "psychopharm",
+   "physical",
+   "suicide"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "No excess risk vs SGLT-2, lower vs DPP-4",
+    "quote": "In the cohort analyses patients who initiated GLP-1 RAs did not differ in the hazard ratio (HR) for suicide or suicide attempts from SGLT-2 inhibitor users (HR: 0.93; 95% CI: 0.57-1.52), and GLP-1 RA users had a lower risk of suicide or suicide attempts compared with DPP-4 inhibitor users (HR: 0.58; 95% CI: 0.37-0.91)."
+   },
+   {
+    "point": "Overall conclusion",
+    "quote": "This study showed that use of GLP-1 RAs was not associated with increased incidence of suicide or suicide attempts in either the active comparator new-user design or in the self-controlled case series design."
+   }
+  ],
+  "qld_transferability": "Directly relevant to QLD psychiatrists co-prescribing semaglutide or dulaglutide for antipsychotic weight gain. The population was people with type 2 diabetes, not psychiatric cohorts, so it reassures rather than settles the question for people with active suicidality.",
+  "cluster": "antipsychotic metabolic management",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Large active-comparator registry answering a live prescribing worry"
+ },
+ {
+  "id": "lit-41964330",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41690355",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41308055",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41081613",
+  "keep": true,
+  "type": "practice-point",
+  "title": "Run binge eating disorder DBT as a 10-week virtual group",
+  "lesson": "An NHS eating disorder service ran a therapist-led 10-week virtual DBT group for binge eating disorder (8 groups, 2020-22). 71% of starters completed, 64.7% were binge-abstinent by the end, and gains in eating and mood pathology held at 1 month. Uptake was the weak point: only 47% of the 108 offered a place began, so plan for engagement before the group.",
+  "setting": "Community eating disorder service, Hampshire, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "psychotherapy",
+   "service"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Uptake and completion",
+    "quote": "Forty-seven percent of those offered the group began treatment; of that group 71% completed treatment."
+   },
+   {
+    "point": "Binge abstinence at end of treatment",
+    "quote": "Binge abstinence rates of 64.71% were achieved by end of treatment."
+   }
+  ],
+  "qld_transferability": "Telehealth group delivery suits QLD's dispersed population and thin adult eating disorder capacity outside Brisbane. Uncontrolled routine evaluation with short follow-up.",
+  "cluster": "eating disorder service models",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Copyable virtual group model with abstinence and completion figures"
+ },
+ {
+  "id": "lit-40788560",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-39262089",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42721112",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42698845",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42695967",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42689213",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42686996",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42638277",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42604817",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42602586",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42569487",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42533223",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42517781",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42476425",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42440455",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42385405",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42349163",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42301925",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42276355",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42086176",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41424076",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41175051",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-40760220",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-40439835",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42150987",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42036938",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41957979",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41862222",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41739876",
+  "keep": true,
+  "type": "practice-point",
+  "title": "Embed mental health clinicians in the sexual assault advocacy centre to double uptake",
+  "lesson": "An academic early-intervention programme for recent sexual assault moved its clinicians into the community advocacy centre for outreach. Referrals stayed flat (about 8.7 vs 8.2 a month), but the share of referred survivors who actually used the service rose from 28% to 58% over 18 months before and after. The gain came from being on site where survivors already are, not from more referrals.",
+  "setting": "Early intervention programme after sexual assault, South Carolina, USA",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Clinicians began outreach inside the advocacy centre",
+    "quote": "Methods In July 2022, mental health clinicians from the early intervention program, which is housed within an academic medical center, began providing outreach within the community's SA advocacy center."
+   },
+   {
+    "point": "Service utilisation doubled with no change in referrals",
+    "quote": "Results Independent samples t -tests indicated that while monthly average program referrals did not change (8.67 [ SD =4.49] vs. 8.22 [ SD =3.37], p =0.74), the monthly average service utilization rates were higher (58% [ SD =23%] vs. 28% [ SD =22%]"
+   }
+  ],
+  "qld_transferability": "Maps onto QLD sexual assault response teams and hospital-based forensic services; a mental health clinician sessionally co-located there is a modest change. Single-site before/after with small monthly numbers, so expect a smaller effect.",
+  "cluster": "sexual assault mental health aftercare",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "reason": "Simple co-location change with a doubled engagement rate"
+ },
+ {
+  "id": "lit-41666254",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41631792",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41530516",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-41380164",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42947462",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42929344",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42928690",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42928679",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42658127",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42639964",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42556683",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42544909",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42532412",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42532380",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42484879",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ },
+ {
+  "id": "lit-42201793",
+  "keep": true,
+  "type": "pearl",
+  "title": "Expect clozapine levels to rise when a smoker switches entirely to vaping",
+  "lesson": "Tobacco smoke, not nicotine, induces CYP1A2, so a clozapine patient who swaps cigarettes for e-cigarettes loses the induction just as if they had quit. In all five published cases, complete switching raised the concentration-dose ratio and plasma clozapine level, by variable amounts, with constipation, fatigue and visual changes the commonest reported symptoms. Treat a switch to vaping as smoking cessation: check a level and plan a dose reduction.",
+  "setting": "Systematic review of case reports, international",
+  "countries": [],
+  "country_text": "International (case reports)",
+  "themes": [
+   "clozapine",
+   "psychopharm",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Switching to vaping raised clozapine levels in every reported case",
+    "quote": "Switching resulted in increased C/D ratios and plasma clozapine concentrations, although the magnitude of this increase varied among individuals."
+   },
+   {
+    "point": "Clinical signs after the switch",
+    "quote": "The most commonly reported symptoms after switching from smoking to vaping are constipation, fatigue, and visual changes."
+   },
+   {
+    "point": "Same effect as quitting",
+    "quote": "Conclusions Based on the small number of case reports, complete switching from tobacco smoking to e-cigarette vaping may have a similar effect on clozapine plasma concentrations and C/D ratios as smoking cessation without vaping."
+   }
+  ],
+  "qld_transferability": "Highly relevant in QLD, where smoke-free wards push patients onto nicotine products and vapes are now pharmacy-supplied. The evidence is five case reports, but the pharmacology is sound; add 'started vaping' to the smoking-status question at every clozapine review.",
+  "cluster": "clozapine dosing and levels",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 5
+  },
+  "reason": "Concrete, under-appreciated clozapine interaction with clear action; weak but consistent evidence"
+ },
+ {
+  "id": "lit-41883984",
+  "keep": false,
+  "reason": "No actionable service change with an outcome (basic science, epidemiology, survey, protocol or non-psychiatric setting)"
+ }
+]
