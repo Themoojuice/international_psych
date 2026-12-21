@@ -1,0 +1,1132 @@
+[
+ {
+  "id": "lit-39025858",
+  "keep": false,
+  "reason": "General catatonia review; no service change or new figure beyond standard teaching"
+ },
+ {
+  "id": "lit-37070262",
+  "keep": false,
+  "reason": "US client preference interviews on crisis response; no outcome"
+ },
+ {
+  "id": "lit-35861966",
+  "keep": false,
+  "reason": "Narrative review of malignant catatonia for intensivists; standard content"
+ },
+ {
+  "id": "lit-35420858",
+  "keep": true,
+  "reason": "Meta-analytic corroboration of caring contacts",
+  "type": "pearl",
+  "title": "Caring contacts cut suicide attempts at one year",
+  "lesson": "A meta-analysis of six RCTs (6,218 participants) of caring contacts found a protective effect on suicide attempts at one year, while effects on suicide deaths and ED presentations were uncertain.",
+  "setting": "Systematic review of six RCTs, four countries",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "suicide"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Attempts reduced",
+    "quote": "A protective effect was observed for suicide attempts at 1-year postrandomization."
+   },
+   {
+    "point": "Deaths uncertain",
+    "quote": "For suicide deaths and ED presentations/hospitalization, interval estimates at 1-year postrandomization were consistent with either an increase or a decrease in risk."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "caring contacts after suicidal crisis",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "LIT-30758491"
+ },
+ {
+  "id": "lit-34845190",
+  "keep": false,
+  "reason": "Polygenic risk research; not actionable"
+ },
+ {
+  "id": "lit-34842777",
+  "keep": false,
+  "reason": "Narrative catatonia overview; no new action"
+ },
+ {
+  "id": "lit-33706764",
+  "keep": false,
+  "reason": "System dynamics simulation; projected not observed outcomes"
+ },
+ {
+  "id": "lit-33198477",
+  "keep": false,
+  "reason": "Gold Coast Zero Suicide implementation; QLD but no figures for outcomes"
+ },
+ {
+  "id": "lit-33068754",
+  "keep": false,
+  "reason": "Commentary on equity in youth suicide prevention; no intervention outcome"
+ },
+ {
+  "id": "lit-32926075",
+  "keep": false,
+  "reason": "Association meta-analysis; no service action"
+ },
+ {
+  "id": "lit-32437665",
+  "keep": false,
+  "reason": "COVID prevalence survey"
+ },
+ {
+  "id": "lit-32383403",
+  "keep": false,
+  "reason": "Opinion piece on restorative just culture; no outcome"
+ },
+ {
+  "id": "lit-31837914",
+  "keep": false,
+  "reason": "Lithium renal review; advice (once-daily, lowest level) is already standard"
+ },
+ {
+  "id": "lit-30982426",
+  "keep": false,
+  "reason": "Section 136 police detention study; England-specific legal framework"
+ },
+ {
+  "id": "lit-30142300",
+  "keep": false,
+  "reason": "Pilot feasibility RCT; proximal outcomes only"
+ },
+ {
+  "id": "lit-30135792",
+  "keep": false,
+  "reason": "Research recruitment methods; not clinical"
+ },
+ {
+  "id": "lit-29648618",
+  "keep": false,
+  "reason": "Inflammation hypothesis review"
+ },
+ {
+  "id": "lit-29325478",
+  "keep": true,
+  "reason": "Quantifies catatonia under-diagnosis on medical wards with a clear CL action",
+  "type": "pearl",
+  "title": "Screen medical inpatients for catatonia: most cases go undiagnosed without psychiatry",
+  "lesson": "A retrospective chart review of general hospital inpatients found 133 who met DSM-5 catatonia criteria, of whom 79 had never been diagnosed. Psychiatry consultation lowered the odds of missed diagnosis, while agitation, grimacing or echolalia made it more likely to be missed. Missed cases received lower lorazepam doses.",
+  "setting": "General hospital medical inpatients, USA",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "organic",
+   "diagnosis",
+   "clinical-skills"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "About 6 in 10 cases were never diagnosed",
+    "quote": "Of 133 case subjects meeting DSM-5 criteria for catatonia retrospectively, 79 had never been diagnosed and 54 had a documented diagnosis."
+   },
+   {
+    "point": "Psychiatry consultation protects; excited features mislead",
+    "quote": "Multiple logistic regression revealed that psychiatry consultation significantly decreased the odds of under-diagnosis of catatonia, whereas presence of agitation, grimacing, or echolalia increased the likelihood of under-diagnosis."
+   },
+   {
+    "point": "Missed cases were undertreated",
+    "quote": "Under-diagnosed case subjects received significantly lower doses of lorazepam, and increased mortality during admission and increased length of hospital stay both fell short of statistical significance in this group."
+   }
+  ],
+  "qld_transferability": "Directly relevant to CL psychiatry in QLD hospitals: a Bush-Francis screen when asked to see a withdrawn, mute or agitated medical patient costs little. Single-centre retrospective US data.",
+  "cluster": "catatonia recognition and workup",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-29309295",
+  "keep": false,
+  "reason": "Firefighter mediation analysis; no intervention"
+ },
+ {
+  "id": "lit-29260296",
+  "keep": true,
+  "reason": "Strong, cheap monitoring action with figures",
+  "type": "pearl",
+  "title": "Check calcium on lithium: about a quarter develop hypercalcaemia",
+  "lesson": "In 313 Swedish outpatients with bipolar disorder on lithium, 26% had lithium-associated hypercalcaemia, with odds about 13 times those of bipolar patients not on lithium. Recurrence after parathyroid surgery was common, so the authors advise regular calcium monitoring and bilateral neck exploration if surgery is needed.",
+  "setting": "Two psychiatric outpatient units, central Sweden",
+  "countries": [
+   "SE"
+  ],
+  "country_text": "Sweden",
+  "themes": [
+   "psychopharm",
+   "mood"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Prevalence and odds",
+    "quote": "The odds of hypercalcemia were significantly higher in BP with lithium treatment compared with BP unexposed to lithium (adjusted OR 13.45; 95% CI 3.09, 58.55; p = 0.001)."
+   },
+   {
+    "point": "One in four",
+    "quote": "The prevalence of lithium-associated hypercalcemia was 26%."
+   },
+   {
+    "point": "Monitoring and surgical advice",
+    "quote": "The high prevalence of LAH justifies the regular monitoring of calcium homeostasis, particularly in high-risk groups."
+   }
+  ],
+  "qld_transferability": "Calcium is easy to add to the routine lithium bloods many QLD services already order every 3-6 months. Retrospective data with a wide confidence interval.",
+  "cluster": "lithium monitoring",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-28754582",
+  "keep": true,
+  "reason": "Paediatric catatonia: organic workup rate and ECT reluctance",
+  "type": "practice-point",
+  "title": "In child catatonia, search for an organic cause and do not avoid ECT",
+  "lesson": "A review of 130 reports on catatonia in children and adolescents found an underlying organic condition in more than 20% of cases, some with specific treatments such as immunosuppression for autoimmune causes. High-dose benzodiazepines and ECT work as well as in adults, yet child psychiatrists resist using them.",
+  "setting": "Literature review of paediatric catatonia, France-led",
+  "countries": [
+   "FR"
+  ],
+  "country_text": "France",
+  "themes": [
+   "organic",
+   "physical"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Organic causes in more than one in five",
+    "quote": "(4) Underlying organic conditions are highly prevalent (>20% of the cases), and their search is warranted because some diagnoses may result in specific treatments (e.g., immune-suppressor therapy for autoimmune conditions)."
+   },
+   {
+    "point": "Treatment works but is underused",
+    "quote": "(5) Symptomatic approaches - high dose of benzodiazepines and electroconvulsive therapy (ECT) - are as efficient in children or adolescents as they are in adults, but this finding needs to be acknowledged because a resistance against the use of ECT or high-dose medication exists among child psychiatrists."
+   }
+  ],
+  "qld_transferability": "ECT in under-18s in QLD needs Mental Health Review Tribunal approval, which adds delay; knowing the response rates helps make the case early. Evidence is mostly case reports and chart reviews.",
+  "cluster": "catatonia recognition and workup",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-28254958",
+  "keep": true,
+  "reason": "Local RCT with a clear prescribing decision",
+  "type": "pearl",
+  "title": "After first-episode mania, continue lithium rather than quetiapine",
+  "lesson": "In an Australian RCT, 61 people stabilised on lithium plus quetiapine after first-episode mania were randomised to either drug alone (quetiapine up to 800 mg/day) for a year. Lithium was superior on overall psychopathology, psychotic symptoms and functioning.",
+  "setting": "Early psychosis service, Melbourne, Australia",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Australia",
+  "themes": [
+   "mood",
+   "early-psychosis",
+   "psychopharm"
+  ],
+  "evidence": "rct",
+  "points": [
+   {
+    "point": "Design",
+    "quote": "Maintenance trial of patients with first-episode mania stabilised on a combination of lithium and quetiapine, subsequently randomised to lithium or quetiapine monotherapy (up to 800 mg/day) and followed up for 1 year."
+   },
+   {
+    "point": "Lithium won",
+    "quote": "Planned and post hoc comparisons further demonstrated the superiority of lithium treatment over quetiapine."
+   }
+  ],
+  "qld_transferability": "Directly applicable in QLD early psychosis services, where quetiapine is often the default after a first manic episode. Small trial (n = 61), one year only.",
+  "cluster": "bipolar maintenance choice",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-28247268",
+  "keep": false,
+  "reason": "Narrative review of lithium in unipolar depression; no new action"
+ },
+ {
+  "id": "lit-27780317",
+  "keep": false,
+  "reason": "Perinatal treatment cascade figures; epidemiology without a service change"
+ },
+ {
+  "id": "lit-27604465",
+  "keep": false,
+  "reason": "Street triage stakeholder interviews; no outcome"
+ },
+ {
+  "id": "lit-27147592",
+  "keep": false,
+  "reason": "BAP metabolic guideline; UK guideline, content already covered in collection"
+ },
+ {
+  "id": "lit-26360288",
+  "keep": false,
+  "reason": "Pathophysiology review"
+ },
+ {
+  "id": "lit-25932866",
+  "keep": false,
+  "reason": "US ACOG screening opinion; screening-without-follow-up already in collection"
+ },
+ {
+  "id": "lit-25765470",
+  "keep": false,
+  "reason": "Association review of antenatal distress and preterm birth"
+ },
+ {
+  "id": "lit-25309466",
+  "keep": false,
+  "reason": "Non-systematic CVD mortality review"
+ },
+ {
+  "id": "lit-25130062",
+  "keep": false,
+  "reason": "General lithium review"
+ },
+ {
+  "id": "lit-24632734",
+  "keep": false,
+  "reason": "Incarceration during DUP; US criminal justice context, descriptive"
+ },
+ {
+  "id": "lit-24506981",
+  "keep": false,
+  "reason": "CIT training attitudes; education-only outcome"
+ },
+ {
+  "id": "lit-24039557",
+  "keep": false,
+  "reason": "CIT primer; no outcome"
+ },
+ {
+  "id": "lit-22927670",
+  "keep": false,
+  "reason": "Metabolic prevalence meta-analysis; no service change"
+ },
+ {
+  "id": "lit-22772668",
+  "keep": true,
+  "reason": "Concrete workup trigger for secondary catatonia",
+  "type": "practice-point",
+  "title": "Do a lumbar puncture in catatonia without psychiatric history or with seizures",
+  "lesson": "In a 20-year cohort of catatonia cases at one institution, encephalitis was the commonest cause of catatonia secondary to a medical condition, and lumbar puncture was the test most likely to change acute management. Absence of a psychiatric history and a history of clinical seizures raised the likelihood of a medical cause.",
+  "setting": "Single academic centre, 20-year retrospective cohort, USA",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "organic",
+   "diagnosis"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Encephalitis leads; LP changes management",
+    "quote": "Encephalitis was the most common etiologic diagnosis among patients with CD-GMC, and lumbar puncture the test most likely to affect acute management."
+   },
+   {
+    "point": "Red flags for a medical cause",
+    "quote": "Univariate logistic-regression analysis utilizing Bonferroni correction for multiple comparisons yielded absence of a psychiatric history and history of clinical seizure as variables increasing the likelihood of a diagnosis of CD-GMC."
+   }
+  ],
+  "qld_transferability": "Fits QLD practice where new catatonia often presents via ED; supports early neurology input and LP rather than assuming a primary psychiatric cause. Retrospective, univariate analysis only.",
+  "cluster": "catatonia recognition and workup",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-22660967",
+  "keep": false,
+  "reason": "Preterm birth and later psychiatric risk; epidemiology"
+ },
+ {
+  "id": "lit-21846426",
+  "keep": false,
+  "reason": "Metabolic monitoring audit meta-analysis; shows the gap but no fix"
+ },
+ {
+  "id": "lit-21820177",
+  "keep": false,
+  "reason": "Chicago CIT dispositions; US police context"
+ },
+ {
+  "id": "lit-21295450",
+  "keep": false,
+  "reason": "Paediatric SGA weight meta-analysis; youth weight gain already in collection"
+ },
+ {
+  "id": "lit-21099377",
+  "keep": false,
+  "reason": "ECT in adolescent catatonia review; covered by the paediatric catatonia item kept tonight"
+ },
+ {
+  "id": "lit-20939864",
+  "keep": false,
+  "reason": "POMH lithium audit; benchmark only, no intervention"
+ },
+ {
+  "id": "lit-20044414",
+  "keep": false,
+  "reason": "Readmission predictors; descriptive"
+ },
+ {
+  "id": "lit-20001408",
+  "keep": false,
+  "reason": "General lithium review"
+ },
+ {
+  "id": "lit-18465226",
+  "keep": false,
+  "reason": "CIT focus groups; self-report only"
+ },
+ {
+  "id": "lit-17138297",
+  "keep": false,
+  "reason": "Prenatal depression effects review; massage claim weak"
+ },
+ {
+  "id": "lit-15774232",
+  "keep": false,
+  "reason": "2005 HTA of ECT; superseded"
+ },
+ {
+  "id": "lit-15660702",
+  "keep": false,
+  "reason": "2005 RANZCP schizophrenia guideline; superseded by the 2016 guideline"
+ },
+ {
+  "id": "pfd-2023-0510",
+  "keep": true,
+  "reason": "Therapy continuity gap at discharge, transferable",
+  "type": "pitfall",
+  "title": "Hand inpatient psychological therapy over to community psychology instead of letting it stop",
+  "lesson": "A patient who benefited from psychology sessions as an inpatient lost them at discharge, because community psychology required a fresh referral, received no handover and had a long wait. She never got community sessions before her death months later. Plan therapy continuity before discharge, including a handover and a bridge across the wait.",
+  "setting": "Acute inpatient to community mental health transition, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "psychotherapy",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Therapy ended at discharge",
+    "quote": "Following her discharge from hospital, this psychology treatment effectively came to an end, since the procedures for receiving this treatment in the community were passed to an entirely separate set of clinicians."
+   },
+   {
+    "point": "No handover and a long wait",
+    "quote": "(1) I am concerned that the disconnection between the provision of psychology services to patients in hospital and the provision of similar psychology services to patients in the community, including the fact that the community psychology service does not receive any form of handover and that there is a substantial wait for the provision of psychology sessions which may well require continuity to be delivered effectively."
+   }
+  ],
+  "qld_transferability": "QLD inpatient and community psychology sit in separate teams with separate waitlists; a direct psychologist-to-psychologist handover is a cheap fix.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2023-0507",
+  "keep": false,
+  "reason": "System-level concerns about fragmented neurodiversity services; no specific action"
+ },
+ {
+  "id": "pfd-2023-0503",
+  "keep": false,
+  "reason": "Gender services access and training; vague concerns"
+ },
+ {
+  "id": "pfd-2023-0499",
+  "keep": true,
+  "reason": "Simple, generalisable practice; prison setting but not prison-specific",
+  "type": "pitfall",
+  "title": "Ask about and record trigger dates such as the anniversary of a parent's suicide",
+  "lesson": "A man whose mother had died by suicide was known to be deeply affected, but the date was never recorded, so no one offered support around the anniversary. Ask about significant dates at assessment, record them where staff will see them, and schedule contact near them.",
+  "setting": "Prison healthcare, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The date was not recorded",
+    "quote": "Sam was greatly affected by his mother's death which was known by the prison and healthcare staff at HMP Portland, however the date of her death was not identified in the prison or healthcare records and was not known to those caring for Sam."
+   },
+   {
+    "point": "The fix adopted",
+    "quote": "This information will be recorded on SystmOne manually in the risk information box and a task will be scheduled close to the key date."
+   }
+  ],
+  "qld_transferability": "Arose in prison, but the practice generalises to any QLD community or inpatient team: an eMR alert or diary task for known anniversaries is trivial to set up.",
+  "cluster": "risk at life events",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2023-0496",
+  "keep": false,
+  "reason": "Vague concern about limited support"
+ },
+ {
+  "id": "pfd-2023-0493",
+  "keep": false,
+  "reason": "Acute trust and liaison role clarity in an eating disorder case; local pathway issue"
+ },
+ {
+  "id": "pfd-2023-0492",
+  "keep": false,
+  "reason": "Phlebotomy access in primary care; physical health only"
+ },
+ {
+  "id": "pfd-2023-0486",
+  "keep": false,
+  "reason": "Generic SI learning points (professional curiosity); no specific action"
+ },
+ {
+  "id": "pfd-2023-0476",
+  "keep": false,
+  "reason": "GP practice correspondence handling"
+ },
+ {
+  "id": "pfd-2023-0474",
+  "keep": true,
+  "reason": "Distinct means-restriction action not already in the index",
+  "type": "pitfall",
+  "title": "Tell the prescribing GP when a patient says they have stopped medication",
+  "lesson": "A patient with psychosis told his recovery worker he had stopped his antipsychotic and antidepressant two weeks earlier, but his GP kept issuing repeats and was never told. There was no check of what was prescribed against what was collected. Notify the prescriber the same day, because unused repeats are a stockpile in someone with suicidal ideation.",
+  "setting": "Early intervention service and primary care, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "psychopharm",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "GP never told",
+    "quote": "Zee informed BEH that he had not taken his olanzapine and fluoxetine for two weeks. His GP, who was prescribing that medication, was not informed."
+   },
+   {
+    "point": "Stockpiling risk",
+    "quote": "I am concerned that GPs are not updated, particularly where patients have expressed suicidal ideation, and may not be aware that people are not taking medication and/or that there may be a risk of stockpiling."
+   }
+  ],
+  "qld_transferability": "Applies wherever QLD community teams share care with GP prescribers; a templated same-day GP notification when non-adherence is disclosed is easy to add.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0470",
+  "keep": true,
+  "reason": "Same lesson as declined-referral recording",
+  "type": "pitfall",
+  "title": "Record why a referral was declined and tell the referrer",
+  "lesson": "An older adult referral after a recent suicide attempt was rejected at a screening meeting without contacting the patient, and the rejection letter could not be found.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Rejected without contact",
+    "quote": "(3) There was no direct contact between the mental health team and the Deceased (either by telephone or in person) before the decision to reject the referral was made"
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "referral triage and access",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0054"
+ },
+ {
+  "id": "pfd-2023-0469",
+  "keep": true,
+  "reason": "Clear result-routing failure with direct clozapine relevance",
+  "type": "pitfall",
+  "title": "Make sure a subtherapeutic clozapine level reaches the treating team",
+  "lesson": "A routine clozapine review found subtherapeutic levels, but no one told the treating clinicians. The patient relapsed within weeks, could not get a bed, and died by suicide while waiting at home. Route every out-of-range clozapine level to a named prescriber who acts on it.",
+  "setting": "Community mental health team and clozapine clinic, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "clozapine",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Result not passed on",
+    "quote": "On 15 June a routine clozapine review identified sub-therapeutic levels but this was not notified to his clinicians."
+   },
+   {
+    "point": "Likely contributed to relapse",
+    "quote": "Sub-therapeutic levels of clozapine are likely to have contributed to a worsening in his symptoms."
+   }
+  ],
+  "qld_transferability": "QLD clozapine coordinators receive levels; check that out-of-range results trigger review by the treating psychiatrist and not just filing.",
+  "cluster": "clozapine dosing and levels",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0466",
+  "keep": false,
+  "reason": "Out-of-area placement repatriation; NHS commissioning specific"
+ },
+ {
+  "id": "pfd-2023-0464",
+  "keep": true,
+  "reason": "Corroborates care coordinator absence cover",
+  "type": "pitfall",
+  "title": "Cover a care coordinator's planned visits when they are absent",
+  "lesson": "During a care coordinator's absence, four or five fortnightly visits were missed with no interim cover or duty review.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No cover",
+    "quote": "ii. There was no appointment of an interim Care Coordinator or a Community Psychiatric Nurse to cover the 2 weekly planned appointments following the absence of YL."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "care coordinator absence cover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0184"
+ },
+ {
+  "id": "pfd-2023-0461",
+  "keep": false,
+  "reason": "Prison ACCT process; prison-only"
+ },
+ {
+  "id": "pfd-2023-0451",
+  "keep": false,
+  "reason": "Adult social care safeguarding triage; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0448",
+  "keep": true,
+  "reason": "Corroborates absence cover",
+  "type": "pitfall",
+  "title": "Redirect clinicians' messages when they are on leave",
+  "lesson": "A GP's email about a deteriorating patient went unanswered for over a week because the clinician was on leave.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Leave gap",
+    "quote": "This does raise the question, however, of whether more robust protocols need to be in place to address the scenarios of (a) patients who are not initially deemed to require handover care but deteriorate during a member of staff's leave and (b) both key points of contact being on leave at the same time."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "care coordinator absence cover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0184"
+ },
+ {
+  "id": "pfd-2023-0446",
+  "keep": false,
+  "reason": "Multiple broad concerns (staffing, isolation); 72-hour follow-up already in collection"
+ },
+ {
+  "id": "pfd-2023-0445",
+  "keep": true,
+  "reason": "Corroborates specific reporting triggers for accommodation staff",
+  "type": "pitfall",
+  "title": "Tell supported accommodation staff exactly what to report to the crisis team",
+  "lesson": "A crisis team told hostel staff to call back if anything changed, but staff did not call when they later found the young man drowsy, incoherent, cold and wet.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "community",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Did not re-contact",
+    "quote": "1. On 14 April 2023, staff found Igor outside, drowsy and incoherent, cold and wet, but did not re-contact the crisis team."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0225"
+ },
+ {
+  "id": "pfd-2023-0441",
+  "keep": true,
+  "reason": "Corroborates information-sharing with private units",
+  "type": "pitfall",
+  "title": "Agree information-sharing with private units that take NHS patients",
+  "lesson": "Private units admitting publicly funded patients could not access their public records, leaving gaps in risk assessment; family information and past methods were also not sought at admission.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Notes access",
+    "quote": "It appears to be the position across the private sector that access to an individual's notes is not provided as standard."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "private hospital discharge",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2024-0051"
+ },
+ {
+  "id": "pfd-2023-0439",
+  "keep": false,
+  "reason": "Bridge security staff training; not a health service"
+ },
+ {
+  "id": "pfd-2023-0438",
+  "keep": false,
+  "reason": "Out-of-area independent sector commissioning; NHS-specific"
+ },
+ {
+  "id": "pfd-2023-0436",
+  "keep": false,
+  "reason": "Detained patient handover to ED; near-duplicate of an excluded item on medical boarding"
+ },
+ {
+  "id": "pfd-2023-0433",
+  "keep": true,
+  "reason": "Same lesson as declined-referral recording",
+  "type": "pitfall",
+  "title": "Tell the GP when a referral is redirected or declined",
+  "lesson": "A GP's urgent request for psychiatrist input was sent back to the primary mental health worker, and the GP was never told it had in effect been rejected.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "GP not told",
+    "quote": "6. I am equally concerned that not all GPs are aware that their referral to secondary services will not necessarily be considered by secondary services and that the GP making the referral was not informed that it had, in effect, been rejected."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "referral triage and access",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0054"
+ },
+ {
+  "id": "pfd-2023-0429",
+  "keep": false,
+  "reason": "Welfare benefit processes"
+ },
+ {
+  "id": "pfd-2023-0425",
+  "keep": false,
+  "reason": "Pressure ulcer policy non-compliance; physical nursing care, low novelty"
+ },
+ {
+  "id": "pfd-2023-0424",
+  "keep": false,
+  "reason": "Vague multi-agency concern"
+ },
+ {
+  "id": "pfd-2023-0423",
+  "keep": true,
+  "reason": "Corroborates reconciling triage information before liaison discharge",
+  "type": "pitfall",
+  "title": "Read the triage note before a liaison assessment",
+  "lesson": "A liaison nurse without access to the hospital record assessed a patient without knowing he had told triage about command hallucinations to harm himself, which he then denied.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Assessed blind",
+    "quote": "4. I am concerned that the mental health liaison nurse undertook her assessment without having access to City Hospital records, which contained essential information that would have impacted on her assessment."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "risk assessment ownership",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0516"
+ },
+ {
+  "id": "pfd-2023-0420",
+  "keep": false,
+  "reason": "Prison healthcare observation through cell hatch; prison-only"
+ },
+ {
+  "id": "pfd-2023-0410",
+  "keep": false,
+  "reason": "IV antidepressant availability; not actionable"
+ },
+ {
+  "id": "pfd-2023-0409",
+  "keep": true,
+  "reason": "Corroborates asking about online means research",
+  "type": "pitfall",
+  "title": "Ask about pro-suicide forum use and means research online",
+  "lesson": "A patient engaged with an online forum for months, sourcing advice and the substance she later used.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Forum use",
+    "quote": "The engagement that BM had with the website encompassed her discussing and seeking advice from fellow users in respect of methods of self-harm/suicide including the purchasing and use of the substance [REDACTED]."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0297"
+ },
+ {
+  "id": "pfd-2023-0392",
+  "keep": true,
+  "reason": "Distinct clozapine constipation pitfall: documentation mismatch",
+  "type": "pitfall",
+  "title": "Track laxative refusals on clozapine and escalate them, not just record them",
+  "lesson": "A detained patient on clozapine with chronic constipation refused lactulose most days for three weeks. Refusals were logged in the electronic medication chart, but the daily notes repeatedly said all medication was taken. He died of severe constipation. Reconcile the medication chart with the notes, and treat repeated laxative refusal on clozapine as a trigger for medical review.",
+  "setting": "Secure inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "clozapine",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Refusals recorded as adherence",
+    "quote": "While these refusals were documented in the Electronic Prescribing and Medicines Administration document, there were fourteen occasions when it was incorrectly documented that all medication had been taken under the 'Medication Adherence' section in the Rio notes."
+   },
+   {
+    "point": "The risk",
+    "quote": "I am concerned that there may be a risk to the life of some patients if staff understand that medication has been taken when it has not."
+   }
+  ],
+  "qld_transferability": "QLD inpatient units use eMR medication charts alongside progress notes, so the same mismatch is possible; a daily laxative-refusal flag for clozapine patients is a concrete fix.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0391",
+  "keep": false,
+  "reason": "Leave door board and family involvement; generic, close to existing leave items"
+ },
+ {
+  "id": "pfd-2023-0388",
+  "keep": false,
+  "reason": "Counsellor regulation; policy outside services"
+ },
+ {
+  "id": "pfd-2023-0385",
+  "keep": false,
+  "reason": "Regulator publication practice"
+ },
+ {
+  "id": "pfd-2023-0384",
+  "keep": false,
+  "reason": "Lithium omitted after care home transfer; near-duplicate of an excluded medication-chart item"
+ },
+ {
+  "id": "pfd-2023-0383",
+  "keep": false,
+  "reason": "Serious incident investigation delay; governance"
+ },
+ {
+  "id": "pfd-2023-0380",
+  "keep": false,
+  "reason": "School referral processes"
+ },
+ {
+  "id": "pfd-2023-0379",
+  "keep": false,
+  "reason": "Adult social care recognition of eating disorders; no MH service action"
+ },
+ {
+  "id": "pfd-2023-0371",
+  "keep": true,
+  "reason": "Corroborates acting on family reports",
+  "type": "pitfall",
+  "title": "Act the same day when family report deterioration",
+  "lesson": "Family twice reported out-of-character behaviour and were promised a call that never came; a routine appointment weeks away was offered instead.",
+  "setting": "England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "England",
+  "themes": [
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No call made",
+    "quote": "(2) The patient was not telephoned as requested and as advised they would be."
+   }
+  ],
+  "qld_transferability": "Corroborates an existing item; same transferability.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2026-0020"
+ },
+ {
+  "id": "lit-43212439",
+  "keep": false,
+  "reason": "Dementia ED transition paramedic programme; implementation only, no outcome yet"
+ },
+ {
+  "id": "lit-43212432",
+  "keep": false,
+  "reason": "Planned pilot, no results"
+ },
+ {
+  "id": "lit-43212406",
+  "keep": false,
+  "reason": "Enrolment figures only"
+ },
+ {
+  "id": "lit-43210480",
+  "keep": false,
+  "reason": "Education knowledge scores only"
+ },
+ {
+  "id": "lit-43210421",
+  "keep": false,
+  "reason": "Qualitative interviews"
+ },
+ {
+  "id": "lit-43210420",
+  "keep": false,
+  "reason": "Tool validation"
+ },
+ {
+  "id": "lit-43210408",
+  "keep": false,
+  "reason": "Primary care cognitive visit descriptive"
+ },
+ {
+  "id": "lit-43209955",
+  "keep": false,
+  "reason": "Small Brazilian cross-sectional prescribing change; no action"
+ },
+ {
+  "id": "lit-43209924",
+  "keep": false,
+  "reason": "Commentary on Down syndrome in Africa"
+ },
+ {
+  "id": "lit-43209919",
+  "keep": false,
+  "reason": "Qualitative staff attitudes pre-trial"
+ },
+ {
+  "id": "lit-43209912",
+  "keep": false,
+  "reason": "Qualitative social media study"
+ },
+ {
+  "id": "lit-43209893",
+  "keep": true,
+  "reason": "Australian registry with a concrete deprescribing target",
+  "type": "pearl",
+  "title": "Look for benzodiazepine-to-antipsychotic prescribing cascades when dementia patients enter residential care",
+  "lesson": "In an Australian national cohort of people with dementia entering residential aged care, a quarter had at least one significant prescribing cascade after entry. Benzodiazepines leading to antipsychotics was among the commonest, before and after entry, making it a deprescribing target.",
+  "setting": "National registry cohort of residential aged care entrants with dementia, Australia",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Australia",
+  "themes": [
+   "psychopharm",
+   "organic"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "A quarter have a cascade after entry",
+    "quote": "After LTCF entry, 82897 people with dementia were identified and of these, 25.4% (n = 21073) had at least one statistically significant prescribing cascade."
+   },
+   {
+    "point": "Benzodiazepines to antipsychotics is a common one",
+    "quote": "The most common prescribing cascades before and after LTCF entry included benzodiazepines leading to antipsychotics (before entry: aSR 1.28, 95% CI, 1.19-1.38, n = 3,077, and after entry: aSR 1.36, 95% CI, 1.30-1.43, n = 7,688), and opioids leading to antiemetics (before entry: aSR 1.18, 95% CI, 1.06-1.31, n = 1,391, and after entry: aSR 1.66, 95% CI, 1.59-1.74, n = 8829)."
+   }
+  ],
+  "qld_transferability": "Australian data, directly relevant to older persons' mental health consults into QLD aged care. Conference abstract; sequence symmetry shows association, not individual causation.",
+  "cluster": "older adult prescribing",
+  "scores": {
+   "actionable": 3,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ }
+]
