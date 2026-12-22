@@ -1,0 +1,1181 @@
+[
+ {
+  "id": "lit-43207495",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-43187151",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-43146539",
+  "keep": false,
+  "reason": "Narrative review with no specific new action or outcome data"
+ },
+ {
+  "id": "lit-43113283",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-43107555",
+  "keep": false,
+  "reason": "Narrative review with no specific new action or outcome data"
+ },
+ {
+  "id": "lit-43102584",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-43079815",
+  "keep": false,
+  "reason": "Single venlafaxine poisoning case report; known toxicity"
+ },
+ {
+  "id": "lit-43036154",
+  "keep": false,
+  "reason": "Narrative review with no specific new action or outcome data"
+ },
+ {
+  "id": "lit-42864303",
+  "keep": false,
+  "reason": "Narrative review with no specific new action or outcome data"
+ },
+ {
+  "id": "lit-42858135",
+  "keep": false,
+  "reason": "Descriptive or qualitative service account with no measured patient outcome"
+ },
+ {
+  "id": "lit-42858132",
+  "keep": false,
+  "reason": "Descriptive or qualitative service account with no measured patient outcome"
+ },
+ {
+  "id": "lit-42841317",
+  "keep": false,
+  "reason": "Commentary on Swedish sickness certification"
+ },
+ {
+  "id": "lit-42832851",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-42806882",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-41665656",
+  "keep": false,
+  "reason": "Narrative review with no specific new action or outcome data"
+ },
+ {
+  "id": "lit-40505694",
+  "keep": false,
+  "reason": "Descriptive or qualitative service account with no measured patient outcome"
+ },
+ {
+  "id": "lit-35377763",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-35252542",
+  "keep": false,
+  "reason": "Pandemic utilisation or review data with no transferable change"
+ },
+ {
+  "id": "lit-35084483",
+  "keep": true,
+  "reason": "Prospective ED cohort with external validation; practical and counterintuitive",
+  "type": "practice-point",
+  "title": "Add a patient self-report questionnaire to ED suicide assessment; clinician judgement alone predicts poorly",
+  "lesson": "Among 1818 patients presenting to ED with psychiatric problems, clinician assessment alone predicted suicide attempts little better than chance (AUC 0.67 at one month, 0.60 at six months). Patient self-report did better (0.76 and 0.77), and a model with 20 self-report questions plus a record-based score reached 0.77 and 0.78. In the best one-month model 30.7% of the top-risk quarter went on to attempt, so even good scores should direct follow-up intensity and not exclude people from care.",
+  "setting": "Emergency department, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Clinician assessment alone performed poorly",
+    "quote": "Clinicians' assessment alone was little better than chance at predicting suicide attempts, with externally validated area under the receiver operating characteristic curve (AUC) of 0.67 for the 1-month model and 0.60 for the 6-month model."
+   },
+   {
+    "point": "A short self-report set with a record-based score performed about as well as the full model",
+    "quote": "A model that used only 20 patient self-report questions and an EHR-based risk score performed similarly well (1-month model: AUC, 0.77; 6 month model: AUC, 0.78)."
+   }
+  ],
+  "qld_transferability": "The algorithm is not available locally and would need recalibration. The usable part is having patients complete written questions before the interview. It does not justify a return to risk categories, which Australian guidance discourages.",
+  "cluster": "suicide risk prediction",
+  "scores": {
+   "actionable": 3,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 3
+  }
+ },
+ {
+  "id": "lit-34970210",
+  "keep": false,
+  "reason": "Pandemic utilisation or review data with no transferable change"
+ },
+ {
+  "id": "lit-33387743",
+  "keep": false,
+  "reason": "Pandemic utilisation or review data with no transferable change"
+ },
+ {
+  "id": "lit-33103097",
+  "keep": false,
+  "reason": "National online clinic outcomes; already a familiar Australian referral option"
+ },
+ {
+  "id": "lit-32847633",
+  "keep": true,
+  "reason": "Umbrella review; repeats the finding that compulsory community treatment does not cut admissions",
+  "type": "practice-point",
+  "title": "Train ward staff and share decisions to cut coercion; community treatment orders do not",
+  "lesson": "An umbrella review of randomised evidence (23 trials, 8554 participants) found that staff training reduced restraint (RR 0.74) and shared decision-making reduced involuntary admissions (RR 0.75), both with moderate certainty. Integrated care also helped (RR 0.66, low certainty). Community treatment orders and adherence therapy had no effect on involuntary admission.",
+  "setting": "Mental health services, Europe and United States",
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "country_text": "Europe and United States",
+  "themes": [
+   "coercion",
+   "policy"
+  ],
+  "evidence": "meta",
+  "points": [
+   {
+    "point": "Staff training had the strongest evidence for reducing restraint",
+    "quote": "The evidence on the efficacy of staff training to reduce use of restraint was supported by the most robust evidence (relative risk RR = 0.74, 95% CI 0.62-0.87; suggestive association, GRADE: moderate)"
+   },
+   {
+    "point": "Community orders and adherence therapy did not reduce involuntary admission",
+    "quote": "By contrast, community treatment orders and adherence therapy had no effect on involuntary admission rates."
+   }
+  ],
+  "qld_transferability": "Relevant to community category treatment authorities. Trials were European and American, but the direction matches earlier reviews. Advance health directives are the local vehicle for shared decisions.",
+  "cluster": "advance directives and supported decision-making",
+  "scores": {
+   "actionable": 4,
+   "evidence": 5,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "LIT-27249180"
+ },
+ {
+  "id": "lit-30556335",
+  "keep": false,
+  "reason": "Programme description without outcomes"
+ },
+ {
+  "id": "lit-28695369",
+  "keep": false,
+  "reason": "Prevalence, risk factor or association study without an intervention"
+ },
+ {
+  "id": "lit-28647537",
+  "keep": false,
+  "reason": "Variation or ecological study of compulsion; informs policy, not practice"
+ },
+ {
+  "id": "lit-27733709",
+  "keep": false,
+  "reason": "National online clinic outcomes; already a familiar Australian referral option"
+ },
+ {
+  "id": "lit-26823923",
+  "keep": true,
+  "reason": "QI project with parent follow-up and a concrete behaviour change",
+  "type": "pearl",
+  "title": "Counsel parents on locking up medicines before discharging a suicidal young person from ED",
+  "lesson": "A US children's hospital trained 16 psychiatric emergency clinicians in lethal means counselling and reached 209 of 236 (89%) eligible parents before discharge. Among the 114 parents interviewed later, 76% said all medicines at home were locked, compared with fewer than 10% at the time of the visit. There was no control group, outcomes were self-reported, and only 55% of counselled parents were followed up.",
+  "setting": "Paediatric psychiatric emergency service, United States",
+  "countries": [
+   "US"
+  ],
+  "country_text": "United States",
+  "themes": [
+   "suicide",
+   "family"
+  ],
+  "evidence": "evaluation",
+  "points": [
+   {
+    "point": "Nearly all eligible parents were counselled",
+    "quote": "Between March and July 2014, staff counseled 209 of the 236 (89%) parents of eligible patients."
+   },
+   {
+    "point": "Most parents reported locking medicines afterwards",
+    "quote": "Among the parents contacted at follow up, 76% reported all medications in the home were locked as compared to fewer than 10% at the time of the visit."
+   }
+  ],
+  "qld_transferability": "The medication half transfers directly, since overdose is the common method in young Australians. Firearm storage advice matters mainly for rural families. A lockbox given at discharge would be a sensible local addition.",
+  "cluster": "lethal means counselling",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "lit-26346165",
+  "keep": false,
+  "reason": "Prevalence, risk factor or association study without an intervention"
+ },
+ {
+  "id": "lit-25992560",
+  "keep": false,
+  "reason": "Prevalence, risk factor or association study without an intervention"
+ },
+ {
+  "id": "lit-24628849",
+  "keep": true,
+  "reason": "Shows tiered clinician checklist near chance; supports dropping risk tiers",
+  "type": "practice-point",
+  "title": "A clinician low/medium/high suicide risk checklist performs barely above chance",
+  "lesson": "In 7,399 patients followed for 180 days after a suicide risk assessment, clinicians sorting people into low, medium or high risk with an 18-point checklist predicted high-risk outcomes at three months with an AUC of 0.58. A model using routine record data reached 0.79. This is further evidence that tiered ratings should not decide who gets care.",
+  "setting": "Hospital suicide risk assessment cohort, Australia",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Australia",
+  "themes": [
+   "suicide"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "The tiered checklist performed poorly",
+    "quote": "Clinicians using the 18-point checklist were relatively poor in predicting patients at high-risk in 3 months (AUC 0.58, 95% CIs: 0.50 - 0.66)."
+   }
+  ],
+  "qld_transferability": "Supports the move away from risk categories already under way in Queensland. The record-based model itself is not deployable without local validation.",
+  "cluster": "safety planning quality",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "LIT-43053670"
+ },
+ {
+  "id": "lit-24581827",
+  "keep": false,
+  "reason": "Not a mental health service intervention, or basic, descriptive or physical health research"
+ },
+ {
+  "id": "lit-24580102",
+  "keep": false,
+  "reason": "Variation or ecological study of compulsion; informs policy, not practice"
+ },
+ {
+  "id": "lit-23148054",
+  "keep": true,
+  "reason": "Australian whole-population data; the mechanism is contact, which is actionable",
+  "type": "practice-point",
+  "title": "Credit the extra contact, not the community treatment order, for lower mortality",
+  "lesson": "In a Western Australian cohort of 2958 patients on community treatment orders and 2958 matched controls, orders were associated with lower two-year all-cause mortality (adjusted HR 0.62), mostly fewer deaths from physical illness. The association disappeared after adjusting for increased outpatient and community contacts. Regular contact is the plausible active ingredient, and it can be offered without an order. Confounding cannot be excluded.",
+  "setting": "All public psychiatric services, Western Australia",
+  "countries": [
+   "AU"
+  ],
+  "country_text": "Australia",
+  "themes": [
+   "policy",
+   "community",
+   "coercion"
+  ],
+  "evidence": "registry",
+  "points": [
+   {
+    "point": "Lower two-year mortality on orders",
+    "quote": "patients with community treatment orders had significantly lower all-cause mortality at 1, 2 and 3 years, with an adjusted hazard ratio of 0.62 (95% confidence interval 0.45-0.86) at 2 years."
+   },
+   {
+    "point": "The effect went away once contact was accounted for",
+    "quote": "This association disappeared when we adjusted for increased outpatient and community contacts with psychiatric services."
+   }
+  ],
+  "qld_transferability": "Australian data under a comparable legal framework. It supports keeping contact frequency and physical health review going when a treatment authority is revoked. It is not on its own a reason to seek one.",
+  "cluster": "community treatment orders and contact",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "lit-23093443",
+  "keep": false,
+  "reason": "Narrative review with no specific new action or outcome data"
+ },
+ {
+  "id": "lit-22888437",
+  "keep": false,
+  "reason": "ED length-of-stay determinants or cost; no intervention"
+ },
+ {
+  "id": "lit-22748186",
+  "keep": false,
+  "reason": "Prevalence, risk factor or association study without an intervention"
+ },
+ {
+  "id": "lit-22555337",
+  "keep": false,
+  "reason": "ED length-of-stay determinants or cost; no intervention"
+ },
+ {
+  "id": "lit-22177742",
+  "keep": false,
+  "reason": "Small waitlist trial of adapted online CBT with subclinical participants; low score"
+ },
+ {
+  "id": "lit-22176517",
+  "keep": false,
+  "reason": "Prevalence, risk factor or association study without an intervention"
+ },
+ {
+  "id": "lit-21729994",
+  "keep": false,
+  "reason": "Variation or ecological study of compulsion; informs policy, not practice"
+ },
+ {
+  "id": "lit-21352133",
+  "keep": false,
+  "reason": "Overview or policy paper; no measured, copyable service change"
+ },
+ {
+  "id": "lit-20402609",
+  "keep": false,
+  "reason": "Overview or policy paper; no measured, copyable service change"
+ },
+ {
+  "id": "lit-20367644",
+  "keep": false,
+  "reason": "Overview or policy paper; no measured, copyable service change"
+ },
+ {
+  "id": "lit-17087682",
+  "keep": false,
+  "reason": "Narrative review with no specific new action or outcome data"
+ },
+ {
+  "id": "lit-16881993",
+  "keep": false,
+  "reason": "Prevalence, risk factor or association study without an intervention"
+ },
+ {
+  "id": "lit-16796502",
+  "keep": false,
+  "reason": "Video equals face-to-face psychiatry; established routine practice in Queensland"
+ },
+ {
+  "id": "lit-16478286",
+  "keep": false,
+  "reason": "Overview or policy paper; no measured, copyable service change"
+ },
+ {
+  "id": "pfd-2023-0370",
+  "keep": true,
+  "reason": "Post-sedation monitoring failure plus unrecognised polydipsia; specific and preventable",
+  "type": "pitfall",
+  "title": "After rapid tranquillisation, never record \"asleep\" without checking consciousness",
+  "lesson": "A detained patient with psychosis was seen drinking tap water excessively, was then given PRN sedation, and was assumed to be asleep for about three hours. Level of consciousness was never scored, a doctor stopped the physical observations early, and she died of a brain injury from acute hyponatraemia due to undiagnosed psychogenic polydipsia. Sleep after sedation needs a rousability check and continued respiratory monitoring, and observed excessive drinking needs an urgent sodium before sedation masks the picture.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "coercion",
+   "organic"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Staff did not know how to monitor someone who appeared to be sleeping",
+    "quote": "Medical and non-clinical staff did not understand the requirements of the policy in circumstances where a patient is thought to be asleep."
+   },
+   {
+    "point": "Observations were stopped by a doctor while the patient was still sedated",
+    "quote": "NEWS2 observations were discontinued by a doctor at 19:45 hours despite the policy mandating hourly observations, direct visual observation of the respiratory rate every 15 minutes, and continuous pulse oximetry monitoring until the patient is ambulatory."
+   },
+   {
+    "point": "The coroner found no local or national guidance on polydipsia",
+    "quote": "there appears to be no guidance, either locally or nationally, on the management of this condition, despite the research literature demonstrating that 50% of reported cases of over-hydration appear to be linked to psychosis."
+   }
+  ],
+  "qld_transferability": "Directly applicable to any Queensland acute ward. Check that the local acute sedation procedure says what to do when the patient looks asleep, using the sedation score alongside Q-ADDS. NEWS2 and the NICE guidance cited are UK tools.",
+  "cluster": "restrictive practice and sedation",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0368",
+  "keep": false,
+  "reason": "Duplicate GP and hospital prescription; brief question only, supply lessons already well covered"
+ },
+ {
+  "id": "pfd-2023-0367",
+  "keep": false,
+  "reason": "Police access to mental health triage advice; commissioning issue"
+ },
+ {
+  "id": "pfd-2023-0366",
+  "keep": true,
+  "reason": "Same lesson: custody mental health contact mistaken for a risk assessment",
+  "type": "pitfall",
+  "title": "Say plainly in custody notes when no risk assessment was done",
+  "lesson": "A man arrested after threatening suicide had a short conversation with a liaison and diversion practitioner through a cell door hatch. No suicide risk assessment for release took place, and the wording left police unsure whether one had. He died after self-harm within a day of release.",
+  "setting": "Police custody liaison service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "policy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Police did not know what had been assessed",
+    "quote": "There was a lack of clear communication to the police as to what, if any, assessment had taken place."
+   }
+  ],
+  "qld_transferability": "Applies to court and watch-house liaison services, whose notes should state what was not assessed and why.",
+  "cluster": "custody and court liaison",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2024-0568"
+ },
+ {
+  "id": "pfd-2023-0365",
+  "keep": false,
+  "reason": "Falsified observations in a secure unit; near-duplicate of an observation audit lesson the reviewer excluded"
+ },
+ {
+  "id": "pfd-2023-0363",
+  "keep": true,
+  "reason": "Patient explicitly said changing staff let him mask; specific to home treatment",
+  "type": "pitfall",
+  "title": "Limit the number of faces in home treatment: patients mask to strangers",
+  "lesson": "A man under home treatment after a suicide attempt told the team more than once that he could put on a front with new faces and look well while struggling. The round-the-clock roster meant no consistent clinician saw him, and he died by suicide while waiting for transfer to a community team. The coroner had heard a second inquest within three weeks raising the same issue. Name one or two lead clinicians per episode, and treat a patient saying they mask as risk information that goes in the handover.",
+  "setting": "Home treatment team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The patient told staff that new faces hid his distress",
+    "quote": "he specifically told them that he could sometimes put on a front with new faces to make him look okay when he was actually struggling."
+   },
+   {
+    "point": "The coroner had seen the same issue in another recent death",
+    "quote": "It is worthy of note that this is the 2nd inquest heard within 3 weeks in this jurisdiction whereby inconsistency of care staff has been cited as an issue in a suicide."
+   }
+  ],
+  "qld_transferability": "Fits Queensland acute care teams, which run on the same rotating roster. Full continuity is unrealistic; a named lead and a visible note about masking are not.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2023-0362",
+  "keep": false,
+  "reason": "Prison, immigration or police custody process; no transferable mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0361",
+  "keep": false,
+  "reason": "Prison, immigration or police custody process; no transferable mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0360",
+  "keep": false,
+  "reason": "Risk assessments not updated; generic, with no specific new action"
+ },
+ {
+  "id": "pfd-2023-0356",
+  "keep": false,
+  "reason": "Illicit drugs in a secure hospital; suspicion under investigation, no defined lesson"
+ },
+ {
+  "id": "pfd-2023-0350",
+  "keep": true,
+  "reason": "Junior doctor managed high-risk self-discharge alone with seniors on site",
+  "type": "pitfall",
+  "title": "Require senior psychiatric review before a high-risk voluntary patient self-discharges",
+  "lesson": "A voluntary patient readmitted with suicidal plans and intent asked to leave two days later over ward conditions. A junior doctor four months into psychiatry assessed capacity and risk alone, without calling the senior doctor who had written the plan the day before or the consultant, both of whom were in the building. The patient left without medication and died within hours. A self-discharge checklist should require a senior call, explicit consideration of detention, and a decision on medication supply.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "coercion",
+   "policy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Policy did not require senior input before the patient left",
+    "quote": "do not involve a referral to a Consultant or Senior Doctor before the patient leaves the Hospital to check whether the patient should be considered for detention under the Mental Health Act 1983."
+   },
+   {
+    "point": "Junior doctors had nothing to work from",
+    "quote": "There is no checklist in relation to self-discharge against medical advice patients for junior doctors to refer to before the patient leaves the Hospital."
+   }
+  ],
+  "qld_transferability": "Strong fit. In Queensland the equivalent step is a consultant call and explicit consideration of a recommendation for assessment under the Mental Health Act 2016 before a voluntary patient leaves against advice. The coroner could not say that senior review would have changed the outcome.",
+  "cluster": "self-discharge against advice",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0346",
+  "keep": true,
+  "reason": "Clozapine hypertriglyceridaemia and fragmented bloods; concrete fix",
+  "type": "pitfall",
+  "title": "Draw annual lipids at the clozapine clinic, and chase very high triglycerides as pancreatitis risk",
+  "lesson": "A man on clozapine died of necrotising pancreatitis from severe hypertriglyceridaemia. Lipids were omitted from his physical health check, a markedly raised triglyceride result from an ED visit for abdominal pain was filed without being flagged to the GP, and metabolic bloods required a separate appointment even though the clozapine clinic already bled him every month. Take the full metabolic panel at the clozapine draw, and give abdominal pain with high triglycerides same-day action.",
+  "setting": "Community clozapine clinic and ED, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clozapine",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Patients were sent elsewhere for the metabolic bloods",
+    "quote": "patients on high risk medication, who by the nature of their mental health condition may struggle to attend appointments, are required to arrange or attend separate blood tests."
+   },
+   {
+    "point": "The abnormal result was in the discharge summary but not flagged",
+    "quote": "The ED doctor preparing the discharge summary included the blood test results but did not flag the triglyceride levels as abnormal or requiring attention"
+   },
+   {
+    "point": "The clinic was already taking blood monthly",
+    "quote": "I note that clozapine clinic staff take blood monthly and that the physical health reviews are carried out by doctors all of whom should be capable of taking a blood sample for submission to a laboratory."
+   }
+  ],
+  "qld_transferability": "Directly applicable. Queensland clozapine clinics can add lipids and HbA1c to the routine draw, and results are visible in shared pathology viewers. The risk is highest where monitoring has moved to general practice.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0345",
+  "keep": false,
+  "reason": "Drug alert communication between GP and non-prescriber; primary care process"
+ },
+ {
+  "id": "pfd-2023-0340",
+  "keep": false,
+  "reason": "Prison, immigration or police custody process; no transferable mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0333",
+  "keep": true,
+  "reason": "Same lesson: transfer between community teams never happened",
+  "type": "pitfall",
+  "title": "Give every community team transfer a written process and an accepting clinician",
+  "lesson": "A patient moved area to live with family and the transfer between community teams never occurred. The transfer document described no process for how it should happen. He died by suicide about five months after the move.",
+  "setting": "Community mental health teams, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The transfer document had no process",
+    "quote": "Transfer of Care document at the time the transfer occurred did not include any detail or process as to how the transfer should occur."
+   }
+  ],
+  "qld_transferability": "Transferable to moves between hospital and health services: the referring team keeps responsibility until the receiving team confirms acceptance.",
+  "cluster": "interagency handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0052"
+ },
+ {
+  "id": "pfd-2023-0328",
+  "keep": true,
+  "reason": "Same lesson: long-running hypnotic supply unreviewed despite overdoses",
+  "type": "pitfall",
+  "title": "Review long-term zopiclone after any prescription overdose",
+  "lesson": "A woman with schizoaffective disorder was prescribed zopiclone for 18 years by the time she died of an overdose of it. Neither the GP nor the mental health service could show that anyone had reviewed it, despite repeated deliberate overdoses of prescribed medication.",
+  "setting": "General practice and community mental health, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "psychopharm",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No review by either service despite overdoses",
+    "quote": "no clear evidence emerged in this inquest that anyone had reviewed"
+   }
+  ],
+  "qld_transferability": "Transferable. Real-time prescription monitoring through QScript helps, but only if someone owns the review.",
+  "cluster": "means restriction in prescribing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0542"
+ },
+ {
+  "id": "pfd-2023-0322",
+  "keep": false,
+  "reason": "Paper records and slow governance; system-level concern"
+ },
+ {
+  "id": "pfd-2023-0318",
+  "keep": false,
+  "reason": "Single speculative fluoxetine toxicity case; request to review guidance only"
+ },
+ {
+  "id": "pfd-2023-0315",
+  "keep": false,
+  "reason": "Self-neglect in domiciliary care; mainly social care, and capacity in self-neglect is already covered"
+ },
+ {
+  "id": "pfd-2023-0313",
+  "keep": false,
+  "reason": "Concerns centre on national under-resourcing of youth services"
+ },
+ {
+  "id": "pfd-2023-0304",
+  "keep": false,
+  "reason": "Council housing or children's services process; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0300",
+  "keep": false,
+  "reason": "Triage tool and safety plan completion rates; generic compliance concern"
+ },
+ {
+  "id": "pfd-2023-0299",
+  "keep": false,
+  "reason": "Prison, immigration or police custody process; no transferable mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0296",
+  "keep": false,
+  "reason": "Unclear route to emergency assessment for unregistered patients; local signposting"
+ },
+ {
+  "id": "pfd-2023-0291",
+  "keep": false,
+  "reason": "Delay in serious incident investigations only; no clinical lesson"
+ },
+ {
+  "id": "pfd-2023-0290",
+  "keep": true,
+  "reason": "Crisis MDT planned on wrong medication status; week-long wait for prescriber",
+  "type": "pitfall",
+  "title": "Open every crisis team MDT with verified medication status and a prescribing decision",
+  "lesson": "After an overdose, a woman asked to restart antidepressants and to have help sleeping. About seven staff at two crisis team MDTs planned her care believing she was already on antidepressants, although the liaison assessment stated correctly that she was not, and one attendee had no time to read the notes. She was told to wait a week for a medical review and died before it. The coroner accepted that the wait would have added to her hopelessness.",
+  "setting": "Crisis team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The plan rested on a wrong medication status",
+    "quote": "It is difficult to understand how a meeting attended by around 7 people agreed a treatment plan which was based upon incorrect information relating to the patient’s medication status."
+   },
+   {
+    "point": "The correct information was already in the referral assessment",
+    "quote": "This is particularly difficult to understand when the correct medication status is clearly documented in the patient’s core assessment paperwork"
+   }
+  ],
+  "qld_transferability": "Fully transferable to acute care team reviews. Have one person read the source assessment aloud, record current medication as a mandatory field, and make same-day or next-day prescriber access the default for patients asking to restart treatment.",
+  "cluster": "crisis team mdt quality",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0283",
+  "keep": false,
+  "reason": "Council housing or children's services process; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0280",
+  "keep": true,
+  "reason": "Sobriety threshold plus an unowned referral; clear process fix",
+  "type": "pitfall",
+  "title": "Do not gate mental health assessment behind 90 days sober or leave the referral unowned",
+  "lesson": "A man with alcohol dependence wanted help with what drove his drinking and was told he needed 90 days of sobriety first. He reached it, believed the GP would refer automatically, and saw the GP for something else without the referral being raised. He relapsed, disillusioned, while still waiting for an appointment nobody had requested, and died with toxic methadone levels. Where a threshold exists, book the referral at the start and put in writing who does what.",
+  "setting": "General practice and mental health interface, UK",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "substance",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Sobriety was required before assessment",
+    "quote": "He was told by medical professionals that he needed to be 90 days sober."
+   },
+   {
+    "point": "GP and patient each had a different idea of the next step",
+    "quote": "There appears to be an apparent breakdown in communication or a misunderstanding between GP and patient as to what steps needed to be taken and by whom in order for there to be a Mental Health referral."
+   }
+  ],
+  "qld_transferability": "The abstinence gate runs against Queensland dual diagnosis policy but still appears informally. Assess concurrently, and where a service does defer, book the review date rather than relying on the patient to re-ask.",
+  "cluster": "gatekeeping and exclusion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2023-0275",
+  "keep": true,
+  "reason": "Family used as 24-hour observation; probable contribution found",
+  "type": "pitfall",
+  "title": "Do not let a family provide 24-hour suicide watch in place of a service",
+  "lesson": "A woman with fixed delusional beliefs about sleep and physical illness had made several suicide attempts. For an extended period her husband and son watched her day and night and physically stopped her leaving alone. A text threatening suicide did not lead to an urgent face-to-face assessment, partly because she retracted it, and she died the next day. If safety at home depends on relatives restraining or continuously watching someone, that is the threshold for crisis team or inpatient care, not a safety plan.",
+  "setting": "Community mental health team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "family",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Family monitored continuously and prevented her leaving",
+    "quote": "physically preventing her from leaving her home address unaccompanied."
+   },
+   {
+    "point": "The coroner found this probably contributed to the death",
+    "quote": "an inappropriate over-reliance upon family members to keep such a vulnerable and high-risk person safe in the community, over an extended period of time, probably contributed to"
+   },
+   {
+    "point": "A retracted threat was not assessed face to face",
+    "quote": "there was a failure to undertake an urgent face to face assessment by the community team to establish whether a referral to the Crisis Team was necessary"
+   }
+  ],
+  "qld_transferability": "Directly transferable. Ask families in plain words who is watching at night and what happens if the person tries to leave. If the answer amounts to informal detention, consider whether the treatment criteria under the Mental Health Act 2016 are met. The original events were during the pandemic.",
+  "cluster": "family as safety net",
+  "scores": {
+   "actionable": 5,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2023-0273",
+  "keep": true,
+  "reason": "Same lesson: slow response and wrong oxygen device in an unresponsive inpatient",
+  "type": "pitfall",
+  "title": "Call the ambulance at once for an unresponsive inpatient and use the bag-valve mask",
+  "lesson": "A detained patient on 1:1 observation began snoring loudly and became unresponsive. It took over 10 minutes to call an ambulance, and staff used a rebreather mask because they did not know the life support bag held a bag-valve mask. The coroner did not find the delay causative.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Staff did not know the correct device was in the bag",
+    "quote": "the staff who performed CPR prior to the attendance of the paramedics were unaware that the life support bag contained a Bag Valve Mask."
+   }
+  ],
+  "qld_transferability": "Transferable, especially to standalone units that rely on an ambulance rather than a hospital emergency team.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0172"
+ },
+ {
+  "id": "pfd-2023-0268",
+  "keep": true,
+  "reason": "Same lesson: stated intent to ED not carried into the liaison decision",
+  "type": "pitfall",
+  "title": "Carry stated suicidal intent and command hallucinations into the liaison assessment",
+  "lesson": "A man presented repeatedly over three days with self-harm in response to command hallucinations. He told ED doctors he would try again if discharged, yet was sent home because no current ideation or objective psychosis was seen at the mental health assessment. The clinicians lacked the recent risk history and family were not fully involved.",
+  "setting": "Emergency department, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "He told ED staff what would happen if discharged",
+    "quote": "He told doctors in the Emergency Department he had done this at the command of voices, that he still felt suicidal, and if discharged he would attempt to take his life again."
+   },
+   {
+    "point": "Discharge rested on a cross-sectional denial",
+    "quote": "The deceased was discharged on the basis that there was no indication of current suicidal ideation at the point of the assessment or objective evidence of psychosis"
+   }
+  ],
+  "qld_transferability": "Fully transferable to Queensland ED mental health teams.",
+  "cluster": "risk assessment ownership",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "same_as": "PFD-2025-0516"
+ },
+ {
+  "id": "pfd-2023-0266",
+  "keep": true,
+  "reason": "Same lesson: unclear when to do or repeat VTE assessment on mental health wards",
+  "type": "pitfall",
+  "title": "Make it explicit when VTE risk is assessed and repeated on mental health wards",
+  "lesson": "A detained patient with chest pain and breathlessness developed pulmonary emboli during a psychiatric admission. Ward nurses had no clear guidance on when to assess VTE risk after admission or when to repeat it, and physical health advice was hard to obtain without sending the patient to ED.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "organic"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No clear guidance on VTE assessment or reassessment",
+    "quote": "ward-based nursing staff do not appear to have been provided with clear and unambiguous guidance as to the circumstances when a risk assessment for Venous Thromboembolism (‘VTE’) should be undertaken following admission to a ward"
+   }
+  ],
+  "qld_transferability": "Transferable to all inpatient units, particularly those not co-located with a general hospital.",
+  "cluster": "physical health on mental health wards",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 2,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0552"
+ },
+ {
+  "id": "pfd-2023-0247",
+  "keep": false,
+  "reason": "Alcohol charity correspondence handling; low specificity"
+ },
+ {
+  "id": "pfd-2023-0244",
+  "keep": true,
+  "reason": "Emergency detention lapsed without the agreed assessment; analogous risk locally",
+  "type": "pitfall",
+  "title": "When emergency detention lapses unassessed, do not let the clock make the discharge decision",
+  "lesson": "Police, the mental health trust and hospital doctors all agreed that a suicidal man detained by police needed a formal Mental Health Act assessment, but no approved practitioner could attend within 24 hours. The detention lapsed and he went home after review by a nurse, waitlisted for a care coordinator and with a prescription stalled between teams. He died by overdose within weeks. An expiring authority should trigger escalation to a consultant and a documented decision, not a default discharge.",
+  "setting": "Emergency department and community services, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "policy",
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No assessor was available within the detention period",
+    "quote": "could not provide an approved mental health practitioner (‘AMHP’) to attend in a 24-hour period."
+   },
+   {
+    "point": "Discharge followed expiry of the detention",
+    "quote": "When the section 136 lapsed the deceased was discharged home after a review by a mental health nurse."
+   }
+  ],
+  "qld_transferability": "Section 136 and AMHPs are UK-specific. The Queensland analogue is an emergency examination authority under the Public Health Act 2005 running out in a busy ED. Its time limit is short, so build in a consultant escalation before expiry.",
+  "cluster": "police and ed interface",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2023-0241",
+  "keep": true,
+  "reason": "Same lesson: out-of-range clozapine level not acted on by the treating team",
+  "type": "pitfall",
+  "title": "Route high clozapine levels to a prescriber and confirm the dose change happened",
+  "lesson": "A clozapine level of 904 ug/L waited about five months for a review. The consultant then asked for a dose reduction by an email to the care coordinator that was not read or acted on. Levels sat in the pharmacy section of the record, where most clinicians would not see them. He died of sudden cardiac death, without clinical signs of toxicity.",
+  "setting": "Community clozapine service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clozapine",
+   "psychopharm"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No system for the levels themselves",
+    "quote": "there was no clear system for monitoring the actual clozapine and nor clozapine levels."
+   },
+   {
+    "point": "The dose change was lost in an email",
+    "quote": "This was communicated by email to the care coordinator however this was not read or acted upon."
+   }
+  ],
+  "qld_transferability": "Transferable. Dose changes should go through the prescription, not an email, and levels need a named owner.",
+  "cluster": "clozapine dosing and levels",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "same_as": "PFD-2023-0469"
+ },
+ {
+  "id": "pfd-2023-0231",
+  "keep": true,
+  "reason": "Same lesson: crisis team overrode an admission recommendation without a consultant",
+  "type": "pitfall",
+  "title": "Get a consultant decision when the crisis team and liaison disagree about admission",
+  "lesson": "An autistic man attended ED twice in 11 days asking for admission. Liaison psychiatry recommended informal admission both times, and both times the crisis team discharged him to community care without consultant advice, the second time repeating a plan that had just failed. The coroner found that admission would probably have prevented his death at that time.",
+  "setting": "Crisis assessment team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Admission was recommended twice and overridden twice",
+    "quote": "On both occasions informal admission was recommended by the psychiatric liaison services, but he was discharged for community care"
+   },
+   {
+    "point": "Disagreement should go to the consultant before discharge",
+    "quote": "patients are not discharged until opinion is sought from the on-call consultant and re-discussion taken place between those with differing views."
+   }
+  ],
+  "qld_transferability": "Transferable. A simple rule works: no discharge against another psychiatric team's admission recommendation without an on-call consultant decision.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 5,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 5
+  },
+  "same_as": "PFD-2024-0691"
+ },
+ {
+  "id": "pfd-2023-0227",
+  "keep": false,
+  "reason": "Prison, immigration or police custody process; no transferable mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0224",
+  "keep": false,
+  "reason": "Council housing or children's services process; not a mental health service lesson"
+ },
+ {
+  "id": "pfd-2023-0222",
+  "keep": false,
+  "reason": "Legal scheduling of a synthetic opioid; not actionable by a service"
+ },
+ {
+  "id": "pfd-2023-0221",
+  "keep": true,
+  "reason": "Same lesson: older adults had no after-hours crisis care",
+  "type": "pitfall",
+  "title": "Give older adults the same weekend crisis cover as everyone else",
+  "lesson": "An older adult who had just taken an intentional overdose was recognised as in crisis on a Friday. Her next contact was set for Monday because crisis and home treatment were not available to older adults at weekends, and she was told to phone a charity helpline. She died on the Sunday.",
+  "setting": "Older adult community mental health, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "No weekend or after-hours crisis care for older adults",
+    "quote": "follow-up and support from a Crisis or Home Treatment team was not available for Older Adults at the weekends, or indeed out of hours."
+   }
+  ],
+  "qld_transferability": "Check whether local acute care teams accept older persons' mental health patients after hours, and who does the weekend contact.",
+  "cluster": "gatekeeping and exclusion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2024-0493"
+ },
+ {
+  "id": "lit-43216218",
+  "keep": false,
+  "reason": "Dementia conference abstract: descriptive, pilot or training; nothing actionable for psychiatry"
+ },
+ {
+  "id": "lit-43216208",
+  "keep": false,
+  "reason": "Dementia conference abstract: descriptive, pilot or training; nothing actionable for psychiatry"
+ },
+ {
+  "id": "lit-43216204",
+  "keep": false,
+  "reason": "Dementia conference abstract: descriptive, pilot or training; nothing actionable for psychiatry"
+ },
+ {
+  "id": "lit-43216184",
+  "keep": false,
+  "reason": "Dementia conference abstract: descriptive, pilot or training; nothing actionable for psychiatry"
+ },
+ {
+  "id": "lit-43216178",
+  "keep": false,
+  "reason": "Dementia conference abstract: descriptive, pilot or training; nothing actionable for psychiatry"
+ },
+ {
+  "id": "lit-43216059",
+  "keep": false,
+  "reason": "Qualitative views on pharmacy screening; no outcome"
+ },
+ {
+  "id": "lit-43215906",
+  "keep": false,
+  "reason": "Dementia conference abstract: descriptive, pilot or training; nothing actionable for psychiatry"
+ },
+ {
+  "id": "lit-43215789",
+  "keep": false,
+  "reason": "Deprescribing substitution abstract without figures; related cascade lesson already held"
+ },
+ {
+  "id": "lit-43215733",
+  "keep": false,
+  "reason": "Association study without an intervention"
+ },
+ {
+  "id": "lit-43215667",
+  "keep": false,
+  "reason": "Dementia conference abstract: descriptive, pilot or training; nothing actionable for psychiatry"
+ },
+ {
+  "id": "lit-43215537",
+  "keep": false,
+  "reason": "Association study without an intervention"
+ },
+ {
+  "id": "lit-43215369",
+  "keep": false,
+  "reason": "Association study without an intervention"
+ }
+]
