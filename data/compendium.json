@@ -2,9 +2,9 @@
  "meta": {
   "title": "Global Psychiatry Compendium",
   "counts": {
-   "practice-point": 109,
-   "pearl": 86,
-   "pitfall": 140
+   "practice-point": 94,
+   "pearl": 70,
+   "pitfall": 135
   }
  },
  "vocab": {
@@ -16,7 +16,7 @@
    "westeurope": "Western Europe & UK",
    "easteurope": "Eastern Europe & Russia",
    "northamerica": "North America",
-   "latam": "Latin America & Caribbean",
+   "latam": "Latin America",
    "mena": "Middle East & North Africa",
    "ssa": "Sub-Saharan Africa",
    "global": "Global / cross-cutting"
@@ -56,10 +56,6 @@
    },
    "TW": {
     "name": "Taiwan",
-    "region": "eastasia"
-   },
-   "HK": {
-    "name": "Hong Kong",
     "region": "eastasia"
    },
    "SG": {
@@ -134,10 +130,6 @@
     "name": "Portugal",
     "region": "westeurope"
    },
-   "GR": {
-    "name": "Greece",
-    "region": "westeurope"
-   },
    "GB": {
     "name": "United Kingdom",
     "region": "westeurope"
@@ -172,14 +164,6 @@
    },
    "AR": {
     "name": "Argentina",
-    "region": "latam"
-   },
-   "PE": {
-    "name": "Peru",
-    "region": "latam"
-   },
-   "JM": {
-    "name": "Jamaica",
     "region": "latam"
    },
    "IL": {
@@ -228,22 +212,6 @@
    },
    "SD": {
     "name": "Sudan",
-    "region": "ssa"
-   },
-   "UG": {
-    "name": "Uganda",
-    "region": "ssa"
-   },
-   "LR": {
-    "name": "Liberia",
-    "region": "ssa"
-   },
-   "CD": {
-    "name": "DR Congo",
-    "region": "ssa"
-   },
-   "CI": {
-    "name": "Côte d'Ivoire",
     "region": "ssa"
    }
   },
@@ -306,8 +274,7 @@
    "useful": "Most useful",
    "bedside": "High-yield bedside",
    "wave2": "Regional wave II",
-   "wave3": "Regional wave III",
-   "worldwide": "Unusual service models"
+   "wave3": "Regional wave III"
   }
  },
  "items": [
@@ -402,9 +369,9 @@
     "PP10",
     "CP34",
     "CP51",
-    "LIT-23173010",
-    "LIT-29504127",
-    "LIT-38460529"
+    "LIT-42648300",
+    "LIT-42837971",
+    "PF22"
    ]
   },
   {
@@ -497,12 +464,10 @@
    "added": "2026-11-28",
    "body": "Where specialist density sits at 0.1–0.2 per 100,000, progressive liaison models stop fighting traditional healers and build bidirectional referral loops: healers hold the cultural and spiritual narrative while clinicians administer depots and negotiate the removal of physical shackles `(recalled)`.",
    "related": [
-    "LIT-29433613",
-    "LIT-33947496",
-    "LIT-34017781",
     "CP2",
-    "LIT-34106239",
-    "PP62"
+    "PP62",
+    "CP48",
+    "PF61"
    ]
   },
   {
@@ -532,12 +497,12 @@
    "added": "2026-11-28",
    "body": "Stemming from Italy's 1978 Law 180 `(recalled)`, Trieste dismantled standalone psychiatric asylums in favor of neighborhood 24-hour centres holding a handful of crisis beds, treating acute psychosis via immediate social containment rather than locked-ward isolation.",
    "related": [
-    "LIT-39728637",
-    "LIT-33754490",
     "CP34",
     "CP6",
     "LIT-16103032",
-    "LIT-23173010"
+    "LIT-23543537",
+    "LIT-42648300",
+    "PF22"
    ]
   },
   {
@@ -801,10 +766,7 @@
    "sources": [],
    "added": "2026-11-28",
    "body": "A 2020 *British Journal of Psychiatry* meta-analysis of 15 ecological studies across Japan, Europe, and the US confirmed a consistent inverse link between naturally occurring drinking-water lithium and total suicide mortality (pooled β = -0.27, p = 0.006)—at microgram exposures orders of magnitude beneath clinical dosing.",
-   "related": [
-    "LIT-16913326",
-    "LIT-22980401"
-   ]
+   "related": []
   },
   {
    "id": "PP16",
@@ -1647,10 +1609,10 @@
    "related": [
     "PF52",
     "CP33",
-    "LIT-29504127",
-    "LIT-38460529",
     "CP30",
-    "PF36"
+    "PF36",
+    "PF43",
+    "PP41"
    ]
   },
   {
@@ -1680,7 +1642,6 @@
    "body": "Lars Vedel Kessing's Copenhagen Affective Disorder Clinic RCT proved that a structured 2-year specialist bipolar pathway (evidence-based pharmacology, systematic psychoeducation, rapid relapse management) cut psychiatric rehospitalization by 41%, boosted medication adherence, and saved EUR 3,194 per patient (11% net savings), making it permanent Capital Region standard of care.",
    "related": [
     "CP39",
-    "LIT-29504127",
     "PP42",
     "PP45",
     "CP40",
@@ -1715,10 +1676,10 @@
    "related": [
     "CP39",
     "CP26",
-    "LIT-29504127",
     "LIT-42922018",
     "PP44",
-    "LIT-28355424"
+    "LIT-28355424",
+    "PFD-2024-0532"
    ]
   },
   {
@@ -1783,10 +1744,10 @@
    "related": [
     "PF44",
     "CP41",
-    "LIT-23173010",
-    "LIT-29504127",
     "PF63",
-    "PP12"
+    "PP12",
+    "PP43",
+    "PP51"
    ]
   },
   {
@@ -1954,9 +1915,9 @@
     "CP35",
     "CP39",
     "LIT-28355424",
-    "LIT-39797600",
-    "LIT-42322926",
-    "PFD-2024-0532"
+    "PFD-2024-0532",
+    "PFD-2026-0260",
+    "PP12"
    ]
   },
   {
@@ -2054,11 +2015,11 @@
    "body": "Under the Dutch 67-item *High and Intensive Care* (HIC) fidelity model, a regular ward nurse accompanies an escalating patient full-time into a single-patient ICU room (capped at 3 days) to preserve contact, reserving locked High Security Rooms solely for imminent danger. Across 32 closed Dutch wards, high HIC fidelity cut seclusion hours from 4.20 to 2.58 per admission hour and explained 27% of seclusion variance (p < 0.001).",
    "related": [
     "CP34",
-    "LIT-23173010",
     "PP56",
-    "LIT-29504127",
-    "LIT-38460529",
-    "LIT-39728637"
+    "PF22",
+    "PF52",
+    "PFD-2026-0288",
+    "PP3"
    ]
   },
   {
@@ -2087,12 +2048,12 @@
    "added": "2026-11-28",
    "body": "Remmers van Veldhuizen's *Flexible Assertive Community Treatment* (FACT) model holds both stable and destabilizing SMI patients within one neighborhood multidisciplinary team that toggles smoothly between individual recovery support and daily shared-caseload ACT during relapse—eliminating the Australian discontinuity bounce between CCT and Acute Care Teams `(recalled)`.",
    "related": [
-    "LIT-23173010",
     "CP34",
     "PP55",
     "CP6",
     "LIT-16103032",
-    "LIT-23543537"
+    "LIT-23543537",
+    "LIT-42648300"
    ]
   },
   {
@@ -2160,8 +2121,8 @@
     "CP32",
     "CP6",
     "LIT-16103032",
-    "LIT-23173010",
-    "LIT-23543537"
+    "LIT-23543537",
+    "LIT-42648300"
    ]
   },
   {
@@ -2193,10 +2154,10 @@
    "related": [
     "CP6",
     "LIT-16103032",
-    "LIT-23173010",
     "LIT-23543537",
-    "LIT-31460648",
-    "LIT-39797600"
+    "LIT-42648300",
+    "PF50",
+    "PFD-2024-0606"
    ]
   },
   {
@@ -2296,9 +2257,9 @@
     "PP6",
     "CP6",
     "LIT-16103032",
-    "LIT-23173010",
     "LIT-23543537",
-    "LIT-31460648"
+    "LIT-42648300",
+    "PF48"
    ]
   },
   {
@@ -2464,7 +2425,6 @@
    "body": "Rather than didactic anti-drug classes, Iceland used annual school-wide data to restructure four youth domains—parental supervision agreements, youth curfews, subsidized structured afternoon sports/arts, and school belonging—collapsing 15–16-year-old past-30-day drunkenness from 42% to 5%, daily smoking from 23% to 3%, and cannabis use from 17% to 5% (1998–2018).",
    "related": [
     "PF58",
-    "LIT-33046103",
     "PF54",
     "PP75"
    ]
@@ -2534,8 +2494,8 @@
     "PF53",
     "PF62",
     "PP70",
-    "LIT-31460648",
-    "PF50"
+    "PF50",
+    "CP55"
    ]
   },
   {
@@ -2599,12 +2559,12 @@
    "added": "2026-11-28",
    "body": "Israel revitalized Loren Mosher's warm, non-hierarchical, 10-bed residential alternative to locked wards inside public HMO/Ministry of Health financing. Across 486 residents (2016–2020), hospital transfers dropped from 37.5% in 2016 to 8.3% in 2020 (p < 0.0003) once risk-stratification and supervision protocols matured.",
    "related": [
-    "LIT-42322926",
     "PF55",
     "CP34",
     "CP39",
     "LIT-28355424",
-    "LIT-29504127"
+    "PF22",
+    "PF52"
    ]
   },
   {
@@ -2694,8 +2654,8 @@
     "PF63",
     "CP6",
     "LIT-16103032",
-    "LIT-23173010",
-    "LIT-23543537"
+    "LIT-23543537",
+    "LIT-42648300"
    ]
   },
   {
@@ -2725,7 +2685,6 @@
    "body": "Since 2001, individuals holding up to a 10-day personal drug supply appear before district multidisciplinary *Commissions for the Dissuasion of Drug Addiction* (CDTs—clinicians, social workers, legal advisors) prioritizing motivational interviewing, harm reduction, and voluntary psychiatric/addiction treatment over incarceration (associated with nearly a 50% drop in drug-trafficking convictions/imprisonments from 2001–2015).",
    "related": [
     "PF54",
-    "LIT-33046103",
     "PF58",
     "PP67"
    ]
@@ -2758,7 +2717,6 @@
    "related": [
     "PF57",
     "CP51",
-    "LIT-25848800",
     "PFD-2025-0225",
     "PFD-2025-0278",
     "PP7"
@@ -2824,9 +2782,9 @@
     "CP28",
     "CP49",
     "LIT-28027368",
-    "LIT-31852387",
-    "LIT-33947496",
-    "LIT-34017781"
+    "LIT-42065842",
+    "PF2",
+    "PF3"
    ]
   },
   {
@@ -2858,10 +2816,10 @@
    "related": [
     "PF60",
     "CP55",
-    "LIT-31460648",
-    "LIT-35675395",
     "PF36",
-    "PF5"
+    "PF5",
+    "PF50",
+    "PF53"
    ]
   },
   {
@@ -2930,7 +2888,6 @@
    "added": "2026-12-13",
    "body": "In the STEP-BD trial (n=293, 15 clinics), adding intensive psychotherapy (family-focused therapy, interpersonal and social rhythm therapy or CBT, up to 30 sessions over 9 months) to protocol pharmacotherapy raised one-year recovery from bipolar depression to 64.4% versus 51.5% with a three-session psychoeducation control, with faster recovery (HR 1.47). The three therapies did not differ, so a service can pick whichever it can staff. Brief psychoeducation alone is not an equivalent substitute.\n\n**Supporting quotes from the source:**\n\n- Recovery and time to recovery\n  > Patients receiving intensive psychotherapy had significantly higher year-end recovery rates (64.4% vs 51.5%) and shorter times to recovery than patients in collaborative care (hazard ratio, 1.47; 95% confidence interval, 1.08-2.00; P = .01).\n- Modality less important than intensity\n  > No statistically significant differences were observed in the outcomes of the 3 intensive psychotherapies.\n\n**Transferability to QLD (judgement):** Public community mental health in QLD rarely delivers 20 to 30 structured sessions for bipolar disorder; this supports a business case or referral via Better Access plus private psychology, though Medicare session caps fall short of the trial dose.",
    "related": [
-    "LIT-33564887",
     "CP44",
     "PF3",
     "PP51",
@@ -3066,7 +3023,6 @@
    "added": "2026-12-14",
    "body": "In 48,649 people admitted after attempted suicide and followed for 21-31 years, those whose index attempt was hanging, strangulation or suffocation had six times the suicide risk of those who poisoned (HR 6.2); over half later died by suicide and most of those deaths came within a year. Other violent methods (drowning, jumping, firearms, gassing) also raised risk 1.8 to 4-fold.\n\n**Supporting quotes from the source:**\n\n- Over half died by suicide, most within a year\n  > In this group, 258 (54%) men and 125 (57%) women later successfully committed suicide (hazard ratio 6.2, 95% confidence interval 5.5 to 6.9, after adjustment for age, sex, education, immigrant status, and co-occurring psychiatric morbidity), and 333 (87%) did so with a year after the index attempt.\n- Authors' aftercare recommendation\n  > Intensified aftercare is warranted after suicide attempts involving hanging, drowning, firearms or explosives, jumping from a height, or gassing.\n\n**Transferability to QLD (judgement):** Directly applicable to QLD liaison and acute care discharge planning: method of attempt should drive follow-up intensity and admission thresholds. 1970s-80s cohort, so absolute figures may overstate current risk.",
    "related": [
-    "LIT-29504127",
     "LIT-34287633"
    ]
   },
@@ -3103,48 +3059,6 @@
    ]
   },
   {
-   "id": "LIT-23173010",
-   "type": "practice-point",
-   "title": "Let the patient appoint the care team: Sweden's resource groups",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "SE",
-    "NL"
-   ],
-   "regions": [
-    "nordic",
-    "westeurope"
-   ],
-   "themes": [
-    "family",
-    "community",
-    "service"
-   ],
-   "evidence": "meta",
-   "programs": [
-    "Resource group ACT"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/23173010/",
-    "https://doi.org/10.2174/1745017901208010144",
-    "https://pubmed.ncbi.nlm.nih.gov/33329113/",
-    "https://doi.org/10.3389/fpsyt.2020.574256"
-   ],
-   "added": "2026-12-23",
-   "body": "In resource group assertive community treatment, the patient picks who sits around the table, relatives, friends or clinicians, and that group works on the patient's goals. A meta-analysis of 17 studies and 2,263 people reported a large overall effect (d = 0.80). Discount it: only six studies were randomised, and a pooled grand total measure is a generous way to count. A Dutch qualitative study describes why it may work: recovery becomes a joint project with the people who will still be there next year.\n\n**What the source says, word for word:**\n\n- Evidence base ([PubMed 23173010](https://pubmed.ncbi.nlm.nih.gov/23173010/))\n  > There were six randomized controlled trials and eleven observational studies.\n- Pooled effect ([PubMed 23173010](https://pubmed.ncbi.nlm.nih.gov/23173010/))\n  > The results indicated a large effect-size for the \"grand total measure\" (Cohen´s d = 0.80).\n\n**Would it travel to Queensland? (judgement)** Cheap to try tomorrow: ask who should be at the next care review and let the patient send the invitations. Fits the nominated support person provisions of the Mental Health Act 2016.",
-   "related": [
-    "PP56",
-    "CP34",
-    "LIT-29504127",
-    "PF44",
-    "PP47",
-    "PP55"
-   ]
-  },
-  {
    "id": "LIT-23543537",
    "type": "practice-point",
    "title": "Peer workers in case manager roles match professionals and slightly cut crisis use",
@@ -3171,51 +3085,12 @@
    "added": "2026-12-16",
    "body": "A Cochrane review of 11 RCTs (2796 people) found that consumer-providers working in statutory services, mostly in case management roles, achieved client quality of life, symptom, admission and length-of-stay outcomes no different from professionals in the same roles. Clients of teams involving consumer-providers used crisis and emergency services slightly less (SMD -0.34), and consumer-providers spent more time face to face with clients. No harms were reported.\n\n**Supporting quotes from the source:**\n\n- Outcomes equivalent to professionals in the same role\n  > Involving consumer-providers in mental health teams results in psychosocial, mental health symptom and service use outcomes for clients that were no better or worse than those achieved by professionals employed in similar roles, particularly for case management services.\n- Small reduction in crisis service use\n  > There was a small reduction in crisis and emergency service use for clients receiving care involving consumer-providers (SMD -0.34 (95%CI -0.60 to -0.07).\n\n**Transferability to QLD (judgement):** QLD HHSs already employ lived experience workers but rarely in case-carrying roles; this supports piloting peer case management within MHA 2016 obligations held by an authorised clinician. Evidence quality is moderate to low and mostly US.",
    "related": [
-    "LIT-28786044",
-    "LIT-35675395",
     "LIT-43180846",
     "CP6",
     "LIT-16103032",
-    "LIT-23173010"
-   ]
-  },
-  {
-   "id": "LIT-25848800",
-   "type": "practice-point",
-   "title": "Unlock people chained at home, then keep visiting: 92% were still free years later",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "CN"
-   ],
-   "regions": [
-    "eastasia"
-   ],
-   "themes": [
-    "coercion",
-    "community",
-    "policy"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "China 686 Program",
-    "Unlocking programmes"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/25848800/",
-    "https://doi.org/10.1371/journal.pone.0121425"
-   ],
-   "added": "2026-12-23",
-   "body": "China's 686 Program sent teams to find people with severe mental illness restrained at home, release them and provide continuing care. Some had been locked up for as long as 28 years. Of 266 people, 230 were re-interviewed in 2012, and more than 92% remained unrestrained. Regular medication use went from one person to 76%. There is no control group, though the baseline needs little embellishment. The active ingredient seems to be the follow-up, as Indonesia also found.\n\n**What the source says, word for word:**\n\n- Medication ([PubMed 25848800](https://pubmed.ncbi.nlm.nih.gov/25848800/))\n  > The number of persons regularly taking medicines increased from one person at the time of unlocking to 74% in 2009 and 76% in 2012.\n- Still free ([PubMed 25848800](https://pubmed.ncbi.nlm.nih.gov/25848800/))\n  > Over 92% of patients remained free of restraints in 2012.\n\n**Would it travel to Queensland? (judgement)** Read alongside `PP76` and `PF57`. The general principle holds for any release from restrictive care: what happens in the following months decides whether it lasts.",
-   "related": [
-    "PP76",
-    "PF57",
-    "LIT-31013275",
-    "LIT-27249180",
-    "LIT-30421707",
-    "LIT-31460648"
+    "LIT-42648300",
+    "PF50",
+    "PFD-2024-0664"
    ]
   },
   {
@@ -3242,47 +3117,7 @@
    ],
    "added": "2026-12-14",
    "body": "Across 13 RCTs (2970 outpatients), advance statements were the only intervention class that reduced compulsory admission (RR 0.77). Community treatment orders showed no reduction (RR 0.95), nor did compliance enhancement or integrated treatment.\n\n**Supporting quotes from the source:**\n\n- Advance statements reduced compulsory admissions\n  > The meta-analysis of the RCTs on advance statements showed a significant 23% (RR, 0.77; 95% CI, 0.60-0.98; I2 = 2.2%) (n = 1102) risk reduction in compulsory admissions.\n\n**Transferability to QLD (judgement):** Highly relevant: QLD MHA 2016 recognises advance health directives and favours less restrictive options, yet treatment authorities in the community are used heavily. Supports resourcing AHD completion as a coercion-reduction strategy.",
-   "related": [
-    "LIT-25848800"
-   ]
-  },
-  {
-   "id": "LIT-27736202",
-   "type": "practice-point",
-   "title": "Make every suicide attempt reportable to the community itself: the White Mountain Apache system",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "US"
-   ],
-   "regions": [
-    "northamerica"
-   ],
-   "themes": [
-    "indigenous",
-    "suicide",
-    "policy"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Celebrating Life"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/27736202/",
-    "https://doi.org/10.2105/AJPH.2016.303453"
-   ],
-   "added": "2026-12-23",
-   "body": "The Tribe mandated its own surveillance system for suicidal behaviour, called Celebrating Life, and built prevention on top of it. Suicide deaths fell from 40.0 to 24.7 per 100,000 while national rates stayed flat, and annual attempts fell from 75 to 35 people. It is a before-and-after study in a small population. The notable feature is ownership: the community holds the data and acts on it.\n\n**What the source says, word for word:**\n\n- Deaths ([PubMed 27736202](https://pubmed.ncbi.nlm.nih.gov/27736202/))\n  > The overall Apache suicide death rates dropped from 40.0 to 24.7 per 100 000 (38.3% decrease)\n- Attempts ([PubMed 27736202](https://pubmed.ncbi.nlm.nih.gov/27736202/))\n  > The annual number of attempts also dropped from 75 (in 2007) to 35 individuals (in 2012).\n\n**Would it travel to Queensland? (judgement)** Strong match for Aboriginal and Torres Strait Islander community-controlled services, provided that data sovereignty comes first. Government-owned surveillance would miss the point.",
-   "related": [
-    "LIT-28786044",
-    "LIT-35675395",
-    "CP8",
-    "LIT-20194548",
-    "LIT-28807536",
-    "PF14"
-   ]
+   "related": []
   },
   {
    "id": "LIT-28027368",
@@ -3318,465 +3153,7 @@
     "PP9",
     "LIT-42065842",
     "LIT-30102174",
-    "LIT-31013275"
-   ]
-  },
-  {
-   "id": "LIT-31013275",
-   "type": "practice-point",
-   "title": "Recruit a family member or neighbour and text them both: LEAN cut readmissions in rural Hunan",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "CN"
-   ],
-   "regions": [
-    "eastasia"
-   ],
-   "themes": [
-    "family",
-    "task-shifting",
-    "community"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "LEAN"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/31013275/",
-    "https://doi.org/10.1371/journal.pmed.1002785"
-   ],
-   "added": "2026-12-23",
-   "body": "Everyone in this trial of 278 villagers with schizophrenia already had free antipsychotics. Half also got a lay health supporter plus text messages to both parties covering reminders, relapse signs and links to primary care. Adherence measured by unannounced pill counts rose from 0.48 to 0.61. Relapse fell from 34.2% to 21.7%, and readmission from 20.5% to 7.3%. Follow-up was only six months.\n\n**What the source says, word for word:**\n\n- Adherence ([PubMed 31013275](https://pubmed.ncbi.nlm.nih.gov/31013275/))\n  > Medication adherence was 0.48 in the control group and 0.61 in the intervention group (adjusted mean difference [AMD] 0.12 [95% CI 0.03 to 0.22]; p = 0.013; effect size 0.38).\n- Readmission ([PubMed 31013275](https://pubmed.ncbi.nlm.nih.gov/31013275/))\n  > re-hospitalization (9 [7.3%] of 123 interventional participants versus 25 [20.5%] of 122 controls; relative risk 0.36 [95% CI 0.17 to 0.73]; NNT 7.6)\n\n**Would it travel to Queensland? (judgement)** Very copyable: with consent, text the carer as well as the patient. The privacy conversation is the main work, and 95% of these patients lived with someone, mostly family.",
-   "related": [
-    "LIT-25848800",
-    "LIT-23173010",
-    "LIT-28027368",
-    "LIT-30102174",
-    "LIT-37289730",
-    "LIT-42065842"
-   ]
-  },
-  {
-   "id": "LIT-31460648",
-   "type": "practice-point",
-   "title": "Fund 29 community centres on 11% of the hospital money and see the same number of patients",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "PE"
-   ],
-   "regions": [
-    "latam"
-   ],
-   "themes": [
-    "community",
-    "policy",
-    "service"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Peru Community Mental Health Centres"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/31460648/",
-    "https://doi.org/10.17843/rpmesp.2019.362.4624"
-   ],
-   "added": "2026-12-23",
-   "body": "Peru changed the financing first and the buildings followed: 104 community mental health centres by 2018. A set of 29 centres delivered about the same consultations as the three psychiatric hospitals (244,000 against 246,000) with 11% of the financing and 43% of the psychiatrists. Hospitals also carry inpatients and sicker people, so it is not like for like. The authors helped to run the reform.\n\n**What the source says, word for word:**\n\n- The comparison ([PubMed 31460648](https://pubmed.ncbi.nlm.nih.gov/31460648/))\n  > produced in 2018 an equivalent number in consultations (244,000 vs. 246,000) and patients attended (46,000 vs. 48,000) than the set of three psychiatric hospitals, but with 11% of financing and 43% of psychiatrists\n\n**Would it travel to Queensland? (judgement)** The transferable lesson is order of operations: tie new money to community activity before arguing about beds.",
-   "related": [
-    "PF50",
-    "PP69",
-    "CP55",
-    "CP6",
-    "LIT-16103032",
-    "LIT-23173010"
-   ]
-  },
-  {
-   "id": "LIT-31992251",
-   "type": "practice-point",
-   "title": "Give a whole region one team that phones and posts cards after every suicide attempt",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "FR"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "suicide",
-    "service"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "VigilanS"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/31992251/",
-    "https://doi.org/10.1186/s12888-020-2443-6"
-   ],
-   "added": "2026-12-23",
-   "body": "VigilanS runs brief contact as regional infrastructure instead of a clinic's side project. People leaving hospital after an attempt get a crisis card, scheduled calls, and postcards if they cannot be reached or are struggling. Centres that enrolled more of their patients saw larger falls in attempts. That is an ecological dose-response, not a trial, and the headline 41% comes from a model.\n\n**What the source says, word for word:**\n\n- What it is ([PubMed 31992251](https://pubmed.ncbi.nlm.nih.gov/31992251/))\n  > VigilanS generalizes to a whole French region a BCI combining resource cards, telephone calls and mailings, according to a predefined algorithm.\n- Modelled effect ([PubMed 31992251](https://pubmed.ncbi.nlm.nih.gov/31992251/))\n  > The model suggested that a 25% of penetrance would yield a SA decrease of 41%.\n\n**Would it travel to Queensland? (judgement)** A statewide hub is a better fit for Queensland's geography than asking each hospital to remember. The Way Back and the newer universal aftercare services cover similar ground, so the novel piece is automatic enrolment by algorithm.",
-   "related": [
-    "LIT-41819365",
-    "SM-ADAMANT",
-    "LIT-18507877",
-    "LIT-29504127",
-    "PFD-2024-0439",
-    "PFD-2024-0443"
-   ]
-  },
-  {
-   "id": "LIT-33754490",
-   "type": "practice-point",
-   "title": "Give people with first-episode psychosis a personal health budget to build their own rehab",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "IT"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "early-psychosis",
-    "community",
-    "policy"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Italian personal health budgets"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/33754490/",
-    "https://doi.org/10.1111/eip.13145"
-   ],
-   "added": "2026-12-23",
-   "body": "Italy's mental health services can attach a personal budget to a person instead of buying a placement. In Parma, 49 of 104 people with first-episode psychosis received one, and over two years they improved more on disorganisation, psychiatric symptoms and functioning and stayed in care longer. Allocation was not random, so the people chosen may have been the ones most ready to use it.\n\n**What the source says, word for word:**\n\n- Outcomes ([PubMed 33754490](https://pubmed.ncbi.nlm.nih.gov/33754490/))\n  > Mixed-design ANOVA results showed a significant 'time x group' interaction effects on BPRS 'Disorganization', HoNOS 'Psychiatric Symptoms' and GAF scores in FEP participants with PHB.\n- Retention ([PubMed 33754490](https://pubmed.ncbi.nlm.nih.gov/33754490/))\n  > Kaplan-Meyer survival analysis showed a longer survival mean for FEP patients with PHB.\n\n**Would it travel to Queensland? (judgement)** Looks like the NDIS until you notice who holds it: the treating team builds the plan with the person, so clinical care and support are one conversation.",
-   "related": [
-    "PP7",
-    "LIT-25848800",
-    "LIT-30421707",
-    "LIT-31460648",
-    "LIT-31852387",
-    "LIT-39797600"
-   ]
-  },
-  {
-   "id": "LIT-33947496",
-   "type": "practice-point",
-   "title": "Run a psychiatric clinic at the holy water site, and let the priests refer",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "ET"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "culture",
-    "community"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Traditional healer alliances",
-    "Entoto holy water clinic"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/33947496/",
-    "https://doi.org/10.1192/bjo.2021.56",
-    "https://pubmed.ncbi.nlm.nih.gov/38314780/",
-    "https://doi.org/10.1177/13634615241227681"
-   ],
-   "added": "2026-12-23",
-   "body": "Psychiatrists and Orthodox priests in Addis Ababa built a clinic for people already receiving holy water. Across 1,888 patients over seven years, 54% were seeing biomedical services for the first time and 26% were referred directly by priest healers. Some 73.6% attributed their illness to spirit possession, and 92.2% were comfortable having both treatments. Agreement about cause turned out not to be needed.\n\n**What the source says, word for word:**\n\n- New access ([PubMed 33947496](https://pubmed.ncbi.nlm.nih.gov/33947496/))\n  > A majority (54%) of the clinic's patients were seeing biomedical services for the first time.\n- Both at once ([PubMed 33947496](https://pubmed.ncbi.nlm.nih.gov/33947496/))\n  > A vast majority (92.2%) of patients reported comfort in receiving treatment with holy water and prayers simultaneously with medication, and 73.6% believed their illness was caused by evil spirit possession.\n\n**Would it travel to Queensland? (judgement)** A useful line for any family who thinks accepting medication means abandoning their explanation. A related qualitative study found that priests' goodwill hinged on psychiatrists' humility.",
-   "related": [
-    "LIT-34017781",
-    "LIT-29433613",
-    "PP6",
-    "LIT-31852387",
-    "PP62",
     "PP78"
-   ]
-  },
-  {
-   "id": "LIT-34017781",
-   "type": "practice-point",
-   "title": "Open the psychiatric clinic inside the healing shrine: Gujarat's Dava-Dua",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "IN"
-   ],
-   "regions": [
-    "southasia"
-   ],
-   "themes": [
-    "culture",
-    "community"
-   ],
-   "evidence": "qualitative",
-   "programs": [
-    "Dava-Dua",
-    "Traditional healer alliances"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/34017781/",
-    "https://doi.org/10.4103/jfmpc.jfmpc_979_19"
-   ],
-   "added": "2026-12-23",
-   "body": "Dava-Dua means medicine and prayer. The Gujarat government placed psychiatric treatment at a Sufi shrine where families were already bringing relatives, so nobody has to choose. The evaluation used ten years of case records and interviews with 26 patients and six providers. It concluded that patients with little other access benefit. There is no comparison group, so this is a good access story, not proof of efficacy.\n\n**What the source says, word for word:**\n\n- The model ([PubMed 34017781](https://pubmed.ncbi.nlm.nih.gov/34017781/))\n  > \"Dava-Dua\" intervention-combination of psychiatric medicine and faith healing-is implemented by the Government of Gujarat\n- Conclusion ([PubMed 34017781](https://pubmed.ncbi.nlm.nih.gov/34017781/))\n  > It provides an access to modern medicine without compromising patients' religious and spiritual practices.\n\n**Would it travel to Queensland? (judgement)** Ask where people go before they come to us, then put a clinician there. Churches, mosques and temples in Logan and Inala are the obvious analogues.",
-   "related": [
-    "LIT-33947496",
-    "LIT-29433613",
-    "PP6",
-    "CP2",
-    "LIT-37289730",
-    "LIT-31852387"
-   ]
-  },
-  {
-   "id": "LIT-35675395",
-   "type": "practice-point",
-   "title": "Send clinicians, not police, to low-level crisis calls: Denver's reported minor crime fell by a third",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "US"
-   ],
-   "regions": [
-    "northamerica"
-   ],
-   "themes": [
-    "service",
-    "policy"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Denver STAR"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/35675395/",
-    "https://doi.org/10.1126/sciadv.abm2106"
-   ],
-   "added": "2026-12-23",
-   "body": "Denver routed selected emergency calls to health responders instead of police. Reports of the targeted minor offences fell by 34%, with no detectable change in serious crime. Part of this is simply that clinicians do not write people up for trespassing, which the authors say plainly. That is arguably the point.\n\n**What the source says, word for word:**\n\n- Effect ([PubMed 35675395](https://pubmed.ncbi.nlm.nih.gov/35675395/))\n  > the program reduced reports of targeted, less serious crimes (e.g., trespassing, public disorder, and resisting arrest) by 34% and had no detectable effect on more serious crimes\n- Why ([PubMed 35675395](https://pubmed.ncbi.nlm.nih.gov/35675395/))\n  > health-focused first responders are less likely to report individuals they serve as criminal offenders\n\n**Would it travel to Queensland? (judgement)** Queensland already pairs mental health clinicians with ambulance crews and with police. Denver is the argument for sending low-risk calls to the version without police. US policing differs, so expect a different effect size.",
-   "related": [
-    "LIT-23543537",
-    "LIT-27736202",
-    "LIT-43180846",
-    "CP55",
-    "LIT-31460648",
-    "PF36"
-   ]
-  },
-  {
-   "id": "LIT-37289730",
-   "type": "practice-point",
-   "title": "Train village volunteers instead of clinicians: Atmiyata reached 645 Indian villages",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "IN"
-   ],
-   "regions": [
-    "southasia"
-   ],
-   "themes": [
-    "task-shifting",
-    "community"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "Atmiyata"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/37289730/",
-    "https://doi.org/10.1371/journal.pone.0285385"
-   ],
-   "added": "2026-12-23",
-   "body": "Friendship Bench has a cousin with even fewer clinicians. Atmiyata uses community volunteers in a stepped-wedge trial across 645 villages. Recovery from depression or anxiety was about twice as likely at three months, and the effect held at eight. Mean symptom differences were modest, about 1.8 points on the PHQ-9.\n\n**What the source says, word for word:**\n\n- Recovery ([PubMed 37289730](https://pubmed.ncbi.nlm.nih.gov/37289730/))\n  > participants in the intervention condition showed significant recovery from symptoms of depression or anxiety (OR 2.2; 95% CI 1.2 to 4.6; p<0.05) at the end of 3-months, with effects sustained at 8-month follow-up (OR 3.0; 95% CI 1.6 to 5.9)\n\n**Would it travel to Queensland? (judgement)** The strongest fit is small towns where everyone already knows whom to talk to. Volunteers would need supervision and a real referral route.",
-   "related": [
-    "LIT-34017781",
-    "LIT-28027368",
-    "LIT-30102174",
-    "LIT-31013275",
-    "LIT-42065842",
-    "SM-HAIRDRESSERS"
-   ]
-  },
-  {
-   "id": "LIT-38460529",
-   "type": "practice-point",
-   "title": "Unlock the acute ward doors: the first randomised trial found no rise in coercion",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "NO"
-   ],
-   "regions": [
-    "nordic"
-   ],
-   "themes": [
-    "coercion",
-    "service"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "Open wards"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/38460529/",
-    "https://www.abc.net.au/news/2023-08-25/qld-mental-health-locked-ward-policy-government/102771350"
-   ],
-   "added": "2026-12-23",
-   "body": "Everyone argues about open wards and nobody randomises them. Lovisenberg did, using a consent exemption so that every admission could be allocated: 556 patients, about three-quarters of them involuntary. Coercion was used in 26.5% of stays on open-door wards and 33.4% on usual wards. That meets the trial's non-inferiority margin. It does not show that open doors reduce coercion, because the confidence interval just crosses zero.\n\n**What the source says, word for word:**\n\n- Coercion by arm ([PubMed 38460529](https://pubmed.ncbi.nlm.nih.gov/38460529/))\n  > the proportion of patient stays with exposure to coercion was 65 (26·5%) in open-door policy wards and 104 (33·4%) in treatment-as-usual wards (risk difference 6·9%; 95% CI -0·7 to 14·5)\n- Harms ([PubMed 38460529](https://pubmed.ncbi.nlm.nih.gov/38460529/))\n  > There were no suicides during the randomised controlled trial period.\n\n**Would it travel to Queensland? (judgement)** Directly relevant. Queensland replaced its blanket locked-ward policy with local discretion from 1 July 2024, so door status is now a local argument and this is the best single paper to bring to it. One hospital, and wards that wanted to do it.",
-   "related": [
-    "LIT-39728637",
-    "LIT-29504127",
-    "PF52",
-    "PP43",
-    "CP33",
-    "PF36"
-   ]
-  },
-  {
-   "id": "LIT-39728637",
-   "type": "practice-point",
-   "title": "Ban restraint, then budget for a rough first patch: 16 years of data from one Italian ward",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "IT"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "coercion",
-    "service"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Open wards",
-    "Italian no-restraint wards"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/39728637/",
-    "https://doi.org/10.3390/nursrep14040276",
-    "https://pubmed.ncbi.nlm.nih.gov/36661630/",
-    "https://doi.org/10.3390/bs13010058"
-   ],
-   "added": "2026-12-23",
-   "body": "Some Italian wards run with open doors and no mechanical restraint. The fair staff question is who gets hurt. In this unit, aggression-related work accidents peaked while the policy changed and then fell quickly, with no long-term increase. A separate open-door, no-restraint unit reported absconding at 4.5%. The honest message to staff is that the transition is the dangerous part, so staff it accordingly.\n\n**What the source says, word for word:**\n\n- Transition peak ([PubMed 39728637](https://pubmed.ncbi.nlm.nih.gov/39728637/))\n  > A transitory peak of accidents occurred during the policy transition\n- Long-term result ([PubMed 39728637](https://pubmed.ncbi.nlm.nih.gov/39728637/))\n  > adopting a no-restraint policy is not associated with increased aggression toward staff in psychiatric healthcare in the longer term, although greater support is needed during the transition phase to minimize risks\n- Absconding elsewhere ([PubMed 36661630](https://pubmed.ncbi.nlm.nih.gov/36661630/))\n  > Overall, the absconding rate was 4.5%\n\n**Would it travel to Queensland? (judgement)** Pairs with the Oslo trial. If a unit plans to cut restraint, fund extra staff for the changeover period and tell people the spike is expected.",
-   "related": [
-    "LIT-38460529",
-    "PP7",
-    "CP34",
-    "LIT-29504127",
-    "PF22",
-    "PF52"
-   ]
-  },
-  {
-   "id": "LIT-39797600",
-   "type": "practice-point",
-   "title": "Put the community team on the road, and the ferry: Greece's Mobile Mental Health Units",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "GR"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "community",
-    "early-psychosis",
-    "service"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Greek Mobile Mental Health Units"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/39797600/",
-    "https://doi.org/10.1177/00207640241310185"
-   ],
-   "added": "2026-12-23",
-   "body": "Much of rural and island Greece gets its psychiatry from locally based mobile units (ferry travel is my inference). In a nine-unit study of first-episode psychosis, 153 people had schizophrenia, more than 60% were successfully engaged, and mean follow-up was just over five years. Admissions fell by 47% over follow-up. There was no control group, and the authors were struck by how few of the expected cases ever arrived.\n\n**What the source says, word for word:**\n\n- Engagement ([PubMed 39797600](https://pubmed.ncbi.nlm.nih.gov/39797600/))\n  > More than 60% of patients had been successfully engaged to treatment with the MMHUs, with a mean follow-up duration of 5.17 years\n- Admissions ([PubMed 39797600](https://pubmed.ncbi.nlm.nih.gov/39797600/))\n  > A reduction of 47.22% in hospital admissions among patients with schizophrenia was observed over follow-up of patients by the MMHUS.\n\n**Would it travel to Queensland? (judgement)** The closest European cousin to outreach in western Queensland or the Torres Strait. The lesson is a locally based team that stays for years, which fly-in rosters struggle to offer.",
-   "related": [
-    "LIT-42322926",
-    "CP39",
-    "CP6",
-    "LIT-16103032",
-    "LIT-23173010",
-    "LIT-23543537"
-   ]
-  },
-  {
-   "id": "LIT-41819365",
-   "type": "practice-point",
-   "title": "Build the dementia unit as a village: fewer hospital stays and fewer deaths in hospital",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "FR"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "organic",
-    "service",
-    "community"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Dementia villages"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/41819365/",
-    "https://doi.org/10.1016/j.jval.2026.02.011",
-    "https://pubmed.ncbi.nlm.nih.gov/37121264/",
-    "https://doi.org/10.1016/j.jamda.2023.03.024"
-   ],
-   "added": "2026-12-23",
-   "body": "Dementia villages have had glowing press and almost no numbers; a 2023 review found no quantitative evaluation at all. The French village now has some. Compared with weighted nursing home residents over two years, its residents were admitted to hospital less often (6.4% against 11.1% a quarter) and fewer died there (9% against 31%). It is an indirect comparison, so selection remains the obvious alternative explanation.\n\n**What the source says, word for word:**\n\n- Hospital use ([PubMed 41819365](https://pubmed.ncbi.nlm.nih.gov/41819365/))\n  > Quarterly hospitalization rates were consistently lower (6.4% vs 11.1%), whereas no significant differences were found for psychiatric or rehabilitation stays.\n- State of the evidence in 2023 ([PubMed 37121264](https://pubmed.ncbi.nlm.nih.gov/37121264/))\n  > No quantitative evaluation on dementia villages was published.\n\n**Would it travel to Queensland? (judgement)** Useful when aged care planning comes up. The testable ingredient may be staffing and a willingness to treat in place, more than the village square.",
-   "related": [
-    "SM-ADAMANT",
-    "LIT-31992251",
-    "CP6",
-    "LIT-16103032",
-    "LIT-23173010",
-    "LIT-23543537"
    ]
   },
   {
@@ -3885,7 +3262,7 @@
     "PF62",
     "CP4",
     "CP55",
-    "LIT-25848800"
+    "PF31"
    ]
   },
   {
@@ -3920,8 +3297,8 @@
     "PF44",
     "PF64",
     "PP65",
-    "LIT-23173010",
-    "LIT-41819365"
+    "LIT-42648300",
+    "PFD-2024-0532"
    ]
   },
   {
@@ -3957,43 +3334,6 @@
     "PFD-2026-0052",
     "PFD-2026-0165",
     "PFD-2026-0270"
-   ]
-  },
-  {
-   "id": "SM-ADAMANT",
-   "type": "pearl",
-   "title": "Moor the day centre on the river: the Adamant, a psychiatric barge in central Paris",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "FR"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "community",
-    "service"
-   ],
-   "evidence": "practice",
-   "programs": [
-    "L Adamant"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://www.bps.org.uk/psychologist/ladamant-all-aboard-art-barge",
-    "https://reporterre.net/On-m-a-sauvee-ici-a-bord-de-ce-bateau-hopital-psy-on-fait-confiance-aux-patients"
-   ],
-   "added": "2026-12-23",
-   "body": "Since 2010 a Paris hospital group has run a day centre on a permanently moored barge. It has a café, a library, music and art studios and a rotating workshop timetable, alongside consultations with a full clinical team. About fifty people attend each weekday and sleep at home. Nicolas Philibert's documentary On the Adamant made it famous. I found no outcome data, so file it under proof that a public psychiatric service is allowed to be beautiful.\n\n*Checked against web summaries of the sources below, not the full paper or a word-for-word quote.*\n\n**Would it travel to Queensland? (judgement)** You need not buy a boat. The copyable part is a place people would choose to visit, with clinicians in it.",
-   "related": [
-    "LIT-41819365",
-    "LIT-31992251",
-    "CP6",
-    "LIT-16103032",
-    "LIT-23173010",
-    "LIT-23543537"
    ]
   },
   {
@@ -4054,12 +3394,12 @@
    "added": "2026-11-28",
    "body": "Tanya Luhrmann's comparative ethnography found that voice-hearers in Chennai and Accra far more frequently experienced auditory hallucinations as benign, playful, or kin-like than the uniformly hostile, violent voices reported in California—demonstrating top-down cultural modulation of predictive processing `(recalled)`.",
    "related": [
-    "LIT-29433613",
-    "LIT-34017781",
     "PF9",
     "PP10",
     "PP18",
-    "PP6"
+    "PP6",
+    "CP1",
+    "CP10"
    ]
   },
   {
@@ -4167,11 +3507,11 @@
    "body": "WHO Mental Health Atlas 2024 data confirm that globally, **more than one in five** psychiatric hospital admissions still last longer than a full year.",
    "related": [
     "LIT-16103032",
-    "LIT-23173010",
     "LIT-23543537",
-    "LIT-31460648",
-    "LIT-39797600",
-    "LIT-41819365"
+    "LIT-42648300",
+    "PF50",
+    "PFD-2024-0664",
+    "PFD-2025-0052"
    ]
   },
   {
@@ -4231,9 +3571,6 @@
    "added": "2026-11-28",
    "body": "Outside Western Europe and North America, impulsive self-harm via household pesticides historically compressed male-to-female suicide ratios. Sri Lanka's regulatory ban on Class I organophosphates halved national suicide mortality—outperforming every psychiatric screening scale in existence `(recalled)`.",
    "related": [
-    "LIT-28807536",
-    "LIT-20194548",
-    "LIT-27736202",
     "PF14"
    ]
   },
@@ -4295,7 +3632,7 @@
     "CP29",
     "CP31",
     "CP54",
-    "LIT-31852387"
+    "PF1"
    ]
   },
   {
@@ -4936,9 +4273,7 @@
    "body": "Heggdal's systems-theory BET model demonstrates that escalating restrictions and PRN sedation drive traumatized inpatients into opposing homeostatic reactions—either hostile escalation (Type C attachment) or collapsing helplessness—until staff recalibrate via autonomy-building *Complementary External Regulation*.",
    "related": [
     "PF52",
-    "PP43",
-    "LIT-29504127",
-    "LIT-38460529"
+    "PP43"
    ]
   },
   {
@@ -4968,11 +4303,11 @@
    "body": "Dutch HIC units pair healing-environment architecture with mandatory outpatient-clinician participation at admission planning, stripping away the adversarial \"capture and detain\" dynamic of standalone admission wards.",
    "related": [
     "PP55",
-    "LIT-23173010",
     "PP56",
-    "LIT-29504127",
-    "LIT-38460529",
-    "LIT-39728637"
+    "PF22",
+    "PF52",
+    "PFD-2026-0288",
+    "PP3"
    ]
   },
   {
@@ -5132,10 +4467,10 @@
    "related": [
     "PP45",
     "CP26",
-    "LIT-29504127",
     "LIT-42922018",
     "PP44",
-    "LIT-28355424"
+    "LIT-28355424",
+    "PFD-2024-0532"
    ]
   },
   {
@@ -5525,10 +4860,10 @@
    "related": [
     "PF57",
     "PP76",
-    "LIT-29433613",
     "PF3",
     "PF64",
-    "PFD-2025-0278"
+    "PFD-2025-0278",
+    "PFD-2025-0594"
    ]
   },
   {
@@ -5653,12 +4988,12 @@
    "added": "2026-11-28",
    "body": "Taiwan's National Health Insurance Research Database (>99% population coverage `(recalled)`) has illuminated Asian pharmacoepidemiology for 30 years while exposing a structural lesson: low-friction, high-volume specialist access dramatically shrinks treatment gaps but requires vigilant governance against benzodiazepine and multi-prescriber drift `(recalled)`.",
    "related": [
-    "LIT-20194548",
     "CP4",
-    "LIT-31460648",
-    "LIT-35675395",
     "LIT-42662472",
-    "PF31"
+    "PF31",
+    "PF36",
+    "PF5",
+    "PF50"
    ]
   },
   {
@@ -5698,43 +5033,6 @@
    ]
   },
   {
-   "id": "LIT-16913326",
-   "type": "pearl",
-   "title": "Ten years of depression screening in a Japanese snow-country town cut suicide in older women only",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "JP"
-   ],
-   "regions": [
-    "eastasia"
-   ],
-   "themes": [
-    "suicide",
-    "community"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Matsudai suicide prevention"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/16913326/",
-    "https://doi.org/10.1027/0227-5910.27.2.58"
-   ],
-   "added": "2026-12-23",
-   "body": "Matsudai had an extraordinary elderly suicide rate. For ten years, public health nurses and primary care ran depression screening, follow-up and education. Suicide risk in older women fell by 70%. In older men nothing changed. One town and one comparison town is thin evidence, but the sex difference is the useful clue: a programme that waits for people to talk about mood will mostly help the people who already do.\n\n**What the source says, word for word:**\n\n- Women ([PubMed 16913326](https://pubmed.ncbi.nlm.nih.gov/16913326/))\n  > The female risk of completing suicide in the intervention area was reduced by 70% (age-adjusted IRR: 0.30; 95% CI: 0.14-0.67)\n- Men ([PubMed 16913326](https://pubmed.ncbi.nlm.nih.gov/16913326/))\n  > A community intervention against suicide using management of depression with nonpsychiatric, primary health care would be effective for elderly females, but not males.\n\n**Would it travel to Queensland? (judgement)** Rural Queensland's highest-risk group is men, so a copy of this would probably miss them. Pair screening with something that does not start with mood.",
-   "related": [
-    "LIT-22980401",
-    "PP15",
-    "LIT-28786044",
-    "PFD-2024-0664",
-    "PFD-2025-0127",
-    "PFD-2025-0522"
-   ]
-  },
-  {
    "id": "LIT-19861668",
    "type": "pearl",
    "title": "Expect 4 kg or more in 12 weeks with any first antipsychotic in youth, even aripiprazole",
@@ -5765,81 +5063,6 @@
     "PF34",
     "LIT-42922018",
     "PFD-2025-0549"
-   ]
-  },
-  {
-   "id": "LIT-20194548",
-   "type": "pearl",
-   "title": "Take charcoal off the open shelf: it worked in Hong Kong, then failed in Taiwan",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "HK",
-    "TW"
-   ],
-   "regions": [
-    "eastasia"
-   ],
-   "themes": [
-    "suicide",
-    "policy"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Means restriction"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/20194548/",
-    "https://doi.org/10.1192/bjp.bp.109.065185",
-    "https://pubmed.ncbi.nlm.nih.gov/33601720/",
-    "https://doi.org/10.1016/j.jad.2020.12.147"
-   ],
-   "added": "2026-12-23",
-   "body": "Hong Kong researchers had all charcoal packs removed from open shelves in one region for 12 months, so buyers had to ask. Charcoal-burning suicides fell there, not in the control region, and other methods did not rise. New Taipei City tried a voluntary version using locked cabinets in large chains. Over five years it did nothing detectable. The difference may be coverage: a voluntary scheme in some shops leaves plenty of other shops.\n\n**What the source says, word for word:**\n\n- Hong Kong ([PubMed 20194548](https://pubmed.ncbi.nlm.nih.gov/20194548/))\n  > The suicide rate from charcoal burning was reduced by a statistically significant margin in the intervention region (P<0.05) but not in the control region.\n- New Taipei City ([PubMed 33601720](https://pubmed.ncbi.nlm.nih.gov/33601720/))\n  > The charcoal restriction programme in New Taipei City showed no effect on reducing charcoal-burning or overall suicides in the five years after its implementation.\n\n**Would it travel to Queensland? (judgement)** The transferable part is the friction of having to ask a person. Applies to pack sizes and pharmacy sales as much as charcoal, and partial voluntary schemes deserve suspicion.",
-   "related": [
-    "CP8",
-    "LIT-28807536",
-    "CP55",
-    "LIT-27736202",
-    "PF14"
-   ]
-  },
-  {
-   "id": "LIT-22980401",
-   "type": "pearl",
-   "title": "Blue lights on train platforms: an 84% drop in suicides that may be mostly arithmetic",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "JP"
-   ],
-   "regions": [
-    "eastasia"
-   ],
-   "themes": [
-    "suicide"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Railway blue lights"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/22980401/",
-    "https://doi.org/10.1016/j.jad.2012.08.018",
-    "https://pubmed.ncbi.nlm.nih.gov/25151192/",
-    "https://doi.org/10.1016/j.jad.2014.07.036",
-    "https://pubmed.ncbi.nlm.nih.gov/24074716/",
-    "https://doi.org/10.1016/j.jad.2013.09.006"
-   ],
-   "added": "2026-12-23",
-   "body": "A Japanese railway company put blue LEDs at platform ends, and suicides at those stations fell by an estimated 84%, with an interval from 14% to 97%. A follow-up put it at 74%, with no shift to neighbouring stations. Then another group pointed out that at most 28% of attempts within stations happen at platform ends at night, when a blue light could matter. Charming, cheap, possibly real, and almost certainly oversold.\n\n**What the source says, word for word:**\n\n- The famous figure ([PubMed 22980401](https://pubmed.ncbi.nlm.nih.gov/22980401/))\n  > Our regression analysis shows that the introduction of blue lights resulted in a 84% decrease in the number of suicides (CI: 14-97%).\n- Follow-up and substitution ([PubMed 25151192](https://pubmed.ncbi.nlm.nih.gov/25151192/))\n  > The installation of blue lights generated no systematic substitution phenomenon at nearby stations.\n- The rebuttal ([PubMed 24074716](https://pubmed.ncbi.nlm.nih.gov/24074716/))\n  > Of the 2535 attempts within station premises, 32% occurred at night and 28% at most were at the end of a platform at night.\n\n**Would it travel to Queensland? (judgement)** A teaching case more than a policy: check whether an intervention could plausibly reach the events it claims to prevent. Physical barriers remain the better-supported option for hotspots.",
-   "related": [
-    "LIT-16913326",
-    "PP15"
    ]
   },
   {
@@ -5935,76 +5158,6 @@
     "PF37",
     "PF45",
     "PF46"
-   ]
-  },
-  {
-   "id": "LIT-26930055",
-   "type": "pearl",
-   "title": "Film the suicide story, then write letters for two years: superb in Bern, ordinary in Helsinki",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "CH",
-    "FI"
-   ],
-   "regions": [
-    "westeurope",
-    "nordic"
-   ],
-   "themes": [
-    "suicide",
-    "psychotherapy"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "ASSIP"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/26930055/",
-    "https://doi.org/10.1371/journal.pmed.1001968",
-    "https://pubmed.ncbi.nlm.nih.gov/36457297/",
-    "https://doi.org/10.1080/13811118.2022.2151957"
-   ],
-   "added": "2026-12-23",
-   "body": "ASSIP is three sessions built around the patient's own account of the attempt (the filming is recalled, not in the abstract), then personalised letters for 24 months. In Bern, 8.3% reattempted against 26.7% of controls. Helsinki compared it with crisis counselling and found 29.2% against 35.2%, not a significant difference. The Finnish comparator was active and the Bern trial had 60 per arm, so the truth probably sits between them.\n\n**What the source says, word for word:**\n\n- Bern ([PubMed 26930055](https://pubmed.ncbi.nlm.nih.gov/26930055/))\n  > The rates of participants reattempting suicide at least once were 8.3% (n = 5) and 26.7% (n = 16).\n- Helsinki ([PubMed 36457297](https://pubmed.ncbi.nlm.nih.gov/36457297/))\n  > As proportions of re-attempts did not differ significantly between ASSIP and CC (29.2 vs. 35.2%), patients were pooled\n\n**Would it travel to Queensland? (judgement)** Three sessions plus letters is cheap enough for any acute care team. Expect a smaller effect than the Swiss one, particularly where personality disorder and repeated attempts are common.",
-   "related": [
-    "PP12",
-    "LIT-27654845"
-   ]
-  },
-  {
-   "id": "LIT-27654845",
-   "type": "pearl",
-   "title": "Denmark's suicide prevention clinics: fewer deaths over 20 years, and not only from suicide",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "DK"
-   ],
-   "regions": [
-    "nordic"
-   ],
-   "themes": [
-    "suicide",
-    "psychotherapy"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Danish Suicide Prevention Clinics"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/27654845/",
-    "https://doi.org/10.1017/S0033291716001872"
-   ],
-   "added": "2026-12-23",
-   "body": "Denmark has dedicated clinics offering psychosocial therapy after self-harm. Registers followed 5,678 attenders and 17,034 matched people for up to 20 years: 6.9% had died against 10.2%. Deaths from alcohol, mental disorders and other medical causes were lower as well as suicide. Either a short burst of therapy does something lasting, or people who turn up to clinics are healthier in ways that matching cannot see. Probably some of both.\n\n**What the source says, word for word:**\n\n- All deaths ([PubMed 27654845](https://pubmed.ncbi.nlm.nih.gov/27654845/))\n  > At the end of follow-up, 391 (6.9%) of 5678 patients in the psychosocial therapy group had died, compared with 1736 (10.2%) of 17 034 patients in the matched comparison group.\n- The authors' caution ([PubMed 27654845](https://pubmed.ncbi.nlm.nih.gov/27654845/))\n  > These promising results should be tested in a randomized design.\n\n**Would it travel to Queensland? (judgement)** Argues for a named clinic with its own intake after self-harm, instead of a referral back to the general queue.",
-   "related": [
-    "LIT-29504127",
-    "LIT-26930055"
    ]
   },
   {
@@ -6104,78 +5257,6 @@
    ]
   },
   {
-   "id": "LIT-28786044",
-   "type": "pearl",
-   "title": "Prescribe the culture itself: Qungasvik, a Yup'ik toolbox for reasons to live",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "US"
-   ],
-   "regions": [
-    "northamerica"
-   ],
-   "themes": [
-    "indigenous",
-    "suicide",
-    "community"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Qungasvik"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/28786044/",
-    "https://doi.org/10.1007/s11121-017-0798-9"
-   ],
-   "added": "2026-12-23",
-   "body": "Qungasvik means toolbox. Local people teach Yup'ik young people cultural skills and practices, on the theory that culture is the active treatment. Compared with a community that ran fewer activities, a high-intensity community showed a small gain in Reasons for Life (d = 0.27) and none on reflection about alcohol. Those are protective factors, not suicide outcomes, and there was one community per arm.\n\n**What the source says, word for word:**\n\n- The idea ([PubMed 28786044](https://pubmed.ncbi.nlm.nih.gov/28786044/))\n  > The intervention uses \"culture as intervention\" to promote reasons for life and sobriety in young people using local expertise, high levels of community direction, and community based staff.\n- Result ([PubMed 28786044](https://pubmed.ncbi.nlm.nih.gov/28786044/))\n  > identified significant intervention effects on Reasons for Life (d = 0.27, p < .05) but not Reflective Processes\n\n**Would it travel to Queensland? (judgement)** Supports funding on-Country programmes as prevention in their own right. The outcome measure, reasons for life, is worth borrowing.",
-   "related": [
-    "LIT-27736202",
-    "LIT-23543537",
-    "LIT-16913326",
-    "PFD-2024-0664",
-    "PFD-2025-0127",
-    "PFD-2025-0522"
-   ]
-  },
-  {
-   "id": "LIT-29553237",
-   "type": "pearl",
-   "title": "Therapy first, then cash: the sequence that cut crime among high-risk men in Liberia",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "LR"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "psychotherapy",
-    "policy"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "STYL"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/29553237/",
-    "https://doi.org/10.1257/aer.20150503",
-    "https://pubmed.ncbi.nlm.nih.gov/36930663/",
-    "https://doi.org/10.1371/journal.pone.0273891"
-   ],
-   "added": "2026-12-23",
-   "body": "Criminally engaged men were randomised to eight weeks of CBT, a US$200 grant, both or neither. Therapy alone and cash alone each worked briefly and then faded. Therapy followed by cash reduced crime and violence for at least a year. The authors' idea is that money bought time to practise being the new person. A later analysis found that self-control and executive function did not explain the effect, so the mechanism remains open.\n\n**What the source says, word for word:**\n\n- Sequence ([PubMed 29553237](https://pubmed.ncbi.nlm.nih.gov/29553237/))\n  > Cash alone and therapy alone initially reduced crime and violence, but effects dissipated over time. When cash followed therapy, crime and violence decreased dramatically for at least a year.\n- Mechanism ([PubMed 36930663](https://pubmed.ncbi.nlm.nih.gov/36930663/))\n  > Findings suggest that the causal mechanisms may involve non-psychological pathways.\n\n**Would it travel to Queensland? (judgement)** Hard to fund here, but the principle is portable: schedule the practical help, such as housing, work or bond money, straight after the therapy that prepares someone to use it.",
-   "related": [
-    "LIT-39269516"
-   ]
-  },
-  {
    "id": "LIT-30102174",
    "type": "pearl",
    "title": "Offer peer-led recovery workbook sessions on discharge from home treatment",
@@ -6211,177 +5292,6 @@
    ]
   },
   {
-   "id": "LIT-31852387",
-   "type": "pearl",
-   "title": "Jamaica admitted acute psychosis to open medical wards and dismantled the asylum",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "JM"
-   ],
-   "regions": [
-    "latam"
-   ],
-   "themes": [
-    "community",
-    "policy",
-    "culture"
-   ],
-   "evidence": "qualitative",
-   "programs": [
-    "Jamaican community psychiatry"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/31852387/",
-    "https://doi.org/10.1177/1363461519893142"
-   ],
-   "added": "2026-12-23",
-   "body": "After independence, Jamaica wound down its colonial mental hospital and began treating acute psychosis on open medical wards in general hospitals. It also diverted people at the point of arrest. Its psychiatrists later built psychohistoriographic cultural therapy, group work that turns shared history into performance. This account comes from one of the architects, the late Frederick Hickling, so read it as history with a point of view.\n\n**What the source says, word for word:**\n\n- The innovation ([PubMed 31852387](https://pubmed.ncbi.nlm.nih.gov/31852387/))\n  > The successful management of acute psychosis in open medical wards of general hospitals and a Diversion at the Point of Arrest Programme (DAPA) resulted in the reduction of stigma and the assimilation of mental health care into medicine in Jamaica.\n\n**Would it travel to Queensland? (judgement)** Many rural Queensland hospitals already admit acute psychiatric patients to general beds and regard it as a failure. Jamaica treats it as a design, with training to match.",
-   "related": [
-    "CP10",
-    "LIT-25848800",
-    "LIT-30421707",
-    "LIT-31460648",
-    "LIT-33754490",
-    "LIT-33947496"
-   ]
-  },
-  {
-   "id": "LIT-33046103",
-   "type": "pearl",
-   "title": "A Swiss prison has dispensed medical heroin for 15 years without a serious complication",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "CH"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "substance",
-    "policy"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Heroin-assisted treatment"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/33046103/",
-    "https://doi.org/10.1186/s12954-020-00412-0"
-   ],
-   "added": "2026-12-23",
-   "body": "Heroin-assisted treatment is routine in Switzerland, and one open prison provides it inside. Over 15 years, 97 men in treatment were compared with 1,788 other prisoners. No serious heroin-related complication occurred, and their work performance was comparable to everyone else's. This shows feasibility and safety in one low-security setting. It does not show better outcomes than methadone or depot buprenorphine.\n\n**What the source says, word for word:**\n\n- Safety ([PubMed 33046103](https://pubmed.ncbi.nlm.nih.gov/33046103/))\n  > No serious heroin-related medical complication occurred during the 15-year window of observation among inmates with heroin-assisted treatment.\n- Function ([PubMed 33046103](https://pubmed.ncbi.nlm.nih.gov/33046103/))\n  > Their work performance was comparable to that of the reference group.\n\n**Would it travel to Queensland? (judgement)** Not available here. Australia has got as far as a supervised injectable hydromorphone feasibility trial, reported in 2025. Politically remote, but a useful fact when someone calls prison opioid treatment too risky.",
-   "related": [
-    "PF54",
-    "PF58",
-    "PP67",
-    "PP75"
-   ]
-  },
-  {
-   "id": "LIT-33564887",
-   "type": "pearl",
-   "title": "Mindfulness on a sailing boat for veterans: they enjoyed it, and that is most of the finding",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "US"
-   ],
-   "regions": [
-    "northamerica"
-   ],
-   "themes": [
-    "substance",
-    "psychotherapy"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Therapeutic sailing"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/33564887/",
-    "https://doi.org/10.1093/milmed/usab030",
-    "https://pubmed.ncbi.nlm.nih.gov/39462419/",
-    "https://doi.org/10.1186/s12906-024-04674-0"
-   ],
-   "added": "2026-12-23",
-   "body": "Three sailing sessions with mindfulness training, for 25 veterans who mostly had several diagnoses. Psychological flexibility and state mindfulness rose and enjoyment was high. Hospitalisations, emergency visits and missed appointments did not differ from matched controls. Surf therapy has the same problem: a 2024 review found only three randomised trials and no consistent benefit. Fun is a legitimate reason to turn up, and it should be sold as that.\n\n**What the source says, word for word:**\n\n- The authors' verdict ([PubMed 33564887](https://pubmed.ncbi.nlm.nih.gov/33564887/))\n  > These results must be considered as preliminary\n- Surf therapy review ([PubMed 39462419](https://pubmed.ncbi.nlm.nih.gov/39462419/))\n  > the findings of the three studies suggest no robust consistent evidence of improvement in mental health symptoms when comparing surf therapy to wait-list control groups or other nature-based exercise interventions (hike therapy)\n\n**Would it travel to Queensland? (judgement)** Moreton Bay is right there. Reasonable as an engagement activity, and not something to fund in place of treatment.",
-   "related": [
-    "LIT-17404119"
-   ]
-  },
-  {
-   "id": "LIT-33829803",
-   "type": "pearl",
-   "title": "Treat the perpetrator's trauma and the thrill of violence together: FORNET in eastern DR Congo",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "CD"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "psychotherapy"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "FORNET"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/33829803/",
-    "https://doi.org/10.1037/ccp0000632"
-   ],
-   "added": "2026-12-23",
-   "body": "FORNET adapts narrative exposure therapy for people who have committed violence as well as suffered it, including those who came to enjoy it. In a randomised trial with former combatants, appetitive aggression, current violence and post-traumatic stress all fell more than with usual care. The published effect sizes are within-group, so they overstate the difference between arms.\n\n**What the source says, word for word:**\n\n- Result ([PubMed 33829803](https://pubmed.ncbi.nlm.nih.gov/33829803/))\n  > FORNET decreased appetitive aggression (within group Cohen's d_z_ = 2.00), CVB (d_z_ = .90) and posttraumatic stress (d_z_ = 1.48) significantly more than treatment as usual.\n- Reach ([PubMed 33829803](https://pubmed.ncbi.nlm.nih.gov/33829803/))\n  > effectively reduces current aggressive behavior including physical abuse against children, intimate partner violence (IPV), and community violence\n\n**Would it travel to Queensland? (judgement)** Forensic services rarely ask whether violence felt good. This suggests that asking is clinically useful and that offence work and trauma work need not be separate programmes.",
-   "related": []
-  },
-  {
-   "id": "LIT-34106239",
-   "type": "pearl",
-   "title": "Four hours of growth mindset and gratitude, led by lay people, eased teenage depression in Kenya",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "KE"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "task-shifting",
-    "psychotherapy"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "Shamiri"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/34106239/",
-    "https://doi.org/10.1001/jamapsychiatry.2021.1129"
-   ],
-   "added": "2026-12-23",
-   "body": "Shamiri is Swahili for thrive. Lay leaders run four one-hour school groups on growth mindset, gratitude and values, with no mention of disorder. Against a study-skills control, depressive symptoms were lower at seven months (d = 0.45). Only 307 of 413 completed it and the authors flag attrition. The clever design choice is that nothing on the label says mental health.\n\n**What the source says, word for word:**\n\n- Seven-month effect ([PubMed 34106239](https://pubmed.ncbi.nlm.nih.gov/34106239/))\n  > 7-month follow-up (Cohen d = 0.45 [95% CI, 0.19-0.71]) and greater reductions in anxiety symptoms\n- The authors' caution ([PubMed 34106239](https://pubmed.ncbi.nlm.nih.gov/34106239/))\n  > If attrition is reduced and the clinical significance of outcome differences is established, this kind of intervention may prove useful in other global settings\n\n**Would it travel to Queensland? (judgement)** Universal school programmes have a poor record in high-income trials (recalled). This one selected symptomatic students, which may be why it worked.",
-   "related": [
-    "PP6",
-    "LIT-28027368",
-    "LIT-36162067",
-    "LIT-42065842"
-   ]
-  },
-  {
    "id": "LIT-34287633",
    "type": "pearl",
    "title": "Prioritise ECT for inpatient psychotic depression and over-45s to cut suicide",
@@ -6414,7 +5324,7 @@
     "PP46",
     "CP41",
     "LIT-20627975",
-    "LIT-29504127"
+    "LIT-26213985"
    ]
   },
   {
@@ -6444,111 +5354,6 @@
    "added": "2026-12-11",
    "body": "In a 7-site French RCT of 394 adults with schizophrenia, bipolar I or schizoaffective disorder and a compulsory admission in the past year, a trained peer worker helped complete a psychiatric advance directive and share it with relatives and psychiatrists. Compulsory admission at 12 months fell from 39.9% to 27.0%, with no change in overall admissions, and gains in empowerment and recovery scores.\n\n**Supporting quotes from the source:**\n\n- Peer worker assists completion and sharing of the directive\n  > The PW-PAD group was invited to fill out a PAD form and meet a peer worker who was trained to assist in completing and sharing the form with relatives and psychiatrists.\n- Compulsory admission fell by 13 percentage points\n  > In the PW-PAD group, 27.0% had compulsory admissions compared with 39.9% in the control group (risk difference, -0.13; 95% CI, -0.22 to -0.04; P = .007).\n\n**Transferability to QLD (judgement):** Strong fit: the Mental Health Act 2016 requires advance health directives to be considered before and during treatment authorities, and QLD services already employ peer workers. The gap is usually that directives are never written or never reach the treating team; a peer-facilitated pathway after an involuntary admission is cheap to pilot.",
    "related": []
-  },
-  {
-   "id": "LIT-36162067",
-   "type": "pearl",
-   "title": "Treat depression in groups inside HIV clinics, and viral suppression improves too",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "UG"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "psychotherapy",
-    "task-shifting"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "Group support psychotherapy"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/36162067/",
-    "https://doi.org/10.1097/PSY.0000000000001128"
-   ],
-   "added": "2026-12-23",
-   "body": "Thirty Ugandan HIV clinics were randomised to group support psychotherapy or group HIV education. Two years later 1% of the therapy group met criteria for depression against 25%, and viral suppression was 96% against 88%. The depression result is almost too good, so I would want independent replication before believing its size. The integration argument stands without it.\n\n**What the source says, word for word:**\n\n- Depression at 24 months ([PubMed 36162067](https://pubmed.ncbi.nlm.nih.gov/36162067/))\n  > Fewer GSP than GHE participants met the criteria for depression at 24 months after treatment (1% versus 25%; adjusted odds ratio [aOR] = 0.002, 95% confidence interval [CI] = 0.0002-0.018).\n- Viral suppression ([PubMed 36162067](https://pubmed.ncbi.nlm.nih.gov/36162067/))\n  > improved viral suppression (96% versus 88%; aOR = 3.38, 95% CI = 1.02-11.02)\n\n**Would it travel to Queensland? (judgement)** Suggests putting group therapy inside renal, diabetes or HIV clinics and measuring the medical outcome that clinic already cares about.",
-   "related": [
-    "LIT-28027368",
-    "LIT-34106239",
-    "LIT-42065842"
-   ]
-  },
-  {
-   "id": "LIT-39269516",
-   "type": "pearl",
-   "title": "Germany offers confidential treatment to people with paedophilia before the courts are involved",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "DE"
-   ],
-   "regions": [
-    "westeurope"
-   ],
-   "themes": [
-    "psychotherapy",
-    "policy"
-   ],
-   "evidence": "evaluation",
-   "programs": [
-    "Prevention Project Dunkelfeld"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/39269516/",
-    "https://doi.org/10.1007/s10935-024-00792-0"
-   ],
-   "added": "2026-12-23",
-   "body": "Kein Täter werden, known in English as the Prevention Project Dunkelfeld, treats self-referred people with paedophilic or hebephilic disorder. The long-term follow-up is sobering. Of 110 eligible men, 56 were traced. Among those with past contact offences 7.7% had reoffended, but 89.1% of previous users of abuse material had relapsed, although with less severe material. No new contact offences occurred among men with none before. With no control group and half the sample missing, treat it as a brave access model with unproven effect.\n\n**What the source says, word for word:**\n\n- Reoffending ([PubMed 39269516](https://pubmed.ncbi.nlm.nih.gov/39269516/))\n  > At follow-up, 7.7% of participants with a history of CSA had re-offended, whereas 89.1% of previous CSAM users reported recidivism, although with less severe material.\n- Gains fade ([PubMed 39269516](https://pubmed.ncbi.nlm.nih.gov/39269516/))\n  > Therapeutic gains in offense-supportive cognitions may erode over time without ongoing care.\n\n**Would it travel to Queensland? (judgement)** The German model depends on German confidentiality law. Queensland has mandatory reporting and criminal provisions on failing to report child sexual offences (recalled), so the access model does not transfer without legal advice.",
-   "related": [
-    "PF43",
-    "LIT-29553237"
-   ]
-  },
-  {
-   "id": "LIT-42322926",
-   "type": "pearl",
-   "title": "Israel's Soteria homes: fewer readmissions at 30 months than matched hospital patients",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "IL"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "themes": [
-    "service",
-    "community",
-    "early-psychosis"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Soteria"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/42322926/",
-    "https://doi.org/10.1016/j.psychres.2026.117263"
-   ],
-   "added": "2026-12-23",
-   "body": "Fresh 2026 data on an old idea. In 164 people from Israeli health ministry records, 45.1% of Soteria residents were readmitted within 30 months against 63.4% of propensity-matched hospital patients. The association was stronger in people aged 30 or under. In a check that balanced diagnoses, the confidence interval touched 1.00, so sicker people going to hospital could still explain much of it.\n\n**What the source says, word for word:**\n\n- Readmission ([PubMed 42322926](https://pubmed.ncbi.nlm.nih.gov/42322926/))\n  > Soteria patients were significantly less likely to be readmitted at 24 months (41.5%vs. 61.0%) and 30 months (45.1%vs. 63.4%).\n- Sensitivity analysis ([PubMed 42322926](https://pubmed.ncbi.nlm.nih.gov/42322926/))\n  > the reduction in readmission hazard remained statistically significant (HR=0.65, 95% CI: 0.43-1.00, p = 0.048)\n\n**Would it travel to Queensland? (judgement)** Updates `PP71`. Supports a small residential alternative for younger people who can be managed openly. `PF55` covers who should not go.",
-   "related": [
-    "PP71",
-    "PF55",
-    "LIT-39797600",
-    "CP39",
-    "CP6",
-    "LIT-16103032"
-   ]
   },
   {
    "id": "LIT-42648300",
@@ -6684,45 +5489,8 @@
    "body": "A US veterans outpatient service set up a clozapine clinic run by a board-certified psychiatric pharmacist with standardised side-effect rating scales. Compared with prior psychiatrist or nurse practitioner care, complete cardiometabolic monitoring (HbA1c, lipids, weight, BP) rose from 45% to 100% in 40 patients, with more systematic side-effect screening and management.\n\n**Supporting quotes from the source:**\n\n- Pharmacist-led clinic established\n  > In [date], an outpatient BCPP-led clozapine clinic was established to improve safety monitoring and access.\n- Monitoring and side-effect management improved\n  > Implementation of a BCPP-led clozapine clinic improved cardiometabolic monitoring. Side-effect management increased compared with preclinic standard care likely due to systematic side-effect screening using an objective rating scale.\n\n**Transferability to QLD (judgement):** QLD mental health pharmacists could run clozapine clinics, though US prescribing-practitioner scope for pharmacists exceeds Australian scope, so a QLD version would be pharmacist-run monitoring with medical sign-off. Small retrospective sample.",
    "related": [
     "LIT-23543537",
-    "LIT-35675395",
     "PP13",
     "PP11"
-   ]
-  },
-  {
-   "id": "SM-HAIRDRESSERS",
-   "type": "pitfall",
-   "title": "Hairdressers trained as listeners: better chats, no healthier customers, unhappier hairdressers",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "CI"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "task-shifting",
-    "community"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "Heal by Hair"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://doi.org/10.1016/j.jdeveco.2025.103528",
-    "https://voxdev.org/topic/health/caredressers-lessons-training-local-services-provide-mental-health-support"
-   ],
-   "added": "2026-12-23",
-   "body": "Training hairdressers as mental health first responders is irresistible, and it is widely praised. The randomised trial is more interesting than the praise. After a three-day course, conversations became more supportive and customers disclosed more. Customers' mental health did not measurably improve, and trained hairdressers reported more mental health problems at six months. The authors suggest that this may be better recognition, not harm. Awareness without somewhere to send people is a dead end.\n\n*Checked against web summaries of the sources below, not the full paper or a word-for-word quote.*\n\n**Would it travel to Queensland? (judgement)** Worth raising whenever gatekeeper training is proposed as the whole plan. Build the referral pathway first, and look after the listeners.",
-   "related": [
-    "LIT-28027368",
-    "LIT-30102174",
-    "LIT-31013275",
-    "LIT-37289730",
-    "LIT-42065842"
    ]
   },
   {
@@ -7367,10 +6135,10 @@
    "related": [
     "PF52",
     "CP34",
-    "LIT-29504127",
-    "LIT-38460529",
-    "LIT-39728637",
-    "PFD-2026-0288"
+    "PFD-2026-0288",
+    "PP3",
+    "PP43",
+    "PP55"
    ]
   },
   {
@@ -7786,12 +6554,12 @@
    "added": "2026-11-28",
    "body": "Norway's 2015 political directive creating medication-free psychosis units earned strong user praise for autonomy, yet a December 2025 Nordic psychiatry review emphasized that a decade later there is *still* no solid evidence on clinical benefit or cost-effectiveness versus TAU—while clinicians frequently report alienation and moral distress managing severe psychosis without pharmacotherapy.",
    "related": [
-    "LIT-29504127",
-    "LIT-38460529",
     "PF52",
     "PP43",
     "CP55",
-    "LIT-31460648"
+    "PF5",
+    "PF50",
+    "PF53"
    ]
   },
   {
@@ -8027,7 +6795,6 @@
    "related": [
     "CP30",
     "PP41",
-    "LIT-39269516",
     "PP43"
    ]
   },
@@ -8066,7 +6833,7 @@
     "PP12",
     "LIT-16103032",
     "LIT-18507877",
-    "LIT-23173010"
+    "LIT-28355424"
    ]
   },
   {
@@ -8270,9 +7037,9 @@
     "PP58",
     "CP32",
     "PF62",
-    "LIT-31460648",
     "PP69",
-    "CP55"
+    "CP55",
+    "CP6"
    ]
   },
   {
@@ -8338,9 +7105,9 @@
     "PP43",
     "CP33",
     "PF22",
-    "LIT-29504127",
-    "LIT-38460529",
-    "PF36"
+    "PF36",
+    "CP34",
+    "PFD-2026-0288"
    ]
   },
   {
@@ -8374,7 +7141,7 @@
     "PF62",
     "PP70",
     "CP55",
-    "LIT-31460648"
+    "PF36"
    ]
   },
   {
@@ -8404,7 +7171,6 @@
    "body": "While Portugal's CDT model cut criminalization and HIV transmission, heavy cannabis prevalence rose 2–3× above European averages and hospitalizations for cannabis-associated psychotic disorders surged 29.4-fold (2000–2015)—proving legal reform demands parallel high-potency THC literacy and early psychosis capacity.",
    "related": [
     "PP75",
-    "LIT-33046103",
     "PF58",
     "PP67"
    ]
@@ -8434,7 +7200,6 @@
    "added": "2026-11-28",
    "body": "Israel's 4.5-year Soteria evaluation (n = 486) documented that severe manic episodes drove the toughest behavioral deteriorations and hospital transfers, and a resident suicide forced tighter intake screening and supervision—non-coercive residential milieus require clear acuity boundaries.",
    "related": [
-    "LIT-42322926",
     "PP71"
    ]
   },
@@ -8496,7 +7261,6 @@
    "related": [
     "PP76",
     "CP51",
-    "LIT-25848800",
     "PFD-2025-0225",
     "PFD-2025-0278",
     "PP7"
@@ -8529,7 +7293,6 @@
    "body": "Municipalities that copy Iceland's brand while skipping its environmental engineering (parental curfews, subsidized structured leisure, rapid school-level survey feedback loops) fail—changing adolescent brains starts with changing adolescent afternoons.",
    "related": [
     "PP67",
-    "LIT-33046103",
     "PF54",
     "PP75"
    ]
@@ -8601,10 +7364,10 @@
    "related": [
     "PP79",
     "CP55",
-    "LIT-31460648",
-    "LIT-35675395",
     "PF36",
-    "PF5"
+    "PF5",
+    "PF50",
+    "PF53"
    ]
   },
   {
@@ -11194,160 +9957,6 @@
     "PFD-2024-0467",
     "PFD-2024-0646",
     "PFD-2024-0664"
-   ]
-  },
-  {
-   "id": "LIT-28807536",
-   "type": "pitfall",
-   "title": "Lockable pesticide boxes in 180 Sri Lankan villages did not prevent self-poisoning",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "LK"
-   ],
-   "regions": [
-    "southasia"
-   ],
-   "themes": [
-    "suicide",
-    "policy"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "Means restriction"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/28807536/"
-   ],
-   "added": "2026-12-23",
-   "body": "It is an obvious idea that was tested properly. Researchers gave out 20,457 lockable pesticide containers in a cluster-randomised trial covering more than 220,000 people. Over three years, pesticide self-poisoning did not differ between groups (rate ratio 0.93). A box in the house still leaves the poison and often the key in the house. The authors conclude that removing highly hazardous pesticides is likely to work better.\n\n**What the source says, word for word:**\n\n- Result ([PubMed 28807536](https://pubmed.ncbi.nlm.nih.gov/28807536/))\n  > incidence of pesticide self-poisoning did not differ between groups (293·3 per 100 000 person-years of follow-up in the intervention group vs 318·0 per 100 000 in the control group; rate ratio [RR] 0·93, 95% CI 0·80-1·08; p=0·33)\n- What to do instead ([PubMed 28807536](https://pubmed.ncbi.nlm.nih.gov/28807536/))\n  > Other approaches, particularly removal of highly hazardous pesticides from agricultural practice, are likely to be more effective for suicide prevention in rural Asia.\n\n**Would it travel to Queensland? (judgement)** Contrast with `CP8`, where taking products off the market did work. For medication safety, limiting what is dispensed is likely to beat handing out a lockbox, though that is extrapolation.",
-   "related": [
-    "CP8",
-    "LIT-20194548",
-    "LIT-27736202",
-    "PF14"
-   ]
-  },
-  {
-   "id": "LIT-29433613",
-   "type": "pitfall",
-   "title": "Adding medication at a prayer camp improved symptoms but did not take the chains off",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "GH"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "coercion",
-    "culture"
-   ],
-   "evidence": "rct",
-   "programs": [
-    "Traditional healer alliances"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/29433613/",
-    "https://doi.org/10.1192/bjp.2017.12"
-   ],
-   "added": "2026-12-23",
-   "body": "Researchers randomised 139 residents of a Ghanaian prayer camp to usual camp care with or without indicated medication. Symptoms improved with an effect size of 0.48. Days in chains did not differ. The camp still controlled chaining, so better symptoms did not translate into freedom. If restraint is the target, restraint has to be the intervention.\n\n**What the source says, word for word:**\n\n- Result ([PubMed 29433613](https://pubmed.ncbi.nlm.nih.gov/29433613/))\n  > Total BPRS symptoms were significantly lower in the experimental group (P = 0.003, effect size -0.48). There was no significant difference in days in chains.\n- Who held the key ([PubMed 29433613](https://pubmed.ncbi.nlm.nih.gov/29433613/))\n  > Researchers discouraged use of chaining, but chaining decisions remained under the control of prayer camp staff.\n\n**Would it travel to Queensland? (judgement)** The parallel at home is uncomfortable: treating the patient better does not by itself reduce seclusion. Someone has to own the seclusion number.",
-   "related": [
-    "PP6",
-    "LIT-33947496",
-    "LIT-34017781",
-    "CP2",
-    "CP51"
-   ]
-  },
-  {
-   "id": "LIT-29504127",
-   "type": "pitfall",
-   "title": "Self-booked admissions: patients love them, but do not sell them as a way to save beds",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "DK",
-    "NO",
-    "SE"
-   ],
-   "regions": [
-    "nordic"
-   ],
-   "themes": [
-    "service",
-    "coercion",
-    "suicide"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Patient-controlled admission"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/29504127/",
-    "https://doi.org/10.1111/acps.12868",
-    "https://pubmed.ncbi.nlm.nih.gov/31173128/",
-    "https://doi.org/10.1001/jamanetworkopen.2019.5463",
-    "https://pubmed.ncbi.nlm.nih.gov/33413337/",
-    "https://doi.org/10.1186/s12913-020-06033-4",
-    "https://pubmed.ncbi.nlm.nih.gov/42599022/",
-    "https://doi.org/10.1080/08039488.2026.2708721"
-   ],
-   "added": "2026-12-23",
-   "body": "Scandinavian services give selected patients a contract that lets them admit themselves for a few days, with no gatekeeper. Before-and-after studies look wonderful. The Danish national study matched 422 contract holders to 2,110 controls, and the benefit disappeared: no less coercion and about 28 more bed days. A Swedish trial of 125 people who self-harm found no advantage in days in hospital. In Norway, 90% of patients were still satisfied two years later. Offer it for autonomy and early help, which is a perfectly good reason.\n\n**What the source says, word for word:**\n\n- Matched comparison ([PubMed 29504127](https://pubmed.ncbi.nlm.nih.gov/29504127/))\n  > The PCA group had more in-patient bed days (mean difference = 28.4; 95% CI: 21.3; 35.5) and more medication use (P < 0.0001) than the TAU group.\n- Swedish randomised trial ([PubMed 31173128](https://pubmed.ncbi.nlm.nih.gov/31173128/))\n  > No significant advantage was observed in the number of days in the hospital for the BA group compared with the control group.\n- Norwegian patients' verdict ([PubMed 33413337](https://pubmed.ncbi.nlm.nih.gov/33413337/))\n  > In the two-year follow-up interview, 90% rated themselves as very or quite satisfied, and more than 90% would recommend PCAs to others.\n\n**Would it travel to Queensland? (judgement)** Easy to pilot for a small group with frequent admissions, if a bed can be protected. Any uncontrolled before-and-after audit will flatter it, because people are enrolled at their worst.",
-   "related": [
-    "LIT-38460529",
-    "PF52",
-    "PP43",
-    "CP33",
-    "CP39",
-    "LIT-20627975"
-   ]
-  },
-  {
-   "id": "LIT-30421707",
-   "type": "pitfall",
-   "title": "Life Esidimeni: deinstitutionalisation done to save money killed people",
-   "lens": "worldwide",
-   "section": "Unusual service models",
-   "countries": [
-    "ZA"
-   ],
-   "regions": [
-    "ssa"
-   ],
-   "themes": [
-    "community",
-    "policy"
-   ],
-   "evidence": "registry",
-   "programs": [
-    "Life Esidimeni"
-   ],
-   "provenance": "handpicked",
-   "verification": "partial",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/30421707/",
-    "https://doi.org/10.7196/SAMJ.2018.v108i10.13269",
-    "https://pubmed.ncbi.nlm.nih.gov/41536711/"
-   ],
-   "added": "2026-12-23",
-   "body": "In 2015 the Gauteng health department cancelled its contract for long-stay care and moved people quickly, most of them to a rehabilitation centre or NGO homes. In an analysis of 1,442 people, 9% had died by August 2017, a standardised mortality ratio of 4.9. Transfer to a psychiatric hospital was protective. A later account puts total deaths at 144. The language of community care was used throughout.\n\n**What the source says, word for word:**\n\n- Mortality ([PubMed 30421707](https://pubmed.ncbi.nlm.nih.gov/30421707/))\n  > The age-adjusted death rate was 63/1 000 and the overall standardised mortality ratio (SMR) was 4.9 (95% confidence interval (CI) 3.92 - 5.80)\n- How it was sold ([PubMed 41536711](https://pubmed.ncbi.nlm.nih.gov/41536711/))\n  > the drive to save money, disguised as a desire for deinstitutionalization\n\n**Would it travel to Queensland? (judgement)** The necessary counterweight to Trieste, Peru and Jamaica. Before any long-stay closure, ask who has inspected the receiving homes and who is tracking deaths.",
-   "related": [
-    "LIT-25848800",
-    "LIT-31460648",
-    "LIT-31852387",
-    "LIT-33754490",
-    "LIT-42662472",
-    "PF50"
    ]
   }
  ],
