@@ -1,0 +1,1375 @@
+[
+ {
+  "id": "pfd-2022-0206",
+  "keep": false,
+  "reason": "Delay in NG feeding across a psychiatric and acute hospital; coroner found it did not cause death and gives little to act on",
+  "patterns": [
+   "body-forgotten",
+   "boundary-handover"
+  ]
+ },
+ {
+  "id": "pfd-2022-0204",
+  "keep": false,
+  "reason": "Prison psychiatry capacity only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2022-0202",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "means-on-ward",
+   "paper-observations"
+  ],
+  "type": "pitfall",
+  "title": "Investigate repeated ligature use rather than only removing each one",
+  "lesson": "Repeated ligature incidents were each dealt with, but nobody planned how to find the source.",
+  "setting": "Inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Repeated ligatures had no plan to investigate how they were happening",
+    "quote": "The lack of a clear clinical assessment and plan to investigate and deal with repeated self-harm attempts that could result in serious injury or death as well as the repeated access to and use of ligatures."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "inpatient self-harm contagion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2022-0259"
+ },
+ {
+  "id": "pfd-2022-0201",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "false-reassurance"
+  ],
+  "type": "pitfall",
+  "title": "Do not build a safety plan on motivation the caller says is gone",
+  "lesson": "The crisis line plan needed the caller to act, though lost motivation was the complaint.",
+  "setting": "Crisis phone line, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The plan depended on the motivation the caller said was gone",
+    "quote": "The safety plan relied heavily on Paul’s motivation, which was precisely what Paul was saying was absent – and that this absence was something that was worrying him."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "waitlist support",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2023-0064"
+ },
+ {
+  "id": "pfd-2022-0198",
+  "keep": false,
+  "reason": "Long-term hypnotic never reviewed and dependence not shared; familiar prescribing lesson",
+  "patterns": [
+   "lethal-supply",
+   "orphan-prescription"
+  ]
+ },
+ {
+  "id": "pfd-2022-0197",
+  "keep": false,
+  "reason": "Incomplete liaison assessment that did not explore a known recent attempt; already well covered",
+  "patterns": [
+   "warning-unread"
+  ]
+ },
+ {
+  "id": "pfd-2022-0193",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "wrong-assessor",
+   "risk-to-others"
+  ],
+  "type": "pitfall",
+  "title": "Give custody and court liaison clinicians a psychiatrist they can phone from the cell",
+  "lesson": "A detective thought a detainee's bizarre beliefs were genuine and referred him to the custody liaison nurse. The nurse did not recognise florid psychosis and gave him a leaflet and advice to see a GP. He killed a man about three weeks later. Junior liaison staff working alone need same-day phone access to a consultant, and police need to know that liaison screening is not a specialist opinion.",
+  "setting": "Police custody liaison service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "early-psychosis",
+   "service",
+   "policy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "First-episode psychosis was missed by a lone junior clinician",
+    "quote": "The nurse did not recognise he was floridly psychotic and incorrectly decided he did not meet the threshold for a formal Mental Health Act assessment and could not be referred to mental health services."
+   },
+   {
+    "point": "The officer had doubts but deferred",
+    "quote": "The detective constable did not want him to be released as she felt his beliefs would cause him to commit further offences, albeit similar offences, but she considered L&D as the experts and did not challenge the decision."
+   }
+  ],
+  "qld_transferability": "The commissioning gap is English, but Queensland watch-house and court liaison clinicians also often work alone. The check is whether each has a named consultant to ring, and whether an officer who disagrees knows how to escalate.",
+  "cluster": "custody and court liaison",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2022-0189",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "referral-bounced",
+   "wrong-assessor",
+   "thin-discharge"
+  ],
+  "type": "pitfall",
+  "title": "Do not refuse every re-referral after discharge without telling the GP why",
+  "lesson": "Family and several agencies tried to get the patient back into care, and the GP had no guidance.",
+  "setting": "Community mental health team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Re-referrals from family and agencies were all turned down, and the GP had no route back",
+    "quote": "Mr Nottle’s GP was not provided with details of Mr Nottle’s diagnosis, advice as to how to manage Mr Nottle’s psychiatric medications, or of circumstances in which Mr Nottle should be referred back to the local mental health team."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "referral triage and access",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0054"
+ },
+ {
+  "id": "pfd-2022-0187",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "thin-discharge",
+   "unbriefed-carers"
+  ],
+  "type": "pitfall",
+  "title": "Tell the nursing home the full suicide risk and which items are restricted",
+  "lesson": "An older patient moved to a nursing home with incomplete risk information, and a restricted item was returned.",
+  "setting": "Older persons inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The nursing home was not told the full risk, and a restricted item was handed back",
+    "quote": "She took her own life, in part because appropriate precautions were not taken to prevent her from so doing in the circumstances that the information about her risk to herself which was conveyed to those caring for her was incomplete"
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2026-0028"
+ },
+ {
+  "id": "pfd-2022-0184",
+  "keep": false,
+  "reason": "Prison reception suicide screening only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2022-0182",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "thin-discharge"
+  ],
+  "type": "pitfall",
+  "title": "Ask to be told when a discharge departs from your placement advice",
+  "lesson": "A patient with alcohol-related brain damage was discharged to a hotel against liaison advice.",
+  "setting": "General hospital liaison service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "substance",
+   "organic",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The clinician who recommended 24-hour care was not told the patient went to a homeless hotel",
+    "quote": "Despite this recommendation, the deceased was discharged from hospital to a hotel used to house homeless individuals and the Mental Health Clinician was not notified of this decision."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0127"
+ },
+ {
+  "id": "pfd-2022-0177",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "gone-missing"
+  ],
+  "type": "pitfall",
+  "title": "Start the missing-patient procedure at once for voluntary patients too",
+  "lesson": "Staff were unsure of the timeframe for an informal patient.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Staff did not know the missing-patient procedure applied at once to voluntary patients",
+    "quote": "The court found that thereafter there was a delay of approximately two hours in instituting the missing persons protocol and reporting Mr Savory as missing to the police."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "absconding and awol",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2026-0072"
+ },
+ {
+  "id": "pfd-2022-0174",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "protection-dropped",
+   "warning-unread",
+   "boundary-handover"
+  ],
+  "type": "pitfall",
+  "title": "Carry one-to-one observation across a transfer until the community record is read",
+  "lesson": "An adolescent stepped down from continuous observation on arrival, without earlier records.",
+  "setting": "Adolescent inpatient unit, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Continuous observation was cut on the night of transfer, without the community records",
+    "quote": "The absence of a single in and outpatient clinical record impaired the ability of the clinicians at the unit on admission to be able to assess Manon, fix a safe level of observations, and safeguard her."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0070"
+ },
+ {
+  "id": "pfd-2022-0172",
+  "keep": false,
+  "reason": "Older adult psychiatry access from care homes; resourcing point without a specific action",
+  "patterns": [],
+  "new_pattern": "Older people in residential care with severe mental illness drop out of specialist follow-up, and distress near the end of life is overlooked"
+ },
+ {
+  "id": "pfd-2022-0170",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "body-forgotten"
+  ],
+  "type": "pitfall",
+  "title": "Treat a red early warning score on a psychiatric ward as a medical call, every time",
+  "lesson": "A detained patient with obesity, diabetes and untreated sleep apnoea had red-range early warning scores on five occasions in two weeks, including oxygen saturations in the 80s. None was escalated, and he died of an arrhythmia. An abnormal ECG from three years earlier had never reached his GP. Audit red scores against what was done within the hour, and give each abnormal ECG a named owner.",
+  "setting": "Independent psychiatric hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "An oxygen saturation of 82% was written down and nothing followed",
+    "quote": "an SpO2 reading of 82% was documented indicating immediate medical action required based on the MEWS recommendations. There was no subsequent action recorded or taken."
+   },
+   {
+    "point": "It had happened repeatedly",
+    "quote": "When Volodymyr’s vital signs fell into the red category on five occasions between 18 July 2020 and 30 July 2020, had the response been escalated, Volodymyr would have received immediate oxygen and been taken to hospital for urgent review."
+   }
+  ],
+  "qld_transferability": "Queensland wards use early warning charts with mandated escalation, but stand-alone and extended treatment units may lack an on-site medical emergency team. Auditing red scores there is quick.",
+  "cluster": "physical health on mental health wards",
+  "scores": {
+   "actionable": 5,
+   "evidence": 4,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0166",
+  "keep": false,
+  "reason": "Under-resourced community team lost an ED referral to follow-up; no specific change to copy",
+  "patterns": [
+   "contact-lost",
+   "unwatched-wait"
+  ]
+ },
+ {
+  "id": "pfd-2022-0165",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "unbriefed-carers",
+   "confidentiality-wall"
+  ],
+  "type": "pitfall",
+  "title": "Tell the consenting partner in the room about the suicidal thoughts",
+  "lesson": "A partner attended every home treatment visit but never learned of the disclosure.",
+  "setting": "Home treatment team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The partner came to every appointment, with consent, and was not told about suicidal thoughts",
+    "quote": "was unaware that he had disclosed “occasional suicidal thoughts” and was therefore unable to assess the risk of Mr Nixon to himself and accordingly did not take any steps to protect him."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "family collateral and information sharing",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0262"
+ },
+ {
+  "id": "pfd-2022-0163",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "warning-unread"
+  ],
+  "type": "pitfall",
+  "title": "Show how risk has fluctuated, not just the latest rating",
+  "lesson": "A new coordinator could not see earlier swings in risk from the tool.",
+  "setting": "Community mental health team, Wales",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The risk document hid how risk had moved over the previous months",
+    "quote": "The ability of those charged with Sam's care to view those fluctuations might be hampered by the current presentation of/access to such information."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "clinical record visibility",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2023-0535"
+ },
+ {
+  "id": "pfd-2022-0162",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [],
+  "type": "pitfall",
+  "title": "Rehearse choking rescue for obese inpatients, because abdominal thrusts may not work",
+  "lesson": "A detained patient with obesity choked on a piece of apple. Abdominal thrusts were difficult or impossible because of body shape, and staff improvised by tipping the patient over a chair. A larger piece came out only when ambulance staff used forceps. Put choking into ward drills, include a large-bodied scenario, and check who on site can use a laryngoscope and forceps.",
+  "setting": "Inpatient mental health ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The standard manoeuvre could not be done properly",
+    "quote": "(after backslaps) to assist in ejection of material were indicated to be difficult if not impossible because of her body shape/size."
+   },
+   {
+    "point": "The coroner asked for clear guidance",
+    "quote": "There should be clear national emergency/resuscitation guidelines for dealing effectively with choking incidents where the individual is overweight/obese"
+   }
+  ],
+  "qld_transferability": "Relevant to any ward with antipsychotic-related dysphagia and obesity. From memory, Australian resuscitation guidance already prefers back blows and chest thrusts to abdominal thrusts, so check that local training matches it.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 5,
+   "transferable": 4
+  },
+  "new_pattern": "Choking on mental health wards: dysphagia, obesity and rescue technique"
+ },
+ {
+  "id": "pfd-2022-0160",
+  "keep": false,
+  "reason": "Care home transfer documents not read in hospital; no mental health lesson",
+  "patterns": [
+   "warning-unread"
+  ]
+ },
+ {
+  "id": "pfd-2022-0159",
+  "keep": false,
+  "reason": "Care coordinator caseloads and turnover; resourcing concern",
+  "patterns": [],
+  "new_pattern": "Allocated care coordinator did not carry out required mental state reviews and nobody noticed"
+ },
+ {
+  "id": "pfd-2022-0158",
+  "keep": false,
+  "reason": "Falls risk not reviewed on arrival at the ward; brief and purely physical",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2022-0157",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "false-reassurance",
+   "protection-dropped"
+  ],
+  "type": "pitfall",
+  "title": "Do not stand down a requested Mental Health Act assessment because the patient has settled",
+  "lesson": "A man found with a rope round his neck was hopeless at 3.15am, and an involuntary assessment was requested. By 6.30am he said he felt better, and the crisis team cancelled the request and left. He was dead when they returned at 9.30am. Relief a few hours after a near-attempt is weak evidence. Let the assessment run, or have a senior clinician who has heard the whole night's story agree to cancel it.",
+  "setting": "Crisis team, home visit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The changed presentation was taken as resolved risk",
+    "quote": "Upon assessment, the CT thought Dean’s presentation had changed and that he was no longer at risk of suicide."
+   },
+   {
+    "point": "The planned assessment was then cancelled",
+    "quote": "contacted the EDT to advise that the MHA assessment could be stood down."
+   }
+  ],
+  "qld_transferability": "The equivalent here is dropping plans for an examination or recommendation for assessment because someone is calmer by morning. The coroner focused on overnight doctor and transport shortages; the point about cancelling is my reading of the facts.",
+  "cluster": "crisis team discharge risk",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0155",
+  "keep": false,
+  "reason": "Prison cell safety only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2022-0152",
+  "keep": false,
+  "reason": "Bed manager and assessor each thought the other would call; UK-specific process between two agencies",
+  "patterns": [
+   "no-bed"
+  ]
+ },
+ {
+  "id": "pfd-2022-0148",
+  "keep": false,
+  "reason": "GP management of depression; letters with severe scores possibly unread",
+  "patterns": [
+   "warning-unread"
+  ]
+ },
+ {
+  "id": "pfd-2022-0147",
+  "keep": false,
+  "reason": "Suicide among doctors raised in general terms; no service lesson",
+  "patterns": [],
+  "new_pattern": "Suicide of health professionals: access to confidential care"
+ },
+ {
+  "id": "pfd-2022-0146",
+  "keep": false,
+  "reason": "Forensic advice not carried into discharge; turns on English hospital order law",
+  "patterns": [
+   "warning-unread",
+   "risk-to-others",
+   "thin-discharge"
+  ]
+ },
+ {
+  "id": "pfd-2022-0142",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [],
+  "type": "pitfall",
+  "title": "Treat a large benefits back-payment as an overdose risk and tell the other agencies",
+  "lesson": "A young man with long-standing substance use received a benefits back-payment of over £5,000, relapsed and overdosed. Addiction, probation and mental health services were all involved, but the reason for the relapse never reached them all. Ask about pending lump sums, plan for the week they land, and tell every service involved.",
+  "setting": "Youth mental health and addiction services, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "substance",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The lump sum drove the relapse and was not shared",
+    "quote": "he had received a significant back payment of benefits totalling over £5,000 from the DWP resulting in him purchasing drugs and overdosing - were not adequately conveyed between agencies"
+   }
+  ],
+  "qld_transferability": "Disability support pension and NDIS-related back-payments, compensation and superannuation releases are the local versions. Options include staged access or a nominee by agreement, extra contact and take-home naloxone.",
+  "cluster": "risk at life events",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 5,
+   "transferable": 5
+  },
+  "new_pattern": "A known risk trigger (money, court, housing) held by one agency and not passed to the others"
+ },
+ {
+  "id": "pfd-2022-0141",
+  "keep": false,
+  "reason": "Family of the perpetrator not engaged; brief report, lesson already covered",
+  "patterns": [
+   "family-not-heard",
+   "risk-to-others"
+  ]
+ },
+ {
+  "id": "pfd-2022-0140",
+  "keep": false,
+  "reason": "National standard for door ligature alarms in new units; estates",
+  "patterns": [
+   "means-on-ward"
+  ]
+ },
+ {
+  "id": "pfd-2022-0138",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "unwatched-wait",
+   "family-not-heard"
+  ],
+  "type": "pitfall",
+  "title": "While a Mental Health Act assessment is being arranged, name who stays with the patient",
+  "lesson": "Three days after an overdose, an older woman living alone was seen by a psychiatrist, who did not start an involuntary assessment at once. Her daughter said clearly that she could not stay. The visit ended without an adequate plan, and she died after being left alone. The coroner heard there was no protocol for this gap. Do not leave until a named person is staying, or she comes with you.",
+  "setting": "Community mental health visit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "coercion",
+   "family"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Family had said they could not provide cover",
+    "quote": "Her daughter, who was present, made it clear she could not stay with her mother. No adequate plan was put in place to safeguard"
+   },
+   {
+    "point": "No protocol covered the wait",
+    "quote": "there is no protocol in place which governs what steps should be taken to safeguard people who are awaiting Mental Health Act assessments and may be alone and at risk in the community whilst the assessment is set up."
+   }
+  ],
+  "qld_transferability": "The same gap opens in Queensland between deciding on a recommendation for assessment and transport arriving. Write down who is with the patient, and use police or ambulance powers if nobody can be.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0130",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "warning-unread",
+   "thin-discharge"
+  ],
+  "type": "pitfall",
+  "title": "Check for a separate psychology record before a risk decision",
+  "lesson": "Psychological therapy used a different system from acute services.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Psychology notes sat in a separate system that acute staff could not open",
+    "quote": "this approach means staff undertaking risk assessments and formulating care plans may on occasion be doing so without access to all relevant information."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "clinical record visibility",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2023-0535"
+ },
+ {
+  "id": "pfd-2022-0128",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "means-on-ward",
+   "paper-observations",
+   "no-bed"
+  ],
+  "type": "pitfall",
+  "title": "Read clustered self-harm incidents together and re-assess",
+  "lesson": "Three incidents happened in one day without an updated assessment.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Three incidents in one evening were not read together",
+    "quote": "There was a failure to record these in a risk assessment or to adequately assess how the three incidents reflected a deterioration in her mental health"
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "inpatient self-harm contagion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2022-0259"
+ },
+ {
+  "id": "pfd-2022-0124",
+  "keep": false,
+  "reason": "Home treatment referral from ED delayed a day by an administrative slip; coroner focused on audit delay",
+  "patterns": [
+   "contact-lost",
+   "protection-dropped"
+  ]
+ },
+ {
+  "id": "pfd-2022-0117",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [],
+  "type": "pitfall",
+  "title": "Never let an undiscussed personality disorder label replace a known autism diagnosis",
+  "lesson": "A young woman diagnosed as autistic at 16 was later recorded as having emotionally unstable personality disorder. Nobody made a formal diagnosis or told her; she found it by chance in her records. It was discounted in 2018 but stayed on file until 2020. She lost trust and disengaged, with 17 detentions and about 37 ED visits. Discuss any new label before writing it, remove discounted ones promptly, and formulate self-harm around the autism.",
+  "setting": "Community mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "diagnosis",
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The patient learned of the label by accident",
+    "quote": "That attribution was not formally diagnosed, and not discussed with Zoe who found out by chance when looking at her records."
+   },
+   {
+    "point": "Removal took far too long",
+    "quote": "There was inertia and excessive delay (to May 2020) in removing reference to EUPD which had been discounted in October 2018 all of which added to her distress."
+   }
+  ],
+  "qld_transferability": "Applies fully, and patients can request or view their records here too. Problem lists in electronic records keep old labels alive unless someone removes them.",
+  "cluster": "autism and suicide risk",
+  "scores": {
+   "actionable": 4,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 5
+  },
+  "new_pattern": "Services not adapted for autism: distress signals, formulation and adjustments missed"
+ },
+ {
+  "id": "pfd-2022-0207",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [],
+  "type": "pitfall",
+  "title": "Ask how autism changes the way this patient signals distress",
+  "lesson": "Formulation did not consider that an autistic man may communicate risk differently.",
+  "setting": "Community mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "diagnosis"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Risk formulation did not ask how autism changed the way distress was shown",
+    "quote": "Assessment and formulation of risks and safety summary did not fully explore the impact of his autism."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "autism and suicide risk",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2022-0117",
+  "new_pattern": "Services not adapted for autism: distress signals, formulation and adjustments missed"
+ },
+ {
+  "id": "pfd-2022-0116",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "warning-unread",
+   "gone-missing",
+   "leave-by-default"
+  ],
+  "type": "pitfall",
+  "title": "Put handover-sheet warnings into the record the ward round reads",
+  "lesson": "Absconding risk was on the paper handover sheet but not in the electronic notes.",
+  "setting": "Private inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Absconding concerns were handwritten and never reached the electronic notes used in the ward round",
+    "quote": "During the inquest the evidence confirmed that different information was recorded on each."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "clinical record visibility",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2023-0535"
+ },
+ {
+  "id": "pfd-2022-0113",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "gone-missing",
+   "thin-discharge"
+  ],
+  "type": "pitfall",
+  "title": "Going AWOL is not a reason to discharge a detained patient",
+  "lesson": "A detained patient with psychosis and no fixed address was judged not ready for home treatment. The next day she went AWOL, and the ward discharged her to that same home treatment team while her antipsychotic dose was still going up. She missed four appointments and refused her depot. She was found in cardiac arrest 17 days after leaving. If AWOL triggers a discharge, write down why recall is not possible and what has changed since yesterday's assessment.",
+  "setting": "Psychiatric intensive care unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "coercion",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The discharge followed the absence, not an improvement",
+    "quote": "she went AWOL from the ward but instead of asking her to return she was discharged from the hospital despite her having no fixed abode"
+   },
+   {
+    "point": "It contradicted the assessment of the day before",
+    "quote": "The decision made to discharge to community HBTT care when they had indicated that the patient was not ready for supported community care and there had been no clear clinical rationale."
+   }
+  ],
+  "qld_transferability": "Under the Mental Health Act 2016 an absent patient can be returned, so administrative discharge should be a documented consultant decision. Bed pressure makes this drift familiar.",
+  "cluster": "absconding and awol",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0110",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "means-on-ward",
+   "ward-collapse"
+  ],
+  "type": "pitfall",
+  "title": "When a restricted item goes out on leave, assign who takes it back at the door",
+  "lesson": "A red, bold note said an inpatient must not be given a particular item after she had used it to self-harm. Two months later a nurse let her take it on a community visit, on the understanding that she would hand it back. Nobody recorded the loan or asked for its return, and nobody traced it after an incident that same evening. State whether a restriction applies on leave, log the loan, and make the return part of signing the patient back in.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The return was simply forgotten",
+    "quote": "That Tracy had been given a [REDACTED] was overlooked on her return."
+   },
+   {
+    "point": "The restriction did not say where it applied",
+    "quote": "did not specify whether this applied on or off the ward."
+   }
+  ],
+  "qld_transferability": "Fits the leave and property processes on any Queensland ward. The cheapest version is one extra line on the leave sign-out form.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0105",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "means-on-ward"
+  ],
+  "type": "pitfall",
+  "title": "Tear-resistant safety clothing does not replace continuous observation",
+  "lesson": "An inpatient who had started trauma-focused exposure work and then deteriorated was put in special low-risk clothing, with checks every 15 minutes. She made a ligature from the clothing itself. The coroner thought the garment may have falsely reassured staff. If risk is high enough for safety clothing, decide explicitly why the patient is not on one-to-one, and record it.",
+  "setting": "Specialist inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The clothing reduces risk but still needs supervision",
+    "quote": "It was clear from the evidence that the product was made to reduce the risk of self-harm and could not eliminate the risk and that wearers still required supervision."
+   }
+  ],
+  "qld_transferability": "Applies wherever safety garments are used, mostly in seclusion and high-dependency areas here.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2022-0092",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [],
+  "type": "pitfall",
+  "title": "When a voluntary patient in extreme distress refuses medication, test and record capacity first",
+  "lesson": "A voluntary inpatient in severe distress refused oral lorazepam. The notes suggest staff thought her voluntary status ruled out an injection, rather than asking whether she had capacity to refuse. The jury found that a proper assessment would have shown she lacked it, and that treatment would probably have prevented her death. Re-test capacity as arousal rises, and record the test you used.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "coercion",
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Legal status and capacity were mixed up",
+    "quote": "team decided that IM should wait for further guidance from medic following his assessment for section 5.2."
+   },
+   {
+    "point": "The jury thought it mattered",
+    "quote": "that this would have quickly relieved her anxiety and distress, and that her death would probably have been prevented."
+   }
+  ],
+  "qld_transferability": "The best-interests route is English law. Here, urgent treatment without consent runs through guardianship legislation or the Mental Health Act 2016, so confirm local policy. The error of reading \"voluntary\" as \"has capacity\" is the same.",
+  "cluster": "capacity and refusal of treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 4
+  },
+  "new_pattern": "Voluntary status confused with capacity when acute treatment is refused"
+ },
+ {
+  "id": "pfd-2022-0091",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "unwatched-wait"
+  ],
+  "type": "pitfall",
+  "title": "Track the days between deciding on assessment and doing it",
+  "lesson": "It took eight days to act on a decision that involuntary assessment was needed.",
+  "setting": "Community mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Eight days passed between deciding an assessment was needed and acting on it",
+    "quote": "The evidence was that delays of this nature were not unusual and that people with mental illness are at risk during these gaps and delays."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "waiting for a bed",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2022-0138"
+ },
+ {
+  "id": "pfd-2022-0087",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "ward-collapse",
+   "paper-observations",
+   "body-forgotten"
+  ],
+  "type": "pitfall",
+  "title": "If you cannot see a secluded patient breathing, call the team and open the door",
+  "lesson": "Two nurses watching a secluded patient saw no breathing. They judged entry unsafe after earlier violence, and one went for a colleague and then rang the doctor before calling the response team. At least six and a half minutes passed before a doctor arrived and recognised the arrest, and the body was already cold. Set the rule beforehand: no visible breathing means an emergency call and entry straight away.",
+  "setting": "Seclusion room, acute hospital, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "coercion",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Fear of violence delayed entry",
+    "quote": "they did not immediately enter the seclusion room where Mr Ottway lay, because they deemed that unsafe following his earlier violent behaviour."
+   },
+   {
+    "point": "The delay used up the resuscitation window",
+    "quote": "at least six and a half to seven minutes had elapsed since the first two nurses saw no evidence of respiration."
+   }
+  ],
+  "qld_transferability": "Directly relevant to Queensland seclusion rooms. Add poor visibility through the panel to the fault list, and drill entry with the usual number of night staff.",
+  "cluster": "ward emergency response",
+  "scores": {
+   "actionable": 5,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0082",
+  "keep": false,
+  "reason": "Child with Prader-Willi syndrome and no service for behavioural risk; mostly social care commissioning",
+  "patterns": [
+   "not-our-patient",
+   "family-not-heard"
+  ]
+ },
+ {
+  "id": "pfd-2022-0079",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "leave-by-default",
+   "gone-missing"
+  ],
+  "type": "pitfall",
+  "title": "Check mental state before a voluntary patient takes leave too",
+  "lesson": "Informal patients were not challenged about leave, despite earlier incidents.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "A voluntary patient went on leave with no risk check and no record of who agreed",
+    "quote": "no risk assessment was undertaken of Melanie before she left the ward."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2026-0165"
+ },
+ {
+  "id": "pfd-2022-0072",
+  "keep": false,
+  "reason": "Gambling addiction; mostly regulation, with a brief point on clinician training",
+  "patterns": [],
+  "new_pattern": "Gambling harm not asked about or treated, though it drives suicide risk"
+ },
+ {
+  "id": "pfd-2022-0070",
+  "keep": false,
+  "reason": "Five-minute observations at predictable, evenly recorded times; reviewer has excluded a similar item",
+  "patterns": [
+   "paper-observations",
+   "means-on-ward"
+  ]
+ },
+ {
+  "id": "pfd-2022-0062",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "means-on-ward",
+   "protection-dropped"
+  ],
+  "type": "pitfall",
+  "title": "List and remove own medicines after an overdose on a medical ward",
+  "lesson": "A patient on enhanced care overdosed again on a general ward.",
+  "setting": "General hospital ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Nobody listed the medicines the patient had with them, despite earlier overdoses on the ward",
+    "quote": "Despite awareness of the previous overdoses on the ward, there was no itemised property list, including a list of medications."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "overdose and medical seriousness",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0322"
+ },
+ {
+  "id": "pfd-2022-0061",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "paper-observations",
+   "means-on-ward"
+  ],
+  "type": "pitfall",
+  "title": "A monitor screen is not within-eyesight observation, even for privacy in the bathroom",
+  "lesson": "A detained patient on constant within-eyesight observation was in a de-escalation room. When she went into the bathroom, male staff moved to a corridor monitor to protect her privacy, and nobody saw the fatal act. Staff still did this at the time of the inquest, because it was discouraged but not prohibited. Say in the policy that a screen does not count, and roster staff so that same-gender direct observation is always possible.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "coercion"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Privacy was handled by switching to the screen",
+    "quote": "to view via the monitor in the corridor, when the patient moved into the bathroom, to increase her privacy."
+   },
+   {
+    "point": "The practice continued afterwards",
+    "quote": "the use of the monitor for performing L3 observations was not specifically addressed or prohibited."
+   }
+  ],
+  "qld_transferability": "Many Queensland seclusion and high-dependency areas have CCTV, so the same workaround is possible. Check the local observation policy for the word \"camera\".",
+  "cluster": "observation quality",
+  "scores": {
+   "actionable": 5,
+   "evidence": 4,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0059",
+  "keep": true,
+  "reason": "Specific, transferable action not already in the collection",
+  "patterns": [
+   "thin-discharge",
+   "absent-clinician"
+  ],
+  "type": "pitfall",
+  "title": "Ending psychotherapy can be a discharge from everything: check who is left holding care",
+  "lesson": "A woman with bipolar disorder and repeated serious attempts lost her care coordinator when she began psychotherapy, because the therapist became lead clinician. When therapy ended, she went straight back to her GP with no team discussion and no safety net. She died seven weeks later. Before the last session, take the case to the MDT and name the next responsible clinician.",
+  "setting": "Psychotherapy service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "psychotherapy",
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Nobody owned the care once therapy ended",
+    "quote": "a conspicuous lack of clarity as to who, amongst EPUT clinicians/staff, is responsible for ensuring that a clear and comprehensive discharge plan is formulated for those coming to the end of a course of psychotherapy"
+   },
+   {
+    "point": "Therapy patients were not discussed by the team",
+    "quote": "patients under psychotherapy are not presently routinely discussed in the locality multi-disciplinary team meetings prior to their discharge"
+   }
+  ],
+  "qld_transferability": "Relevant to dialectical behaviour therapy and other specialist programs that take over as sole provider. The check is a list of therapy-only patients with no case manager.",
+  "cluster": "therapy ending and transitions",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2022-0053",
+  "keep": false,
+  "reason": "Care home staff first aid and welfare checks; not a mental health service lesson",
+  "patterns": [
+   "unbriefed-carers"
+  ]
+ },
+ {
+  "id": "pfd-2022-0052",
+  "keep": false,
+  "reason": "Rail staff training only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2022-0049",
+  "keep": false,
+  "reason": "Autistic student discharged straight from a short crisis assessment; covered by existing items",
+  "patterns": [
+   "referral-bounced",
+   "silence-as-discharge"
+  ],
+  "new_pattern": "Services not adapted for autism: distress signals, formulation and adjustments missed"
+ },
+ {
+  "id": "pfd-2022-0048",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "warning-unread",
+   "risk-to-others"
+  ],
+  "type": "pitfall",
+  "title": "Read the record before a drop-in relapse review",
+  "lesson": "Support staff reported relapse, but the review found him stable.",
+  "setting": "Community mental health team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "diagnosis",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Staff did not read the record before reviewing a man reported to be relapsing",
+    "quote": "staff did not effectively review medical records prior to assessing Jason"
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "clinical record visibility",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2023-0535"
+ },
+ {
+  "id": "pfd-2022-0047",
+  "keep": false,
+  "reason": "Young person too risky for talking therapy and not urgent enough for crisis care; gap described without a specific action",
+  "patterns": [
+   "not-our-patient",
+   "unwatched-wait",
+   "boundary-handover"
+  ]
+ }
+]
