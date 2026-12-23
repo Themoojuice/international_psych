@@ -230,6 +230,7 @@ def build():
                 "interesting": "Most interesting", "surprising": "Most surprising",
                 "useful": "Most useful", "bedside": "High-yield bedside",
                 "wave2": "Regional wave II", "wave3": "Regional wave III",
+                "worldwide": "Unusual service models",
             },
         },
         "items": items,
