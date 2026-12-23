@@ -224,14 +224,14 @@
   {
    "file": "2026-12-23-2040.json",
    "date": "2026-12-23",
-   "decided": 56,
-   "kept": 31,
-   "accepted": 14,
+   "decided": 100,
+   "kept": 52,
+   "accepted": 22,
    "dropped_quotes": 0,
    "dropped_other": 0,
-   "quotes": 43,
+   "quotes": 71,
    "quotes_failed": 0,
-   "corroborated": 17
+   "corroborated": 30
   }
  ],
  "curated": [
@@ -412,7 +412,15 @@
     "surprising": 4,
     "transferable": 5
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-whitehead-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0016",
+     "title": "Prevention of Future Deaths report 2022-0016 (Nottinghamshire and Nottingham)",
+     "date": "2026-12-23",
+     "quote": "She was monitored initially with appropriate observations, but these were discontinued too soon."
+    }
+   ],
    "cluster": "restrictive practice and sedation",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-whitehead-prevention-of-future-deaths-report-2/",
    "doi": null,
@@ -421,7 +429,7 @@
    "year": "2023",
    "date": "2026-12-23",
    "score": 17,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2023-0346",
@@ -741,6 +749,96 @@
    "source_title": null,
    "journal": null,
    "year": "2022",
+   "date": "2026-12-23",
+   "score": 17,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2022-0031",
+   "id": "pfd-2022-0031",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Do not let \"routine\" on referral triage be read as \"low risk\"",
+   "lesson": "An autistic 14-year-old with long-standing suicidal thoughts was referred many times and never received the clinical assessment he needed. The criteria for crisis, urgent and priority were narrow, so most referrals became routine, and routine was automatically recorded as low risk. Separate the two fields: how soon we can see them, and how risky the wait is. Then audit how many referred children ever reach a clinician.",
+   "setting": "Child and adolescent mental health service, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "service",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The category carried a hidden risk rating",
+     "quote": "I have been told that the routine referrals are automatically categorised as “low risk”."
+    },
+    {
+     "point": "Such patients may still be at high risk",
+     "quote": "a child may not meet the criteria crisis, urgent or priority but, like [name], may nevertheless be at a high or medium risk of harm."
+    }
+   ],
+   "qld": "Queensland intake uses triage categories that can slide the same way. The audit question, what proportion of referrals reach a clinician and what the referrer expected, can be run from existing data.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "referral triage and access",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oskar-nash-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2022",
+   "date": "2026-12-23",
+   "score": 17,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2021-0433",
+   "id": "pfd-2021-0433",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "After a consultant-to-consultant call, write down and send what each side agreed",
+   "lesson": "A woman with severe anorexia (BMI about 10) was in a general hospital waiting for a specialist bed. Two consultants spoke by phone and came away believing opposite things. The specialist unit thought she no longer needed admission and had community follow-up; the hospital thought the community eating disorder service had her, which it did not. She was discharged and lost her place on the list. End the call by stating who has the patient tonight, then email it.",
+   "setting": "General hospital and specialist eating disorder unit, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "service",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Two consultants left the same call with opposite understandings",
+     "quote": "At the conclusion of the call both Consultants had an irreconcilable understanding as to the result and advice each were providing."
+    },
+    {
+     "point": "The misunderstanding cost her the bed",
+     "quote": "the Priory cancelled her inpatient referral."
+    }
+   ],
+   "qld": "Applies to every phone handover between a general hospital, a specialist unit and a community team. The community service here also refused anyone with a BMI under 14, so check whether local entry criteria exclude the sickest patients.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 4,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "eating disorder medical risk",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nichola-lomax-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2021",
    "date": "2026-12-23",
    "score": 17,
    "seen_in": 1
@@ -1241,6 +1339,227 @@
    "corroborating": [],
    "cluster": "unescorted leave decisions",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tracy-wood-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2022",
+   "date": "2026-12-23",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2021-0419",
+   "id": "pfd-2021-0419",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Severe rash after starting an antipsychotic: get dermatology and test capacity at each refusal",
+   "lesson": "A detained patient developed DRESS syndrome attributed to olanzapine and risperidone. He went back and forth between the acute and psychiatric hospitals with severe exfoliative dermatitis and became malnourished. His emollients were recorded as self-administered, though he could not apply them effectively. Meetings focused on discharge, dermatology referral was not considered as his skin worsened, and capacity was not formally assessed at each refusal. He died about six months later.",
+   "setting": "Psychiatric and general hospitals, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "psychopharm",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "Dermatology was not brought in",
+     "quote": "lack of consideration of specialty dermatology referral with deteriorating severe exfoliative dermatitis in a rare and complex diagnosis."
+    },
+    {
+     "point": "The team meetings were about discharge",
+     "quote": "The evidence was the focus was on problems relating to discharge rather than treatment during multidisciplinary meetings."
+    }
+   ],
+   "qld": "Fully transferable. DRESS is better known with carbamazepine and lamotrigine, so an antipsychotic cause is easy to miss. Fever, facial swelling, eosinophilia or abnormal liver tests with a rash need same-day medical review.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 5,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "severe drug reactions",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/terence-talbot-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2021",
+   "date": "2026-12-23",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2021-0407",
+   "id": "pfd-2021-0407",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "When teams disagree about risk in a meeting, plan for the highest level raised",
+   "lesson": "A serviceman told a welfare officer things he had not told the clinicians. The officer emailed them on a Friday, and nobody read it until the next week, after he had died. In meetings, only the clinical team's view of risk counted. The coroner suggested a rule from multi-agency conferences: adopt the highest risk level anyone raises, and give no agency the casting vote. Phone through new risk information before a weekend.",
+   "setting": "Military community mental health service, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "suicide",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The rule the coroner recommended",
+     "quote": "the level of risk adopted is the highest level raised in the meeting/conference, without any agency having primacy."
+    },
+    {
+     "point": "Friday email, read the following week",
+     "quote": "That email was not seen by the recipients until the following week, leading to a missed opportunity to reassess the risk"
+    }
+   ],
+   "qld": "Easy to adopt in MDT reviews with housing, NDIS or NGO workers, who often hear more than we do. It will push risk ratings up, so pair it with a named action rather than just a higher rating.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "risk assessment ownership",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexander-tostevin-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2021",
+   "date": "2026-12-23",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2021-0402",
+   "id": "pfd-2021-0402",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Before an overnight ED discharge, ask how the person is getting home and in what clothes",
+   "lesson": "A woman brought in by police and paramedics was seen by ED and psychiatric liaison and discharged two hours later, just before 4am. She set off to walk home along a main road in leggings and a vest, at 7 to 9 degrees. She was found collapsed in a field the next day. The ambulance record was not always read, and her own mental health service's notes were not visible. Arrange transport or keep her until morning.",
+   "setting": "Emergency department and psychiatric liaison, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "service",
+    "clinical-skills"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "She left on foot in the cold",
+     "quote": "She left the hospital on foot wearing leggings and a vest when outside ground and air temperatures were between 7.4 and 9.2 degrees Celsius."
+    },
+    {
+     "point": "Paramedic information was available but not reliably read",
+     "quote": "these records are not always reviewed and that critical and vital information regarding the person’s presentation or history could be contained within this paramedic record."
+    }
+   ],
+   "qld": "The coroner's formal concerns were about shared records; the transport point is my reading of the facts. In regional Queensland, distance, heat and no overnight transport make it sharper.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "ed discharge logistics",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/felicity-clough-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2021",
+   "date": "2026-12-23",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2022-0102",
+   "id": "pfd-2022-0102",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "When a patient discloses carrying a knife, record it and raise it the same day",
+   "lesson": "A forensic outpatient told a housing assessor, with his social worker present, that he was sleeping rough and carried a knife for protection. The social worker did not ask more, write it down or mention it at the care review the next day, where the psychiatrist and coordinator were both present. Four days after that review he killed someone. Start each review by asking everyone what they have heard since the last one.",
+   "setting": "Community forensic team, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "service",
+    "community"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "It was not raised at a meeting held for that purpose",
+     "quote": "The disclosure made by the perpetrator that he was in possession of a knife was not raised during a Care Programme Meeting held the day following the disclosure."
+    },
+    {
+     "point": "It was not explored either",
+     "quote": "The disclosure made by the perpetrator that he was in possession of a knife was not probed further by the Social Worker."
+    }
+   ],
+   "qld": "Transfers directly, including to NGO and housing workers who attend appointments. The coroner wanted police told as well; here that depends on the risk threshold in confidentiality law, so record the reasoning either way.",
+   "scores": {
+    "actionable": 5,
+    "evidence": 3,
+    "surprising": 3,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "risk to family and others",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ryan-merna-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2022",
+   "date": "2026-12-23",
+   "score": 16,
+   "seen_in": 1
+  },
+  {
+   "cid": "PFD-2022-0094",
+   "id": "pfd-2022-0094",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Tell private therapists when to break confidence over a medically dangerous eating disorder",
+   "lesson": "A woman with bulimia, heavy laxative use and a previous BMI under 14 avoided medical monitoring but saw a private counsellor for 63 sessions. The counsellor believed she was at risk of dying, discussed it in supervision, and still felt unable to break confidence. She had not knowingly treated an eating disorder before. Ask every eating disorder patient who else they see, get consent to talk to them early, and tell them what should prompt a call.",
+   "setting": "Private counselling and community eating disorder care, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "psychotherapy",
+    "service"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The coroner thought disclosure was clearly justified",
+     "quote": "it is hard to think of a clearer example where to disclose her concerns to others would have been justified but she preferred not to because she did not feel she could betray her confidence."
+    }
+   ],
+   "qld": "Common here too, with Medicare-funded psychologists and unregistered counsellors holding risk alone. An agreed list of triggers (fainting, missed bloods, laxative doses) makes the call easier.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 5
+   },
+   "corroborating": [],
+   "cluster": "eating disorder medical risk",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/natalie-turner-prevention-of-future-deaths-report/",
    "doi": null,
    "source_title": null,
    "journal": null,
@@ -1804,6 +2123,51 @@
    "seen_in": 1
   },
   {
+   "cid": "PFD-2021-0396",
+   "id": "pfd-2021-0396",
+   "source": "pfd",
+   "type": "pitfall",
+   "title": "Check whether observation times in your electronic record can be overwritten without a trace",
+   "lesson": "In a private hospital, an observation chart had probably been filled in ahead of time, showing when checks were due rather than when they were done. Separately, the automatic time stamps in the electronic record could be changed by hand without leaving an obvious mark. Ask your records team whether an edited time shows as edited, and audit a sample against CCTV or door logs.",
+   "setting": "Private psychiatric hospital, England",
+   "countries": [
+    "GB"
+   ],
+   "country_text": "United Kingdom",
+   "themes": [
+    "service",
+    "suicide"
+   ],
+   "evidence": "practice",
+   "points": [
+    {
+     "point": "The chart was completed in advance",
+     "quote": "had been pre-populated by a staff member to show when observations were intended to be taken as opposed to recording when they actually took place."
+    },
+    {
+     "point": "Time stamps could be altered",
+     "quote": "the automatic timings generated by the electronic care record system in use at the Priory could be overwritten manually, thus leading to inaccurate times being recorded in the records."
+    }
+   ],
+   "qld": "Queensland services on electronic observation charts should know the answer for their own system. It is one email to the clinical informatics team.",
+   "scores": {
+    "actionable": 4,
+    "evidence": 3,
+    "surprising": 4,
+    "transferable": 4
+   },
+   "corroborating": [],
+   "cluster": "observation quality",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/malcolm-dixon-prevention-of-future-deaths-report/",
+   "doi": null,
+   "source_title": null,
+   "journal": null,
+   "year": "2021",
+   "date": "2026-12-23",
+   "score": 15,
+   "seen_in": 1
+  },
+  {
    "cid": "LIT-35084483",
    "id": "lit-35084483",
    "source": "lit",
@@ -1942,7 +2306,15 @@
     "surprising": 3,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-burbury-prevention-of-future-deaths-report/",
+     "id": "pfd-2021-0382",
+     "title": "Prevention of Future Deaths report 2021-0382 (Cornwall and the Isles of Scilly)",
+     "date": "2026-12-23",
+     "quote": "There was a period of approximately one year before [name] was seen again by which time she had relapsed into drinking."
+    }
+   ],
    "cluster": "gatekeeping and exclusion",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/edward-rhodes-prevention-of-future-deaths-report/",
    "doi": null,
@@ -1951,7 +2323,7 @@
    "year": "2023",
    "date": "2026-12-23",
    "score": 14,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2023-0244",
@@ -3134,7 +3506,15 @@
     "surprising": 3,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/owen-hinds-prevention-of-future-deaths-report/",
+     "id": "pfd-2021-0391",
+     "title": "Prevention of Future Deaths report 2021-0391 (Nottinghamshire and Nottingham)",
+     "date": "2026-12-23",
+     "quote": "did not meet the criteria for support from the Eating Disorder Service or Dietetic Services"
+    }
+   ],
    "cluster": "eating disorder medical risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alfie-nicholls-prevention-of-future-deaths-report/",
    "doi": null,
@@ -3143,7 +3523,7 @@
    "year": "2024",
    "date": "2026-12-20",
    "score": 14,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2024-0059",
@@ -3992,6 +4372,13 @@
      "title": "Prevention of Future Deaths report 2023-0036 (Essex and Thurrock)",
      "date": "2026-12-23",
      "quote": "rather than assumptions that language is being used in the same way by different services."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jack-taylor-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0029",
+     "title": "Prevention of Future Deaths report 2022-0029 (East Sussex)",
+     "date": "2026-12-23",
+     "quote": "the policy did not require the PICU staff to provide a copy of an up-to-date risk assessment document or their completed AWOL forms at an early stage"
     }
    ],
    "cluster": "absconding and awol",
@@ -4002,7 +4389,7 @@
    "year": "2024",
    "date": "2026-12-18",
    "score": 14,
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2024-0288",
@@ -5548,7 +5935,15 @@
     "surprising": 4,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-gilbert-jones-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0037",
+     "title": "Prevention of Future Deaths report 2022-0037 (South Wales Central)",
+     "date": "2026-12-23",
+     "quote": "the call handler selected a protocol which did not appear to require this crucial piece of information to be either recorded within it"
+    }
+   ],
    "cluster": "overdose and medical seriousness",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aran-bradbury-prevention-of-future-deaths-report/",
    "doi": null,
@@ -5560,7 +5955,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2024-0700",
@@ -8651,6 +9046,20 @@
      "title": "Prevention of Future Deaths report 2023-0022 (London East)",
      "date": "2026-12-23",
      "quote": "At no time during the two periods of [name]’s inpatient care was she assessed for venous thromboembolism (VTE) risk in contravention of trust policy."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sheila-steggles-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0042",
+     "title": "Prevention of Future Deaths report 2022-0042 (Norfolk)",
+     "date": "2026-12-23",
+     "quote": "it was thought to be due to her mental health and may therefore improve."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/yvonne-eaves-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0096",
+     "title": "Prevention of Future Deaths report 2022-0096 (Manchester City)",
+     "date": "2026-12-23",
+     "quote": "there was a failure to undertake a VTE risk assessment in accordance with the detaining authorities’ policy/protocol despite her fulfilling several trigger criteria."
     }
    ],
    "cluster": "physical health on mental health wards",
@@ -8664,7 +9073,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 4
+   "seen_in": 6
   },
   {
    "cid": "LIT-35662314",
@@ -9915,6 +10324,13 @@
      "title": "Prevention of Future Deaths report 2024-0405 (London East)",
      "date": "2026-12-17",
      "quote": "[name] was placed out of area and was not seen face to face by his care co-ordinator before his discharge from the community team."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/warwickshire-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0095",
+     "title": "Prevention of Future Deaths report 2022-0095 (Warwickshire)",
+     "date": "2026-12-23",
+     "quote": "He was on a waiting list for a Care Co-ordinator but a Care Co-ordinator was not appointed before he died."
     }
    ],
    "cluster": "disengagement as risk",
@@ -9928,7 +10344,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-16",
-   "seen_in": 3
+   "seen_in": 4
   },
   {
    "cid": "PFD-2025-0509",
@@ -10289,6 +10705,13 @@
      "title": "Prevention of Future Deaths report 2022-0313 (Greater Lincolnshire)",
      "date": "2026-12-23",
      "quote": "professionals who are perceived to accept at face value what they are told rather than looking at other primary evidence more often than not from the families themselves"
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/benjamin-stroud-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0039",
+     "title": "Prevention of Future Deaths report 2022-0039 (Essex and Thurrock)",
+     "date": "2026-12-23",
+     "quote": "she had been begging the Care Coordinator for [name] to have an appointment with the psychiatrist, which did not occur"
     }
    ],
    "cluster": "family collateral and information sharing",
@@ -10299,7 +10722,7 @@
    "year": "2026",
    "date": "2026-12-11",
    "score": 13,
-   "seen_in": 5
+   "seen_in": 6
   },
   {
    "cid": "PFD-2025-0630",
@@ -10784,6 +11207,13 @@
      "title": "Prevention of Future Deaths report 2023-0548 (London West)",
      "date": "2026-12-20",
      "quote": "The Trust staff relied on the summary of the incident, both at the triage stage and subsequently during the psychiatric reviews."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hedley-robinson-prevention-of-future-deaths-report/",
+     "id": "pfd-2021-0421",
+     "title": "Prevention of Future Deaths report 2021-0421 (Milton Keynes)",
+     "date": "2026-12-23",
+     "quote": "assessment was conducted without full information held by CNWL or discussion with senior police officers and others who had been involved in the care"
     }
    ],
    "cluster": "collateral from first responders",
@@ -10797,7 +11227,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 2
+   "seen_in": 3
   },
   {
    "cid": "PFD-2026-0078",
@@ -11444,7 +11874,15 @@
     "surprising": 4,
     "transferable": 4
    },
-   "corroborating": [],
+   "corroborating": [
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-mcmanus-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0044",
+     "title": "Prevention of Future Deaths report 2022-0044 (Manchester South)",
+     "date": "2026-12-23",
+     "quote": "were aware that one of his protective factors, namely his children had been impacted by his bail conditions"
+    }
+   ],
    "cluster": "crisis team discharge risk",
    "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tania-jarman-prevention-of-future-deaths-report/",
    "doi": null,
@@ -11453,7 +11891,7 @@
    "year": "2026",
    "date": "2026-12-10",
    "score": 13,
-   "seen_in": 1
+   "seen_in": 2
   },
   {
    "cid": "PFD-2026-0111",
@@ -12570,6 +13008,13 @@
      "title": "Prevention of Future Deaths report 2022-0079 (Surrey)",
      "date": "2026-12-23",
      "quote": "no risk assessment was undertaken of [name] before she left the ward."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/maziellie-mackenzie-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0005",
+     "title": "Prevention of Future Deaths report 2022-0005 (Lancashire with Blackburn and Darwen)",
+     "date": "2026-12-23",
+     "quote": "That a mandatory risk assessment is required and setting out a list of factors/criteria that must be considered before any group leave is granted."
     }
    ],
    "cluster": "unescorted leave decisions",
@@ -12583,7 +13028,7 @@
    "decision": "include",
    "decision_note": "",
    "decided": "2026-12-12",
-   "seen_in": 3
+   "seen_in": 4
   },
   {
    "cid": "LIT-42648300",
@@ -12875,6 +13320,13 @@
      "title": "Prevention of Future Deaths report 2023-0097 (London Inner West)",
      "date": "2026-12-23",
      "quote": "That such calls are not routinely passed on to a suitably qualified clinician able to undertake mental health assessment and assess risk for the patient."
+    },
+    {
+     "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jan-goodliffe-prevention-of-future-deaths-report/",
+     "id": "pfd-2022-0009",
+     "title": "Prevention of Future Deaths report 2022-0009 (Essex and Thurrock)",
+     "date": "2026-12-23",
+     "quote": "there were missed opportunities to seek qualified medical advice around the interactions of the medication"
     }
    ],
    "cluster": "risk assessment ownership",
@@ -12885,7 +13337,7 @@
    "year": "2026",
    "date": "2026-12-09",
    "score": 13,
-   "seen_in": 5
+   "seen_in": 6
   },
   {
    "cid": "PFD-2026-0173",
@@ -29553,6 +30005,379 @@
    "date": "2026-12-23",
    "reason": "Young person too risky for talking therapy and not urgent enough for crisis care; gap described without a specific action",
    "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0044",
+   "title": "Prevention of Future Deaths report 2022-0044 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-mcmanus-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2026-0143",
+   "cid": "PFD-2026-0143"
+  },
+  {
+   "id": "pfd-2022-0042",
+   "title": "Prevention of Future Deaths report 2022-0042 (Norfolk)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sheila-steggles-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2025-0552",
+   "cid": "PFD-2025-0552"
+  },
+  {
+   "id": "pfd-2022-0039",
+   "title": "Prevention of Future Deaths report 2022-0039 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/benjamin-stroud-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2026-0020",
+   "cid": "PFD-2026-0020"
+  },
+  {
+   "id": "pfd-2022-0038",
+   "title": "Prevention of Future Deaths report 2022-0038 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joy-burgess-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Noisy ward prompted early self-discharge, and long therapy wait; no specific action",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0037",
+   "title": "Prevention of Future Deaths report 2022-0037 (South Wales Central)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-gilbert-jones-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2024-0572",
+   "cid": "PFD-2024-0572"
+  },
+  {
+   "id": "pfd-2022-0036",
+   "title": "Prevention of Future Deaths report 2022-0036 (London Inner South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/2022-0036-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Frequent psychotropic switches and a six-month supply from general practice; covered by staged-supply items",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0033",
+   "title": "Prevention of Future Deaths report 2022-0033 (Dorset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carol-cole-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Police welfare notice did not reach the GP because of local routing",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0031",
+   "title": "Prevention of Future Deaths report 2022-0031 (Surrey)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oskar-nash-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2022-0031"
+  },
+  {
+   "id": "pfd-2022-0030",
+   "title": "Prevention of Future Deaths report 2022-0030 (London West)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ketheeswaren-kunarathnam-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Immigration detention in prison",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0029",
+   "title": "Prevention of Future Deaths report 2022-0029 (East Sussex)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jack-taylor-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2024-0296",
+   "cid": "PFD-2024-0296"
+  },
+  {
+   "id": "pfd-2022-0023",
+   "title": "Prevention of Future Deaths report 2022-0023 (Manchester City)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/finnian-kitson-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "University application form wording",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0020",
+   "title": "Prevention of Future Deaths report 2022-0020 (Kent and Medway)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/idris-habib-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Prison only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0016",
+   "title": "Prevention of Future Deaths report 2022-0016 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-whitehead-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2023-0370",
+   "cid": "PFD-2023-0370"
+  },
+  {
+   "id": "pfd-2022-0015",
+   "title": "Prevention of Future Deaths report 2022-0015 (Bedfordshire and Luton)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-wilden-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Failed youth-to-adult transition for an autistic young man; brief report",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0014",
+   "title": "Prevention of Future Deaths report 2022-0014 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/terance-radford-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Prison release policy only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0009",
+   "title": "Prevention of Future Deaths report 2022-0009 (Essex and Thurrock)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jan-goodliffe-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2026-0222",
+   "cid": "PFD-2026-0222"
+  },
+  {
+   "id": "pfd-2022-0005",
+   "title": "Prevention of Future Deaths report 2022-0005 (Lancashire with Blackburn and Darwen)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/maziellie-mackenzie-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2026-0165",
+   "cid": "PFD-2026-0165"
+  },
+  {
+   "id": "pfd-2022-0002",
+   "title": "Prevention of Future Deaths report 2022-0002 (Bedfordshire and Luton)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-emmerson-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Release from police detention by a lone junior doctor without the second assessor; turns on English law",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0433",
+   "title": "Prevention of Future Deaths report 2021-0433 (Manchester North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nichola-lomax-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2021-0433"
+  },
+  {
+   "id": "pfd-2021-0431",
+   "title": "Prevention of Future Deaths report 2021-0431 (Blackpool and Fylde)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-cooper-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Anorexia monitoring lapsed during lockdown; supported eating not funded",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0430",
+   "title": "Prevention of Future Deaths report 2021-0430 (Manchester North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sameena-javed-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "GP practice correspondence handling",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0429",
+   "title": "Prevention of Future Deaths report 2021-0429 (Yorkshire West Eastern)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gregory-barber-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Rail access only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0427",
+   "title": "Prevention of Future Deaths report 2021-0427 (London Inner South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-castley-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Probation and court suicide risk form",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0423",
+   "title": "Prevention of Future Deaths report 2021-0423 (Worcestershire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/saul-thomas-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Prison transfer only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0421",
+   "title": "Prevention of Future Deaths report 2021-0421 (Milton Keynes)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hedley-robinson-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2026-0052",
+   "cid": "PFD-2026-0052"
+  },
+  {
+   "id": "pfd-2021-0419",
+   "title": "Prevention of Future Deaths report 2021-0419 (Kent and Medway)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/terence-talbot-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2021-0419"
+  },
+  {
+   "id": "pfd-2021-0416",
+   "title": "Prevention of Future Deaths report 2021-0416 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rebecca-begg-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specialist residential unit: care plans not read, support workers left out of meetings",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0411",
+   "title": "Prevention of Future Deaths report 2021-0411 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anthony-fitzpatrick-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Police custody risk grading only",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0409",
+   "title": "Prevention of Future Deaths report 2021-0409 (Warwickshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-hammond-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Risk paperwork not completed over nine contacts after a bereavement; vague lesson",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0407",
+   "title": "Prevention of Future Deaths report 2021-0407 (Dorset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexander-tostevin-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2021-0407"
+  },
+  {
+   "id": "pfd-2021-0406",
+   "title": "Prevention of Future Deaths report 2021-0406 (Blackpool and Fylde)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/marshall-metcalfe-and-jane-ireland-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Child protection closed its case during a long adolescent admission, so discharge had no social work input",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0404",
+   "title": "Prevention of Future Deaths report 2021-0404 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/berenice-bell-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Online information about suicide; heavily redacted",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0402",
+   "title": "Prevention of Future Deaths report 2021-0402 (Dorset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/felicity-clough-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2021-0402"
+  },
+  {
+   "id": "pfd-2021-0398",
+   "title": "Prevention of Future Deaths report 2021-0398 (Berkshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joel-robinson-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Army complaints process and bullying",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0396",
+   "title": "Prevention of Future Deaths report 2021-0396 (Manchester South)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/malcolm-dixon-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2021-0396"
+  },
+  {
+   "id": "pfd-2021-0391",
+   "title": "Prevention of Future Deaths report 2021-0391 (Nottinghamshire and Nottingham)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/owen-hinds-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2024-0084",
+   "cid": "PFD-2024-0084"
+  },
+  {
+   "id": "pfd-2021-0389",
+   "title": "Prevention of Future Deaths report 2021-0389 (London Inner North)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-martin-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Two police forces did not pass on a psychiatrist's warnings; police process",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0387",
+   "title": "Prevention of Future Deaths report 2021-0387 (Birmingham and Solihull)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-smith-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Police firearms incident",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2021-0382",
+   "title": "Prevention of Future Deaths report 2021-0382 (Cornwall and the Isles of Scilly)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-burbury-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2023-0280",
+   "cid": "PFD-2023-0280"
+  },
+  {
+   "id": "pfd-2021-0381",
+   "title": "Prevention of Future Deaths report 2021-0381 (South Wales Central)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniel-hall-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "University counselling waitlist",
+   "outcome": "screened out"
+  },
+  {
+   "id": "pfd-2022-0102",
+   "title": "Prevention of Future Deaths report 2022-0102 (Dorset)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ryan-merna-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2022-0102"
+  },
+  {
+   "id": "pfd-2022-0096",
+   "title": "Prevention of Future Deaths report 2022-0096 (Manchester City)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/yvonne-eaves-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2025-0552",
+   "cid": "PFD-2025-0552"
+  },
+  {
+   "id": "pfd-2022-0095",
+   "title": "Prevention of Future Deaths report 2022-0095 (Warwickshire)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/warwickshire-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Corroborates an existing item",
+   "outcome": "merged: same lesson as PFD-2025-0522",
+   "cid": "PFD-2025-0522"
+  },
+  {
+   "id": "pfd-2022-0094",
+   "title": "Prevention of Future Deaths report 2022-0094 (Blackpool and Fylde)",
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/natalie-turner-prevention-of-future-deaths-report/",
+   "date": "2026-12-23",
+   "reason": "Specific, transferable action not already in the collection",
+   "outcome": "accepted",
+   "cid": "PFD-2022-0094"
   }
  ],
  "queue": [
@@ -38214,446 +39039,6 @@
    "year": "2021",
    "journal": null,
    "preview": "1. The decision to rescind the section on 17.09.2020 was made:\n\na. by a responsible clinician who had been in this role for only two weeks.\nb. his family were not involved in the decision at all and only became aware of it after it had been made.\nc. no formalised assessment of his mental capacity was made prior to the decisions.\nd. his care plan had not been updated.\ne. the pressure on bed availability in the Newsam Centre may have influenced the decision.\n\n2. [name]’s treatment in the Newsam Centre lacked continuity. The responsible clinician was a locum who had recently taken over from another locum psychiatrist. There was no ward manager on the ward to provide leadership for the care ",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0381",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0381 (South Wales Central)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniel-hall-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "Lengthy delays for students at the University of South Wales to access mental health support services even when suicidal ideation has been expressed on more than one occasion and when risk factors (ASD) are known.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0382",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0382 (Cornwall and the Isles of Scilly)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-burbury-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "It was accepted in evidence that it was “very regrettable” [name] was not taken on to caseload after her assessment in [date]. There was clearly a missed opportunity to work with her while she was open to treatment. It was accepted that there was no guarantee this would have avoided the eventual outcome, but it was recognised a better service needed to be provided to those presenting with a dual diagnosis, like [name].\n\nDuring the course of the inquest, I was provided with a new dual diagnosis policy that has been developed by a number of the key agencies. I was told WAVY have signed up to this and the Trust is hoping to do so as soon as current workloads have become more manageable. You may ",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0387",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0387 (Birmingham and Solihull)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-smith-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "1. MARAC Information: Before firearms officers deployed to [name]’s address a MARAC (Multi Agency Risk Assessment Conference) meeting took place on [date] when agencies shared information about the alleged victim of domestic violence and the alleged suspect [name]. The evidence at the inquest confirmed that it was likely that Birmingham and Solihull Mental Health NHS Foundation Trust shared information that [name] had taken an overdose of medication in [date]. This information was not minuted by WMP nor reported back to the Senior Investigating Officer or the firearms team. As a result, they were unaware of this information and [name] was not declared EMD (emotionally and men",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0389",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0389 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-martin-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "[name] was reported as a person of concern to the PSNI on [date] by staff at the hostel where he lived.\n\nHis consultant psychiatrist called the PSNI on [date] and raised very grave concerns about what he described as a vulnerable missing person, explaining that [name] had suffered a psychotic relapse, and voicing significant worries about his safety and about the safety of others.\n\nThe doctor reiterated and reinforced all of this on [date], when the PSNI rang him to say that they did not consider any further action required. He was told that it would be looked into further.\n\nHowever, when the MPS contacted the PSNI on the morning of [date], these concerns were not relayed",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0391",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0391 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/owen-hinds-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "1. There is no specialist service commissioned to provide ASD patients with long-term dietetic support for ARFID symptoms, despite the increasing prevalence of ARFID diagnosis.\n\nAt the time of the inquest, I was informed that [name] did not meet the criteria for support from any of the dietetic services.\n\nThe Nottingham City Autism Service (NCAS) went above and beyond their remit in co-ordinating support from his GP. The service is commissioned to provide diagnostic and short-term post-diagnostic intervention, yet they worked with [name] (as they do with many other patients) for years in order to bridge the gap in service provision. However, they could not provide the sustained ARFID support tha",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0396",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0396 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/malcolm-dixon-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "The Court heard it was likely that an observation chart, designed to record regular observations, had been pre-populated by a staff member to show when observations were intended to be taken as opposed to recording when they actually took place.\nAdditionally, the Court heard that the automatic timings generated by the electronic care record system in use at the Priory could be overwritten manually, thus leading to inaccurate times being recorded in the records.\nThe following concerns arise from the above:\n\n1. Given the particular importance of documented observations being taken at specific intervals on mental health wards, it is a matter of concern that standardised observation charts (toge",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0398",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0398 (Berkshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joel-robinson-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "1. Consideration should be given to having a clear timeline for the setting up of the Suicide Prevention Group, in terms of not just collecting data, but also analysing it and putting new strategies in place. I am aware that work has begun on this, but in my view, consideration should be given to doing this more quickly, and certainly within a realistic but clear timeframe.\n\n2. Consideration should be given to identifying key risk factors, and how (in very practical terms) that information can be used to reduce suicide risk.\n\n3. Consideration should be given to regular review of individual soldiers, to screen their mental as well as physical health. It may be that that would be something whi",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0402",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0402 (Dorset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/felicity-clough-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "1. During the inquest evidence was heard that:\n\ni. There are different systems used by healthcare trusts across England and Wales for holding patients records and information. Each trust has their own system which other trusts do not have access to. This means that vital and important information recorded on one trust database may not be available to a different trust who is caring for a patient. This applies to both physical and mental healthcare trusts. The lack of access to this information could prove to be life threatening.\n\nii. At the time of her death [name] was under the care of Dorset Healthcare University NHS Foundation Trust (DHUFT) who provide mental health services across D",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0404",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0404 (London Inner North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/berenice-bell-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "(1) [REDACTED] is the single largest cause of death in the UK for people under 35.\n\n(2) Evidence was provided by the family that [name] had accessed various [REDACTED] that provide information and assist people to [REDACTED] [REDACTED] family and mental health professionals.\n\n(3) The family have discovered through a support group that other parents who have lost their children to [REDACTED] have also discovered, after the deaths of their children, that their own children were also accessing [REDACTED] before they died.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0406",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0406 (Blackpool and Fylde)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/marshall-metcalfe-and-jane-ireland-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "This report relates to two inquests. They were held jointly after I acceded to a request from the bereaved family that the inquests be conducted together.\n\nAs will have been noted from section 4 above, both [name] and his mother, [name], were known to mental health services. The concern I wish to raise emanated from [name]’s death. He had been admitted to a mental health facility in [date] and remained there until he was discharged on [date] to his mother’s home where he resided until his death on [date]. One month later, his mother [name] died at her home on [date].\n\nThe court heard that when [name] was in the mental health facility during what was his second adm",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0407",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0407 (Dorset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexander-tostevin-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "1. During the inquest evidence was heard that:\n\ni. The medical care provided to service personnel through the DCMH is not truly independent, in that personal medical information may be disclosed to Chain of Command where substantial public interest demands disclosure, particularly for the protection of the operational capability of the Unit and the safety of other Unit personnel. This is, of course, unlike mental health care provided in a civilian context. The evidence heard at the inquest was that this lack of independence risks service personnel minimising or under reporting mental health symptoms, including [REDACTED] thoughts, intent and plans, for fear this would be disclosed to the [name]",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0409",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0409 (Warwickshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-hammond-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "i. During the inquest there was evidence that Working with Risk (WWR) documentation was not completed on approximately the first nine contacts with [name]. The first contact was on [date] where 2 hours had been allocated for this task as well as the initial assessment and care plan – none of the written documents were completed. The WWR documents were also not completed (on subsequent contacts) on [date], [date], [date], [date], [date], [date], [date], [date] and [date]. The Trust was unable to give an explanation for these failures. As a result, the care plan for [name] was unsatisfactory.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0411",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0411 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anthony-fitzpatrick-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "(1) During the course of the evidence, it became apparent that the HCPs were not using objective and/or consistent criteria to assess the risk of [REDACTED], meaning that (a) the grade of risk assigned to AF was inconsistent and/or inaccurate and (b) no one else knew what was meant by the grade of risk recorded in the electronic custody record.\n(2) Further, none of the HCPs who gave evidence used the criteria described in the online training materials.\n(3) Despite being aware of this problem, there was no plan in place to address it.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0416",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0416 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rebecca-begg-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "• Failure to monitor compliance with care plans, and a lack of robust incident reviews – whilst welcome changes are planned with improved audit and monitoring, this is not yet fully implemented  \n• As yet untested ‘observation level’ support plans  \n• A lack of inclusion of support workers in regular meetings about clients – it is these staff working each day with clients, that can contribute to progress review, and if necessary to a change in the support plans and/or risk assessments  \n• No dedicated time for staff to read and digest care plans  \n• Lack of clarity regarding who can instruct for a room to be stripped following an incident of serious self-harm  \n• Lack of a system for formali",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0419",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0419 (Kent and Medway)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/terence-talbot-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "(1) Chief Executive of Kent & Medway Social Care Partnership Trust on concerns relating to issues that [name] had begun to exhibit symptoms of a depressive phase of his Bipolar Affective Disorder just prior to his discharge back to psychiatric hospital at the end of 11/2019. Issues relating to capacity to make specific decisions in relation to [name]’s care and treatment were not all subjected to formal Mental Capacity Act assessments when he was refusing medical interventions that were in his best interests in the clinical picture of an extremely rare and complex medical diagnosis that arose due to his reaction to prescribed medication to treat his mental disorder and eviden",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0421",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0421 (Milton Keynes)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hedley-robinson-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "I am concerned that the S.136 Mental Health Act assessment was conducted without full information held by CNWL or discussion with senior police officers and others who had been involved in the care of the deceased’s assailant. There needs to be an urgent review of the operation of S.136 procedures in Milton Keynes.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0423",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0423 (Worcestershire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/saul-thomas-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "(1) In the questionnaire which formed part of their conclusion, the jury found that an ACCT document should have been opened for [name] at HMP Birmingham at some point after 11.5.19, and that a failure so to do probably caused or contributed to his death. I heard evidence from a senior member of staff at the prison that as many as a third of all staff at HMP Birmingham still do not have up-to-date training relating both to [REDACTED] and to the ACCT process. I was also concerned to hear from one prison officer that he had had no ACCT training since 2014. Until such training is provided to all staff working at the prison, there remains a risk of similar deaths occurring in the future;\n\n(2",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0427",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0427 (London Inner South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-castley-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "The evidence suggests that his risks of recurrent impulsive self-harm in situations his ex-wife described as “when he is cornered” were not fully assessed as applying to the time after he was being sentenced and if they had been, a notification form might have been completed. Whether this was due to the policy requiring imminence of risk at the time of assessment or being erroneously interpreted so, or whether the projection of imminence arising in a future context was not fully considered, is not clear.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0429",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0429 (Yorkshire West Eastern)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gregory-barber-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "The BTP investigation identified a clear problem and recommended a mitigation measure to which there has been no meaningful response, or at all, from Network Rail within the terms of the specific request to so respond within 60 days of the incident.\n\nOn the evidence that I heard at the inquest, it would appear that the weakness identified by the British Transport Police remains as it was at the time of their investigation and I am concerned that access to the railway tracks is not sufficiently curtailed at the location identified, as recommended.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0430",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0430 (Manchester North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sameena-javed-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "(1) The court heard that incoming correspondence to the GP practice is dealt with by administrative staff who are responsible for deciding whether it should be placed before a GP. There is no written procedure or guidance in place at the GP practice which guides administrative staff on which correspondence needs to be placed before the GP before it is filed within the patient records. The concern is that there is no system in place to ensure that communication to the surgery which requires actions to be taken by the medical staff is brought to their attention.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0431",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0431 (Blackpool and Fylde)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-cooper-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "• [name] was known to have suffered with anorexia nervosa for many years and during that time her treatment had included a number of in-patient admissions at times when her extremely low weight became concerning. Neither [name] nor her father felt that these admissions were in fact helping her to improve.\n\n• [name] had for some time also received treatment from an eating disorder service. Her treatment had included supported eating whereby once per week a professional would sit with her whilst she ate a meal. She responded positively to this. Indeed, it is of note that when her father attended our court not long after her death, he commented that had [name] been able to have a professional w",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2021-0433",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2021-0433 (Manchester North)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nichola-lomax-prevention-of-future-deaths-report/",
-   "year": "2021",
-   "journal": null,
-   "preview": "1) Inadequate training of doctors and other medical professionals regarding eating disorders\n\nFor National / NCA / Royal College of Psychiatrists\n\nOver 30 members of the medical profession saw [name] during her three admissions to FGH in 2020. Of those, only one had knowledge of MARSIPAN and his understanding of MARSIPAN was extremely limited. This is not a question of lack of familiarity by professionals, it reflects a complete absence of any understanding that MARSIPAN exists and indeed how to implement it in respect of the emergency treatment of an anorexic patient.\n\nPrevious Regulation 28 reports suggest this remains an ongoing concern nationally and MARSIPAN is not being disseminated t",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0002",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0002 (Bedfordshire and Luton)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-emmerson-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. Confusion generated by the Department of Health Guide “Mental Health Act 1983 Code of Practice” (“The Code”).\n\nThe Mental Health Act 1983 is the relevant Act under which persons may be assessed or detained when they are suspected or diagnosed as having one of a number of mental disorders.\n\nSection 136 of the Mental Health Act 1983 is a power which allows police officers to remove a person who is in a place to which the public have access to a place of safety. Many mental health facilities have designated “section 136 suites” where the detained person can be taken for assessment. [name] was in a public place when his psychiatric needs assessed by police were such that he needed to be taken ",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0005",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0005 (Lancashire with Blackburn and Darwen)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/maziellie-mackenzie-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "Expert evidence was heard (and accepted) at inquest that there was no written policy/document in place by the Trust which set out:\n\n(1) The circumstances in which group leave from the Cove (and other tier 4 units) is granted and who is responsible for the granting of such leave.\n\n(2) That a mandatory risk assessment is required and setting out a list of factors/criteria that must be considered before any group leave is granted.\n\n(3) Setting out the staff to patient ratios for any group leave and identifying the criteria to be considered.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0009",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0009 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jan-goodliffe-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "That the clinicians who attended to assess [name] were not medically qualified, they were social workers. They were presented with evidence around a serious attempt by [name] to take his own life that he had to be cut down by a family member. [REDACTED] gave all this information at the assessment along with the recent reintroduction of the bipolar medication, and the facts of the previous reintroduction when starting his medication and the time taken for this medication to start to work. As they were unqualified medical practitioners, there were missed opportunities to seek qualified medical advice around the interactions of the medication and whether as a result of this contribu",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0014",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0014 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/terance-radford-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. The national Home Detention Curfew Policy Framework permits the release of eligible prisoners directly from the prison's segregation unit, in circumstances where the prisoner has been placed in the segregation unit because the elevated risk of harm they pose to staff and other prisoners cannot be safely managed within the general prison population.\n\nThe public may rightly be concerned that prisoners deemed ‘too risky’ to reside within the general prison population; with its strict curfews and regime, use of locked cells, and trained prison personnel with protective gear, can still be released early from their sentence under the terms of the policy.\n\n2. The national Home Detention Curfew P",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0015",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0015 (Bedfordshire and Luton)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-wilden-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "Transition arrangements within ELFT for individuals with high functioning autism were inadequate when [name] turned 18 and, as a result, he was not transferred to the appropriate adult mental health team for continued treatment and to enable provision of an appropriate adult social care package, including suitable accommodation for him. Whilst I understand that changes have been made within ELFT in order to address this gap in services, I am concerned that these may still not be sufficient. Furthermore, I am concerned that this gap in services may also exist on a national level.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0016",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0016 (Nottinghamshire and Nottingham)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-whitehead-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. Unclear dose/type of sedation medication given, possible excess dose given, poor documentation  \n2. Delayed recognition of [name]’s declining condition  \n3. No medical clerking from admission until her collapse  \n4. No Consultant involvement after admission  \n5. Inability to reach Duty Doctor for deteriorating patient  \n6. Delay in calling paramedics  \n7. Delay in paramedics gaining access to the ward\n\nMany of these issues have been the subject of scrutiny in at least two previous inquests, that have followed deaths on inpatient wards of the Trust. I have received reassurance during these hearings that the issues have been addressed, but this case illustrates that they clearly rema",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0020",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0020 (Kent and Medway)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/idris-habib-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "(1) Medication from the previous occupant of cell B1-18 was found in the cell following the death of [name]\n\n(2) There was a disconnect between HMP Swaleside's local policy and the Prison Officer Entry Level Training in respect of roll checks\n\n(3) That measures put in place following [name]'s death to ensure welfare checks are conducted are not overlooked and are documented as having taken place",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0023",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0023 (Manchester City)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/finnian-kitson-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "The option for applicants to disclose a mental health illness should be considered separate to them confirming whether they have any ‘disability’ or ‘special needs’. It is likely that the majority of applicants will consider evidence of a disability or special needs to refer to physical illness, not mental health illness. Moreover, those who suffer from mental health illness (irrespective of its severity) will often not consider themselves to have a ‘disability’.\n\nOmitting to refer specifically (and explicitly) to mental health on the form could, in my judgement, discourage applicants from disclosing information about their mental health diagnosis, and thus provide them with support at the p",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0029",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0029 (East Sussex)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jack-taylor-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. s.18 Mental Health Act 1983 powers & Mill View Hospital.\n\nDuring the inquest Mill View Hospital accepted that it was their responsibility to secure the return of a patient who was detained under s.3 of the Mental Health Act 1983 and who had absconded. However I heard that they were often not able to do so without the support of the police.\n\nThe evidence I heard was that the Psychiatric Intensive Care Unit (PICU), known as the Pavilion Ward, rarely had sufficient staff resources to allow them to send the required minimum of 2 staff members to try and negotiate a return of an absconding patient.\n\nI also heard that, if the Hospital considered that the patient would be unwilling to return, it",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0030",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0030 (London West)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ketheeswaren-kunarathnam-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "During the inquest it became apparent that a certain number of prisoners in HMP Wormwood Scrubs were detained for deportation reasons after the conclusion of their prison sentence. There seemed to be a marked disparity between the information and advice available to a detained prisoner, compared with a free individual or one in a deportation centre. There was a paucity of available information and the letters sent out by the Home Office were written in legal English with no offer of translation or “plain English” assistance. Individuals in the community could access the internet, law centres, citizens advice or any other sources of assistance that were not available to detained prisoners due",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0031",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0031 (Surrey)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oskar-nash-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "A. Surrey and Borders Partnership NHS Foundation Trust\nConcern 1\nThe evidence at the inquest revealed that the staff responsible for the triage of referrals to child mental health services had insufficient understanding of Autism, its links to co-morbid mental health conditions, self-harm and suicidal ideation, and how to communicate with an autistic child. I have been told that the triaging process is now undertaken by an “Access and Advice Team” but I am concerned that there continues to be no requirement for the staff in that Team to undertake relevant Autism training on a mandatory basis.\nConcern 2\nThe evidence at the inquest revealed that, despite a series of referrals to child mental h",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0033",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0033 (Dorset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carol-cole-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. During the inquest evidence was heard that:\n\ni. Following attendances upon [name] by officers from Dorset Police in the days and weeks leading up to her death, two Public Protection Notice (PPN) were submitted to the Multi Agency Safeguarding Hub (MASH) within Dorset Police. The first of these PPNs raised concerns about [name]’s mental health.\n\nii. When a PPN is received by the team within MASH, they forward the PPN onto the relevant agencies, or people, who can provide support to the individual, or take action. One of those to whom this can be shared is the person’s General Practitioner (GP).\n\niii. In Dorset there are 2 Local Authorities that cover the County, BCP Council and Dorset Co",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0036",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0036 (London Inner South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/2022-0036-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. On [date] the deceased telephoned his [REDACTED] GP who prescribed him Zopiclone, Venlafaxine and Propranolol.\n\n2. On [date] the deceased saw Dr A. Dr A decided to change his medication and prescribed him Duloxetine and Zolpidem.\n\n3. On [date] the deceased saw Dr A again. The Zolpidem was swapped to Nitrazepam, a more potent sedative, as the deceased had said that after 2 weeks he had not found the Zolpidem to be effective. Expert evidence adduced at the inquest from [REDACTED] was to the effect that the deceased’s presentation at this point should have triggered a further inquiry into his psychiatric history. [REDACTED] said that he would have contacted the d",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0037",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0037 (South Wales Central)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-gilbert-jones-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "(1) When the initial 999 call was placed by the deceased’s father at 22.05 on 28.10.20, it was accepted that he explicitly indicated to the Call Handler that the deceased had taken an overdose of, inter alia, [REDACTED] tablets.\nBased upon that, and answers to other questions posed by the call handler, the call handler selected a protocol which did not appear to require this crucial piece of information to be either recorded within it, or to form part of the material which led to the categorisation of the call for the purposes of determining the appropriate response. In short, it led to a categorisation which could only loosely provide a response (based upon the level of demand that evening)",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0038",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0038 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joy-burgess-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. The Court heard evidence that the mental health ward environment could be ‘chaotic’ (in the words of one Consultant Psychiatrist) and that resources and demands on inpatient beds were such that staff were not always able to care for patients in a suitable environment. It is a matter of concern that mental health patients are, on occasion, cared for in an environment which is very obviously not conducive to recovery.\n\n2. The Court heard that patients continue to experience lengthy waits if referred for psychological therapies, both locally and nationally. In the Tameside area, the current average wait was thought to be around one year from referral.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0039",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0039 (Essex and Thurrock)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/benjamin-stroud-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "That in all cases must go before the MDT, the evidence in this inquest made it clear that had [name]’s case been discussed at an MDT then more help would have been made available to him, that he would have been seen by a psychiatrist and may have prevented his death.\n\nOn the evidence from EPUT and the PSIIR it was clear that the Care Coordinator makes the decisions as to whether to refer a case to the MDT. In this case, no entries were made around the rationale for non-referral and no explanation was provided at the inquest. This is not the first time this issue has arisen at an inquest and the reliance on a Care Coordinator to make a clinical decision and no written explanation provided ",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0042",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0042 (Norfolk)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sheila-steggles-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "Irrespective of the reason for a person’s mobility reducing, if it does so and this is a known risk factor then notice must be taken of it and appropriate steps taken.\n\nMedical staff should follow the Trust’s protocols and perform and document a VTE risk assessment when the reduction in mobility is reduced (from their baseline) even if it is not known if/ how long the reduction will continue.\n\nAll staff should raise concerns and if they have specific ones, document what these are in the clinical notes. Clinical notes should contain more detail about the patient since they are what is relied upon (with a verbal handover) to inform staff on later shifts.\n\nIf a patient is to be reviewed then a ",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0044",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0044 (Manchester South)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-mcmanus-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "[name] McManus had complex mental health and social care needs. He was in contact with a significant number of agencies, many of which focused on the risk that [name] posed to others. However, the evidence before me, particularly that of the Salford Safeguarding Board, indicates that no one saw [name] as the vulnerable adult he was and addressed how his own complex needs were to be met, either through a Care Act assessment or any other means.\n\n[REDACTED], on behalf of the Safeguarding Board who conducted a Safeguarding Adult Review, told the inquest that there was no one person or agency co-ordinating his support and care, meaning that [name] did not have a single point of contact to hel",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0094",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0094 (Blackpool and Fylde)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/natalie-turner-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. The first issue I raise with Parliamentary Under Secretary of State (Minister for Patient Safety and Primary Care), Department of Health & Social Care.\n\n• The inquest received some helpful evidence from a GP, Dr [REDACTED], of the Ash Tree House Surgery, Kirkham. In court, I acknowledged the response of that surgery to [name]’s death which I have found to be thorough, open and constructive, and a genuine attempt to minimise the prospect of a recurrence in the future. Dr [REDACTED] explained that notwithstanding her considerable experience as a GP, General Practitioners do not receive specific guidance in relation to eating disorders, which are often very complex in nature.\n\n• It seemed t",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0095",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0095 (Warwickshire)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/warwickshire-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "i. I am concerned that the failure to appoint a Care Co-ordinator may have contributed to [REDACTED] death.\n\nii. I am concerned that there remain significant staffing shortages in the North [name] area. I heard evidence that staffing was 65% below recommended levels as of 3/2022.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0096",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0096 (Manchester City)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/yvonne-eaves-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. There was a lack of appropriate safeguarding review, senior clinical oversight as well as necessary MDT meetings and actions to be completed.\n2. It did not appear that all permanent or locum clinical and nursing staff trust wide were aware of the VTE policy and how it should be implemented including initial assessments and reassessments of the risks as well as consequent medical management.\n3. There was no regular audit of compliance with the VTE policy.\n4. There was no training programme to ensure familiarity and compliance.",
-   "harvested": "2026-12-23"
-  },
-  {
-   "id": "pfd-2022-0102",
-   "source": "pfd",
-   "title": "Prevention of Future Deaths report 2022-0102 (Dorset)",
-   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ryan-merna-prevention-of-future-deaths-report/",
-   "year": "2022",
-   "journal": null,
-   "preview": "1. During the inquest evidence was heard that:\n\ni. The members of the Dorset Forensic Team did not probe as to where the perpetrator was sleeping.\n\nii. The disclosure made by the perpetrator that he was in possession of a knife was not probed further by the Social Worker.\n\niii. The disclosure made by the perpetrator that he was in possession of a knife was not recorded contemporaneously in the perpetrator’s records.\n\niv. The disclosure made by the perpetrator that he was in possession of a knife was not raised during a Care Programme Meeting held the day following the disclosure.\n\n2. I have concerns with regard to the following: The Trust Clinical Risk Policy should make reference to the fac",
    "harvested": "2026-12-23"
   },
   {
