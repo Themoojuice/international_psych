@@ -32,20 +32,32 @@ alone, and never edit `content/items/` from this task.
 
 ## Loop
 
-Work through the queue up to **100 records** or until it is empty. `show.py` serves topic-library
-papers first, then newest harvest first.
+**Read coroner (PFD) reports only.** Dr Brendan chose on 2026-12-23 to finish these and to stop the
+bulk reading of papers, so leave everything in `queue/lit/` alone. Work through up to **100 reports**
+or until none are left. If there are none, stop there and say so in one line.
 
-1. `python3 scripts/pipeline/show.py --pipe pipe/ --n 8 --skip <ids already in tonight's file>`
+0. `python3 scripts/pipeline/patterns.py --codebook` lists the failure patterns used below.
+1. `python3 scripts/pipeline/show.py --pipe pipe/ --source pfd --n 8 --skip <ids already in tonight's file>`
 2. For each record decide and, if kept, extract (rules below).
 3. Append the decisions to `pipe/extractions/<YYYY-MM-DD>-<HHMM>.json` (one file per session,
    a JSON list). Use today's date in Australia/Brisbane.
 4. Every ~25 records: `python3 scripts/pipeline/stage.py --pipe pipe/`, then commit and push
    `pipe/` to `pipeline-data` (see Publish). Partial progress must survive if you run out of time.
 
+## Failure patterns: tag every report, kept or dropped
+
+Every PFD decision, **including the ones you drop**, carries `"patterns": [...]`: 0 to 3 ids from the
+codebook that the coroner's concerns actually show. A report dropped as a near-duplicate is still
+evidence that a failure recurs, and these tags are the only record of that. Tag from the report text,
+not from your reason line. Use `[]` for prison-only, police-only and similar reports. Never stretch a
+definition to fit. If a mental health failure recurs and no id covers it, use `[]` and describe
+it in `"new_pattern": "one line"`.
+
 ## Decision format
 
 ```json
-{"id": "pfd-2026-0371", "keep": false, "reason": "Purely ambulance response times; no mental health lesson"}
+{"id": "pfd-2026-0371", "keep": false, "reason": "Purely ambulance response times; no mental health lesson", "patterns": []}
+{"id": "pfd-2021-0123", "keep": false, "reason": "Same lesson as an existing item", "patterns": ["family-not-heard", "thin-discharge"]}
 {"id": "lit-41234567", "keep": true, "reason": "...",
  "type": "pearl",                      // pitfall | pearl | practice-point
  "title": "Under 15 words, phrased as the action",

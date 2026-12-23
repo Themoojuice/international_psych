@@ -26,7 +26,7 @@ import json
 import shutil
 from pathlib import Path
 
-from common import COUNTRIES, THEMES, deidentify, leaks, quote_ok, read_json, write_json
+from common import COUNTRIES, THEMES, deidentify, leaks, quote_ok, read_json, slug_names, write_json
 
 TYPES = {"pitfall", "pearl", "practice-point"}
 MIN_SCORE = 13          # sum of the four 1-5 scores; below this an item is logged, not staged
@@ -123,12 +123,18 @@ def main() -> int:
                 continue
             counts["kept"] += 1
             names = rec.get("names", [])
+            pfd = rec["source"] == "pfd"
+            scrub_names = names + [n for n in slug_names(rec["url"]) if n not in names]
+
+            def scrub(t):  # papers carry no patient names, and author or model names are wanted
+                return deidentify(t.strip(), scrub_names) if pfd else t.strip()
+
             points = []
             for p in d.get("points", []) or []:
                 counts["quotes"] += 1
                 if quote_ok(p.get("quote", ""), rec["text"]):
-                    points.append({"point": deidentify(p.get("point", "").strip(), names),
-                                   "quote": deidentify(p["quote"].strip(), names)})
+                    points.append({"point": scrub(p.get("point", "")),
+                                   "quote": scrub(p["quote"])})
                 else:
                     counts["quotes_failed"] += 1
             if not points:
@@ -167,8 +173,8 @@ def main() -> int:
                 "id": rid,
                 "source": rec["source"],
                 "type": typ,
-                "title": d["title"].strip(),
-                "lesson": d["lesson"].strip(),
+                "title": scrub(d["title"]),
+                "lesson": scrub(d["lesson"]),
                 "setting": (d.get("setting") or "").strip(),
                 "countries": countries,
                 "country_text": (d.get("country_text") or "").strip(),
@@ -177,7 +183,7 @@ def main() -> int:
                 {"rct", "meta", "registry", "evaluation", "guideline", "qualitative", "practice", "heuristic"}
                 else ("evaluation"),
                 "points": points[:4],
-                "qld": (d.get("qld_transferability") or "").strip(),
+                "qld": scrub(d.get("qld_transferability") or ""),
                 "scores": scores_clean,
                 "corroborating": [],
                 "cluster": (d.get("cluster") or "").strip().lower()[:60],
@@ -227,7 +233,8 @@ def main() -> int:
         r = read_json(p, {})
         queue.append({"id": r.get("id"), "source": r.get("source"), "title": r.get("title"),
                       "url": r.get("url"), "year": r.get("year"), "journal": r.get("journal"),
-                      "preview": r.get("preview"), "harvested": r.get("harvested")})
+                      "preview": deidentify(r.get("preview") or "", (r.get("names") or []) + slug_names(r.get("url")))
+                      if r.get("source") == "pfd" else r.get("preview"), "harvested": r.get("harvested")})
     harvested = {s: len((pipe / "state" / f"harvested-{s}.txt").read_text().split())
                  if (pipe / "state" / f"harvested-{s}.txt").exists() else 0 for s in ("pfd", "lit")}
     write_json(pipe / "review" / "data.json", {

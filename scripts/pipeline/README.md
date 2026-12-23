@@ -4,8 +4,8 @@ No paid API. Two halves:
 
 1. **Harvest** (`.github/workflows/nightly-harvest.yml`, 00:17 Brisbane, GitHub Actions, free):
    `harvest.py` queues new UK coroner Prevention of Future Deaths reports (PFD Toolkit dataset,
-   mental-health themed) and Europe PMC quality-improvement / service-evaluation papers in mental
-   health, newest first, on the `pipeline-data` branch.
+   mental-health themed), newest first, on the `pipeline-data` branch. Europe PMC papers are
+   off by default since 2026-12-23; set the `lit` and `topics` inputs on a manual run to queue some.
 2. **Curate** (scheduled Claude session, ~02:30 Brisbane, covered by the Claude subscription):
    follows `NIGHTLY_TASK.md`, reads the queue with `show.py`, writes keep/drop decisions and
    extractions with verbatim quotes, runs `stage.py`, pushes `pipeline-data`, redeploys Pages.
@@ -22,6 +22,11 @@ into `pipeline-data:decisions.json`, included candidates are copied to `content/
 on main, pipeline items later excluded are removed, Pages redeploys, and the issue is closed.
 Excluded items stay in the curated set so new sources of the same lesson merge into them
 instead of coming back. To re-run one: dispatch the workflow with the issue number.
+
+**Failure patterns.** `content/patterns/*.md` holds the wording of each recurring failure and
+`content/patterns/reports.json` which reports show it. Curation runs tag every PFD report with
+pattern ids; `patterns.py --pipe pipe/` merges the tags, re-checks every quote and rewrites the JSON.
+Then run `scripts/build.py`.
 
 `pipeline-data` layout: `queue/<src>/` pending, `done/<src>/` decided, `state/` harvested ids,
 `extractions/` decisions per session, `decisions.json` reviewer include/exclude, `review/data.json`, `candidates/`.

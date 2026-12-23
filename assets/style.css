@@ -244,8 +244,21 @@ a.xref:hover { background: var(--accent); color: var(--accent-ink); }
 .country-list a:hover { border-color: var(--accent); }
 .country-list .n { margin-left: auto; color: var(--muted); font-size: 12.5px; }
 
+/* ---------- failure patterns ---------- */
+.pattern-body { font-family: var(--serif); font-size: 17px; line-height: 1.6; margin: 0 0 12px; }
+.pattern-check { background: var(--pf-soft); border-radius: 10px; padding: 11px 14px; font-size: 15.5px; line-height: 1.5; }
+.pattern-check b { display: block; font-size: 12.5px; color: var(--pf); margin-bottom: 2px; }
+.pattern details { margin-top: 12px; font-size: 14.5px; }
+.pattern summary { cursor: pointer; color: var(--muted); }
+.pattern blockquote { margin: 10px 0; font-family: var(--serif); font-size: 16px; line-height: 1.55; }
+.pattern blockquote a { font: 13px var(--sans); white-space: nowrap; }
+.pattern-reports { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.pattern-teaser { display: block; color: var(--ink); text-decoration: none; }
+.pattern-teaser:hover { border-color: var(--accent); }
+.pattern-teaser h3 { margin-bottom: 12px; }
+
 /* ---------- phrasebook ---------- */
-.pb-group { margin-top: 36px; }
+.pb-group { margin-top: 36px; scroll-margin-top: 110px; }
 .pb-entry { max-width: 920px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 14px; scroll-margin-top: 120px; }
 .pb-entry h3 { margin: 4px 0 6px; font-size: 20px; }
 .pb-entry .strategy { font-family: var(--serif); color: var(--muted); font-size: 16px; margin: 0 0 12px; }

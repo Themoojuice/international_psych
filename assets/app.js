@@ -204,6 +204,7 @@
     const top = D.items.filter((i) => i.top10).sort((a, b) => a.top10 - b.top10).slice(0, 4);
     const pick = D.playbook[Math.floor(Math.random() * D.playbook.length)];
     const ph = pick.phrases[0];
+    const fp = D.patterns.list[Math.floor(Math.random() * D.patterns.list.length)];
     main.innerHTML = `
       <section class="hero">
         <div>
@@ -244,6 +245,13 @@
 
       <div class="section-head"><h2>From the Top 10</h2><a href="#/top10">See all ten →</a></div>
       <div class="grid">${top.map(card).join("")}</div>
+
+      <div class="section-head"><h2>How care fails, over and over</h2><a href="#/patterns">All ${D.patterns.list.length} failure patterns →</a></div>
+      <a class="pb-entry pattern pattern-teaser" href="#/patterns/${fp.id}">
+        <div class="tile-meta">Seen in at least ${fp.reports.length} coroner reports</div>
+        <h3>${esc(fp.title)}</h3>
+        <div class="pattern-check"><b>Check this on your ward</b>${esc(fp.check)}</div>
+      </a>
 
       <div class="section-head"><h2>A line worth stealing</h2><a href="#/phrasebook">Open the phrasebook →</a></div>
       <div class="pb-entry">
@@ -422,6 +430,36 @@
     if (focusId) requestAnimationFrame(() => document.getElementById(focusId)?.scrollIntoView());
   }
 
+  function viewPatterns(focusId) {
+    setNav("patterns");
+    const P = D.patterns;
+    const groups = [...new Set(P.list.map((p) => p.group))];
+    const span = P.from === P.to ? P.from : `${P.from} to ${P.to}`;
+    const reportUrl = Object.fromEntries(P.list.flatMap((p) => p.reports.map((r) => [r.id, r.url])));
+    const quoted = (q) => `${/^[A-Z]/.test(q) ? "" : "…"}${esc(q)}${/[.?!]$/.test(q) ? "" : "…"}`;
+    main.innerHTML = `<div class="eyebrow">Failure patterns</div><h1>How care fails, over and over</h1>
+      <p class="lede">${P.list.length} ways things went wrong, drawn from ${P.read} mental health related reports written by coroners in England and Wales (${span}). Each one ends with something to check on your own ward or team.</p>
+      <p class="callout verify">These show <b>how</b> services fail, not how often. A coroner writes only when they see a risk of future deaths, there is no count of care that went well, and it is one health system. Report counts are a minimum: Claude tagged each report from its own reading notes, and nobody has checked the tags. ${P.read - P.matched} of the ${P.read} reports are not tagged to any pattern here; many of those concern prisons, police, housing or ambulances.</p>
+      <div class="chip-cloud">${groups.map((g, i) => `<a class="chip" href="#/patterns" data-jump="fp${i}">${esc(g)} <span class="n">${P.list.filter((p) => p.group === g).length}</span></a>`).join("")}</div>
+      ${groups.map((g, gi) => `<section class="pb-group" id="fp${gi}"><h2>${esc(g)}</h2>
+        ${P.list.filter((p) => p.group === g).map((p) => `<article class="pb-entry pattern" id="${p.id}">
+          <div class="tile-meta">Seen in at least ${p.reports.length} reports</div>
+          <h3>${esc(p.title)}</h3>
+          <p class="pattern-body">${esc(p.body)}</p>
+          <div class="pattern-check"><b>Check this on your ward</b>${esc(p.check)}</div>
+          <details><summary>In the coroners' words, and the reports</summary>
+            ${p.quotes.map((q) => `<blockquote>${quoted(q.text)} <a href="${esc(reportUrl[q.report])}" target="_blank" rel="noopener">${q.report}</a></blockquote>`).join("")}
+            <div class="pattern-reports">${p.reports.map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${r.id}</a>`).join(" ")}</div>
+            ${p.reports.some((r) => r.item) ? `<div class="pb-links">Items on this site: ${p.reports.filter((r) => r.item).map((r) => `<a class="xref" href="#/item/${r.item}" title="${esc(byId[r.item]._title)}">${r.item}</a>`).join(" ")}</div>` : ""}
+          </details>
+        </article>`).join("")}</section>`).join("")}`;
+    main.onclick = (e) => {
+      const j = e.target.closest("[data-jump]");
+      if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ behavior: "smooth" }); }
+    };
+    if (focusId) requestAnimationFrame(() => document.getElementById(focusId)?.scrollIntoView());
+  }
+
   function viewLongList(group) {
     setNav(group);
     const list = D.longform.filter((l) => l.group === group).sort((a, b) => a.order - b.order);
@@ -554,6 +592,7 @@
       case "browse": return viewBrowse(qs);
       case "top10": return viewTop10();
       case "atlas": return viewAtlas();
+      case "patterns": return viewPatterns(parts[1]);
       case "phrasebook": return viewPhrasebook(parts[1]);
       case "deep-dives": return viewLongList("deep-dive");
       case "bedside": return viewLongList("bedside");
@@ -577,7 +616,7 @@
       const y = window.scrollY;
       renderPage(hash);
       if (samePage && hash.startsWith("#/browse")) window.scrollTo(0, y);
-      else if (!hash.startsWith("#/phrasebook/")) window.scrollTo(0, 0);
+      else if (!/^#\/(phrasebook|patterns)\//.test(hash)) window.scrollTo(0, 0);
       lastRendered = hash;
       bgRoute = hash;
     }

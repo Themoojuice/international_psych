@@ -20,6 +20,7 @@ To preview locally: `python3 -m http.server` in the repo root, then open <http:/
 | **Item view** | Slide-over panel with the full text, tags, related items, matching phrasebook entries, and edit/issue links. ← → step through the current result list. |
 | **Top 10** | The compendium's ranked core items with rationale. |
 | **Atlas** | Region cards (flagship exports, core lever, reality check) and a country index. |
+| **Failure patterns** | Recurring ways care failed in UK coroner reports, each with a check for your own ward, quotes and links to the reports. |
 | **Phrasebook** | The verbatim phrasing playbook, grouped by region, with copy buttons. |
 | **Deep dives / Bedside** | The long-form syntheses and chips 'n' tips, rendered with tables. |
 
