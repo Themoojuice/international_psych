@@ -133,6 +133,28 @@ def build():
             "order": int(meta.get("order", 0)), "body": body,
         })
 
+    # ---- failure patterns (coroner reports)
+    patterns = []
+    coded = json.loads((CONTENT / "patterns" / "reports.json").read_text(encoding="utf-8"))
+    item_ids = {i["id"] for i in items}
+    for p in sorted((CONTENT / "patterns").glob("*.md")):
+        meta, body = parse_file(p)
+        if meta.get("id") != p.stem or not all(meta.get(k) for k in ("title", "group", "order", "check")):
+            ERRORS.append(f"{p.name}: needs matching id, title, group, order and check")
+            continue
+        quotes = [{"text": q, "report": r} for q, r in re.findall(r"^> (.+)\n> `(\d{4}-\d{4})`$", body, re.M)]
+        patterns.append({
+            "id": meta["id"], "order": int(meta["order"]), "group": meta["group"], "title": meta["title"],
+            "check": meta["check"], "body": re.sub(r"^>.*\n?", "", body, flags=re.M).strip(), "quotes": quotes,
+            "reports": [{"id": r, "url": v["url"], **({"item": f"PFD-{r}"} if f"PFD-{r}" in item_ids else {})}
+                        for r, v in coded["reports"].items() if meta["id"] in v["patterns"]],
+        })
+    patterns.sort(key=lambda x: x["order"])
+    known = {x["id"] for x in patterns}
+    for r, v in coded["reports"].items():
+        for k in set(v["patterns"]) - known:
+            ERRORS.append(f"patterns/reports.json: {r} has unknown pattern {k!r}")
+
     # ---- relationships
     by_id = {i["id"]: i for i in items}
     for it in items:
@@ -214,6 +236,8 @@ def build():
         "playbook": playbook,
         "longform": longform,
         "atlas": atlas,
+        "patterns": {"read": coded["read"], "from": coded["from"], "to": coded["to"],
+                     "matched": len(coded["reports"]), "list": patterns},
     }
     return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
 

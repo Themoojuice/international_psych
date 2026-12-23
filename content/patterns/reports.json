@@ -1,0 +1,2028 @@
+{
+ "read": 639,
+ "from": "2023",
+ "to": "2026",
+ "reports": {
+  "2026-0387": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/miriam-roach-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2026-0384": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/karen-graham-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2026-0372": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-day-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "silence-as-discharge"
+   ]
+  },
+  "2026-0369": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/erika-francis-prevention-of-future-deaths-report/",
+   "patterns": [
+    "risk-to-others"
+   ]
+  },
+  "2026-0357": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rianna-poiana-lazarec-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2026-0348": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tia-birkitt-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced"
+   ]
+  },
+  "2026-0344": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alison-thomas-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2026-0341": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bernadetter-roasario-prevention-of-future-deaths-report/",
+   "patterns": [
+    "risk-to-others",
+    "thin-discharge"
+   ]
+  },
+  "2026-0308": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jake-read-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2026-0295": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-joyce-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2026-0290": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/katharine-corrigan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2026-0288": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/abbigail-smith-3-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2026-0287": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/abbigail-smith-2-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2026-0270": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-evans-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread",
+    "wrong-assessor"
+   ]
+  },
+  "2026-0268": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ollie-lee-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait",
+    "silence-as-discharge"
+   ]
+  },
+  "2026-0267": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/natalia-cestaro-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped",
+    "means-on-ward"
+   ]
+  },
+  "2026-0260": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/somtera-bibi-prevention-of-future-deaths-report/",
+   "patterns": [
+    "risk-to-others"
+   ]
+  },
+  "2026-0247": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-chapman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2026-0246": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sunny-eymond-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation",
+    "boundary-handover"
+   ]
+  },
+  "2026-0241": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kristian-allen-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default",
+    "ward-collapse"
+   ]
+  },
+  "2026-0237": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-cooper-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2026-0235": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/edward-muwanga-prevention-of-future-deaths-report/",
+   "patterns": [
+    "gone-missing"
+   ]
+  },
+  "2026-0233": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alice-dearden-prevention-of-future-deaths-report-3/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2026-0232": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alice-dearden-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2026-0231": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alice-dearden-prevention-of-future-deaths-report-1/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2026-0222": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-roomes-prevention-of-future-deaths-report/",
+   "patterns": [
+    "wrong-assessor"
+   ]
+  },
+  "2026-0221": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-stewart-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2026-0219": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lajos-mandrik-prevention-of-future-deaths-report/",
+   "patterns": [
+    "paper-observations"
+   ]
+  },
+  "2026-0216": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kiefer-fraser-phillips-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten",
+    "clozapine"
+   ]
+  },
+  "2026-0210": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-moore-prevention-of-future-deaths-report/",
+   "patterns": [
+    "silence-as-discharge"
+   ]
+  },
+  "2026-0208": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-whelan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced",
+    "unwatched-wait"
+   ]
+  },
+  "2026-0203": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barry-harmer-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "no-bed"
+   ]
+  },
+  "2026-0200": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-thornton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2026-0193": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hollie-loraine-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2026-0185": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/melanie-pinnell-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2026-0173": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jardine-williams-2-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2026-0169": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-day-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity"
+   ]
+  },
+  "2026-0165": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/delwyn-preece-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2026-0156": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-adams-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2026-0153": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wendy-eyles-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2026-0143": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tania-jarman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance"
+   ]
+  },
+  "2026-0138": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ruairi-stewart-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2026-0130": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louis-saunders-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2026-0129": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caroline-adeyelu-prevention-of-future-deaths-report/",
+   "patterns": [
+    "risk-to-others"
+   ]
+  },
+  "2026-0127": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-burns-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost",
+    "lethal-supply"
+   ]
+  },
+  "2026-0123": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-hughes-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced",
+    "no-bed"
+   ]
+  },
+  "2026-0111": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hilary-chapman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default",
+    "unbriefed-carers"
+   ]
+  },
+  "2026-0101": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/timothy-reading-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2026-0078": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/elise-sebastian-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2026-0072": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mansoor-zaman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "gone-missing"
+   ]
+  },
+  "2026-0070": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mia-lucas-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2026-0064": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/micheala-finch-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall",
+    "warning-unread"
+   ]
+  },
+  "2026-0061": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kallum-reed-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait"
+   ]
+  },
+  "2026-0058": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oliver-robinson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2026-0056": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ellame-ford-dunn-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2026-0052": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/simon-moss-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2026-0041": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/roger-leadbeater-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2026-0032": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shannon-lee-prevention-of-future-deaths-report/",
+   "patterns": [
+    "paper-observations"
+   ]
+  },
+  "2026-0030": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martin-bryant-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2026-0029": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/linda-fury-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall",
+    "leave-by-default"
+   ]
+  },
+  "2026-0028": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wayne-walton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2026-0023": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-vidler-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance"
+   ]
+  },
+  "2026-0020": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-taylor-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard"
+   ]
+  },
+  "2026-0013": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-pugh-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse",
+    "body-forgotten"
+   ]
+  },
+  "2026-0012": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-allcock-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation",
+    "not-our-patient",
+    "unwatched-wait"
+   ]
+  },
+  "2026-0011": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/warren-green-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped"
+   ]
+  },
+  "2026-0005": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohammed-choudhury-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0641": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wendy-eyles-prevention-of-future-death-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0638": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-white-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0630": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/valerie-gibson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2025-0615": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hannah-booth-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2025-0594": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/diana-grant-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard"
+   ]
+  },
+  "2025-0589": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lynsey-dearden-prevention-of-future-deaths-report/",
+   "patterns": [
+    "absent-clinician"
+   ]
+  },
+  "2025-0587": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-dodds-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost",
+    "boundary-handover"
+   ]
+  },
+  "2025-0584": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ethel-robertson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2025-0582": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/suzanne-ellerby-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2025-0571": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joanna-chamberlain-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall"
+   ]
+  },
+  "2025-0556": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-neville-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0553": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gunaratnam-kannan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity"
+   ]
+  },
+  "2025-0552": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-towle-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2025-0551": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/patricia-genders-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2025-0549": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evan-dandou-dambelle-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0542": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danielle-jones-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2025-0538": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caitlin-imber-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced",
+    "silence-as-discharge"
+   ]
+  },
+  "2025-0533": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ricky-monahan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2025-0522": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/naomi-aylott-prevention-of-future-deaths-report/",
+   "patterns": [
+    "silence-as-discharge",
+    "boundary-handover"
+   ]
+  },
+  "2025-0520": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-healey-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance",
+    "silence-as-discharge"
+   ]
+  },
+  "2025-0516": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tony-duncan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2025-0510": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jack-peatling-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2025-0509": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/abigail-jelley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2025-0507": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/2025-0507-prevention-of-future-deaths-report/",
+   "patterns": [
+    "paper-observations"
+   ]
+  },
+  "2025-0506": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jillian-steedman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2025-0505": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leo-barber-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2025-0500": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/derek-crowther-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2025-0479": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-smith-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2025-0477": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-bird-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0471": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christian-marsh-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2025-0470": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-chatterton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "clozapine"
+   ]
+  },
+  "2025-0466": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/charlotte-tetley-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2025-0455": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/victoria-taylor-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2025-0454": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-cochrane-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard"
+   ]
+  },
+  "2025-0436": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sidi-bojang-prevention-of-future-deaths-report/",
+   "patterns": [
+    "wrong-assessor",
+    "false-reassurance"
+   ]
+  },
+  "2025-0426": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacob-wooderson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0424": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/resmije-ahmetaj-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance",
+    "clozapine"
+   ]
+  },
+  "2025-0421": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chloe-barber-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2025-0417": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gareth-jackson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default",
+    "protection-dropped"
+   ]
+  },
+  "2025-0416": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tracey-ostler-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2025-0399": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/brian-ringrose-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity",
+    "ed-limbo"
+   ]
+  },
+  "2025-0375": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/samantha-young-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall"
+   ]
+  },
+  "2025-0373": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/isaac-ingle-gillis-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2025-0329": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-atkinson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2025-0322": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/susan-young-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "overdose-capacity",
+    "lethal-supply"
+   ]
+  },
+  "2025-0318": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-crane-2-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2025-0317": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-crane-1-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped",
+    "boundary-handover"
+   ]
+  },
+  "2025-0314": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/2025-0314-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation",
+    "referral-bounced"
+   ]
+  },
+  "2025-0313": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/patrick-viles-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2025-0297": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sally-burr-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means",
+    "means-on-ward"
+   ]
+  },
+  "2025-0278": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cain-donald-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2025-0262": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/callum-hargreaves-4-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall"
+   ]
+  },
+  "2025-0258": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-brown-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2025-0257": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/william-armstrong-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2025-0256": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kelly-walsh-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2025-0255": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chantelle-williams-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2025-0253": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-bass-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2025-0252": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/samuel-dickenson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2025-0250": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/julie-beasley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread",
+    "false-reassurance"
+   ]
+  },
+  "2025-0249": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ceara-thacker-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall"
+   ]
+  },
+  "2025-0248": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-bradley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2025-0247": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/george-fraser-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "silence-as-discharge",
+    "gone-missing"
+   ]
+  },
+  "2025-0240": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-smith-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "confidentiality-wall"
+   ]
+  },
+  "2025-0234": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-powell-prevention-of-future-deaths-report/",
+   "patterns": [
+    "silence-as-discharge",
+    "thin-discharge"
+   ]
+  },
+  "2025-0227": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/margaret-reece-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0225": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-reeves-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default",
+    "unbriefed-carers"
+   ]
+  },
+  "2025-0200": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-anne-potter-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default",
+    "unbriefed-carers"
+   ]
+  },
+  "2025-0187": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-weavers-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient",
+    "unwatched-wait"
+   ]
+  },
+  "2025-0185": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexi-susiluoto-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2025-0184": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-hamer-prevention-of-future-deaths-report/",
+   "patterns": [
+    "absent-clinician"
+   ]
+  },
+  "2025-0182": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ella-murray-prevention-of-future-deaths-report/",
+   "patterns": [
+    "risk-to-others"
+   ]
+  },
+  "2025-0181": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-smith-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait"
+   ]
+  },
+  "2025-0178": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/loraine-cheesman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity"
+   ]
+  },
+  "2025-0172": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-mcdonald-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2025-0161": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/claire-driver-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "silence-as-discharge"
+   ]
+  },
+  "2025-0156": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/imogen-nunn-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2025-0154": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/william-grieve-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2025-0153": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leanne-carroll-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation",
+    "referral-bounced"
+   ]
+  },
+  "2025-0150": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sheridan-pickett-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2025-0144": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-turner-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread",
+    "false-reassurance"
+   ]
+  },
+  "2025-0139": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rhiannon-williams-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2025-0127": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jean-pike-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2025-0124": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/henok-gebrsslasie-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2025-0123": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-worrell-prevention-of-future-deaths-report/",
+   "patterns": [
+    "clozapine"
+   ]
+  },
+  "2025-0119": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-lynch-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unbriefed-carers"
+   ]
+  },
+  "2025-0105": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-padley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2025-0104": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-dunne-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2025-0098": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/zahra-mohamed-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default",
+    "gone-missing"
+   ]
+  },
+  "2025-0097": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hayley-beavington-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2025-0089": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-bennett-prevention-of-future-deaths-report/",
+   "patterns": [
+    "wrong-assessor"
+   ]
+  },
+  "2025-0070": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sapphire-bernard-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped",
+    "ed-limbo"
+   ]
+  },
+  "2025-0069": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/william-northcott-prevention-of-future-deaths-report/",
+   "patterns": [
+    "clozapine"
+   ]
+  },
+  "2025-0058": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/huw-erasmus-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2025-0054": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-hall-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced"
+   ]
+  },
+  "2025-0052": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexander-channing-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2025-0027": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tammy-milward-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance",
+    "silence-as-discharge"
+   ]
+  },
+  "2025-0017": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/eden-street-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "unwatched-wait"
+   ]
+  },
+  "2025-0015": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-anthony-summersett-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo",
+    "gone-missing"
+   ]
+  },
+  "2025-0010": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-heaver-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription",
+    "no-bed"
+   ]
+  },
+  "2025-0006": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexandra-roberts-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2025-0004": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/morgan-betchley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2024-0699": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oliver-winson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait"
+   ]
+  },
+  "2024-0691": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/timothy-de-boos-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0690": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-sheldrick-2-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0673": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-ford-prevention-of-future-deaths-report/",
+   "patterns": [
+    "wrong-assessor",
+    "referral-bounced"
+   ]
+  },
+  "2024-0664": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniela-pani-prevention-of-future-deaths-report/",
+   "patterns": [
+    "silence-as-discharge",
+    "thin-discharge"
+   ]
+  },
+  "2024-0651": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-butcher-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2024-0650": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicolette-mccarthy-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2024-0649": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-bray-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2024-0646": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-sanders-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2024-0645": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jaipreet-panesar-prevention-of-future-deaths-report/",
+   "patterns": [
+    "absent-clinician",
+    "thin-discharge"
+   ]
+  },
+  "2024-0641": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kevin-ince-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity",
+    "body-forgotten"
+   ]
+  },
+  "2024-0636": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/erin-tillsley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2024-0635": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/yemisi-cielto-opaleye-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2024-0620": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/imogen-heap-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2024-0610": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jamie-harding-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2024-0606": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jagjeet-singh-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0597": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-hope-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2024-0588": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/malcolm-taylor-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0582": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kashim-ali-prevention-of-future-deaths-report/",
+   "patterns": [
+    "paper-observations",
+    "body-forgotten"
+   ]
+  },
+  "2024-0572": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aran-bradbury-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity"
+   ]
+  },
+  "2024-0559": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leslie-swindells-prevention-of-future-deaths-report/",
+   "patterns": [
+    "wrong-assessor"
+   ]
+  },
+  "2024-0549": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-dulling-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "contact-lost"
+   ]
+  },
+  "2024-0544": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bethany-langton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2024-0543": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/locket-williams-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance"
+   ]
+  },
+  "2024-0539": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/florence-stewart-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2024-0532": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bryan-and-mary-andrews-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation",
+    "not-our-patient"
+   ]
+  },
+  "2024-0515": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/maria-kelly-prevention-of-future-deaths-report/",
+   "patterns": [
+    "silence-as-discharge"
+   ]
+  },
+  "2024-0514": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/charne-petit-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0499": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-power-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient",
+    "thin-discharge"
+   ]
+  },
+  "2024-0493": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carol-guest-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2024-0484": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-richardson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default",
+    "means-on-ward"
+   ]
+  },
+  "2024-0467": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/elise-walsh-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2024-0459": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/juliette-sewell-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait"
+   ]
+  },
+  "2024-0456": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-gale-prevention-of-future-deaths-report/",
+   "patterns": [
+    "leave-by-default"
+   ]
+  },
+  "2024-0448": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martyn-stringer-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0444": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nimo-osman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2024-0443": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-thompson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2024-0441": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nuliyati-businje-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2024-0439": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/benjamin-sulzbacher-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2024-0434": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sailor-court-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait"
+   ]
+  },
+  "2024-0427": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-wilson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2024-0422": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kieran-lavin-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed",
+    "unbriefed-carers"
+   ]
+  },
+  "2024-0420": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-lindsay-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2024-0418": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-purkis-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2024-0405": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danny-anderson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "silence-as-discharge",
+    "thin-discharge",
+    "boundary-handover"
+   ]
+  },
+  "2024-0386": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-elliott-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped"
+   ]
+  },
+  "2024-0383": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-roberts-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2024-0379": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mahamoud-ali-prevention-of-future-death-report/",
+   "patterns": [
+    "paper-observations"
+   ]
+  },
+  "2024-0377": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/judith-obholzer-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription",
+    "referral-bounced"
+   ]
+  },
+  "2024-0373": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/megan-davidson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity",
+    "unfamiliar-presentation"
+   ]
+  },
+  "2024-0367": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-naylor-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2024-0350": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/debra-bates-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2024-0341": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/isobel-stapleton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2024-0333": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-ann-ince-prevention-of-future-deaths-report/",
+   "patterns": [
+    "risk-to-others"
+   ]
+  },
+  "2024-0331": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-deeley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped"
+   ]
+  },
+  "2024-0324": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/harry-vass-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation",
+    "body-forgotten"
+   ]
+  },
+  "2024-0318": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-larsen-prevention-of-future-deaths-report/",
+   "patterns": [
+    "wrong-assessor"
+   ]
+  },
+  "2024-0315": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/juan-martin-prevention-of-future-deaths-report/",
+   "patterns": [
+    "gone-missing"
+   ]
+  },
+  "2024-0296": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tcherno-bari-prevention-of-future-deaths-report/",
+   "patterns": [
+    "gone-missing"
+   ]
+  },
+  "2024-0288": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/elizabeth-mccann-prevention-of-future-deaths-report/",
+   "patterns": [
+    "risk-to-others"
+   ]
+  },
+  "2024-0282": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-morris-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0273": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lily-jahany-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2024-0267": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sally-poynton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2024-0256": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ben-harrison-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2024-0254": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/brandon-turner-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait"
+   ]
+  },
+  "2024-0241": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evie-davies-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2024-0232": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohamed-ellaboudy-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "confidentiality-wall"
+   ]
+  },
+  "2024-0224": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicholas-harrison-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "referral-bounced"
+   ]
+  },
+  "2024-0223": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-shaw-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2024-0220": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rachel-edwards-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2024-0219": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ash-bannister-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped"
+   ]
+  },
+  "2024-0215": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emmanuel-ladapo-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard"
+   ]
+  },
+  "2024-0195": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/axel-price-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2024-0191": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cariss-stone-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward",
+    "ward-collapse"
+   ]
+  },
+  "2024-0190": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carole-mather-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity"
+   ]
+  },
+  "2024-0189": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-delaney-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2024-0188": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-templeton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2024-0184": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ellen-woolnough-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced"
+   ]
+  },
+  "2024-0174": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-siirak-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2024-0170": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-adams-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2024-0163": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-cobain-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2024-0155": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-harris-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0143": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tobias-mannering-jones-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unwatched-wait"
+   ]
+  },
+  "2024-0133": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-brown-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2024-0130": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-rayner-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0128": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/adrian-james-prevention-of-future-deaths-report/",
+   "patterns": [
+    "contact-lost"
+   ]
+  },
+  "2024-0123": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-keen-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unbriefed-carers"
+   ]
+  },
+  "2024-0118": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/meghan-chrismas-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2024-0117": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kenneth-baylis-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard"
+   ]
+  },
+  "2024-0101": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jamie-pilkington-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2024-0100": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barbara-woodman-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall"
+   ]
+  },
+  "2024-0098": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/severine-kelly-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2024-0091": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-curry-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2024-0084": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alfie-nicholls-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2024-0060": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paz-ogbe-millar-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2024-0059": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/georgia-dehaney-perkins-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply",
+    "unbriefed-carers"
+   ]
+  },
+  "2024-0051": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/philip-taylor-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2024-0047": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/guy-scotchford-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2024-0046": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shahzadi-khan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed",
+    "boundary-handover"
+   ]
+  },
+  "2024-0045": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicolas-gerasimidis-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0036": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rachel-mortimer-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard"
+   ]
+  },
+  "2024-0026": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/benjamin-hazelden-prevention-of-future-deaths-report/",
+   "patterns": [
+    "no-bed"
+   ]
+  },
+  "2024-0017": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tammy-watkins-prevention-of-future-deaths-report/",
+   "patterns": [
+    "means-on-ward"
+   ]
+  },
+  "2024-0014": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tom-sweeting-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "wrong-assessor"
+   ]
+  },
+  "2024-0012": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-mitchell-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2024-0010": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/adrian-gallagher-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2024-0005": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ryan-evans-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2024-0001": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/reece-nelson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "absent-clinician"
+   ]
+  },
+  "2023-0548": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/denise-porter-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2023-0540": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/morgan-rose-hart-prevention-of-future-deaths-report/",
+   "patterns": [
+    "paper-observations"
+   ]
+  },
+  "2023-0535": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-hitch-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2023-0534": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chloe-macdermott-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2023-0522": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-perrott-prevention-of-future-deaths-report/",
+   "patterns": [
+    "paper-observations"
+   ]
+  },
+  "2023-0521": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michael-hindes-prevention-of-future-deaths-report/",
+   "patterns": [
+    "confidentiality-wall"
+   ]
+  },
+  "2023-0517": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gareth-etchells-height-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2023-0516": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/charlene-roberts-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2023-0510": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/katharine-fox-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2023-0507": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kirsty-taylor-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2023-0493": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/donna-donnellan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2023-0474": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohammed-akram-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply",
+    "orphan-prescription"
+   ]
+  },
+  "2023-0470": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/teresa-chmielek-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced"
+   ]
+  },
+  "2023-0469": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/philip-malone-prevention-of-future-deaths-report/",
+   "patterns": [
+    "clozapine"
+   ]
+  },
+  "2023-0466": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lauren-bridges-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2023-0464": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-leigh-prevention-of-future-deaths-report/",
+   "patterns": [
+    "absent-clinician"
+   ]
+  },
+  "2023-0448": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/claire-homer-prevention-of-future-deaths-report/",
+   "patterns": [
+    "absent-clinician"
+   ]
+  },
+  "2023-0446": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/roger-stevenson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "thin-discharge"
+   ]
+  },
+  "2023-0445": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/igor-szalapski-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "unbriefed-carers"
+   ]
+  },
+  "2023-0441": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-allum-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2023-0438": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lauren-bridges-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2023-0436": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jack-farrington-prevention-of-future-deaths-report/",
+   "patterns": [
+    "protection-dropped"
+   ]
+  },
+  "2023-0433": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leya-adris-prevention-of-future-deaths-report/",
+   "patterns": [
+    "referral-bounced"
+   ]
+  },
+  "2023-0423": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-bowles-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2023-0409": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bronwen-morgan-prevention-of-future-deaths-report/",
+   "patterns": [
+    "online-means"
+   ]
+  },
+  "2023-0392": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-bayley-prevention-of-future-deaths-report/",
+   "patterns": [
+    "clozapine"
+   ]
+  },
+  "2023-0391": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gerard-murray-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard",
+    "leave-by-default"
+   ]
+  },
+  "2023-0384": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-hoare-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2023-0379": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kirandip-bharaj-prevention-of-future-deaths-report/",
+   "patterns": [
+    "unfamiliar-presentation"
+   ]
+  },
+  "2023-0371": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ronald-harris-prevention-of-future-deaths-report/",
+   "patterns": [
+    "family-not-heard"
+   ]
+  },
+  "2023-0370": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-whitehead-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2023-0368": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lilian-board-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2023-0365": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rowan-thompson-prevention-of-future-deaths-report/",
+   "patterns": [
+    "paper-observations"
+   ]
+  },
+  "2023-0363": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/scott-donoghue-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance"
+   ]
+  },
+  "2023-0350": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-houghton-prevention-of-future-deaths-report/",
+   "patterns": [
+    "false-reassurance"
+   ]
+  },
+  "2023-0346": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sebastian-daniels-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten",
+    "clozapine"
+   ]
+  },
+  "2023-0333": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-griffiths-prevention-of-future-deaths-report/",
+   "patterns": [
+    "boundary-handover"
+   ]
+  },
+  "2023-0328": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-kramer-prevention-of-future-deaths-report/",
+   "patterns": [
+    "lethal-supply"
+   ]
+  },
+  "2023-0315": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/donna-levy-prevention-of-future-deaths-report/",
+   "patterns": [
+    "overdose-capacity"
+   ]
+  },
+  "2023-0290": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/marie-zarins-prevention-of-future-deaths-report/",
+   "patterns": [
+    "orphan-prescription"
+   ]
+  },
+  "2023-0280": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/edward-rhodes-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  },
+  "2023-0275": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/johanne-blackwood-prevention-of-future-deaths-report-2/",
+   "patterns": [
+    "no-bed",
+    "unbriefed-carers"
+   ]
+  },
+  "2023-0273": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-vizard-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ward-collapse"
+   ]
+  },
+  "2023-0268": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kenneth-rippon-prevention-of-future-deaths-report/",
+   "patterns": [
+    "warning-unread"
+   ]
+  },
+  "2023-0266": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/corinne-haslam-prevention-of-future-deaths-report/",
+   "patterns": [
+    "body-forgotten"
+   ]
+  },
+  "2023-0244": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/peter-fleming-prevention-of-future-deaths-report/",
+   "patterns": [
+    "ed-limbo"
+   ]
+  },
+  "2023-0241": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohammed-hussain-prevention-of-future-deaths-report/",
+   "patterns": [
+    "clozapine"
+   ]
+  },
+  "2023-0231": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oleg-khala-prevention-of-future-deaths-report/",
+   "patterns": [
+    "wrong-assessor",
+    "no-bed"
+   ]
+  },
+  "2023-0221": {
+   "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kaye-mccoy-prevention-of-future-deaths-report/",
+   "patterns": [
+    "not-our-patient"
+   ]
+  }
+ }
+}

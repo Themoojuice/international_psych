@@ -10611,5 +10611,2287 @@
    "lever": "Lay grandmothers, village host care, collective sociotherapy, community shackle-release + home visits, relational/spiritual co-design",
    "realityCheck": "Street ARV cocktails (*nyaope*) & TB–ART toxicity mimic psychosis; un-followed *pasung* releases relapse; idioms can't be copy-pasted across borders."
   }
- ]
+ ],
+ "patterns": {
+  "read": 639,
+  "from": "2023",
+  "to": "2026",
+  "matched": 325,
+  "list": [
+   {
+    "id": "family-not-heard",
+    "order": 1,
+    "group": "Listening",
+    "title": "Family raised the alarm and nothing changed",
+    "check": "Pick the last three family calls in the notes. For each, can you see who acted, what changed, and that it happened the same day?",
+    "body": "Relatives rang to say the patient was getting worse. The call was logged, held for the next meeting, or outweighed by the patient saying they were fine. The information arrived. It just had no power to change the plan.",
+    "quotes": [
+     {
+      "text": "Family-provided information indicating heightened and escalating risk did not result in same-day escalation or urgent face-to-face clinical assessment.",
+      "report": "2026-0020"
+     },
+     {
+      "text": "no advice was provided on what options were available to them if they were concerned for their family member's safety",
+      "report": "2024-0036"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0203",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barry-harmer-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0020",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-taylor-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0594",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/diana-grant-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0594"
+     },
+     {
+      "id": "2025-0454",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-cochrane-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0247",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/george-fraser-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0161",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/claire-driver-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0017",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/eden-street-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0549",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-dulling-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0232",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohamed-ellaboudy-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0224",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicholas-harrison-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0215",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emmanuel-ladapo-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0117",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kenneth-baylis-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0036",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rachel-mortimer-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0014",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tom-sweeting-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0391",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gerard-murray-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0371",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ronald-harris-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "confidentiality-wall",
+    "order": 2,
+    "group": "Listening",
+    "title": "\"They don't want us to talk to you\" became \"we can't listen to you\"",
+    "check": "When a patient says \"don't talk to my family\", do your notes show why, whether it was revisited, and that the family were told they can still ring you?",
+    "body": "A refusal of consent stops you disclosing. It does not stop you listening, and it does not stop you asking the patient why. Again and again the refusal was recorded and the conversation ended there, with nobody telling the family they could still pass information in.",
+    "quotes": [
+     {
+      "text": "Absence of a clear route for family to report concerns, even where a patient does not wish confidential information to be given to their family.",
+      "report": "2024-0232"
+     },
+     {
+      "text": "instead it simply appeared to have been accepted by the clinicians without further enquiry.",
+      "report": "2025-0262"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0064",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/micheala-finch-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0029",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/linda-fury-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0571",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joanna-chamberlain-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0571"
+     },
+     {
+      "id": "2025-0375",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/samantha-young-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0262",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/callum-hargreaves-4-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0262"
+     },
+     {
+      "id": "2025-0249",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ceara-thacker-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0240",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-smith-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2024-0232",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohamed-ellaboudy-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0100",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barbara-woodman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0521",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michael-hindes-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "warning-unread",
+    "order": 3,
+    "group": "Listening",
+    "title": "The warning was already written down, and nobody read it",
+    "check": "Before your next assessment closes, open the triage note, the ambulance record and the referral itself. Does your formulation explain any mismatch with what the patient told you?",
+    "body": "The suicide plan was in the ED triage note. The history was in the ambulance record, the police referral, the questionnaire, or another team's tab. The assessor relied on what the patient said in the room, and the two versions were never compared.",
+    "quotes": [
+     {
+      "text": "the Accident and Emergency team’s triage notes included express reference to his specific suicide plan and attached the GP’s letter of referral.",
+      "report": "2025-0516"
+     },
+     {
+      "text": "The Trust staff relied on the summary of the incident, both at the triage stage and subsequently during the psychiatric reviews.",
+      "report": "2023-0548"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0270",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-evans-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0270"
+     },
+     {
+      "id": "2026-0064",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/micheala-finch-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0052",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/simon-moss-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0052"
+     },
+     {
+      "id": "2025-0516",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tony-duncan-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0516"
+     },
+     {
+      "id": "2025-0373",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/isaac-ingle-gillis-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0250",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/julie-beasley-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0250"
+     },
+     {
+      "id": "2025-0154",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/william-grieve-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0144",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-turner-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0467",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/elise-walsh-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0467"
+     },
+     {
+      "id": "2024-0341",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/isobel-stapleton-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0163",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-cobain-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0548",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/denise-porter-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0535",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-hitch-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0423",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-bowles-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0268",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kenneth-rippon-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "contact-lost",
+    "order": 4,
+    "group": "Listening",
+    "title": "A crisis contact happened and the treating team never knew",
+    "check": "If your patient rang a crisis line or presented to another ED last night, how would you find out, and by what time today?",
+    "body": "The patient rang the crisis line, turned up in ED, or was seen in another district. The people who saw them had no access to the plan, and the people who owned the plan were never told. Dropped calls and failed callbacks belong here too: the contact ended, and so did the concern.",
+    "quotes": [
+     {
+      "text": "there does not appear to be any notification to the mental health team to say that the person has been in contact such that this can be followed up.",
+      "report": "2024-0241"
+     },
+     {
+      "text": "There remains no system for formal communication, sharing and handover of information",
+      "report": "2025-0471"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0193",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hollie-loraine-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0193"
+     },
+     {
+      "id": "2026-0173",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jardine-williams-2-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0127",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-burns-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0127"
+     },
+     {
+      "id": "2025-0587",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-dodds-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0584",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ethel-robertson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0506",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jillian-steedman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0471",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christian-marsh-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0646",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-sanders-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0646"
+     },
+     {
+      "id": "2024-0549",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-dulling-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0427",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-wilson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0241",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evie-davies-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0128",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/adrian-james-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "wrong-assessor",
+    "order": 5,
+    "group": "Judgement",
+    "title": "The hardest assessment went to the least equipped person",
+    "check": "Who made the last decision not to admit or not to accept, what grade were they, and is the reasoning written down?",
+    "body": "Complex relapses were closed by unqualified staff, collateral was delegated to a trainee, liaison asked the ED nurse to do the risk assessment, or a meeting downgraded risk without writing down why. Disagreements between teams were settled by whoever held the gate.",
+    "quotes": [
+     {
+      "text": "The mental health liaison nurse asked the acute trust nurse to undertake the risk assessment",
+      "report": "2025-0089"
+     },
+     {
+      "text": "obtaining collateral information from the family is vital, but in this case was delegated to a very junior member of the team who was in the early stages of her training.",
+      "report": "2024-0014"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0270",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-evans-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0270"
+     },
+     {
+      "id": "2026-0222",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-roomes-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0436",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sidi-bojang-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0089",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-bennett-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0673",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-ford-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0559",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leslie-swindells-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0318",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-larsen-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0014",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tom-sweeting-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0231",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oleg-khala-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "false-reassurance",
+    "order": 6,
+    "group": "Judgement",
+    "title": "A good presentation outweighed a bad week",
+    "check": "When someone seems suddenly better, or asks to leave, does your team have a named senior who has to ask \"why now?\" before agreeing?",
+    "body": "Patients looked well hours after self-harm, denied intent, asked to be discharged, or told staff outright that they put on a front for strangers. Each was read as recovery. Coroners read the same facts as a change that needed explaining.",
+    "quotes": [
+     {
+      "text": "This request to be discharged was a significant risk factor that was not fully appreciated by clinicians in the HTT",
+      "report": "2026-0023"
+     },
+     {
+      "text": "he specifically told them that he could sometimes put on a front with new faces to make him look okay when he was actually struggling.",
+      "report": "2023-0363"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0143",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tania-jarman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0023",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-vidler-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0023"
+     },
+     {
+      "id": "2025-0520",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-healey-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0436",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sidi-bojang-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0424",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/resmije-ahmetaj-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0424"
+     },
+     {
+      "id": "2025-0250",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/julie-beasley-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0250"
+     },
+     {
+      "id": "2025-0144",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-turner-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0027",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tammy-milward-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0543",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/locket-williams-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0363",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/scott-donoghue-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0350",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-houghton-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "overdose-capacity",
+    "order": 7,
+    "group": "Judgement",
+    "title": "A quick capacity finding settled a dangerous refusal",
+    "check": "For your last refusal of life-saving care: was executive function tested, was the consequence spelled out, and who senior was called at the time?",
+    "body": "Someone took a lethal overdose and declined treatment. A brief capacity check was passed, services debated whose job it was, and the clock ran. The slower version is self-neglect or alcohol dependence, where the person can describe the plan but cannot carry it out.",
+    "quotes": [
+     {
+      "text": "This is particularly so when it involves a question around the individual's ability to put their decision into effect (the concept of executive capacity).",
+      "report": "2024-0190"
+     },
+     {
+      "text": "There is a clear lack of understanding between these service providers as to what actions should be taken and by whom.",
+      "report": "2025-0553"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0169",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-day-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0553",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gunaratnam-kannan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0399",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/brian-ringrose-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0399"
+     },
+     {
+      "id": "2025-0322",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/susan-young-prevention-of-future-deaths-report-2/",
+      "item": "PFD-2025-0322"
+     },
+     {
+      "id": "2025-0178",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/loraine-cheesman-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0178"
+     },
+     {
+      "id": "2024-0641",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kevin-ince-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0641"
+     },
+     {
+      "id": "2024-0572",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aran-bradbury-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0572"
+     },
+     {
+      "id": "2024-0373",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/megan-davidson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0190",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carole-mather-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0315",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/donna-levy-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "unfamiliar-presentation",
+    "order": 8,
+    "group": "Judgement",
+    "title": "Nobody on shift recognised the presentation",
+    "check": "Could the most junior person on tonight find your eating disorder, perinatal and acute behavioural disturbance guidance in under two minutes?",
+    "body": "Perinatal red flags, eating disorder medical risk, ARFID, acute behavioural disturbance, psychosis with epilepsy, deliberate insulin omission. Local expertise usually existed. The staff in the room did not know it did, or did not know the guideline was there.",
+    "quotes": [
+     {
+      "text": "none of the mental health nursing staff were aware of ABD and the fact it is a medical emergency.",
+      "report": "2024-0324"
+     },
+     {
+      "text": "Community Mental Health Teams do not receive mandatory training on the perinatal red flags",
+      "report": "2025-0509"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0384",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/karen-graham-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0246",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sunny-eymond-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0070",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mia-lucas-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0070"
+     },
+     {
+      "id": "2026-0012",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-allcock-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0615",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hannah-booth-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0615"
+     },
+     {
+      "id": "2025-0509",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/abigail-jelley-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0314",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/2025-0314-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0314"
+     },
+     {
+      "id": "2025-0156",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/imogen-nunn-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0156"
+     },
+     {
+      "id": "2025-0153",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leanne-carroll-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0532",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bryan-and-mary-andrews-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0532"
+     },
+     {
+      "id": "2024-0373",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/megan-davidson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0324",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/harry-vass-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0084",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alfie-nicholls-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0516",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/charlene-roberts-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0507",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kirsty-taylor-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0493",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/donna-donnellan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0379",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kirandip-bharaj-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "risk-to-others",
+    "order": 9,
+    "group": "Judgement",
+    "title": "Risk to the people at home was nobody's question",
+    "check": "For each patient living with family, does the plan say what the family should do if they are the ones at risk?",
+    "body": "The assessment covered suicide and stopped. Parents living with an unwell adult child, partners with a history of assault, and children frightened of someone at home were known about but had no plan of their own.",
+    "quotes": [
+     {
+      "text": "Despite this there was no relapse prevention plan and/or safety plan in place to safeguard members of his family living in the home address.",
+      "report": "2026-0260"
+     },
+     {
+      "text": "there was a collective failure properly to understand risk and then take steps to reduce it.",
+      "report": "2026-0341"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0369",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/erika-francis-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0341",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bernadetter-roasario-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0260",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/somtera-bibi-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0260"
+     },
+     {
+      "id": "2026-0129",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caroline-adeyelu-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0182",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ella-murray-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0182"
+     },
+     {
+      "id": "2024-0333",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-ann-ince-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0288",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/elizabeth-mccann-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "online-means",
+    "order": 10,
+    "group": "Judgement",
+    "title": "Nobody asked what they had been looking up",
+    "check": "Is \"what have you looked up, and have you ordered anything?\" a standard question in your assessments?",
+    "body": "Forums, method research and online purchase of toxic substances turn up in report after report. Most of these are addressed to regulators and platforms, which a ward cannot fix. The clinical gap is narrower: patients disclosed the research and nobody explored it.",
+    "quotes": [
+     {
+      "text": "There was no exploration of his statement to the effect he was actively researching methods of taking his own life.",
+      "report": "2024-0101"
+     },
+     {
+      "text": "She was able to order legally available, but toxic, plant material",
+      "report": "2025-0297"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0232",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alice-dearden-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2026-0231",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alice-dearden-prevention-of-future-deaths-report-1/"
+     },
+     {
+      "id": "2025-0505",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leo-barber-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0297",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sally-burr-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0297"
+     },
+     {
+      "id": "2025-0258",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-brown-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2025-0257",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/william-armstrong-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0256",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kelly-walsh-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0253",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-bass-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0252",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/samuel-dickenson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0139",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rhiannon-williams-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0544",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bethany-langton-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0223",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-shaw-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0101",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jamie-pilkington-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0047",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/guy-scotchford-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0010",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/adrian-gallagher-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0534",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chloe-macdermott-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0409",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bronwen-morgan-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "leave-by-default",
+    "order": 11,
+    "group": "On the ward",
+    "title": "Leave became routine instead of a decision",
+    "check": "Ask whoever opened the door today: what are this patient's leave conditions, and what was their mental state before they left?",
+    "body": "Leave conditions existed, but the person at the door had not seen them. Leave was reinstated after an incident without a review, repeated without a mental state check, or handed to a relative who did not know the terms.",
+    "quotes": [
+     {
+      "text": "leave from the ward was granted without any documented mental state examination or risk assessment being undertaken prior to the patient being permitted to leave the ward.",
+      "report": "2026-0165"
+     },
+     {
+      "text": "I am concerned that s17 leave is being authorised by staff in ignorance of the leave conditions.",
+      "report": "2026-0241"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0290",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/katharine-corrigan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0247",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-chapman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0241",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kristian-allen-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0241"
+     },
+     {
+      "id": "2026-0165",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/delwyn-preece-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0165"
+     },
+     {
+      "id": "2026-0138",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ruairi-stewart-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0138"
+     },
+     {
+      "id": "2026-0111",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hilary-chapman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0041",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/roger-leadbeater-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0029",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/linda-fury-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0417",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gareth-jackson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0225",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-reeves-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0225"
+     },
+     {
+      "id": "2025-0200",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-anne-potter-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0098",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/zahra-mohamed-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0058",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/huw-erasmus-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0650",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicolette-mccarthy-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0597",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/darren-hope-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0484",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-richardson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0456",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-gale-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0391",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gerard-murray-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "paper-observations",
+    "order": 12,
+    "group": "On the ward",
+    "title": "Observations were recorded but not really done",
+    "check": "Compare one night's observation chart with CCTV or door logs. Then check whether anyone was rostered to two observation levels at once.",
+    "body": "The chart was complete and the patient had not been properly seen. Entries were pre-filled, timed too neatly, or recorded a glance through a panel. One staff member was often rostered to two observation tasks that could not both be done.",
+    "quotes": [
+     {
+      "text": "The written logs of observations suggest that, most of the time, no attempt is made at engagement during observations",
+      "report": "2026-0219"
+     },
+     {
+      "text": "observations were often not used as a tool to aid therapeutic engagement with patients",
+      "report": "2025-0507"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0219",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lajos-mandrik-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0032",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shannon-lee-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0507",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/2025-0507-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0582",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kashim-ali-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0379",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mahamoud-ali-prevention-of-future-death-report/"
+     },
+     {
+      "id": "2023-0540",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/morgan-rose-hart-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0522",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-perrott-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0365",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rowan-thompson-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "protection-dropped",
+    "order": 13,
+    "group": "On the ward",
+    "title": "The safeguard disappeared at a move or shift change",
+    "check": "At the last transfer in or out, was the observation level actively chosen by the receiving team, or did it just become the local default?",
+    "body": "One-to-one in ED became intermittent on the ward. A safety plan ended overnight without a doctor. Supervision lapsed when a patient boarded on a medical ward. Nobody decided to reduce protection. It fell off in the move.",
+    "quotes": [
+     {
+      "text": "during the night shift, that safety plan was ended without a formal (or any adequate) risk assessment taking place.",
+      "report": "2024-0386"
+     },
+     {
+      "text": "there is no step down process to wean children off ad hoc waking night cover.",
+      "report": "2024-0219"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0267",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/natalia-cestaro-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0011",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/warren-green-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0417",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gareth-jackson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0317",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-crane-1-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0317"
+     },
+     {
+      "id": "2025-0070",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sapphire-bernard-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0070"
+     },
+     {
+      "id": "2024-0386",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-elliott-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0331",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-deeley-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0219",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ash-bannister-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0436",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jack-farrington-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "means-on-ward",
+    "order": 14,
+    "group": "On the ward",
+    "title": "The means were already on the ward",
+    "check": "Who searches items that arrive after admission, and which known environmental risks are still waiting on an estates job?",
+    "body": "Belongings that arrived a day late went unsearched. A door top was a known ligature point for years. A substance staff knew about was left with the patient because they were voluntary. The hazard was usually known before the death.",
+    "quotes": [
+     {
+      "text": "that coat was one of the possessions that arrived the day after her admission and was given to her without being checked.",
+      "report": "2025-0630"
+     },
+     {
+      "text": "members of staff and in particular those involved in carrying out observations on patients were not routinely supplied with ligature cutters.",
+      "report": "2024-0191"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0357",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rianna-poiana-lazarec-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0267",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/natalia-cestaro-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0630",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/valerie-gibson-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0630"
+     },
+     {
+      "id": "2025-0533",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ricky-monahan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0318",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-crane-2-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0297",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sally-burr-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0297"
+     },
+     {
+      "id": "2025-0255",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chantelle-williams-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0255"
+     },
+     {
+      "id": "2025-0124",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/henok-gebrsslasie-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0004",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/morgan-betchley-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0484",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-richardson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0191",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cariss-stone-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0017",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tammy-watkins-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "ward-collapse",
+    "order": 15,
+    "group": "On the ward",
+    "title": "The emergency response failed in the first five minutes",
+    "check": "Run an unannounced drill this month. Time how long it takes to call the ambulance, open both oxygen valves, and get a bag-valve mask on.",
+    "body": "Oxygen cylinders with a second valve nobody opened, a bag-valve mask left in the bag, an ambulance call routed through seniors, paramedics unsure which door to use. These are drills, not judgement calls, which makes this one of the most fixable patterns here.",
+    "quotes": [
+     {
+      "text": "had been on the floor and unresponsive for over half an hour before an ambulance was called.",
+      "report": "2024-0444"
+     },
+     {
+      "text": "various members of your staff had never previously been involved in a real or simulated emergency.",
+      "report": "2024-0174"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0241",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kristian-allen-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0241"
+     },
+     {
+      "id": "2026-0013",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-pugh-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0013"
+     },
+     {
+      "id": "2025-0500",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/derek-crowther-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0172",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-mcdonald-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0172"
+     },
+     {
+      "id": "2024-0649",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-bray-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0539",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/florence-stewart-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0444",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nimo-osman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0256",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ben-harrison-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2024-0191",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cariss-stone-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0174",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-siirak-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0098",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/severine-kelly-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0273",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-vizard-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "body-forgotten",
+    "order": 16,
+    "group": "Medicines and body",
+    "title": "A physical illness was missed on a mental health ward",
+    "check": "Pick your least mobile or most sedated inpatient. When was VTE risk last reassessed, and who last examined them with their hands?",
+    "body": "VTE risk was assessed once or not at all, a sedated patient was charted as asleep, chest pain got an ECG but no examination, and food refusal was logged without anyone asking what it meant.",
+    "quotes": [
+     {
+      "text": "Medical and non-clinical staff did not understand the requirements of the policy in circumstances where a patient is thought to be asleep.",
+      "report": "2023-0370"
+     },
+     {
+      "text": "An ECG was carried out and reviewed by a doctor, though no physical examination was carried out.",
+      "report": "2025-0552"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0216",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kiefer-fraser-phillips-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0216"
+     },
+     {
+      "id": "2026-0013",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-pugh-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0013"
+     },
+     {
+      "id": "2025-0552",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sophie-towle-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0552"
+     },
+     {
+      "id": "2025-0329",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/aaron-atkinson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0641",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kevin-ince-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0641"
+     },
+     {
+      "id": "2024-0635",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/yemisi-cielto-opaleye-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0635"
+     },
+     {
+      "id": "2024-0582",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kashim-ali-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0441",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nuliyati-businje-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0324",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/harry-vass-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0188",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-templeton-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0091",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/trevor-curry-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0370",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/michelle-whitehead-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2023-0346",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sebastian-daniels-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0266",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/corinne-haslam-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "clozapine",
+    "order": 17,
+    "group": "Medicines and body",
+    "title": "Clozapine warning signs reached someone who couldn't act on them",
+    "check": "Trace your last abnormal clozapine level from lab to dose change. How many hands did it pass through, and could any of them have dropped it?",
+    "body": "Abnormal levels were emailed to someone who did not read them. Laxative refusals were charted but never escalated. Vomiting was not recognised as possible obstruction. The clozapine clinic was assumed to be watching mental state, which was not its job.",
+    "quotes": [
+     {
+      "text": "On 15 June a routine clozapine review identified sub-therapeutic levels but this was not notified to his clinicians.",
+      "report": "2023-0469"
+     },
+     {
+      "text": "The lack of awareness by a series of clinical staff of the potential fatal side effects of Clozapine",
+      "report": "2025-0123"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0216",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kiefer-fraser-phillips-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0216"
+     },
+     {
+      "id": "2025-0470",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-chatterton-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0470"
+     },
+     {
+      "id": "2025-0424",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/resmije-ahmetaj-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0424"
+     },
+     {
+      "id": "2025-0123",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/luke-worrell-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0069",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/william-northcott-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0069"
+     },
+     {
+      "id": "2023-0469",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/philip-malone-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0392",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-bayley-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0346",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sebastian-daniels-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0241",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohammed-hussain-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "lethal-supply",
+    "order": 18,
+    "group": "Medicines and body",
+    "title": "The next overdose was dispensed after the last one",
+    "check": "After your last overdose presentation, who changed the dispensing interval, and did the pharmacy actually do it?",
+    "body": "Someone overdosed or disclosed stockpiling, and the 28-day repeat carried on. Staged supply was undone by an ED or ward discharge pack, an original-pack rule, or a prescriber who had not been told. Propranolol recurs by name, because prescribers did not regard it as dangerous.",
+    "quotes": [
+     {
+      "text": "continued to prescribe repeat medications in large amounts at 28 day frequency without any further review",
+      "report": "2025-0542"
+     },
+     {
+      "text": "neither he nor his colleagues were aware that Propranolol carried any significant risk of death through deliberate overdose.",
+      "report": "2024-0189"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0344",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alison-thomas-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0156",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-adams-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0156"
+     },
+     {
+      "id": "2026-0127",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/anna-burns-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0127"
+     },
+     {
+      "id": "2025-0542",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danielle-jones-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0542"
+     },
+     {
+      "id": "2025-0479",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-smith-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0322",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/susan-young-prevention-of-future-deaths-report-2/",
+      "item": "PFD-2025-0322"
+     },
+     {
+      "id": "2025-0313",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/patrick-viles-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0006",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexandra-roberts-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0006"
+     },
+     {
+      "id": "2024-0620",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/imogen-heap-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0350",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/debra-bates-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0220",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/rachel-edwards-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0189",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-delaney-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0133",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-brown-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0059",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/georgia-dehaney-perkins-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0012",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-mitchell-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0474",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohammed-akram-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0368",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lilian-board-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0328",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amanda-kramer-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "orphan-prescription",
+    "order": 19,
+    "group": "Medicines and body",
+    "title": "Nobody owned the prescription",
+    "check": "For each recent medication change, who is the one prescriber responsible, and what date are they checking the effect?",
+    "body": "A private psychiatrist, a GP and a public team each assumed another was in charge. Advice went unread, drugs fell off the chart, and abrupt stops had no follow-up. The changes themselves were often reasonable. The gap was that nobody watched what happened next.",
+    "quotes": [
+     {
+      "text": "There is evidently no single point of contact, or single decision maker regarding prescriptions in these cases.",
+      "report": "2024-0651"
+     },
+     {
+      "text": "Nursing staff did not query the sudden cessation of medication for treating mental health with no replacement or explanation given.",
+      "report": "2026-0078"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0295",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-joyce-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0185",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/melanie-pinnell-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0185"
+     },
+     {
+      "id": "2026-0153",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wendy-eyles-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0153"
+     },
+     {
+      "id": "2026-0130",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louis-saunders-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0078",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/elise-sebastian-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0058",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oliver-robinson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0005",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohammed-choudhury-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0641",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wendy-eyles-prevention-of-future-death-report/"
+     },
+     {
+      "id": "2025-0638",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jason-white-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0556",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-neville-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0556"
+     },
+     {
+      "id": "2025-0549",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/evan-dandou-dambelle-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0549"
+     },
+     {
+      "id": "2025-0477",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-bird-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0426",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacob-wooderson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0227",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/margaret-reece-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0150",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sheridan-pickett-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0010",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-heaver-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0651",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-butcher-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0651"
+     },
+     {
+      "id": "2024-0377",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/judith-obholzer-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0273",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lily-jahany-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0474",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mohammed-akram-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0384",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-hoare-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0290",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/marie-zarins-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "referral-bounced",
+    "order": 20,
+    "group": "Getting in",
+    "title": "The referral was declined and nobody was told",
+    "check": "Audit ten declined referrals. How many show a name, a reason, contact with the patient, and a reply to the referrer?",
+    "body": "A GP or parent thought help was coming. The referral had been closed over missing contact details, downgraded without a call, or declined with no record of who decided. The risk stayed where it was, and the referrer stopped watching.",
+    "quotes": [
+     {
+      "text": "the GP making the referral was not informed that it had, in effect, been rejected.",
+      "report": "2023-0433"
+     },
+     {
+      "text": "the identity of the person at the Urgent Care and Assessment Team who declined the referral is not known and no notes were made of the referral.",
+      "report": "2025-0054"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0348",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tia-birkitt-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0208",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-whelan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0123",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-hughes-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0538",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caitlin-imber-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0314",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/2025-0314-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0314"
+     },
+     {
+      "id": "2025-0153",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leanne-carroll-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0054",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shaun-hall-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0673",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-ford-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0377",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/judith-obholzer-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0224",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicholas-harrison-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0184",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ellen-woolnough-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0470",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/teresa-chmielek-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0433",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/leya-adris-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "not-our-patient",
+    "order": 21,
+    "group": "Getting in",
+    "title": "Every service had a reason it was someone else's patient",
+    "check": "Which of your exclusion criteria would remove the riskiest person on your list, and where exactly do they go instead?",
+    "body": "Too intoxicated, not sober for long enough, too old for the crisis team, awaiting an autism assessment, too recently suicidal for therapy. Each rule made local sense. Together they left the highest-risk people with no service at all.",
+    "quotes": [
+     {
+      "text": "He was told by medical professionals that he needed to be 90 days sober.",
+      "report": "2023-0280"
+     },
+     {
+      "text": "One of the criteria for stability was that the individual should not have attempted suicide or serious self-harm for 3 months.",
+      "report": "2024-0499"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0237",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-cooper-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0012",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-allcock-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0455",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/victoria-taylor-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0455"
+     },
+     {
+      "id": "2025-0248",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/dean-bradley-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0248"
+     },
+     {
+      "id": "2025-0187",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-weavers-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0185",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexi-susiluoto-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0105",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/amy-padley-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0610",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jamie-harding-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0532",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bryan-and-mary-andrews-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0532"
+     },
+     {
+      "id": "2024-0499",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-power-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0493",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/carol-guest-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0420",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/stephen-lindsay-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0280",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/edward-rhodes-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0221",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kaye-mccoy-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "unwatched-wait",
+    "order": 22,
+    "group": "Getting in",
+    "title": "The waiting list was treated as if nothing changes while you wait",
+    "check": "Who last contacted the longest waiter on your list, and what would have to happen for them to be moved up?",
+    "body": "Months or years on a list for ADHD, autism or therapy, with treatment paused until the assessment and no route for new information to move someone up. Many of these reports are about funding. The local part is whether anyone looks at the list between referral and appointment.",
+    "quotes": [
+     {
+      "text": "information provided by parents of autistic children via a telephone helpline operated by the Trust is not fed back to the weekly audit meeting",
+      "report": "2025-0017"
+     },
+     {
+      "text": "remain on significantly lengthy waiting lists",
+      "report": "2024-0699"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0268",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ollie-lee-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0268"
+     },
+     {
+      "id": "2026-0208",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-whelan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0061",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kallum-reed-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0012",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-allcock-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0187",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joshua-weavers-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0181",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-smith-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0017",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/eden-street-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0699",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oliver-winson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0459",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/juliette-sewell-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0434",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sailor-court-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0254",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/brandon-turner-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0143",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tobias-mannering-jones-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "no-bed",
+    "order": 23,
+    "group": "Getting in",
+    "title": "The plan was a bed, and there wasn't one",
+    "check": "For anyone waiting on a bed today: who sees them, how often, and does the family know what they are being asked to do?",
+    "body": "Clinicians agreed on admission, and then the plan quietly became the thing they had already judged unsafe. Family did the watching. Sometimes a gatekeeper who had never met the patient reversed the decision. Much of this is bed supply, but the interim plan is yours.",
+    "quotes": [
+     {
+      "text": "they believed his crisis had subsided and his admission was denied.",
+      "report": "2024-0691"
+     },
+     {
+      "text": "an inappropriate over-reliance upon family members to keep such a vulnerable and high-risk person safe in the community",
+      "report": "2023-0275"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0203",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/barry-harmer-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0123",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-hughes-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0551",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/patricia-genders-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0510",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jack-peatling-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0466",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/charlotte-tetley-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2025-0010",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-heaver-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0691",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/timothy-de-boos-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0691"
+     },
+     {
+      "id": "2024-0690",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-sheldrick-2-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0606",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jagjeet-singh-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0606"
+     },
+     {
+      "id": "2024-0588",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/malcolm-taylor-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0514",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/charne-petit-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0448",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martyn-stringer-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0422",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kieran-lavin-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0282",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/emma-morris-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0155",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-harris-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0130",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicola-rayner-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0046",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shahzadi-khan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0045",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/nicolas-gerasimidis-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0026",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/benjamin-hazelden-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0275",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/johanne-blackwood-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2023-0231",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/oleg-khala-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "ed-limbo",
+    "order": 24,
+    "group": "Getting in",
+    "title": "High risk in ED, with nobody assigned to watch",
+    "check": "When you recommend 1:1 in ED, whose name is written down as doing it before you leave the department?",
+    "body": "One-to-one was recommended but not arranged, the patient was asked to wait in reception, or security guards did the observing. People then walked out, and the departure was not reported. In others, the presenting complaint was physical and disclosed self-harm went unassessed.",
+    "quotes": [
+     {
+      "text": "He assumed the patient would get 1:1 monitoring, but did not direct anyone to the need.",
+      "report": "2025-0104"
+     },
+     {
+      "text": "There were no appropriate care plan and risk assessments to mitigate a significant known risk.",
+      "report": "2026-0288"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0308",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jake-read-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0288",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/abbigail-smith-3-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0288"
+     },
+     {
+      "id": "2026-0056",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ellame-ford-dunn-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0030",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/martin-bryant-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0416",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tracey-ostler-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0399",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/brian-ringrose-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0399"
+     },
+     {
+      "id": "2025-0104",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-dunne-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0104"
+     },
+     {
+      "id": "2025-0070",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sapphire-bernard-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0070"
+     },
+     {
+      "id": "2025-0015",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-anthony-summersett-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0015"
+     },
+     {
+      "id": "2024-0636",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/erin-tillsley-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0383",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-roberts-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0060",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paz-ogbe-millar-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0005",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ryan-evans-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0244",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/peter-fleming-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "silence-as-discharge",
+    "order": 25,
+    "group": "Staying in touch",
+    "title": "Not turning up was treated as not needing help",
+    "check": "Look at your last five discharges for non-attendance. Does each say why they stopped coming, and who else was asked?",
+    "body": "Calls went unanswered, visits failed, and the policy response was a letter and a discharge. Coroners kept making the same point: in severe illness, disengagement is a symptom, or a warning, before it is a choice.",
+    "quotes": [
+     {
+      "text": "insufficient attention to the potential clinical significance of 'disengagement' with services by patients",
+      "report": "2026-0210"
+     },
+     {
+      "text": "there were then 12 unsuccessful home visits and 6 failed telephone attempts.",
+      "report": "2024-0515"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0372",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-day-prevention-of-future-deaths-report-2/",
+      "item": "PFD-2026-0372"
+     },
+     {
+      "id": "2026-0268",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ollie-lee-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0268"
+     },
+     {
+      "id": "2026-0210",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/john-moore-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0538",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/caitlin-imber-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0522",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/naomi-aylott-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0522"
+     },
+     {
+      "id": "2025-0520",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-healey-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0247",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/george-fraser-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0234",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-powell-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0161",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/claire-driver-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0027",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tammy-milward-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0664",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniela-pani-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0664"
+     },
+     {
+      "id": "2024-0515",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/maria-kelly-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0405",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danny-anderson-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "absent-clinician",
+    "order": 26,
+    "group": "Staying in touch",
+    "title": "The key clinician was away and the messages went nowhere",
+    "check": "Text the work phone of someone on leave today. What comes back?",
+    "body": "A care coordinator was off sick or on leave. Their phone kept accepting messages, their visits quietly lapsed, and the patient or family believed they had told someone.",
+    "quotes": [
+     {
+      "text": "had no system in place to intervene when the care co-ordinator was not at work and had left no \"out of office\" message.",
+      "report": "2025-0184"
+     },
+     {
+      "text": "The care coordinator was on sick leave, however this information was not reported to the family and therefore no return call was made to them.",
+      "report": "2024-0001"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2025-0589",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lynsey-dearden-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0184",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-hamer-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0184"
+     },
+     {
+      "id": "2024-0645",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jaipreet-panesar-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0001",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/reece-nelson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0464",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/robert-leigh-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0448",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/claire-homer-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "gone-missing",
+    "order": 27,
+    "group": "Staying in touch",
+    "title": "A missing patient didn't trigger the missing-patient response",
+    "check": "If a detained patient left now, who calls police, what written risk information do they hand over, and which return power applies?",
+    "body": "Someone absconded, did not return, or could not be reached, and the response was phone calls. Risk was not re-rated, legal powers to return them were delayed or not known about, and police were told too little to grade it properly.",
+    "quotes": [
+     {
+      "text": "There was no fire evacuation policy for those liable to be detained",
+      "report": "2024-0315"
+     },
+     {
+      "text": "deferred completing the decision to seek telephone advice from the on-call specialist registrar.",
+      "report": "2026-0072"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0235",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/edward-muwanga-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0072",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mansoor-zaman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0247",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/george-fraser-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0098",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/zahra-mohamed-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0015",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/mark-anthony-summersett-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0015"
+     },
+     {
+      "id": "2024-0315",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/juan-martin-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0296",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/tcherno-bari-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "unbriefed-carers",
+    "order": 28,
+    "group": "Leaving and moving on",
+    "title": "The people holding the risk were never briefed",
+    "check": "For your next patient going home or to supported accommodation, what three signs have you asked them to report, to which number, in writing?",
+    "body": "Hostel staff, support workers and parents were the real safety net. They saw the drinking, the missed tablets and the drowsiness, but nobody had told them which of those mattered or who to ring.",
+    "quotes": [
+     {
+      "text": "those with a caring role who have not been provided with relevant information cannot meet the needs of the patient if they do not know what the risks are",
+      "report": "2024-0123"
+     },
+     {
+      "text": "landlords have to rely on the information given to them by the residents and do not have access to other key information held by other agencies.",
+      "report": "2025-0119"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0111",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hilary-chapman-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0225",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/paul-reeves-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0225"
+     },
+     {
+      "id": "2025-0200",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jacqueline-anne-potter-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0119",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/matthew-lynch-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0422",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/kieran-lavin-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0123",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-keen-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0059",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/georgia-dehaney-perkins-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0445",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/igor-szalapski-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2023-0275",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/johanne-blackwood-prevention-of-future-deaths-report-2/"
+     }
+    ]
+   },
+   {
+    "id": "thin-discharge",
+    "order": 29,
+    "group": "Leaving and moving on",
+    "title": "Discharged to a plan that existed only on paper",
+    "check": "At your next discharge: is there a date, a time and a name for first contact, and has that person actually agreed?",
+    "body": "The summary said follow-up would happen. Nobody had booked it, the receiving service had criteria the patient did not meet, or the care coordinator who objected was not consulted. Uncertainty about diagnosis or risk was smoothed out of the letter.",
+    "quotes": [
+     {
+      "text": "He was discharged without a diagnosis or a plan for future care.",
+      "report": "2024-0267"
+     },
+     {
+      "text": "care co-ordinators are rarely if ever consulted by consultant psychiatrists",
+      "report": "2025-0127"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0387",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/miriam-roach-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0387"
+     },
+     {
+      "id": "2026-0341",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/bernadetter-roasario-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0287",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/abbigail-smith-2-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0221",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/james-stewart-prevention-of-future-deaths-report/",
+      "item": "PFD-2026-0221"
+     },
+     {
+      "id": "2026-0101",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/timothy-reading-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0028",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/wayne-walton-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0582",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/suzanne-ellerby-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0582"
+     },
+     {
+      "id": "2025-0278",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/cain-donald-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0278"
+     },
+     {
+      "id": "2025-0234",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/joseph-powell-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0127",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jean-pike-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0127"
+     },
+     {
+      "id": "2025-0097",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/hayley-beavington-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0097"
+     },
+     {
+      "id": "2024-0664",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/daniela-pani-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0664"
+     },
+     {
+      "id": "2024-0645",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jaipreet-panesar-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0499",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-power-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0405",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danny-anderson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0367",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-naylor-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0267",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sally-poynton-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0170",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sarah-adams-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0517",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/gareth-etchells-height-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0510",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/katharine-fox-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0446",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/roger-stevenson-prevention-of-future-deaths-report/"
+     }
+    ]
+   },
+   {
+    "id": "boundary-handover",
+    "order": 30,
+    "group": "Leaving and moving on",
+    "title": "Care was dropped at the boundary between services",
+    "check": "For your last transfer out: did you speak to the accepting clinician, and who was responsible on the days in between?",
+    "body": "Moving to university, turning 18, leaving a private hospital, going out of area. The old team had finished and the new one had not started. Often a direct transfer was possible and nobody knew. Private-to-public discharge is a recurring version.",
+    "quotes": [
+     {
+      "text": "There was a complete absence of any consultant–consultant discussions or communication, given this patient was receiving care from both the NHS and privately.",
+      "report": "2024-0443"
+     },
+     {
+      "text": "did not include any detail or process as to how the transfer should occur.",
+      "report": "2023-0333"
+     }
+    ],
+    "reports": [
+     {
+      "id": "2026-0246",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/sunny-eymond-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2026-0233",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alice-dearden-prevention-of-future-deaths-report-3/"
+     },
+     {
+      "id": "2026-0200",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/jonathan-thornton-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0587",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/andrew-dodds-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0522",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/naomi-aylott-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0522"
+     },
+     {
+      "id": "2025-0421",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/chloe-barber-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2025-0317",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/louise-crane-1-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0317"
+     },
+     {
+      "id": "2025-0052",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/alexander-channing-prevention-of-future-deaths-report/",
+      "item": "PFD-2025-0052"
+     },
+     {
+      "id": "2024-0443",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/david-thompson-prevention-of-future-deaths-report/",
+      "item": "PFD-2024-0443"
+     },
+     {
+      "id": "2024-0439",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/benjamin-sulzbacher-prevention-of-future-deaths-report-2/",
+      "item": "PFD-2024-0439"
+     },
+     {
+      "id": "2024-0418",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lee-purkis-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0405",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/danny-anderson-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0195",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/axel-price-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0118",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/meghan-chrismas-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0051",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/philip-taylor-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2024-0046",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/shahzadi-khan-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0466",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lauren-bridges-prevention-of-future-deaths-report-2/"
+     },
+     {
+      "id": "2023-0441",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/christopher-allum-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0438",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/lauren-bridges-prevention-of-future-deaths-report/"
+     },
+     {
+      "id": "2023-0333",
+      "url": "https://www.judiciary.uk/prevention-of-future-death-reports/richard-griffiths-prevention-of-future-deaths-report/"
+     }
+    ]
+   }
+  ]
+ }
 }

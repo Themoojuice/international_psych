@@ -1,7 +1,7 @@
 name: Nightly harvest
 
-# Free, no LLM. Pulls new UK coroner PFD reports and Europe PMC QI/service-evaluation
-# papers into the queue on the pipeline-data branch, then the Pages workflow redeploys
+# Free, no LLM. Pulls new UK coroner PFD reports into the queue on the pipeline-data branch.
+# Europe PMC papers are off unless asked for on a manual run. The Pages workflow then redeploys
 # the review page. A scheduled Claude session curates the queue afterwards
 # (scripts/pipeline/NIGHTLY_TASK.md). Never writes to main.
 
@@ -14,11 +14,11 @@ on:
         description: "Coroner reports to queue"
         default: "40"
       lit:
-        description: "Papers to queue from the general QI feed"
-        default: "40"
+        description: "Papers to queue from the general QI feed (off by default)"
+        default: "0"
       topics:
-        description: "Topic queries to rotate through tonight"
-        default: "6"
+        description: "Topic queries to rotate through tonight (off by default)"
+        default: "0"
       dry_run:
         description: "Test queries only, write nothing"
         type: boolean
@@ -58,7 +58,7 @@ jobs:
             python3 harvest.py --pipe ../../pipe --dry-run
             exit 0
           fi
-          python3 harvest.py --pipe ../../pipe --pfd "${{ inputs.pfd || '40' }}" --lit "${{ inputs.lit || '40' }}" --topics "${{ inputs.topics || '6' }}"
+          python3 harvest.py --pipe ../../pipe --pfd "${{ inputs.pfd || '40' }}" --lit "${{ inputs.lit || '0' }}" --topics "${{ inputs.topics || '0' }}"
           python3 stage.py --pipe ../../pipe
       - name: Push
         if: ${{ inputs.dry_run != true }}
