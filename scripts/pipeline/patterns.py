@@ -14,7 +14,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import ROOT, norm, read_json, write_json
+from common import ROOT, deidentify, norm, read_json, slug_names, write_json
 
 DIR = ROOT / "content" / "patterns"
 REPORTS = DIR / "reports.json"
@@ -82,6 +82,9 @@ def main() -> int:
         for q, rid in quotes:
             if norm(q) not in norm((record(rid) or {}).get("text", "")):
                 errors.append(f"{k}: quote not in {rid}: {q[:60]}")
+            rec = record(rid) or {}
+            if deidentify(q, rec.get("names", []) + slug_names(rec.get("url", ""))) != q:
+                errors.append(f"{k}: quote from {rid} holds a name, date or address: {q[:60]}")
             if k not in coded.get(rid, ()):
                 errors.append(f"{k}: quotes {rid}, which is not coded to it")
     if errors:
