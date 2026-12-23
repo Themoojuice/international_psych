@@ -112,7 +112,7 @@
     { key: "evidence", label: "Evidence claimed", get: (i) => [i.evidence], name: evName, style: "list", order: () => Object.keys(D.vocab.evidence) },
     { key: "program", label: "Named model / service", get: (i) => i.programs, name: (p) => p, style: "list", search: true },
     { key: "lens", label: "Original section", get: (i) => [i.lens], name: (l) => D.vocab.lenses[l] ?? l, style: "list", order: () => Object.keys(D.vocab.lenses) },
-    { key: "prov", label: "Provenance", get: (i) => [i.provenance], name: (p) => p === "contains-recalled" ? "Contains recalled claims" : /^pipeline/.test(p || "") ? "Overnight pipeline (quotes checked)" : "Claimed as retrieved", style: "list" },
+    { key: "prov", label: "Provenance", get: (i) => [i.provenance], name: (p) => p === "contains-recalled" ? "Contains recalled claims" : /^pipeline/.test(p || "") ? "Overnight pipeline (quotes checked)" : p === "handpicked" ? "Hand-picked, checked against abstracts" : "Claimed as retrieved", style: "list" },
     { key: "top10", label: "Highlights", get: (i) => (i.top10 ? ["yes"] : []), name: () => "★ Top 10 only", style: "list" },
   ];
 
@@ -223,6 +223,8 @@
         </div>
       </section>
 
+      <div class="section-head"><h2>Weird, good ideas</h2><a href="#/browse?lens=worldwide">All ${D.items.filter((i) => i.lens === "worldwide").length} unusual service models →</a></div>
+      <div class="grid">${["LIT-33947496", "SM-ADAMANT", "LIT-38460529"].map((id) => byId[id]).filter(Boolean).map(card).join("")}</div>
       <div class="section-head"><h2>Explore by region</h2><a href="#/atlas">Open the atlas →</a></div>
       <div class="region-grid">
         ${Object.keys(D.vocab.regions).filter((r) => regionCounts[r]).map((r) => {
@@ -460,7 +462,7 @@
         <h3>What it is</h3>
         <p>${D.items.length} short items in three types: <b>practice points</b> (things worth doing), <b>pearls</b> (things worth knowing) and <b>pitfalls</b> (things worth not doing), plus a phrasebook, deep dives and bedside tips. Each item is tagged by country, region, theme, the kind of evidence it claims, and any named model or service it describes, so you can slice it any way you like.</p>
         <h3>How much to trust it</h3>
-        <p>Every item currently carries <b>verification: unverified</b>. The text was compiled from a mix of literature retrieval and clinical memory; ${recalled} items contain claims explicitly marked <span class="recalled">recalled</span>. Unmarked figures were claimed as retrieved but have not yet been checked against primary sources here. Treat specific numbers, trial names and dates as leads, not facts.</p>
+        <p>The original items carry <b>verification: unverified</b>. Overnight pipeline items and hand-picked service models are checked against an abstract or source page, not the full paper; each item says which. The original text was compiled from a mix of literature retrieval and clinical memory; ${recalled} items contain claims explicitly marked <span class="recalled">recalled</span>. Unmarked figures were claimed as retrieved but have not yet been checked against primary sources here. Treat specific numbers, trial names and dates as leads, not facts.</p>
         <p>The <b>evidence claimed</b> tag records what kind of evidence the item itself cites. It is not a GRADE rating, and an item tagged "Randomised trial" is not thereby verified.</p>
         <ul>${ev}</ul>
         <h3>Jurisdiction</h3>
@@ -508,7 +510,7 @@
         <dt>Themes</dt><dd>${it.themes.map((t) => `<a class="chip" href="#/browse?theme=${t}">${esc(themeName(t))}</a>`).join("")}</dd>
         ${it.programs.length ? `<dt>Model / service</dt><dd>${it.programs.map((p) => `<a class="chip" href="#/browse?program=${encodeURIComponent(p)}">${esc(p)}</a>`).join("")}</dd>` : ""}
         <dt>Evidence claimed</dt><dd><a class="chip" href="#/browse?evidence=${it.evidence}">${esc(evName(it.evidence))}</a></dd>
-        <dt>Provenance</dt><dd>${it.provenance === "contains-recalled" ? "Contains claims marked <span class=\"recalled\">recalled</span>" : /^pipeline/.test(it.provenance || "") ? "Overnight pipeline: every quote matched the source word for word; the summary is machine-written and was included on review" : "Figures claimed as retrieved, not yet verified"}</dd>
+        <dt>Provenance</dt><dd>${it.provenance === "contains-recalled" ? "Contains claims marked <span class=\"recalled\">recalled</span>" : /^pipeline/.test(it.provenance || "") ? "Overnight pipeline: every quote matched the source word for word; the summary is machine-written and was included on review" : it.provenance === "handpicked" ? "Hand-picked by country search and written by Claude; figures and quotes checked against the abstract or source page, not the full paper" : "Figures claimed as retrieved, not yet verified"}</dd>
         <dt>Sources</dt><dd>${it.sources.length ? it.sources.map((s) => /^https?:/.test(s) ? `<a href="${esc(s)}">${esc(s.replace(/^https?:\/\//, "").slice(0, 60))}</a>` : esc(s)).join("<br>") : `<span style="color:var(--muted)">None attached yet. <a href="${issueUrl}">Suggest one</a></span>`}</dd>
         <dt>Original section</dt><dd>${esc(it.section)}</dd>
       </dl>
