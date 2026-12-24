@@ -1,6 +1,6 @@
 ---
 id: silence-as-discharge
-order: 25
+order: 27
 group: Staying in touch
 title: Not turning up was treated as not needing help
 code: Missed appointments, failed contact or withdrawal led to closure or drift rather than escalation.

@@ -1,6 +1,6 @@
 ---
 id: absent-clinician
-order: 26
+order: 28
 group: Staying in touch
 title: The key clinician was away and the messages went nowhere
 code: Care coordinator or key clinician on leave, sick or not allocated, with no cover, redirect or handover.

@@ -1,9 +1,9 @@
 ---
 id: orphan-prescription
-order: 19
+order: 21
 group: Medicines and body
 title: Nobody owned the prescription
-code: Unclear prescriber, private/public or GP split, or a psychotropic stopped, switched or omitted without a monitoring plan.
+code: Unclear prescriber, private/public or GP split, or a psychotropic started, stopped, switched, omitted or continued for years without a monitoring plan.
 check: For each recent medication change, who is the one prescriber responsible, and what date are they checking the effect?
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: ed-limbo
-order: 24
+order: 26
 group: Getting in
 title: High risk in ED, with nobody assigned to watch
 code: Unsafe waits, supervision gaps, or leaving before assessment in ED or a place of safety.

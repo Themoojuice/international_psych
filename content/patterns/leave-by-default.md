@@ -1,6 +1,6 @@
 ---
 id: leave-by-default
-order: 11
+order: 13
 group: On the ward
 title: Leave became routine instead of a decision
 code: Unescorted or home leave was granted, resumed or varied without a mental state check, visible conditions, or informed family.

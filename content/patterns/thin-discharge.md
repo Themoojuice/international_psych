@@ -1,6 +1,6 @@
 ---
 id: thin-discharge
-order: 29
+order: 31
 group: Leaving and moving on
 title: Discharged to a plan that existed only on paper
 code: Discharge without booked follow-up, an accepting service, an honest summary, or input from those who know the patient.

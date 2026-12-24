@@ -1,6 +1,6 @@
 ---
 id: referral-bounced
-order: 20
+order: 22
 group: Getting in
 title: The referral was declined and nobody was told
 code: A referral was rejected, downgraded, closed or left untriaged without contact, reasons, or telling the referrer.

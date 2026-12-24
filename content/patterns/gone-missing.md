@@ -1,6 +1,6 @@
 ---
 id: gone-missing
-order: 27
+order: 29
 group: Staying in touch
 title: A missing patient didn't trigger the missing-patient response
 code: Absconding or loss of contact without re-rating risk, prompt use of legal powers, or usable information to police.

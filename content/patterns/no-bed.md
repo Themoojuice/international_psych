@@ -1,6 +1,6 @@
 ---
 id: no-bed
-order: 23
+order: 25
 group: Getting in
 title: The plan was a bed, and there wasn't one
 code: Admission was indicated but refused by a gatekeeper, delayed or unavailable, and risk was held in the community or by family.
