@@ -1,0 +1,1292 @@
+[
+ {
+  "id": "pfd-2019-0245",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "silence-as-discharge"
+  ],
+  "type": "pitfall",
+  "title": "When a tribunal discharges against your advice, increase follow-up instead of easing off",
+  "lesson": "A tribunal ended a detention that the treating team wanted to continue. The agencies then treated that ruling as reassurance, and monitoring thinned out until it was inadequate. A tribunal decides whether the legal criteria are met on the day. It does not decide that the relapse risk has gone. After a contested discharge, hold a joint review with housing, write down the relapse signs and who acts on each, and set a firm contact schedule.",
+  "setting": "Community mental health and housing services, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "policy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The ruling was read as reassurance",
+    "quote": "The agencies involved placed too much reliance on this decision and follow up engagement and monitoring with PL reduced becoming inadequate."
+   },
+   {
+    "point": "No shared plan for known relapse signs",
+    "quote": "There was a lack of a joint multi-disciplinary/agency care plan (between local authority and mental health trust) which could have resulted in delays in a timely response to known relapse indicators."
+   }
+  ],
+  "qld_transferability": "Applies when the Mental Health Review Tribunal revokes a treatment authority under the Mental Health Act 2016. The joint plan would usually involve the Department of Housing.",
+  "cluster": "tribunal-directed discharge",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0241",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "not-our-patient",
+   "referral-bounced"
+  ],
+  "type": "pitfall",
+  "title": "A history of violence is a reason to plan the room, not to skip the assessment",
+  "lesson": "A homeless man with drug and alcohol problems and a potential for violence was never formally assessed, because the service had no safe room and no route for the GP's referral. The coroner heard that other services had the same gap. Decide in advance where a potentially violent outpatient is seen, with which staff and what security support, so that the referral has somewhere to go.",
+  "setting": "Community mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "substance"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "There was nowhere safe to see him",
+    "quote": "The Devon Partnership NHS Trust had no adequate mental health care facility or safe room to deal with a patient who presented with complex needs"
+   },
+   {
+    "point": "No route for the referral, so no assessment",
+    "quote": "There was no policy in place to facilitate the general practitioners’ referrals and therefore Mr Joslin received no formal assessment or treatment prior to his death."
+   }
+  ],
+  "qld_transferability": "Applies to community clinics that lack a suitable interview room. Options include joint assessment at the emergency department or in a room with security nearby.",
+  "cluster": "gatekeeping and exclusion",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0236",
+  "keep": false,
+  "reason": "Support for a politician removed from office; no mental health service lesson",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0235",
+  "keep": false,
+  "reason": "Consent to share existed but the parents were not told; too little detail for a separate lesson",
+  "patterns": [
+   "unbriefed-carers"
+  ]
+ },
+ {
+  "id": "pfd-2019-0234",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "orphan-prescription",
+   "body-forgotten"
+  ],
+  "type": "pitfall",
+  "title": "Check that your advice to stop a drug was carried out",
+  "lesson": "A memory clinic psychiatrist twice advised stopping a sedating antipsychotic, but the GP kept prescribing it and the care home kept giving it.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Check that your advice to stop a drug was carried out",
+    "quote": "It was clear that the GPs and the psychiatrist were not aware of decisions being made by each other in October to December 2016, which led to unsafe prescribing of sedatives and antipsychotic medication."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2026-0185"
+ },
+ {
+  "id": "pfd-2019-0232",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [],
+  "new_pattern": "A known risk trigger (money, court, housing) held by one agency and not passed to the others",
+  "type": "pitfall",
+  "title": "A large benefits back-payment is an overdose risk",
+  "lesson": "An addiction team foresaw the danger of a large lump sum but had nobody to tell.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "A large benefits back-payment is an overdose risk",
+    "quote": "it does not seem that there is a process whereby concerns about such risks can be raised by treating clinicians to the Department of Work and Pensions."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2022-0142"
+ },
+ {
+  "id": "pfd-2019-0230",
+  "keep": false,
+  "reason": "Custody, escort and prison cell procedures",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0224",
+  "keep": false,
+  "reason": "Repeat prescribing of colchicine; physical health and practice post",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0223",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [],
+  "new_pattern": "Confidentiality used to withhold risk history from another health provider",
+  "type": "pitfall",
+  "title": "When a custody nurse rings for history at night, answer the question",
+  "lesson": "Custody nurses assessing detainees after hours rang the mental health service for background. More often than not they were met with confidentiality, and the coroner feared they were given selective information at best. The assessment then goes ahead without the history. Agree beforehand what your after-hours clinicians may tell a custody nurse, such as diagnosis, recent risk, medication and current team, and record what was said.",
+  "setting": "Police custody healthcare and mental health triage service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "policy",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Confidentiality was the usual answer",
+    "quote": "more often than not the issue of confidentiality was raised to withhold information or I felt that equally there was a danger that selective information might only be passed at best"
+   },
+   {
+    "point": "Confidentiality needs workable exceptions",
+    "quote": "I am concerned that consideration needs to be given to realistic and practical exceptions to that general principle especially if the aim is with a view to safeguarding life."
+   }
+  ],
+  "qld_transferability": "Relevant to watch-house nurses calling acute care teams. Check the disclosure provisions in Queensland health legislation and turn them into a one-page local rule.",
+  "cluster": "interagency handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2019-0215",
+  "keep": false,
+  "reason": "Prison self-harm monitoring only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0214",
+  "keep": false,
+  "reason": "Lithium stopped in a cardiac unit without telling the psychiatrist; near-duplicate of a lesson the reviewer excluded",
+  "patterns": [
+   "orphan-prescription"
+  ]
+ },
+ {
+  "id": "pfd-2019-0209",
+  "keep": false,
+  "reason": "Prison self-harm monitoring only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0203",
+  "keep": false,
+  "reason": "Shortage of long-term placements; no clinical lesson",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0200",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "risk-to-others"
+  ],
+  "type": "pitfall",
+  "title": "If you could not identify a patient’s risky associate, ring probation again once you can",
+  "lesson": "A patient was associating with someone on supervision after a murder sentence. Staff tried to alert probation, but had too few details about the person, so the effort lapsed. The identity became clearer soon afterwards and nobody made the second call. Keep an unfinished information-sharing task open with an owner, and repeat the call when new details arrive.",
+  "setting": "Mental health service and probation service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "policy",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Better details arrived and were not used",
+    "quote": "within a relatively short time further information to identify this male became apparent but there was no further follow up with the Probation Service."
+   },
+   {
+    "point": "Small facts add up across agencies",
+    "quote": "small pieces of information properly shared on an inter-agency basis might well add up to a bigger picture for other organisations."
+   }
+  ],
+  "qld_transferability": "Applies to contact with Queensland Corrective Services. Record the legal basis for the disclosure.",
+  "cluster": "risk to family and others",
+  "scores": {
+   "actionable": 4,
+   "evidence": 2,
+   "surprising": 4,
+   "transferable": 4
+  }
+ },
+ {
+  "id": "pfd-2019-0187",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "thin-discharge"
+  ],
+  "type": "pitfall",
+  "title": "Start the housing search on admission",
+  "lesson": "A meeting agreed that supported accommodation was needed, yet after five weeks on the ward the patient went to temporary accommodation and died that night.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Start the housing search on admission",
+    "quote": "neither the Mental Health nor the Housing Teams proactively sought supported accommodation for him"
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2021-0117"
+ },
+ {
+  "id": "pfd-2019-0186",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "referral-bounced"
+  ],
+  "type": "pitfall",
+  "title": "Ring the referrer when a referral lacks detail",
+  "lesson": "A youth service closed a referral for lack of detail. The family did not know it had been declined.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Ring the referrer when a referral lacks detail",
+    "quote": "The Trust accepted that the process of requesting further information was not sufficiently robust and that telephone contact with the GP should have been made."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0054"
+ },
+ {
+  "id": "pfd-2019-0182",
+  "keep": false,
+  "reason": "Police welfare arrangements for a suspended officer",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0178",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "means-on-ward"
+  ],
+  "type": "pitfall",
+  "title": "After finding one ligature item in a bedroom, clear every cord in the room",
+  "lesson": "Staff removed two charging cables from an inpatient’s room and left a dressing gown cord, which the patient used soon afterwards. The search removed objects and did not remove the method. When a room check is prompted by ligature risk, use a short written list (cables, cords, belts, laces, drawstrings, bag straps) and have a second person confirm it.",
+  "setting": "Mental health inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Cables were taken and the cord was left",
+    "quote": "two telephone charging cables were removed from her room and yet her dressing gown cord was left available for her to use to hang herself."
+   },
+   {
+    "point": "Incomplete checks",
+    "quote": "The checks which are made and the removal of items which are considered dangerous to patients is clearly incomplete and flawed."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland acute wards.",
+  "cluster": "ward environmental safety",
+  "scores": {
+   "actionable": 5,
+   "evidence": 2,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0177",
+  "keep": false,
+  "reason": "No detail beyond an absent risk plan and poor records",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0176",
+  "keep": false,
+  "reason": "Police powers and partnership agreement for crises in private homes",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0175",
+  "keep": false,
+  "reason": "Prison reception and cell watch only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0169",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "gone-missing"
+  ],
+  "new_pattern": "Ward relied on family to carry out its own legal duty to return a patient",
+  "type": "pitfall",
+  "title": "If you revoke leave, send staff to collect the patient; do not ask the parent",
+  "lesson": "A detained patient’s leave was repeatedly revoked while they were at home. The ward had no staff to collect them, so it relied on the mother and agreed to later return times to win cooperation. During those extensions the patient self-harmed or went missing, and on the last one took a fatal overdose. Before granting leave, decide who will bring the patient back if it is revoked. If nobody can, the leave plan is not ready.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills",
+   "family",
+   "policy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The legal duty was not resourced",
+    "quote": "they did not have the resources to allow them to do this, this despite it being their legal responsibility to do so."
+   },
+   {
+    "point": "The burden fell on the family",
+    "quote": "placed an unfair and intolerable burden on her, in circumstances when she and the rest of the family were struggling to keep Sasha safe."
+   }
+  ],
+  "qld_transferability": "Applies to limited community treatment under the Mental Health Act 2016. Write the return plan, including when police help would be requested, on the leave form.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0159",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "false-reassurance"
+  ],
+  "type": "pitfall",
+  "title": "If mood lifts every afternoon, do not base the risk assessment on an afternoon interview",
+  "lesson": "After a stroke, a patient developed depression with low mood in the morning and normal affect by afternoon. They were assessed in an afternoon, judged safe to go home, and died one morning three days later. The daily pattern was already in the record. Ask what time of day is worst, see the patient then or ask in detail about it, and write down that a good-hour assessment has limits.",
+  "setting": "Mental health assessment service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "clinical-skills"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The assessor could have recorded the limit",
+    "quote": "an assessor could have documented that the assessment at a particular time when mood was good may not be valid when in low mood."
+   },
+   {
+    "point": "Match the assessment to the illness",
+    "quote": "Those carrying out mental health assessments should have regard to how a mental disorder manifests in a patient."
+   }
+  ],
+  "qld_transferability": "Applies directly to emergency, liaison and older persons’ assessments, where clinics often run in the afternoon.",
+  "cluster": "mood variation and assessment timing",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 5,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0155",
+  "keep": false,
+  "reason": "University student support and admissions disclosure",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0150",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "unbriefed-carers"
+  ],
+  "type": "pitfall",
+  "title": "Say which team helps the family now",
+  "lesson": "The detention assessors and the early psychosis team were each unsure who would give immediate help.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Say which team helps the family now",
+    "quote": "His parents were confused as to where help would come from and practitioners from the two agencies were unclear as to where the responsibility lay."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2022-0138"
+ },
+ {
+  "id": "pfd-2019-0145",
+  "keep": false,
+  "reason": "No integrated alcohol and anxiety service; commissioning issue",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0143",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "gone-missing",
+   "paper-observations"
+  ],
+  "type": "pitfall",
+  "title": "If a patient communicates by handwritten notes, date each one and file it in the record",
+  "lesson": "A detained patient mostly communicated with ward staff through handwritten notes. The notes were received with no reliable record of when they arrived or what they said, and did not reach the progress notes or risk assessment. The patient later absconded and died. Treat a patient’s note as a clinical contact: date it, scan it, summarise it, and raise it at handover the same shift.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The notes never reached the record",
+    "quote": "They failed to be correctly fed into the relevant patient notes and reports."
+   },
+   {
+    "point": "The police pack was also poor",
+    "quote": "was unacceptable and contained serious omissions and inaccuracies."
+   }
+  ],
+  "qld_transferability": "Applies directly. It matters most for patients who are mute, deaf, autistic or guarded in interview.",
+  "cluster": "patient communications as risk signals",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0140",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "thin-discharge"
+  ],
+  "type": "pitfall",
+  "title": "Before discharge, ask what this admission changed; if nothing did, say why",
+  "lesson": "A young person with treatment-resistant psychosis went home on the same medicines, to the same unsuitable housing, as before admission. Side effects had already ended a clozapine trial and the inpatient stay was the chance to try another regimen. The coroner found no discharge planning at all. At the discharge meeting, name the changes made to treatment, housing and support, and consider rehabilitation where housing was already failing.",
+  "setting": "Acute inpatient unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Do not discharge the moment acute risk settles",
+    "quote": "they are not discharged before these have been appropriately addressed, rather than discharging them as soon as they are deemed no longer at active risk to themselves or others."
+   },
+   {
+    "point": "Think of rehabilitation early",
+    "quote": "rehabilitation should be more actively considered as a discharge option for patients especially where there are pre-admission concerns about their housing."
+   }
+  ],
+  "qld_transferability": "Applies to acute units under bed pressure. Community care units and extended treatment beds are the local rehabilitation options.",
+  "cluster": "discharge risk handover",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0137",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [],
+  "new_pattern": "Effective therapy for borderline personality disorder available but not offered, or gated by a team transfer",
+  "type": "pitfall",
+  "title": "Do not make a patient with borderline personality disorder change teams to reach DBT",
+  "lesson": "A patient with borderline personality disorder asked for DBT and was suitable, but nobody recognised this and it was not offered. The planned fix would have required transfer to a general team first, then referral onward. An expert warned that repeated ineffective treatment feeds hopelessness, and that a new team is a barrier in itself. Let the current clinician refer straight to DBT and stay involved until it starts.",
+  "setting": "Community mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "psychotherapy"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Suitable treatment was not offered",
+    "quote": "Although, this treatment was available and Kerry would have been a suitable candidate, this was not recognised at the time"
+   },
+   {
+    "point": "An extra transfer can block access",
+    "quote": "may prevent some patients gaining the access to the treatment they clearly need."
+   }
+  ],
+  "qld_transferability": "Applies where DBT sits in a separate program with its own intake. Check how many handovers your pathway requires.",
+  "cluster": "access to borderline personality disorder treatment",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0134",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "warning-unread"
+  ],
+  "type": "pitfall",
+  "title": "Read the earlier record before you assess",
+  "lesson": "Clinicians had not opened the history before seeing a patient who had recently survived a hanging. The coroner had raised it before.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Read the earlier record before you assess",
+    "quote": "Staff are expected to read previous records relating to a service user, but this is not always happening."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2023-0535"
+ },
+ {
+  "id": "pfd-2019-0133",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "means-on-ward",
+   "paper-observations"
+  ],
+  "type": "pitfall",
+  "title": "Ring the number you give patients on leave, and see whether anyone answers",
+  "lesson": "A detained patient died after self-harm in the hospital grounds on unescorted leave. The ward gave patients a number to ring, but the coroner was not satisfied that a patient in trouble would get an immediate response. Test the number at busy times and overnight. If the ward phone can go unanswered, give a number that is always staffed and add emergency services to the leave card.",
+  "setting": "Acute inpatient ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The ward number may not be answered",
+    "quote": "may not get immediate access to support or assistance by calling the specific ward number given to them."
+   },
+   {
+    "point": "A patient must be able to raise the alarm",
+    "quote": "a patient can self-alert the ward and expect to receive an immediate response."
+   }
+  ],
+  "qld_transferability": "Applies directly to limited community treatment. A leave card with a staffed number and 000 costs almost nothing.",
+  "cluster": "unescorted leave decisions",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0130",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "protection-dropped"
+  ],
+  "type": "pitfall",
+  "title": "Get an interpreter before deciding on risk",
+  "lesson": "A suicidal care home resident with little English had no interpreter, and a removed ligature item was given back without a risk assessment.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Get an interpreter before deciding on risk",
+    "quote": "whilst awaiting a formal review of his mental state, no interpreter was sought in the meantime to assist with assessment of his needs due to issues of confusion between the social work team and the care home about responsibility for funding"
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2019-0445"
+ },
+ {
+  "id": "pfd-2019-0129",
+  "keep": false,
+  "reason": "Ligature points in supported housing; mainly a building issue",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0126",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "clozapine"
+  ],
+  "type": "pitfall",
+  "title": "High combined antipsychotic doses with clozapine: ask about laxative misuse and get an ECG",
+  "lesson": "A patient took clozapine with amisulpride at a combined 108% of the maximum recommended dose and was known to misuse laxatives. Death was attributed to arrhythmia. No protocol covered QTc monitoring in primary care. Add up the percentages when combining antipsychotics. Above 100%, record who does the ECG and electrolytes and how often, and ask about laxatives, vomiting and diuretics.",
+  "setting": "Community mental health service and general practice, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "psychopharm",
+   "physical"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Laxatives raise the arrhythmia risk",
+    "quote": "this situation requires greater vigilance by the treating clinicians due to the potential risk of cardiac arrhythmias – especially where a patient was abusing laxatives"
+   },
+   {
+    "point": "Nobody was set to record the QTc",
+    "quote": "they must be monitored on a regular basis to ensure that there is some form of QTc recording."
+   }
+  ],
+  "qld_transferability": "Applies to shared care with GPs. Clozapine clinics already see these patients monthly, so the ECG can be tied to that visit.",
+  "cluster": "clozapine physical health",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0125",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "warning-unread"
+  ],
+  "type": "pitfall",
+  "title": "Tell someone senior about a suicide disclosure at once",
+  "lesson": "A medical inpatient told a nurse about being a suicide risk. It went into the end-of-day notes and no senior was told.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Tell someone senior about a suicide disclosure at once",
+    "quote": "This disclosure was not followed up with an assessment to determine if Mr Clark had any intent, plan or history of self-harm or suicide."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2020-0058"
+ },
+ {
+  "id": "pfd-2019-0123",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [],
+  "new_pattern": "Contact intensity in home treatment not raised as stated risk rose",
+  "type": "pitfall",
+  "title": "“I feel like I did before the attempt” should change the plan the same day",
+  "lesson": "A month after a serious attempt, a patient reported constant suicidal thoughts, new hopelessness and feeling just as they had before that attempt. Home treatment stayed at alternate-day visits. The coroner listed what was left unused: daily visits, the father, a residential care facility and a formal detention assessment. Treat that sentence as a relapse sign with a known outcome, and record which step up you chose or why you did not.",
+  "setting": "Crisis home treatment team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "community"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The patient compared it to last time",
+    "quote": "had a degree of hopelessness not previously recorded and he felt like he did just before his suicide attempt."
+   }
+  ],
+  "qld_transferability": "Applies directly to acute care teams. The step-up options are daily contact, family involvement, a crisis bed or an examination authority.",
+  "cluster": "crisis home treatment",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0122",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "wrong-assessor",
+   "warning-unread"
+  ],
+  "type": "pitfall",
+  "title": "Be slow to downgrade a GP’s high-risk rating",
+  "lesson": "A GP rated a patient high risk after a second overdose. The rating fell to medium and then low within a day.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Be slow to downgrade a GP’s high-risk rating",
+    "quote": "Although he was still at high risk, psychiatric services initially assessed him to be at medium risk and he was discharged for a community assessment at home the following day when his risk level was further reduced to low"
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2020-0252"
+ },
+ {
+  "id": "pfd-2019-0115",
+  "keep": false,
+  "reason": "No urgent service for 16 and 17 year olds; funding issue",
+  "patterns": [
+   "not-our-patient",
+   "unwatched-wait"
+  ]
+ },
+ {
+  "id": "pfd-2019-0111",
+  "keep": false,
+  "reason": "Domestic homicide: housing repair, bail notification and multi-agency conference",
+  "patterns": [
+   "risk-to-others"
+  ]
+ },
+ {
+  "id": "pfd-2019-0107",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "body-forgotten",
+   "boundary-handover"
+  ],
+  "type": "pitfall",
+  "title": "In psychotic depression with poor intake, give fluids early or lose the chance of ECT",
+  "lesson": "An older patient with psychotic depression was eating and drinking very little. By the time ECT was arranged, dehydration had made it unsafe. The psychiatric unit could not give intravenous fluids, clot prevention was prescribed late and never given, and earlier refusals of it were not handed over. When intake falls, agree an intake threshold for medical transfer on day one and book ECT and rehydration together, not in sequence.",
+  "setting": "Older adult care across a medical ward and a mental health unit, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "mood",
+   "physical",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "The unit could not give fluids",
+    "quote": "the staff at Park House were not trained to administer intravenous fluids."
+   },
+   {
+    "point": "Clot prevention was charted and never given",
+    "quote": "although clexane was prescribed, it was never administered"
+   }
+  ],
+  "qld_transferability": "Applies to standalone mental health units and those without intravenous capability. Agree the medical transfer route beforehand.",
+  "cluster": "ect access and indications",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0095",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "unfamiliar-presentation"
+  ],
+  "type": "pitfall",
+  "title": "Acute behavioural disturbance is a medical emergency",
+  "lesson": "Ambulance staff, police and a custody doctor all missed or did not act on it. The patient was held in restraint for well over an hour.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Acute behavioural disturbance is a medical emergency",
+    "quote": "it is of real importance that police officers and staff understand that there is a risk of sudden death from ED/ABD whatever the sufferer’s position and whether or not he is under restraint."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2024-0324"
+ },
+ {
+  "id": "pfd-2019-0093",
+  "keep": false,
+  "reason": "Prison death with a speculative drug reaction theory",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0092",
+  "keep": false,
+  "reason": "Optional equipment on a general hospital crash trolley; no effect on outcome",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0090",
+  "keep": false,
+  "reason": "Record keeping and unsent letters to the GP and school; already well covered",
+  "patterns": [],
+  "new_pattern": "Updates to the GP and school written or attempted but never sent"
+ },
+ {
+  "id": "pfd-2019-0089",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [],
+  "new_pattern": "Services and formulations not adapted to autism",
+  "type": "pitfall",
+  "title": "When autism is diagnosed during an admission, rewrite the ward care plan that week",
+  "lesson": "An inpatient was diagnosed with autism early in a six-month acute admission. The inquest centred on whether that diagnosis was ever built into the care plan. The expert evidence was that many services diagnose and then offer nothing further. After a new diagnosis, change something concrete: sensory environment, predictable routine, how staff ask about distress, and how therapy is delivered. Name who will advise the ward.",
+  "setting": "Acute psychiatric ward, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "clinical-skills",
+   "diagnosis"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "A diagnosis with nothing after it",
+    "quote": "many trusts only provide a diagnostic service in respect of ASD. Consequently, it would appear that there is often no related support or assistance thereafter"
+   },
+   {
+    "point": "Long acute stays may raise the risk",
+    "quote": "if, as a consequence of that, such patients are placed on acute psychiatric wards, potentially for several months (as in this case), they may be at greater risk of suicide."
+   }
+  ],
+  "qld_transferability": "Applies directly. Few Queensland acute units have an autism specialist, so the first step is to find out who can be consulted.",
+  "cluster": "autism and suicide risk",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0088",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [],
+  "type": "pitfall",
+  "title": "Limit the number of faces in home treatment",
+  "lesson": "A patient told the team that seeing so many different staff was making things worse.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Limit the number of faces in home treatment",
+    "quote": "The evidence was that she found it difficult to relate to so many people, having to repeat the difficulties she was experiencing which she felt was adversely impacting on her mental health."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2023-0363"
+ },
+ {
+  "id": "pfd-2019-0084",
+  "keep": false,
+  "reason": "No leave policy for voluntary patients; near-duplicate of an excluded item",
+  "patterns": [
+   "leave-by-default",
+   "gone-missing"
+  ]
+ },
+ {
+  "id": "pfd-2019-0079",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "orphan-prescription"
+  ],
+  "type": "pitfall",
+  "title": "In split care, ask who prescribes",
+  "lesson": "A private therapist never asked who was prescribing the patient’s medication, and no information passed between professionals.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "In split care, ask who prescribes",
+    "quote": "The private therapist did not make further enquiries and did not show any curiosity about how he was being prescribed medication for his mental health condition."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2026-0153"
+ },
+ {
+  "id": "pfd-2019-0078",
+  "keep": false,
+  "reason": "University counselling and tutor support",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0077",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "means-on-ward"
+  ],
+  "type": "pitfall",
+  "title": "Search what comes in, including takeaway food",
+  "lesson": "Heroin reached a medium secure unit. Unsearched takeaway deliveries and returns from leave were the likeliest routes.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Search what comes in, including takeaway food",
+    "quote": "Residents are allowed unsupervised telephone calls to order food from external ‘takeaways’ of their choice and the food is not searched upon arrival."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2025-0630"
+ },
+ {
+  "id": "pfd-2019-0074",
+  "keep": false,
+  "reason": "Prison self-harm monitoring only",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0073",
+  "keep": false,
+  "reason": "Recruitment checks on a doctor with access to anaesthetic drugs",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0069",
+  "keep": true,
+  "reason": "New, specific and actionable lesson",
+  "patterns": [
+   "not-our-patient",
+   "orphan-prescription"
+  ],
+  "type": "pitfall",
+  "title": "Do not discharge a patient because they paid for a private opinion",
+  "lesson": "A patient with treatment-resistant illness sought a private assessment. The public team told them they would be discharged, following the consultant’s own policy, and they died two days later. The private psychiatrist could only offer occasional clinics, which would not have been enough. Welcome the second opinion, ask for the letter, and agree in writing who prescribes and who responds in a crisis.",
+  "setting": "Community mental health team, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "service",
+   "suicide"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "Keep public care open",
+    "quote": "if patients seek private psychiatric care they should not be discharged by the NHS."
+   },
+   {
+    "point": "Agree joint working instead",
+    "quote": "a memorandum of understanding should be agreed between the NHS and private psychiatric consultants to allow joint working and facilitate patient care."
+   }
+  ],
+  "qld_transferability": "Applies directly. Patients in Queensland often see a private psychiatrist under Medicare while open to a public team.",
+  "cluster": "shared and private prescribing",
+  "scores": {
+   "actionable": 5,
+   "evidence": 3,
+   "surprising": 4,
+   "transferable": 5
+  }
+ },
+ {
+  "id": "pfd-2019-0066",
+  "keep": false,
+  "reason": "Prison cell door equipment",
+  "patterns": []
+ },
+ {
+  "id": "pfd-2019-0062",
+  "keep": true,
+  "reason": "Corroborates an existing item",
+  "patterns": [
+   "leave-by-default"
+  ],
+  "type": "pitfall",
+  "title": "A smoking break is leave",
+  "lesson": "A smoke-free hospital meant that detained smokers started with leave off the grounds and missed the usual staged steps.",
+  "setting": "Mental health service, England",
+  "countries": [
+   "GB"
+  ],
+  "country_text": "United Kingdom",
+  "themes": [
+   "suicide",
+   "service"
+  ],
+  "evidence": "practice",
+  "points": [
+   {
+    "point": "A smoking break is leave",
+    "quote": "Smoking patients therefore start leave at “off grounds” without the staged process and level of observation that non-smoking patients would be offered."
+   }
+  ],
+  "qld_transferability": "Applies directly to Queensland public services.",
+  "cluster": "",
+  "scores": {
+   "actionable": 4,
+   "evidence": 3,
+   "surprising": 3,
+   "transferable": 4
+  },
+  "same_as": "PFD-2024-0650"
+ }
+]
