@@ -2,12 +2,13 @@ name: Nightly harvest
 
 # Free, no LLM. Pulls new UK coroner PFD reports into the queue on the pipeline-data branch.
 # Europe PMC papers are off unless asked for on a manual run. The Pages workflow then redeploys
-# the review page. A scheduled Claude session curates the queue afterwards
+# the review page. A Claude session curates the queue afterwards
 # (scripts/pipeline/NIGHTLY_TASK.md). Never writes to main.
+#
+# Manual runs only since 2026-12-25: the nightly schedule was removed when the reading finished.
+# To bring it back, add under "on:"   schedule: [{cron: "17 14 * * *"}]   (00:17 Brisbane).
 
 on:
-  schedule:
-    - cron: "17 14 * * *"   # 00:17 Brisbane
   workflow_dispatch:
     inputs:
       pfd:

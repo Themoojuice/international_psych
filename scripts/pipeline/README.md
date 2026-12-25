@@ -1,12 +1,13 @@
 # Acquisition pipeline (free tier)
 
-No paid API. Two halves:
+No paid API. **Nothing runs on a schedule since 2026-12-25**: the coroner reports are all read, the
+harvest is manual only, and the curation session is switched off. Two halves, if it is needed again:
 
-1. **Harvest** (`.github/workflows/nightly-harvest.yml`, 00:17 Brisbane, GitHub Actions, free):
+1. **Harvest** (`.github/workflows/nightly-harvest.yml`, manual run, GitHub Actions, free):
    `harvest.py` queues new UK coroner Prevention of Future Deaths reports (PFD Toolkit dataset,
    mental-health themed), newest first, on the `pipeline-data` branch. Europe PMC papers are
    off by default since 2026-12-23; set the `lit` and `topics` inputs on a manual run to queue some.
-2. **Curate** (scheduled Claude session, ~02:30 Brisbane, covered by the Claude subscription):
+2. **Curate** (Claude session, covered by the Claude subscription):
    follows `NIGHTLY_TASK.md`, reads the queue with `show.py`, writes keep/drop decisions and
    extractions with verbatim quotes, runs `stage.py`, pushes `pipeline-data`, redeploys Pages.
 
