@@ -1,6 +1,6 @@
 ---
 id: clozapine
-order: 17
+order: 19
 group: Medicines and body
 title: Clozapine warning signs reached someone who couldn't act on them
 code: Clozapine levels, bowel obstruction, metabolic, sedation or mental state problems not recognised or not routed to a prescriber.

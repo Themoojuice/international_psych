@@ -1,6 +1,6 @@
 ---
 id: unbriefed-carers
-order: 28
+order: 30
 group: Leaving and moving on
 title: The people holding the risk were never briefed
 code: Family, supported accommodation or support workers were relied on without being told the risks, conditions or when to call.

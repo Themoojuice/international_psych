@@ -1,6 +1,6 @@
 ---
 id: body-forgotten
-order: 16
+order: 18
 group: Medicines and body
 title: A physical illness was missed on a mental health ward
 code: VTE, sedation, dehydration, food refusal, metabolic or cardiac deterioration missed or under-examined in mental health care.

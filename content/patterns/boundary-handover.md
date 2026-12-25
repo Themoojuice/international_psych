@@ -1,6 +1,6 @@
 ---
 id: boundary-handover
-order: 30
+order: 32
 group: Leaving and moving on
 title: Care was dropped at the boundary between services
 code: Transfer between teams, regions, age groups or public and private care without direct handover or an accepting clinician.

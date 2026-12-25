@@ -1,6 +1,6 @@
 ---
 id: ward-collapse
-order: 15
+order: 17
 group: On the ward
 title: The emergency response failed in the first five minutes
 code: Collapse on a mental health unit with delayed ambulance call, wrong equipment, missed ligature, or no drill.

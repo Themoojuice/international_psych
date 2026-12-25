@@ -1,6 +1,6 @@
 ---
 id: risk-to-others
-order: 9
+order: 11
 group: Judgement
 title: Risk to the people at home was nobody's question
 code: Risk to family, partners, children or other named people was not assessed, shared or planned for.

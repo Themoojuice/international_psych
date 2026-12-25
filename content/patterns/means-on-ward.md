@@ -1,6 +1,6 @@
 ---
 id: means-on-ward
-order: 14
+order: 16
 group: On the ward
 title: The means were already on the ward
 code: Ligature points, swallowable or toxic items, heights or medicines were accessible, or searches missed them.

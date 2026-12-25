@@ -1,6 +1,6 @@
 ---
 id: lethal-supply
-order: 18
+order: 20
 group: Medicines and body
 title: The next overdose was dispensed after the last one
 code: Quantity or toxicity of prescribed medicines not reviewed after an overdose or known risk; staged supply bypassed.

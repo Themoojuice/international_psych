@@ -1,6 +1,6 @@
 ---
 id: protection-dropped
-order: 13
+order: 15
 group: On the ward
 title: The safeguard disappeared at a move or shift change
 code: Enhanced observation, supervision, legal status or a safety plan lapsed at a transfer, step-down or shift change without a decision.

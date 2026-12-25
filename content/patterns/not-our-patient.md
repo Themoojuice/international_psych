@@ -1,6 +1,6 @@
 ---
 id: not-our-patient
-order: 21
+order: 23
 group: Getting in
 title: Every service had a reason it was someone else's patient
 code: Exclusion by sobriety, substance use, age, diagnosis, terminal illness, or recent self-harm, with no alternative owner.
